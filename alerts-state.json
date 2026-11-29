@@ -1574,5 +1574,6 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  }
+  },
+  "elcError": "2026-11-29T10:30:14+00:00 - sun-city: it lists no movies on any day. The page layout may have changed.; sun-city-vip: elcinema cinema 3101257 failed: HTTP 404; city-stars: elcinema cinema 3101050 failed: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
 }
