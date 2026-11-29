@@ -1625,5 +1625,6 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  }
+  },
+  "elcError": "2026-11-29T15:00:15+00:00 - sun-city: elcinema cinema 3101119 failed: HTTP 500; sun-city-vip: elcinema cinema 3101257 failed: HTTP 500; city-stars: elcinema cinema 3101050 failed: HTTP 500"
 }
