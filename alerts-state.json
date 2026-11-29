@@ -1485,14 +1485,14 @@
           "city-stars"
         ]
       },
-      "i-play-rocky": {
-        "title": "I Play Rocky",
+      "sophia-arabic": {
+        "title": "Sophia",
         "theaters": [
           "city-stars"
         ]
       },
-      "sophia-arabic": {
-        "title": "Sophia",
+      "i-play-rocky": {
+        "title": "I Play Rocky",
         "theaters": [
           "city-stars"
         ]
@@ -1516,17 +1516,17 @@
       "sun-city-vip|you-can-see-everything": false,
       "sun-city-vip|laylat-bazet-khalis": true,
       "sun-city-vip|hadoota-arabic": true,
-      "city-stars|i-play-rocky": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|laylat-bazet-khalis": false,
-      "city-stars|ebenezer": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|sophia-arabic": false,
-      "city-stars|hexed": false,
-      "city-stars|clayface": false,
       "city-stars|focker-in-law": false,
+      "city-stars|sophia-arabic": false,
+      "city-stars|clayface": false,
+      "city-stars|ebenezer": false,
+      "city-stars|i-play-rocky": false,
+      "city-stars|hexed": false,
+      "city-stars|matloub-aaeleyan": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|laylat-bazet-khalis": false,
       "city-stars|hadoota-arabic": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|you-can-see-everything": false
     },
     "online": {
@@ -1534,7 +1534,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-11-29T08:40:13+00:00"
+    "lastRead": "2026-11-29T09:10:12+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -1574,6 +1574,5 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  },
-  "elcError": "2026-11-29T09:00:14+00:00 - sun-city: elcinema cinema 3101119 failed: Failed to perform, curl: (28) Operation timed out after 20097 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.; sun-city-vip: elcinema cinema 3101257 failed: HTTP 500; city-stars: elcinema cinema 3101050 failed: HTTP 500"
+  }
 }
