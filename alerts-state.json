@@ -1383,6 +1383,90 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "you-can-see-everything": {
+        "title": "You Can See Everything",
+        "theaters": [
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "laylat-bazet-khalis": {
+        "title": "Laylat Bazet Khalis",
+        "theaters": [
+          "sun-city-vip",
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city-vip",
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "theaters": [
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "sophia-arabic": {
+        "title": "Sophia",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "clayface": {
+        "title": "Clayface",
+        "theaters": [
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "i-play-rocky": {
+        "title": "I Play Rocky",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "theaters": [
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
+        "theaters": [
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
+        "theaters": [
+          "city-stars",
+          "sun-city"
+        ]
+      },
+      "crypto-arabic": {
+        "title": "Crypto",
+        "theaters": [
+          "city-stars",
+          "sun-city"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
@@ -1395,75 +1479,10 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "paper-tiger": {
         "title": "Paper Tiger",
         "theaters": [
           "sun-city"
-        ]
-      },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "clayface": {
-        "title": "Clayface",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "laylat-bazet-khalis": {
-        "title": "Laylat Bazet Khalis",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
         ]
       },
       "resident-evil": {
@@ -1476,25 +1495,6 @@
         "title": "Whalefall",
         "theaters": [
           "sun-city"
-        ]
-      },
-      "you-can-see-everything": {
-        "title": "You Can See Everything",
-        "theaters": [
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "sophia-arabic": {
-        "title": "Sophia",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "i-play-rocky": {
-        "title": "I Play Rocky",
-        "theaters": [
-          "city-stars"
         ]
       }
     },
@@ -1534,7 +1534,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-11-29T09:10:12+00:00"
+    "lastRead": "2026-11-29T09:20:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -1574,5 +1574,6 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  }
+  },
+  "elcError": "2026-11-29T09:20:18+00:00 - sun-city: elcinema cinema 3101119 failed: Failed to perform, curl: (7) Failed to connect to elcinema.com:443 after 154 ms: Could not connect to server. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
 }
