@@ -1546,8 +1546,8 @@
       "sun-city|resident-evil": false,
       "sun-city|whalefall": false,
       "sun-city-vip|you-can-see-everything": false,
-      "sun-city-vip|laylat-bazet-khalis": true,
       "sun-city-vip|hadoota-arabic": true,
+      "sun-city-vip|laylat-bazet-khalis": true,
       "city-stars|focker-in-law": false,
       "city-stars|sophia-arabic": false,
       "city-stars|clayface": false,
@@ -1566,7 +1566,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-11-29T23:40:13+00:00"
+    "lastRead": "2026-11-29T23:50:12+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
