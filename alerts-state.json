@@ -1567,17 +1567,17 @@
       "sun-city-vip|you-can-see-everything": false,
       "sun-city-vip|laylat-bazet-khalis": true,
       "sun-city-vip|hadoota-arabic": true,
-      "city-stars|sophia-arabic": false,
-      "city-stars|i-play-rocky": false,
       "city-stars|focker-in-law": false,
-      "city-stars|hadoota-arabic": false,
+      "city-stars|sophia-arabic": false,
       "city-stars|clayface": false,
-      "city-stars|laylat-bazet-khalis": false,
-      "city-stars|crypto-arabic": false,
+      "city-stars|ebenezer": false,
+      "city-stars|i-play-rocky": false,
       "city-stars|hexed": false,
       "city-stars|matloub-aaeleyan": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|ebenezer": false,
+      "city-stars|laylat-bazet-khalis": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|you-can-see-everything": false
     },
     "online": {
@@ -1585,7 +1585,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-11-29T18:50:15+00:00"
+    "lastRead": "2026-11-29T19:00:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
