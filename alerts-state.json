@@ -1383,14 +1383,14 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-cat-in-the-hat-arabic": {
+        "title": "The Cat in the Hat",
         "theaters": [
           "sun-city"
         ]
       },
-      "the-cat-in-the-hat-arabic": {
-        "title": "The Cat in the Hat",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
           "sun-city"
         ]
@@ -1408,36 +1408,8 @@
           "sun-city"
         ]
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "clayface": {
         "title": "Clayface",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1451,11 +1423,24 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "theaters": [
+          "sun-city",
           "city-stars"
         ]
       },
@@ -1463,6 +1448,21 @@
         "title": "Crypto",
         "theaters": [
           "sun-city",
+          "city-stars"
+        ]
+      },
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1499,18 +1499,18 @@
       }
     },
     "buttons": {
-      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat-arabic": false,
+      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|hexed": false,
       "sun-city|paper-tiger": false,
-      "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
-      "sun-city|ebenezer": false,
-      "sun-city|matloub-aaeleyan": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|laylat-bazet-khalis": true,
-      "sun-city|hadoota-arabic": true,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|ebenezer": false,
+      "sun-city|focker-in-law": false,
       "sun-city|crypto-arabic": false,
+      "sun-city|matloub-aaeleyan": false,
+      "sun-city|hadoota-arabic": true,
       "sun-city|resident-evil": false,
       "sun-city|whalefall": false,
       "sun-city-vip|you-can-see-everything": false,
@@ -1534,7 +1534,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-11-29T10:20:16+00:00"
+    "lastRead": "2026-11-29T10:40:25+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -1574,6 +1574,5 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  },
-  "elcError": "2026-11-29T10:30:14+00:00 - sun-city: it lists no movies on any day. The page layout may have changed.; sun-city-vip: elcinema cinema 3101257 failed: HTTP 404; city-stars: elcinema cinema 3101050 failed: Failed to perform, curl: (28) Operation timed out after 20000 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  }
 }
