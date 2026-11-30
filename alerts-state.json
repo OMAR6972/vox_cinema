@@ -1446,16 +1446,21 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "paper-tiger": {
+        "title": "Paper Tiger",
         "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
+          "sun-city"
         ]
       },
       "focker-in-law": {
         "title": "Focker In-Law",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "clayface": {
+        "title": "Clayface",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1468,14 +1473,15 @@
           "city-stars"
         ]
       },
-      "paper-tiger": {
-        "title": "Paper Tiger",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "matloub-aaeleyan": {
         "title": "Matloub Aaeleyan",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1489,22 +1495,16 @@
           "city-stars"
         ]
       },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
       "crypto-arabic": {
         "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "clayface": {
-        "title": "Clayface",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1546,15 +1546,15 @@
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat-arabic": false,
       "sun-city|hexed": false,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|focker-in-law": false,
-      "sun-city|ebenezer": false,
       "sun-city|paper-tiger": false,
-      "sun-city|matloub-aaeleyan": false,
-      "sun-city|laylat-bazet-khalis": true,
-      "sun-city|crypto-arabic": false,
+      "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
+      "sun-city|ebenezer": false,
+      "sun-city|matloub-aaeleyan": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|laylat-bazet-khalis": true,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|crypto-arabic": false,
       "sun-city|resident-evil": false,
       "sun-city|whalefall": false,
       "sun-city-vip|you-can-see-everything": false,
@@ -1578,7 +1578,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-11-30T12:40:13+00:00"
+    "lastRead": "2026-11-30T12:50:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
