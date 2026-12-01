@@ -351,6 +351,11 @@
       "release": "03 December 2026"
     },
     {
+      "slug": "travellers-hell-arabic",
+      "title": "Traveller's Hell",
+      "release": "03 December 2026"
+    },
+    {
       "slug": "maserati-the-brothers",
       "title": "Maserati: The Brothers",
       "release": "03 December 2026"
@@ -1000,7 +1005,13 @@
     "dates": [],
     "weekMovies": [],
     "newMovies": [],
-    "coming": []
+    "coming": [
+      {
+        "slug": "travellers-hell-arabic",
+        "title": "Traveller's Hell",
+        "release": "03 December 2026"
+      }
+    ]
   },
   "summary": {
     "lastSentDate": "2026-11-30"
@@ -1117,7 +1128,8 @@
     "you-can-see-everything": "https://assets.voxcinemas.com/posters/P_HO00013875_1795010215072.jpg",
     "gun-maaster-g9-hindi": "https://assets.voxcinemas.com/posters/P_HO00013754_1792992790280.jpg",
     "k-pop-the-debut": "https://assets.voxcinemas.com/posters/P_HO00013933_1796059465847.jpg",
-    "monster-mia": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg"
+    "monster-mia": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg",
+    "travellers-hell-arabic": "https://assets.voxcinemas.com/posters/P_HO00013699_1792937580001.jpeg"
   },
   "nowShowing": [
     {
@@ -1585,7 +1597,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-01T13:20:14+00:00"
+    "lastRead": "2026-12-01T13:30:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
