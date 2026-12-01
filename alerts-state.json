@@ -1406,6 +1406,13 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "hexed": {
+        "title": "Hexed",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
@@ -1418,8 +1425,16 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1431,15 +1446,16 @@
           "sun-city"
         ]
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "laylat-bazet-khalis": {
+        "title": "Laylat Bazet Khalis",
         "theaters": [
           "sun-city",
+          "sun-city-vip",
           "city-stars"
         ]
       },
-      "clayface": {
-        "title": "Clayface",
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1452,13 +1468,6 @@
           "city-stars"
         ]
       },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "wala-kan-ala-el-bal-arabic": {
         "title": "Wala Kan Ala El-Bal",
         "theaters": [
@@ -1466,19 +1475,10 @@
           "city-stars"
         ]
       },
-      "laylat-bazet-khalis": {
-        "title": "Laylat Bazet Khalis",
+      "clayface": {
+        "title": "Clayface",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1522,34 +1522,34 @@
       }
     },
     "buttons": {
+      "sun-city|hexed": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat-arabic": false,
-      "sun-city|hexed": false,
-      "sun-city|paper-tiger": false,
-      "sun-city|focker-in-law": false,
-      "sun-city|clayface": false,
-      "sun-city|ebenezer": false,
-      "sun-city|matloub-aaeleyan": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|laylat-bazet-khalis": true,
       "sun-city|hadoota-arabic": true,
+      "sun-city|focker-in-law": false,
+      "sun-city|paper-tiger": false,
+      "sun-city|laylat-bazet-khalis": true,
+      "sun-city|matloub-aaeleyan": false,
+      "sun-city|ebenezer": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|clayface": false,
       "sun-city|crypto-arabic": false,
       "sun-city|resident-evil": false,
       "sun-city|whalefall": false,
       "sun-city-vip|you-can-see-everything": false,
       "sun-city-vip|laylat-bazet-khalis": true,
       "sun-city-vip|hadoota-arabic": true,
-      "city-stars|focker-in-law": false,
       "city-stars|sophia-arabic": false,
-      "city-stars|clayface": false,
-      "city-stars|ebenezer": false,
       "city-stars|i-play-rocky": false,
+      "city-stars|focker-in-law": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|clayface": false,
+      "city-stars|laylat-bazet-khalis": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|hexed": false,
       "city-stars|matloub-aaeleyan": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|laylat-bazet-khalis": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|crypto-arabic": false,
+      "city-stars|ebenezer": false,
       "city-stars|you-can-see-everything": false
     },
     "online": {
@@ -1557,7 +1557,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-01T06:27:13+00:00"
+    "lastRead": "2026-12-01T06:40:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
