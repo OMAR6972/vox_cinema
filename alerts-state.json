@@ -1557,7 +1557,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-01T09:40:27+00:00"
+    "lastRead": "2026-12-01T09:50:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -1597,5 +1597,6 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  }
+  },
+  "sceneError": "2026-12-01T09:50:16+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: HTTP 403; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: HTTP 403"
 }
