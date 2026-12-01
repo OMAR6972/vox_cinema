@@ -361,11 +361,6 @@
       "release": "03 December 2026"
     },
     {
-      "slug": "monster-mia",
-      "title": "Monster Mia",
-      "release": "03 December 2026"
-    },
-    {
       "slug": "spider-man-brand-new-brand-new-day",
       "title": "Spider-Man: (Brand New) Brand New Day",
       "release": "03 December 2026"
@@ -1597,7 +1592,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-01T14:10:17+00:00"
+    "lastRead": "2026-12-01T14:20:13+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
