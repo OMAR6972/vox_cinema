@@ -1519,6 +1519,30 @@
         "theaters": [
           "city-stars"
         ]
+      },
+      "maserati-the-brothers": {
+        "title": "Maserati: The Brothers",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "violent-night-2": {
+        "title": "Violent Night 2",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "spider-man-brand-new-day": {
+        "title": "Spider-Man: Brand New Day",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "jahim-al-abirin": {
+        "title": "Jahim Al-Abirin",
+        "theaters": [
+          "city-stars"
+        ]
       }
     },
     "buttons": {
@@ -1544,20 +1568,24 @@
       "city-stars|focker-in-law": false,
       "city-stars|hadoota-arabic": false,
       "city-stars|clayface": false,
+      "city-stars|hexed": false,
       "city-stars|laylat-bazet-khalis": false,
       "city-stars|crypto-arabic": false,
-      "city-stars|hexed": false,
       "city-stars|matloub-aaeleyan": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|ebenezer": false,
-      "city-stars|you-can-see-everything": false
+      "city-stars|you-can-see-everything": false,
+      "city-stars|maserati-the-brothers": false,
+      "city-stars|violent-night-2": false,
+      "city-stars|spider-man-brand-new-day": false,
+      "city-stars|jahim-al-abirin": false
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-01T10:50:15+00:00"
+    "lastRead": "2026-12-01T11:00:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
