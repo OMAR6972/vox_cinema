@@ -80,6 +80,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -99,6 +100,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -239,6 +241,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -318,6 +321,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -365,7 +369,11 @@
       "status": "now",
       "poster": "posters/the-cat-in-the-hat-arabic.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013769_1793613239809.jpg"
     },
@@ -375,7 +383,11 @@
       "status": "now",
       "poster": "posters/belkis-turkish.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013780_1792992991396.jpg"
     },
@@ -575,6 +587,18 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
     },
     {
+      "slug": "hexed-arabic",
+      "title": "Hexed Arabic",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ]
+    },
+    {
       "slug": "matloub-aelyan",
       "title": "Matloub Aelyan",
       "status": "now",
@@ -583,6 +607,7 @@
         "scene"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ]
     },

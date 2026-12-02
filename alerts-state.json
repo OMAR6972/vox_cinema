@@ -1317,28 +1317,63 @@
           "district5": "wala-kan-ala-albal"
         }
       },
-      "hexed": {
-        "title": "Hexed",
+      "focker-in-law": {
+        "title": "Focker In-Law",
         "raws": {
-          "district5": "hexed"
+          "cfc": "focker-in-law",
+          "district5": "focker-in-law"
+        }
+      },
+      "matloub-aelyan": {
+        "title": "Matloub Aelyan",
+        "raws": {
+          "cfc": "matloub-aelyan",
+          "district5": "matloub-aelyan"
+        }
+      },
+      "hexed-arabic": {
+        "title": "Hexed Arabic",
+        "raws": {
+          "cfc": "hexed-arabic"
         }
       },
       "you-can-see-everything": {
         "title": "You Can See Everything",
         "raws": {
+          "cfc": "you-can-see-everything",
           "district5": "you-can-see-everything"
         }
       },
       "sophia-arabic": {
         "title": "Sophia",
         "raws": {
+          "cfc": "sophia-arabic",
           "district5": "sophia-arabic"
         }
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "belkis-turkish": {
+        "title": "Belkis",
         "raws": {
-          "district5": "focker-in-law"
+          "cfc": "belkis-turkish"
+        }
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "raws": {
+          "cfc": "ebenezer",
+          "district5": "ebenezer"
+        }
+      },
+      "the-cat-in-the-hat-arabic": {
+        "title": "The Cat In The Hat -Arabic DUB",
+        "raws": {
+          "cfc": "the-cat-in-the-hat-arabic"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "district5": "hexed"
         }
       },
       "crypto-arabic": {
@@ -1359,12 +1394,6 @@
           "district5": "i-play-rocky"
         }
       },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "raws": {
-          "district5": "ebenezer"
-        }
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat In The Hat",
         "raws": {
@@ -1375,12 +1404,6 @@
         "title": "Clayface",
         "raws": {
           "district5": "clayface"
-        }
-      },
-      "matloub-aelyan": {
-        "title": "Matloub Aelyan",
-        "raws": {
-          "district5": "matloub-aelyan"
         }
       }
     }
@@ -1576,7 +1599,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T13:00:21+00:00"
+    "lastRead": "2026-12-02T13:10:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
