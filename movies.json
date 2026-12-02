@@ -36,26 +36,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013816_1793880287431.jpg"
     },
     {
-      "slug": "crypto-arabic",
-      "title": "Crypto",
-      "status": "now",
-      "poster": "posters/crypto-arabic.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013669_1795016162041.jpg"
-    },
-    {
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
       "status": "now",
@@ -346,6 +326,26 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013875_1795010215072.jpg"
+    },
+    {
+      "slug": "crypto-arabic",
+      "title": "Crypto",
+      "status": "now",
+      "poster": "posters/crypto-arabic.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013669_1795016162041.jpg"
     },
     {
       "slug": "godzilla-minus-zero-japanese",
