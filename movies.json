@@ -46,7 +46,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -81,7 +80,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -101,7 +99,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -151,7 +148,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -181,7 +177,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -221,11 +216,7 @@
       "poster": "posters/paper-tiger.jpg",
       "sources": [
         "vox",
-        "scene",
         "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema"
@@ -243,7 +234,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -272,11 +262,7 @@
       "poster": "posters/the-cat-in-the-hat-arabic.jpg",
       "sources": [
         "vox",
-        "scene",
         "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema"
@@ -294,7 +280,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -338,7 +323,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -358,7 +342,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -387,11 +370,7 @@
       "status": "now",
       "poster": "posters/belkis-turkish.jpg",
       "sources": [
-        "vox",
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
+        "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013780_1792992991396.jpg"
     },
@@ -589,18 +568,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
     },
     {
-      "slug": "hexed-arabic",
-      "title": "Hexed Arabic",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ]
-    },
-    {
       "slug": "matloub-aelyan",
       "title": "Matloub Aelyan",
       "status": "now",
@@ -609,7 +576,6 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ]
     },
