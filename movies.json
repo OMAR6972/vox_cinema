@@ -208,24 +208,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013664_1791446223943.jpg"
     },
     {
-      "slug": "paper-tiger",
-      "title": "Paper Tiger",
-      "status": "now",
-      "poster": "posters/paper-tiger.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
-    },
-    {
       "slug": "sophia-arabic",
       "title": "Sophia",
       "status": "now",
@@ -416,6 +398,24 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013495_1783655778696.jpg"
+    },
+    {
+      "slug": "paper-tiger",
+      "title": "Paper Tiger",
+      "status": "now",
+      "poster": "posters/paper-tiger.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
     },
     {
       "slug": "violent-night-2",

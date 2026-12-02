@@ -1042,63 +1042,13 @@
     "p609ad3": 5523812581
   },
   "roundup": {
-    "dates": [
-      "2026-12-03",
-      "2026-12-04",
-      "2026-12-05",
-      "2026-12-06",
-      "2026-12-07",
-      "2026-12-08",
-      "2026-12-09"
-    ],
-    "weekMovies": [
-      {
-        "slug": "focker-in-law",
-        "title": "Focker In-Law"
-      },
-      {
-        "slug": "hadoota-arabic",
-        "title": "Hadoota"
-      },
-      {
-        "slug": "hexed",
-        "title": "Hexed"
-      },
-      {
-        "slug": "lela-bazit-khalis-arabic",
-        "title": "Lela Bazit Khalis"
-      },
-      {
-        "slug": "matloub-3a2eleyain-arabic",
-        "title": "Matloub 3a2eleyain"
-      },
-      {
-        "slug": "the-hunger-games-sunrise-on-the-reaping",
-        "title": "The Hunger Games: Sunrise on the Reaping"
-      },
-      {
-        "slug": "violent-night-2",
-        "title": "Violent Night 2"
-      },
-      {
-        "slug": "wala-kan-ala-el-bal-arabic",
-        "title": "Wala Kan Ala El-Bal"
-      }
-    ],
-    "newMovies": [
-      {
-        "slug": "violent-night-2",
-        "title": "Violent Night 2",
-        "firstDate": "2026-12-03",
-        "experiences": [
-          "Standard"
-        ]
-      }
-    ],
+    "dates": [],
+    "weekMovies": [],
+    "newMovies": [],
     "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-01"
+    "lastSentDate": "2026-12-02"
   },
   "offset": 601723967,
   "failures": 0,
@@ -1690,7 +1640,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T15:50:15+00:00"
+    "lastRead": "2026-12-02T16:00:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -1730,6 +1680,5 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  },
-  "sceneError": "2026-12-02T15:50:15+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: HTTP 403; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: HTTP 403"
+  }
 }
