@@ -223,7 +223,11 @@
       "poster": "posters/paper-tiger.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema"
@@ -331,6 +335,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [

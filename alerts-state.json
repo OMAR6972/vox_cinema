@@ -1369,6 +1369,12 @@
           "district5": "sophia-arabic"
         }
       },
+      "paper-tiger": {
+        "title": "Paper Tiger",
+        "raws": {
+          "cfc": "paper-tiger"
+        }
+      },
       "belkis-turkish": {
         "title": "Belkis",
         "raws": {
@@ -1386,6 +1392,13 @@
         "title": "The Cat In The Hat -Arabic DUB",
         "raws": {
           "cfc": "the-cat-in-the-hat-arabic"
+        }
+      },
+      "clayface": {
+        "title": "Clayface",
+        "raws": {
+          "cfc": "clayface",
+          "district5": "clayface"
         }
       },
       "hexed": {
@@ -1416,12 +1429,6 @@
         "title": "The Cat In The Hat",
         "raws": {
           "district5": "the-cat-in-the-hat"
-        }
-      },
-      "clayface": {
-        "title": "Clayface",
-        "raws": {
-          "district5": "clayface"
         }
       }
     }
@@ -1621,7 +1628,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T13:30:33+00:00"
+    "lastRead": "2026-12-02T13:40:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
