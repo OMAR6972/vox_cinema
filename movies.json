@@ -140,24 +140,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013184_1793870929412.jpg"
     },
     {
-      "slug": "i-play-rocky",
-      "title": "I Play Rocky",
-      "status": "now",
-      "poster": "posters/i-play-rocky.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013824_1793870958335.jpg"
-    },
-    {
       "slug": "lela-bazit-khalis-arabic",
       "title": "Lela Bazit Khalis",
       "status": "now",
@@ -326,6 +308,24 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013669_1795016162041.jpg"
+    },
+    {
+      "slug": "i-play-rocky",
+      "title": "I Play Rocky",
+      "status": "now",
+      "poster": "posters/i-play-rocky.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013824_1793870958335.jpg"
     },
     {
       "slug": "godzilla-minus-zero-japanese",
