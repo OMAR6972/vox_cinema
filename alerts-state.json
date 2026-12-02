@@ -1434,6 +1434,13 @@
           "cfc": "belkis-turkish"
         }
       },
+      "i-play-rocky": {
+        "title": "I Play Rocky",
+        "raws": {
+          "cfc": "i-play-rocky",
+          "district5": "i-play-rocky"
+        }
+      },
       "ebenezer": {
         "title": "Ebenezer",
         "raws": {
@@ -1464,12 +1471,6 @@
         "title": "The Hunger Games: Sunrise on the Reaping",
         "raws": {
           "district5": "the-hunger-games-sunrise-on-the-reaping"
-        }
-      },
-      "i-play-rocky": {
-        "title": "I Play Rocky",
-        "raws": {
-          "district5": "i-play-rocky"
         }
       },
       "the-cat-in-the-hat": {
@@ -1634,7 +1635,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T23:30:15+00:00"
+    "lastRead": "2026-12-02T23:40:27+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
