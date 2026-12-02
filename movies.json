@@ -198,6 +198,21 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013904_1795158862960.jpg"
     },
     {
+      "slug": "maserati-the-brothers",
+      "title": "Maserati: The Brothers",
+      "status": "now",
+      "poster": "posters/maserati-the-brothers.jpg",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013800_1796059122031.jpg"
+    },
+    {
       "slug": "matloub-3a2eleyain-arabic",
       "title": "Matloub 3a2eleyain",
       "status": "now",
@@ -225,6 +240,16 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013909_1795159459330.jpg"
+    },
+    {
+      "slug": "spider-man-brand-new-brand-new-day",
+      "title": "Spider-Man: (Brand New) Brand New Day",
+      "status": "now",
+      "poster": "posters/spider-man-brand-new-brand-new-day.jpg",
+      "sources": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013919_1795159425177.jpg"
     },
     {
       "slug": "the-cat-in-the-hat",
@@ -271,6 +296,21 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013699_1792937580001.jpeg"
+    },
+    {
+      "slug": "violent-night-2",
+      "title": "Violent Night 2",
+      "status": "now",
+      "poster": "posters/violent-night-2.jpg",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013590_1787744179734.jpg"
     },
     {
       "slug": "wala-kan-ala-el-bal-arabic",
@@ -426,49 +466,6 @@
         "Sun City Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
-    },
-    {
-      "slug": "violent-night-2",
-      "title": "Violent Night 2",
-      "status": "soon",
-      "poster": "posters/violent-night-2.jpg",
-      "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "release": "03 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013590_1787744179734.jpg"
-    },
-    {
-      "slug": "maserati-the-brothers",
-      "title": "Maserati: The Brothers",
-      "status": "soon",
-      "poster": "posters/maserati-the-brothers.jpg",
-      "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "release": "03 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013800_1796059122031.jpg"
-    },
-    {
-      "slug": "spider-man-brand-new-brand-new-day",
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "status": "soon",
-      "poster": "posters/spider-man-brand-new-brand-new-day.jpg",
-      "sources": [
-        "vox"
-      ],
-      "release": "03 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013919_1795159425177.jpg"
     },
     {
       "slug": "dune-part-one-re-release",

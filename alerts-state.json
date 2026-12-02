@@ -356,6 +356,14 @@
     "travellers-hell-arabic": {
       "firstSeen": "2026-12-02T17:10:17+00:00",
       "title": "Traveller's Hell"
+    },
+    "spider-man-brand-new-brand-new-day": {
+      "firstSeen": "2026-12-02T17:20:13+00:00",
+      "title": "Spider-Man: (Brand New) Brand New Day"
+    },
+    "maserati-the-brothers": {
+      "firstSeen": "2026-12-02T17:20:13+00:00",
+      "title": "Maserati: The Brothers"
     }
   },
   "comingSoon": [
@@ -1056,6 +1064,24 @@
         "experiences": [
           "Standard"
         ]
+      },
+      {
+        "slug": "spider-man-brand-new-brand-new-day",
+        "title": "Spider-Man: (Brand New) Brand New Day",
+        "firstDate": "2026-12-04",
+        "experiences": [
+          "Standard",
+          "GOLD",
+          "4DX"
+        ]
+      },
+      {
+        "slug": "maserati-the-brothers",
+        "title": "Maserati: The Brothers",
+        "firstDate": "2026-12-04",
+        "experiences": [
+          "Standard"
+        ]
       }
     ],
     "coming": []
@@ -1653,7 +1679,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T17:10:17+00:00"
+    "lastRead": "2026-12-02T17:20:13+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
