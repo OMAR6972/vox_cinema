@@ -85,7 +85,6 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013100_1792992744914.jpg"
@@ -297,14 +296,10 @@
       "poster": "posters/i-play-rocky.jpg",
       "sources": [
         "vox",
-        "scene",
-        "elc"
+        "scene"
       ],
       "sceneCinemas": [
         "Scene District 5"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013824_1793870958335.jpg"
     },
@@ -344,11 +339,7 @@
       "status": "now",
       "poster": "posters/whalefall.jpg",
       "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
+        "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013581_1787744273942.jpg"
     },
@@ -417,16 +408,11 @@
       "poster": "posters/you-can-see-everything.jpg",
       "sources": [
         "vox",
-        "scene",
-        "elc"
+        "scene"
       ],
       "sceneCinemas": [
         "Scene CFC",
         "Scene District 5"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013875_1795010215072.jpg"
     },
@@ -437,15 +423,11 @@
       "poster": "posters/sophia-arabic.jpg",
       "sources": [
         "vox",
-        "scene",
-        "elc"
+        "scene"
       ],
       "sceneCinemas": [
         "Scene CFC",
         "Scene District 5"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013909_1795159459330.jpg"
     },
@@ -651,22 +633,6 @@
         "Sun City Cinema",
         "City Stars Cinema"
       ]
-    },
-    {
-      "slug": "resident-evil",
-      "title": "Resident Evil",
-      "status": "now",
-      "poster": "posters/resident-evil.jpg",
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "goneFrom": [
-        "vox"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013591_1787744773009.jpg"
     },
     {
       "slug": "spider-man-brand-new-day-extended-footage",

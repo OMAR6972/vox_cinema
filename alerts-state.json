@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-02",
     "2026-12-03",
     "2026-12-04",
     "2026-12-05",
@@ -611,24 +610,6 @@
     "clayface-pbda93": {
       "booked": [],
       "seen": {
-        "scene:cfc:2026-12-02:795:standard:clayface": "2026-12-02",
-        "scene:cfc:2026-12-02:1140:standard:clayface": "2026-12-02",
-        "scene:cfc:2026-12-02:1470:standard:clayface": "2026-12-02",
-        "scene:district5:2026-12-02:795:standard-deluxe:clayface": "2026-12-02",
-        "scene:district5:2026-12-02:1140:standard-deluxe:clayface": "2026-12-02",
-        "scene:district5:2026-12-02:1470:standard-deluxe:clayface": "2026-12-02",
-        "elc:sun-city:2026-12-02:615:standard:clayface": "2026-12-02",
-        "elc:sun-city:2026-12-02:780:standard:clayface": "2026-12-02",
-        "elc:sun-city:2026-12-02:945:standard:clayface": "2026-12-02",
-        "elc:sun-city:2026-12-02:1125:standard:clayface": "2026-12-02",
-        "elc:sun-city:2026-12-02:1305:standard:clayface": "2026-12-02",
-        "elc:city-stars:2026-12-02:615:standard:clayface": "2026-12-02",
-        "elc:city-stars:2026-12-02:795:standard:clayface": "2026-12-02",
-        "elc:city-stars:2026-12-02:960:standard:clayface": "2026-12-02",
-        "elc:city-stars:2026-12-02:1095:standard:clayface": "2026-12-02",
-        "elc:city-stars:2026-12-02:1215:standard:clayface": "2026-12-02",
-        "elc:city-stars:2026-12-02:1335:standard:clayface": "2026-12-02",
-        "elc:city-stars:2026-12-02:1455:standard:clayface": "2026-12-02",
         "elc:sun-city:2026-12-03:615:standard:clayface": "2026-12-03",
         "elc:sun-city:2026-12-03:780:standard:clayface": "2026-12-03",
         "elc:sun-city:2026-12-03:945:standard:clayface": "2026-12-03",
@@ -977,10 +958,7 @@
     },
     "how-to-rob-a-bank-c7f7": {
       "booked": [],
-      "seen": {
-        "0047-279856": "2026-12-02",
-        "0047-279857": "2026-12-02"
-      },
+      "seen": {},
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -995,13 +973,6 @@
     "ebenezer-me": {
       "booked": [],
       "seen": {
-        "0047-279498": "2026-12-02",
-        "0047-279501": "2026-12-02",
-        "elc:sun-city:2026-12-02:615:standard:ebenezer": "2026-12-02",
-        "elc:sun-city:2026-12-02:780:standard:ebenezer": "2026-12-02",
-        "elc:sun-city:2026-12-02:945:standard:ebenezer": "2026-12-02",
-        "elc:sun-city:2026-12-02:1125:standard:ebenezer": "2026-12-02",
-        "elc:sun-city:2026-12-02:1305:standard:ebenezer": "2026-12-02",
         "elc:sun-city:2026-12-03:615:standard:ebenezer": "2026-12-03",
         "elc:sun-city:2026-12-03:780:standard:ebenezer": "2026-12-03",
         "elc:sun-city:2026-12-03:945:standard:ebenezer": "2026-12-03",
@@ -1521,13 +1492,6 @@
           "sun-city"
         ]
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "clayface": {
         "title": "Clayface",
         "theaters": [
@@ -1540,14 +1504,6 @@
         "title": "Ebenezer",
         "theaters": [
           "sun-city",
-          "city-stars"
-        ]
-      },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1581,18 +1537,6 @@
           "city-stars"
         ]
       },
-      "resident-evil": {
-        "title": "Resident Evil",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "whalefall": {
-        "title": "Whalefall",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "maserati-the-brothers": {
         "title": "Maserati: The Brothers",
         "theaters": [
@@ -1621,21 +1565,15 @@
           "city-stars"
         ]
       },
-      "you-can-see-everything": {
-        "title": "You Can See Everything",
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
         "theaters": [
           "sun-city-vip",
           "city-stars"
         ]
       },
-      "sophia-arabic": {
-        "title": "Sophia",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "i-play-rocky": {
-        "title": "I Play Rocky",
+      "focker-in-law": {
+        "title": "Focker In-Law",
         "theaters": [
           "city-stars"
         ]
@@ -1646,37 +1584,29 @@
       "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
       "sun-city|paper-tiger": false,
-      "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
       "sun-city|ebenezer": false,
-      "sun-city|matloub-aaeleyan": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|hadoota-arabic": true,
       "sun-city|crypto-arabic": false,
-      "sun-city|resident-evil": false,
-      "sun-city|whalefall": false,
       "sun-city|maserati-the-brothers": false,
       "sun-city|spider-man-brand-new-day-extended-footage": false,
       "sun-city|violent-night-2": false,
       "sun-city|jahim-al-abirin": false,
-      "sun-city-vip|you-can-see-everything": false,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|clayface": false,
       "sun-city-vip|matloub-aaeleyan": false,
       "city-stars|focker-in-law": false,
-      "city-stars|sophia-arabic": false,
       "city-stars|clayface": false,
       "city-stars|ebenezer": false,
-      "city-stars|i-play-rocky": false,
       "city-stars|hexed": false,
       "city-stars|matloub-aaeleyan": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|hadoota-arabic": false,
       "city-stars|crypto-arabic": false,
-      "city-stars|you-can-see-everything": false,
       "city-stars|maserati-the-brothers": false,
       "city-stars|violent-night-2": false,
       "city-stars|spider-man-brand-new-day-extended-footage": false,
@@ -1687,7 +1617,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T21:50:18+00:00"
+    "lastRead": "2026-12-02T22:00:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
