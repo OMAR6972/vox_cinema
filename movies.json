@@ -42,7 +42,11 @@
       "poster": "posters/crypto-arabic.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
