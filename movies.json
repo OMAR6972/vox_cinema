@@ -291,6 +291,21 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013542_1790335408400.png"
     },
     {
+      "slug": "violent-night-2",
+      "title": "Violent Night 2",
+      "status": "now",
+      "poster": "posters/violent-night-2.jpg",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013590_1787744179734.jpg"
+    },
+    {
       "slug": "wala-kan-ala-el-bal-arabic",
       "title": "Wala Kan Ala El-Bal",
       "status": "now",
@@ -416,22 +431,6 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013495_1783655778696.jpg"
-    },
-    {
-      "slug": "violent-night-2",
-      "title": "Violent Night 2",
-      "status": "soon",
-      "poster": "posters/violent-night-2.jpg",
-      "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "release": "03 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013590_1787744179734.jpg"
     },
     {
       "slug": "travellers-hell-arabic",
