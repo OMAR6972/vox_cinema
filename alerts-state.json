@@ -1441,7 +1441,6 @@
         "title": "Laylat Bazet Khalis",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1474,6 +1473,13 @@
       },
       "you-can-see-everything": {
         "title": "You Can See Everything",
+        "theaters": [
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city-vip",
           "city-stars"
@@ -1514,6 +1520,12 @@
         "theaters": [
           "city-stars"
         ]
+      },
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
+        "theaters": [
+          "city-stars"
+        ]
       }
     },
     "buttons": {
@@ -1532,7 +1544,7 @@
       "sun-city|resident-evil": false,
       "sun-city|whalefall": false,
       "sun-city-vip|you-can-see-everything": false,
-      "sun-city-vip|laylat-bazet-khalis": true,
+      "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
       "city-stars|clayface": false,
       "city-stars|matloub-aaeleyan": false,
@@ -1549,14 +1561,16 @@
       "city-stars|violent-night-2": false,
       "city-stars|maserati-the-brothers": false,
       "city-stars|spider-man-brand-new-day": false,
-      "city-stars|jahim-al-abirin": false
+      "city-stars|jahim-al-abirin": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|spider-man-brand-new-day-extended-footage": false
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T09:00:17+00:00"
+    "lastRead": "2026-12-02T09:10:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
