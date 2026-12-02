@@ -712,7 +712,10 @@
         "elc:city-stars:2026-12-08:1095:standard:clayface": "2026-12-08",
         "elc:city-stars:2026-12-08:1215:standard:clayface": "2026-12-08",
         "elc:city-stars:2026-12-08:1335:standard:clayface": "2026-12-08",
-        "elc:city-stars:2026-12-08:1455:standard:clayface": "2026-12-08"
+        "elc:city-stars:2026-12-08:1455:standard:clayface": "2026-12-08",
+        "elc:sun-city:2026-12-03:1455:standard:clayface": "2026-12-03",
+        "elc:sun-city:2026-12-04:1455:standard:clayface": "2026-12-04",
+        "elc:sun-city:2026-12-07:1455:standard:clayface": "2026-12-07"
       },
       "sceneSeeded": [
         "cfc",
@@ -986,7 +989,10 @@
         "elc:sun-city:2026-12-08:780:standard:ebenezer": "2026-12-08",
         "elc:sun-city:2026-12-08:945:standard:ebenezer": "2026-12-08",
         "elc:sun-city:2026-12-08:1125:standard:ebenezer": "2026-12-08",
-        "elc:sun-city:2026-12-08:1305:standard:ebenezer": "2026-12-08"
+        "elc:sun-city:2026-12-08:1305:standard:ebenezer": "2026-12-08",
+        "elc:sun-city:2026-12-03:1455:standard:ebenezer": "2026-12-03",
+        "elc:sun-city:2026-12-04:1455:standard:ebenezer": "2026-12-04",
+        "elc:sun-city:2026-12-07:1455:standard:ebenezer": "2026-12-07"
       },
       "sceneSeeded": [
         "cfc",
@@ -1443,10 +1449,12 @@
           "city-stars"
         ]
       },
-      "laylat-bazet-khalis": {
-        "title": "Laylat Bazet Khalis",
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
         ]
       },
       "hadoota-arabic": {
@@ -1476,15 +1484,36 @@
           "sun-city"
         ]
       },
-      "you-can-see-everything": {
-        "title": "You Can See Everything",
+      "maserati-the-brothers": {
+        "title": "Maserati: The Brothers",
         "theaters": [
-          "sun-city-vip",
+          "sun-city",
           "city-stars"
         ]
       },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "violent-night-2": {
+        "title": "Violent Night 2",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "jahim-al-abirin": {
+        "title": "Jahim Al-Abirin",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "you-can-see-everything": {
+        "title": "You Can See Everything",
         "theaters": [
           "sun-city-vip",
           "city-stars"
@@ -1501,30 +1530,6 @@
         "theaters": [
           "city-stars"
         ]
-      },
-      "maserati-the-brothers": {
-        "title": "Maserati: The Brothers",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "violent-night-2": {
-        "title": "Violent Night 2",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "jahim-al-abirin": {
-        "title": "Jahim Al-Abirin",
-        "theaters": [
-          "city-stars"
-        ]
       }
     },
     "buttons": {
@@ -1537,11 +1542,15 @@
       "sun-city|ebenezer": false,
       "sun-city|matloub-aaeleyan": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|laylat-bazet-khalis": true,
+      "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|hadoota-arabic": true,
       "sun-city|crypto-arabic": false,
       "sun-city|resident-evil": false,
       "sun-city|whalefall": false,
+      "sun-city|maserati-the-brothers": false,
+      "sun-city|spider-man-brand-new-day-extended-footage": false,
+      "sun-city|violent-night-2": false,
+      "sun-city|jahim-al-abirin": false,
       "sun-city-vip|you-can-see-everything": false,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
@@ -1567,7 +1576,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T12:40:17+00:00"
+    "lastRead": "2026-12-02T12:50:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [

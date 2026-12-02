@@ -409,6 +409,7 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "City Stars Cinema"
       ],
       "release": "03 December 2026",
@@ -435,6 +436,7 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "City Stars Cinema"
       ],
       "release": "03 December 2026",
@@ -606,19 +608,8 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "City Stars Cinema"
-      ]
-    },
-    {
-      "slug": "laylat-bazet-khalis",
-      "title": "Laylat Bazet Khalis",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
       ]
     },
     {
@@ -659,6 +650,7 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "City Stars Cinema"
       ]
     }
