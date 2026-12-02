@@ -1440,8 +1440,7 @@
       "laylat-bazet-khalis": {
         "title": "Laylat Bazet Khalis",
         "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
         ]
       },
       "hadoota-arabic": {
@@ -1497,32 +1496,26 @@
           "city-stars"
         ]
       },
-      "violent-night-2": {
-        "title": "Violent Night 2",
-        "theaters": [
-          "city-stars"
-        ]
-      },
       "maserati-the-brothers": {
         "title": "Maserati: The Brothers",
         "theaters": [
           "city-stars"
         ]
       },
-      "spider-man-brand-new-day": {
-        "title": "Spider-Man: Brand New Day",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "jahim-al-abirin": {
-        "title": "Jahim Al-Abirin",
+      "violent-night-2": {
+        "title": "Violent Night 2",
         "theaters": [
           "city-stars"
         ]
       },
       "spider-man-brand-new-day-extended-footage": {
         "title": "Spider-Man: Brand New Day - Extended Footage",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "jahim-al-abirin": {
+        "title": "Jahim Al-Abirin",
         "theaters": [
           "city-stars"
         ]
@@ -1546,31 +1539,29 @@
       "sun-city-vip|you-can-see-everything": false,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
-      "city-stars|clayface": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|sophia-arabic": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|ebenezer": false,
-      "city-stars|hexed": false,
       "city-stars|focker-in-law": false,
-      "city-stars|crypto-arabic": false,
+      "city-stars|sophia-arabic": false,
+      "city-stars|clayface": false,
+      "city-stars|ebenezer": false,
       "city-stars|i-play-rocky": false,
+      "city-stars|hexed": false,
+      "city-stars|matloub-aaeleyan": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|laylat-bazet-khalis": false,
-      "city-stars|you-can-see-everything": false,
-      "city-stars|violent-night-2": false,
-      "city-stars|maserati-the-brothers": false,
-      "city-stars|spider-man-brand-new-day": false,
-      "city-stars|jahim-al-abirin": false,
       "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|spider-man-brand-new-day-extended-footage": false
+      "city-stars|hadoota-arabic": false,
+      "city-stars|crypto-arabic": false,
+      "city-stars|you-can-see-everything": false,
+      "city-stars|maserati-the-brothers": false,
+      "city-stars|violent-night-2": false,
+      "city-stars|spider-man-brand-new-day-extended-footage": false,
+      "city-stars|jahim-al-abirin": false
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T09:10:17+00:00"
+    "lastRead": "2026-12-02T09:20:25+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
