@@ -368,26 +368,6 @@
   },
   "comingSoon": [
     {
-      "slug": "violent-night-2",
-      "title": "Violent Night 2",
-      "release": "03 December 2026"
-    },
-    {
-      "slug": "travellers-hell-arabic",
-      "title": "Traveller's Hell",
-      "release": "03 December 2026"
-    },
-    {
-      "slug": "maserati-the-brothers",
-      "title": "Maserati: The Brothers",
-      "release": "03 December 2026"
-    },
-    {
-      "slug": "spider-man-brand-new-brand-new-day",
-      "title": "Spider-Man: (Brand New) Brand New Day",
-      "release": "03 December 2026"
-    },
-    {
       "slug": "dune-part-one-re-release",
       "title": "Dune: Part One (Re-Release)",
       "release": "10 December 2026"
@@ -1707,7 +1687,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T19:50:15+00:00"
+    "lastRead": "2026-12-02T20:00:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
