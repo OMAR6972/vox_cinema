@@ -352,6 +352,10 @@
     "violent-night-2": {
       "firstSeen": "2026-12-02T14:40:18+00:00",
       "title": "Violent Night 2"
+    },
+    "travellers-hell-arabic": {
+      "firstSeen": "2026-12-02T17:10:17+00:00",
+      "title": "Traveller's Hell"
     }
   },
   "comingSoon": [
@@ -1044,7 +1048,16 @@
   "roundup": {
     "dates": [],
     "weekMovies": [],
-    "newMovies": [],
+    "newMovies": [
+      {
+        "slug": "travellers-hell-arabic",
+        "title": "Traveller's Hell",
+        "firstDate": "2026-12-05",
+        "experiences": [
+          "Standard"
+        ]
+      }
+    ],
     "coming": []
   },
   "summary": {
@@ -1640,7 +1653,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T17:00:19+00:00"
+    "lastRead": "2026-12-02T17:10:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
