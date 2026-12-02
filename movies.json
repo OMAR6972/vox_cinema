@@ -185,25 +185,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013664_1791446223943.jpg"
     },
     {
-      "slug": "sophia-arabic",
-      "title": "Sophia",
-      "status": "now",
-      "poster": "posters/sophia-arabic.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013909_1795159459330.jpg"
-    },
-    {
       "slug": "spider-man-brand-new-brand-new-day",
       "title": "Spider-Man: (Brand New) Brand New Day",
       "status": "now",
@@ -448,6 +429,25 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013875_1795010215072.jpg"
+    },
+    {
+      "slug": "sophia-arabic",
+      "title": "Sophia",
+      "status": "now",
+      "poster": "posters/sophia-arabic.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013909_1795159459330.jpg"
     },
     {
       "slug": "paper-tiger",
