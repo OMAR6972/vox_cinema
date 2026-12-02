@@ -1375,6 +1375,13 @@
           "cfc": "paper-tiger"
         }
       },
+      "crypto-arabic": {
+        "title": "Crypto",
+        "raws": {
+          "cfc": "crypto-arabic",
+          "district5": "crypto-arabic"
+        }
+      },
       "belkis-turkish": {
         "title": "Belkis",
         "raws": {
@@ -1405,12 +1412,6 @@
         "title": "Hexed",
         "raws": {
           "district5": "hexed"
-        }
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "raws": {
-          "district5": "crypto-arabic"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -1628,7 +1629,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-02T13:40:23+00:00"
+    "lastRead": "2026-12-02T14:00:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
