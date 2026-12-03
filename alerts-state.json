@@ -1605,8 +1605,8 @@
       "sun-city|ebenezer": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|violent-night-2": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|hadoota-arabic": true,
+      "sun-city|lela-bazit-khalis-arabic": false,
+      "sun-city|hadoota-arabic": false,
       "sun-city|crypto-arabic": false,
       "sun-city|jahim-al-abirin": false,
       "sun-city|focker-in-law": false,
@@ -1634,7 +1634,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-03T08:50:14+00:00"
+    "lastRead": "2026-12-03T09:00:25+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
