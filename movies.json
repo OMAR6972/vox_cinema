@@ -163,7 +163,11 @@
       "poster": "posters/maserati-the-brothers.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -187,7 +191,11 @@
       "status": "now",
       "poster": "posters/spider-man-brand-new-brand-new-day.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013919_1795159425177.jpg"
     },
@@ -244,7 +252,11 @@
       "poster": "posters/violent-night-2.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -274,11 +286,7 @@
       "poster": "posters/crypto-arabic.jpg",
       "sources": [
         "vox",
-        "scene",
         "elc"
-      ],
-      "sceneCinemas": [
-        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -409,11 +417,7 @@
       "status": "now",
       "poster": "posters/sophia-arabic.jpg",
       "sources": [
-        "vox",
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene District 5"
+        "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013909_1795159459330.jpg"
     },

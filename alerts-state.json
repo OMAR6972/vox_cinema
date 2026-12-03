@@ -1330,16 +1330,19 @@
       "how-to-rob-a-bank",
       "i-play-rocky",
       "lela-bazit-khalis-arabic",
+      "maserati-the-brothers",
       "matloub-aelyan",
       "naseeb-arabic",
       "other-mommy",
       "paper-tiger",
       "resident-evil",
       "sophia-arabic",
+      "spider-man-brand-new-brand-new-day",
       "the-cat-in-the-hat",
       "the-cat-in-the-hat-arabic",
       "the-hunger-games-sunrise-on-the-reaping",
       "verity",
+      "violent-night-2",
       "wala-kan-ala-albal",
       "whalefall",
       "wildwood",
@@ -1381,10 +1384,10 @@
           "district5": "wala-kan-ala-albal"
         }
       },
-      "hexed": {
-        "title": "Hexed",
+      "maserati-the-brothers": {
+        "title": "Maserati: The Brothers",
         "raws": {
-          "district5": "hexed"
+          "district5": "maserati-the-brothers"
         }
       },
       "you-can-see-everything": {
@@ -1393,22 +1396,28 @@
           "district5": "you-can-see-everything"
         }
       },
-      "sophia-arabic": {
-        "title": "Sophia",
+      "violent-night-2": {
+        "title": "Violent Night 2",
         "raws": {
-          "district5": "sophia-arabic"
+          "district5": "violent-night-2"
+        }
+      },
+      "spider-man-brand-new-brand-new-day": {
+        "title": "Spider-Man: (Brand New) Brand New Day",
+        "raws": {
+          "district5": "spider-man-brand-new-brand-new-day"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "district5": "hexed"
         }
       },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
           "district5": "focker-in-law"
-        }
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "raws": {
-          "district5": "crypto-arabic"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -1603,7 +1612,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-03T01:40:20+00:00"
+    "lastRead": "2026-12-03T01:50:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
