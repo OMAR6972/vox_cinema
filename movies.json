@@ -61,6 +61,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -80,6 +81,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -119,6 +121,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -168,6 +171,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -196,6 +200,7 @@
         "scene"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013919_1795159425177.jpg"
@@ -229,6 +234,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -257,6 +263,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -287,7 +294,11 @@
       "poster": "posters/crypto-arabic.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -305,6 +316,7 @@
         "scene"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013824_1793870958335.jpg"
@@ -364,7 +376,11 @@
       "status": "now",
       "poster": "posters/the-cat-in-the-hat-arabic.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013769_1793613239809.jpg"
     },
@@ -408,6 +424,7 @@
         "scene"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013875_1795010215072.jpg"
@@ -554,6 +571,18 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
     },
     {
+      "slug": "hexed-arabic",
+      "title": "Hexed Arabic",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ]
+    },
+    {
       "slug": "matloub-aelyan",
       "title": "Matloub Aelyan",
       "status": "now",
@@ -562,6 +591,7 @@
         "scene"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ]
     },

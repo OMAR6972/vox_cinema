@@ -1387,55 +1387,89 @@
       "maserati-the-brothers": {
         "title": "Maserati: The Brothers",
         "raws": {
+          "cfc": "maserati-the-brothers",
           "district5": "maserati-the-brothers"
-        }
-      },
-      "you-can-see-everything": {
-        "title": "You Can See Everything",
-        "raws": {
-          "district5": "you-can-see-everything"
-        }
-      },
-      "violent-night-2": {
-        "title": "Violent Night 2",
-        "raws": {
-          "district5": "violent-night-2"
         }
       },
       "spider-man-brand-new-brand-new-day": {
         "title": "Spider-Man: (Brand New) Brand New Day",
         "raws": {
+          "cfc": "spider-man-brand-new-brand-new-day",
           "district5": "spider-man-brand-new-brand-new-day"
-        }
-      },
-      "hexed": {
-        "title": "Hexed",
-        "raws": {
-          "district5": "hexed"
         }
       },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
+          "cfc": "focker-in-law",
           "district5": "focker-in-law"
+        }
+      },
+      "matloub-aelyan": {
+        "title": "Matloub Aelyan",
+        "raws": {
+          "cfc": "matloub-aelyan",
+          "district5": "matloub-aelyan"
+        }
+      },
+      "violent-night-2": {
+        "title": "Violent Night 2",
+        "raws": {
+          "cfc": "violent-night-2",
+          "district5": "violent-night-2"
+        }
+      },
+      "hexed-arabic": {
+        "title": "Hexed Arabic",
+        "raws": {
+          "cfc": "hexed-arabic"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "cfc": "hexed",
+          "district5": "hexed"
+        }
+      },
+      "you-can-see-everything": {
+        "title": "You Can See Everything",
+        "raws": {
+          "cfc": "you-can-see-everything",
+          "district5": "you-can-see-everything"
+        }
+      },
+      "crypto-arabic": {
+        "title": "Crypto",
+        "raws": {
+          "cfc": "crypto-arabic"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "raws": {
+          "cfc": "the-hunger-games-sunrise-on-the-reaping",
           "district5": "the-hunger-games-sunrise-on-the-reaping"
         }
       },
       "i-play-rocky": {
         "title": "I Play Rocky",
         "raws": {
+          "cfc": "i-play-rocky",
           "district5": "i-play-rocky"
         }
       },
       "ebenezer": {
         "title": "Ebenezer",
         "raws": {
+          "cfc": "ebenezer",
           "district5": "ebenezer"
+        }
+      },
+      "the-cat-in-the-hat-arabic": {
+        "title": "The Cat In The Hat -Arabic DUB",
+        "raws": {
+          "cfc": "the-cat-in-the-hat-arabic"
         }
       },
       "the-cat-in-the-hat": {
@@ -1448,12 +1482,6 @@
         "title": "Clayface",
         "raws": {
           "district5": "clayface"
-        }
-      },
-      "matloub-aelyan": {
-        "title": "Matloub Aelyan",
-        "raws": {
-          "district5": "matloub-aelyan"
         }
       }
     }
@@ -1607,7 +1635,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-03T08:00:16+00:00"
+    "lastRead": "2026-12-03T08:10:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
