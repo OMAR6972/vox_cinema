@@ -293,7 +293,11 @@
       "poster": "posters/crypto-arabic.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema",

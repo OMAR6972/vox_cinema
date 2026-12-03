@@ -1440,6 +1440,12 @@
           "district5": "you-can-see-everything"
         }
       },
+      "crypto-arabic": {
+        "title": "Crypto",
+        "raws": {
+          "cfc": "crypto-arabic"
+        }
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "raws": {
@@ -1642,7 +1648,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-03T15:30:18+00:00"
+    "lastRead": "2026-12-03T15:40:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
