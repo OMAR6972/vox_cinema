@@ -146,12 +146,7 @@
       "poster": "posters/lela-bazit-khalis-arabic.jpg",
       "sources": [
         "vox",
-        "scene",
         "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -341,6 +336,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [

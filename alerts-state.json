@@ -1344,13 +1344,6 @@
           "district5": "hadoota-arabic"
         }
       },
-      "lela-bazit-khalis-arabic": {
-        "title": "Leila Bazet Khales",
-        "raws": {
-          "cfc": "lela-bazit-khalis-arabic",
-          "district5": "lela-bazit-khalis-arabic"
-        }
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "raws": {
@@ -1452,6 +1445,13 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
+      "clayface": {
+        "title": "Clayface",
+        "raws": {
+          "cfc": "clayface",
+          "district5": "clayface"
+        }
+      },
       "hexed": {
         "title": "Hexed",
         "raws": {
@@ -1463,12 +1463,6 @@
         "raws": {
           "district5": "the-cat-in-the-hat"
         }
-      },
-      "clayface": {
-        "title": "Clayface",
-        "raws": {
-          "district5": "clayface"
-        }
       }
     }
   },
@@ -1476,12 +1470,6 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "theaters": [
@@ -1495,6 +1483,19 @@
           "city-stars"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "jahim-al-abirin": {
+        "title": "Jahim Al-Abirin",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "maserati-the-brothers": {
         "title": "Maserati: The Brothers",
         "theaters": [
@@ -1502,29 +1503,15 @@
           "city-stars"
         ]
       },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "violent-night-2": {
         "title": "Violent Night 2",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1538,11 +1525,10 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "ebenezer": {
+        "title": "Ebenezer",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1553,8 +1539,16 @@
           "city-stars"
         ]
       },
-      "jahim-al-abirin": {
-        "title": "Jahim Al-Abirin",
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1584,18 +1578,18 @@
       }
     },
     "buttons": {
-      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|maserati-the-brothers": false,
-      "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|ebenezer": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|violent-night-2": false,
-      "sun-city|lela-bazit-khalis-arabic": false,
-      "sun-city|hadoota-arabic": false,
-      "sun-city|crypto-arabic": false,
+      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|jahim-al-abirin": false,
+      "sun-city|maserati-the-brothers": false,
+      "sun-city|violent-night-2": false,
+      "sun-city|spider-man-brand-new-day-extended-footage": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|ebenezer": false,
+      "sun-city|crypto-arabic": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
       "sun-city-vip|clayface": false,
@@ -1621,7 +1615,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-03T17:40:14+00:00"
+    "lastRead": "2026-12-03T17:50:12+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
