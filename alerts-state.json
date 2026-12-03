@@ -1546,10 +1546,11 @@
           "city-stars"
         ]
       },
-      "paper-tiger": {
-        "title": "Paper Tiger",
+      "focker-in-law": {
+        "title": "Focker In-Law",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "city-stars"
         ]
       },
       "clayface": {
@@ -1564,12 +1565,6 @@
         "title": "Matloub Aaeleyan",
         "theaters": [
           "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "theaters": [
           "city-stars"
         ]
       }
@@ -1587,7 +1582,7 @@
       "sun-city|hadoota-arabic": true,
       "sun-city|crypto-arabic": false,
       "sun-city|jahim-al-abirin": false,
-      "sun-city|paper-tiger": false,
+      "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
       "sun-city-vip|clayface": false,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
@@ -1612,7 +1607,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-03T02:30:18+00:00"
+    "lastRead": "2026-12-03T02:40:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
