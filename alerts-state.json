@@ -1371,13 +1371,6 @@
           "cfc": "hexed-arabic"
         }
       },
-      "hexed": {
-        "title": "Hexed",
-        "raws": {
-          "cfc": "hexed",
-          "district5": "hexed"
-        }
-      },
       "you-can-see-everything": {
         "title": "You Can See Everything",
         "raws": {
@@ -1422,6 +1415,12 @@
         "title": "The Cat In The Hat -Arabic DUB",
         "raws": {
           "cfc": "the-cat-in-the-hat-arabic"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "district5": "hexed"
         }
       },
       "the-cat-in-the-hat": {
@@ -1587,7 +1586,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-04T07:40:13+00:00"
+    "lastRead": "2026-12-04T07:50:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
