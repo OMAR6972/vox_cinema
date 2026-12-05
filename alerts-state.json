@@ -1775,17 +1775,17 @@
       "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|clayface": false,
       "sun-city-vip|matloub-aaeleyan": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|hexed": false,
-      "city-stars|clayface": false,
-      "city-stars|focker-in-law": false,
-      "city-stars|ebenezer": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|maserati-the-brothers": false,
+      "city-stars|focker-in-law": false,
+      "city-stars|clayface": false,
+      "city-stars|ebenezer": false,
+      "city-stars|hexed": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|violent-night-2": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|spider-man-brand-new-day-extended-footage": false,
       "city-stars|jahim-al-abirin": false
     },
@@ -1794,7 +1794,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-05T19:20:13+00:00"
+    "lastRead": "2026-12-05T19:30:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
