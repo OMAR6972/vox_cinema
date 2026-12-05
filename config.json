@@ -78,6 +78,15 @@
       "alerts": {
         "dailySummary": true
       }
+    },
+    {
+      "id": "p2cab89",
+      "name": "Marwan",
+      "invite": "903596767375c2fad38da55c",
+      "active": true,
+      "alerts": {
+        "dailySummary": true
+      }
     }
   ],
   "watches": [
