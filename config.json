@@ -206,7 +206,8 @@
       ],
       "cinemas": [
         "City Centre Almaza",
-        "City Centre Alexandria"
+        "City Centre Alexandria",
+        "Scene CFC"
       ],
       "dates": [],
       "weekdays": [],
@@ -216,7 +217,9 @@
         "MAX",
         "IMAX",
         "GOLD",
-        "Standard"
+        "Standard",
+        "ScreenX",
+        "Premiere"
       ],
       "includeSoldOut": false,
       "active": true,
