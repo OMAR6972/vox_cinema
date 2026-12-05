@@ -156,6 +156,15 @@ body{background:linear-gradient(180deg,var(--bg),var(--bg))}
     <section id="tab-people" class="tabpane" style="display:none;gap:14px">
       <div class="head"><div><h2>People &amp; channels</h2><p class="mute">Everyone who can receive alerts. Each person picks which kinds of news they want.</p></div>
         <div class="row"><button id="addDiscord">+ Discord channel</button><button class="primary" id="addPerson">+ Add a friend</button></div></div>
+      <div class="card" id="joinGuide" style="display:grid;gap:8px"><b>How to add a friend (the safe order)</b>
+        <ol style="margin:0;padding-left:20px;display:grid;gap:6px">
+          <li><b>+ Add a friend</b> and type their first name.</li>
+          <li>Press <b>Save &amp; check now</b> at the bottom <b>before</b> you send anything. This is what lets the bot know them.</li>
+          <li>Open their card (<b>Invite link</b>) and send the link by WhatsApp or copy it.</li>
+          <li>They open <b>that link</b> and press <b>Start</b>. Within about a minute they get “you’re connected”.</li>
+          <li>Open a movie, tap their name in step 5, then <b>Save &amp; check now</b> again, so they get alerts for it.</li>
+        </ol>
+        <p class="mute" style="margin:0">If they press Start before you saved, nothing is lost: they see “Almost there” and are connected after your next save. If they press Start without using the link (searching for the bot, or an old chat), it won’t work, so ask them to open the link again. Each link belongs to one person; if you remove someone and add them again, send the new link.</p></div>
       <div class="card row" id="newPerson" hidden><input type="text" id="newName" placeholder="Friend's first name" style="max-width:260px"><button class="primary" id="newOk">Add</button></div>
       <div class="grid" id="peopleList"></div>
     </section>
@@ -379,7 +388,7 @@ function openPerson(i) {
   var msg = encodeURIComponent("Hi " + p.name + "! Tap this to get VOX movie alerts on Telegram: " + link);
   S.pi = i;
   $("sheet").innerHTML = '<div class="row between"><div class="row" style="flex-wrap:nowrap"><div class="av2">' + esc(p.discord ? "#" : p.name.charAt(0)) + '</div><div><h2>' + esc(p.name) + '</h2><p class="mute">' + pstate(p) + '</p></div></div><button class="ghost" data-close>Close</button></div>' +
-    (link && !linked ? '<div class="step"><h3><span class="n">1</span>Send them their link</h3><p class="eg">Example: paste it in WhatsApp. They tap it, Telegram opens, they press <b>Start</b>. Then press <b>Save &amp; check now</b> here and they are connected.</p><div class="linkbox"><b>' + esc(link) + '</b></div><div class="row"><button data-copy="' + esc(link) + '">Copy link</button><a href="https://wa.me/?text=' + msg + '" target="_blank" rel="noopener"><button type="button">Share on WhatsApp</button></a></div></div>' : "") +
+    (link && !linked ? '<div class="step"><h3><span class="n">1</span>Save first, then send their link</h3><p class="eg">Press <b>Save &amp; check now</b> at the bottom before you send this. Then paste the link in WhatsApp. They tap it, Telegram opens, they press <b>Start</b>, and about a minute later they are connected. They must use this link; pressing Start in an old chat does not work. Afterwards, add them to movies (step 5 of a movie) and save again.</p><div class="linkbox"><b>' + esc(link) + '</b></div><div class="row"><button data-copy="' + esc(link) + '">Copy link</button><a href="https://wa.me/?text=' + msg + '" target="_blank" rel="noopener"><button type="button">Share on WhatsApp</button></a></div></div>' : "") +
     '<div class="step"><h3>Daily roundup</h3><div class="opts"><label class="tog"><input type="checkbox" data-pa="dailySummary"' + (on ? " checked" : "") + '><span>Send ' + esc(p.discord ? "the channel" : p.name) + ' the daily roundup<small>Example: one message a day listing the new week, brand-new movies and new Coming Soon titles, with See times and Track buttons. Movies tracked are messaged separately, whatever this says.</small></span></label></div></div>' +
     '<button class="primary" data-close>Done</button>';
   $("veil").hidden = false;
@@ -403,7 +412,7 @@ $("newOk").addEventListener("click", function () {
   var n = $("newName").value.trim(); if (!n) return;
   S.cfg.people.push({ id: "p" + rid().slice(0, 6), name: n, invite: rid() + rid(), active: true, alerts: { dailySummary: false } });
   $("newName").value = ""; $("newPerson").hidden = true; renderPeople(); renderWatches(); dirty();
-  say("Added. Press “Save only” first, then send them their link.", "ok"); openPerson(S.cfg.people.length - 1);
+  say("Added. Press “Save & check now” first, then send them their link.", "ok"); openPerson(S.cfg.people.length - 1);
 });
 $("addDiscord").addEventListener("click", function () {
   if (S.cfg.people.some(function (p) { return p.discord; })) { say("You already have a Discord channel.", "bad"); return; }
