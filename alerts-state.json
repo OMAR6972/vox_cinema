@@ -1524,7 +1524,7 @@
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|maserati-the-brothers": true,
+      "sun-city|maserati-the-brothers": false,
       "sun-city|spider-man-brand-new-day-extended-footage": false,
       "sun-city|ebenezer": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
@@ -1536,8 +1536,8 @@
       "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
       "sun-city-vip|clayface": false,
-      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
+      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
       "city-stars|maserati-the-brothers": false,
       "city-stars|focker-in-law": false,
@@ -1558,7 +1558,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-04T23:50:13+00:00"
+    "lastRead": "2026-12-05T00:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
