@@ -1034,7 +1034,8 @@
     "p2a27be": 8989948590,
     "p261fa5": 5982355887,
     "pbda933": 1207666700,
-    "p609ad3": 5523812581
+    "p609ad3": 5523812581,
+    "p822ce4": 1552981957
   },
   "roundup": {
     "dates": [],
@@ -1045,7 +1046,7 @@
   "summary": {
     "lastSentDate": "2026-12-04"
   },
-  "offset": 601723969,
+  "offset": 601723970,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -1595,7 +1596,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-05T08:50:15+00:00"
+    "lastRead": "2026-12-05T09:00:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
