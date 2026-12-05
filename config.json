@@ -69,6 +69,15 @@
       "alerts": {
         "dailySummary": true
       }
+    },
+    {
+      "id": "p822ce4",
+      "name": "Habiba",
+      "invite": "b412658301d8a657397d4393",
+      "active": true,
+      "alerts": {
+        "dailySummary": true
+      }
     }
   ],
   "watches": [
