@@ -289,6 +289,23 @@
       "includeSoldOut": false,
       "active": true,
       "intro": true
+    },
+    {
+      "id": "dune-part-three-p2cab8",
+      "slug": "dune-part-three",
+      "title": "Dune: Part Three",
+      "recipients": [
+        "p2cab89"
+      ],
+      "cinemas": [],
+      "dates": [],
+      "weekdays": [],
+      "times": [],
+      "flex": 30,
+      "experiences": [],
+      "includeSoldOut": false,
+      "active": true,
+      "intro": true
     }
   ]
 }
