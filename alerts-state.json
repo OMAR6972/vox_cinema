@@ -1690,13 +1690,6 @@
           "city-stars"
         ]
       },
-      "maserati-the-brothers": {
-        "title": "Maserati: The Brothers",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "spider-man-brand-new-day-extended-footage": {
         "title": "Spider-Man: Brand New Day - Extended Footage",
         "theaters": [
@@ -1704,15 +1697,15 @@
           "city-stars"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer",
+      "jahim-al-abirin": {
+        "title": "Jahim Al-Abirin",
         "theaters": [
           "sun-city",
           "city-stars"
         ]
       },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
+      "maserati-the-brothers": {
+        "title": "Maserati: The Brothers",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1720,6 +1713,13 @@
       },
       "violent-night-2": {
         "title": "Violent Night 2",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1733,6 +1733,13 @@
           "city-stars"
         ]
       },
+      "crypto-arabic": {
+        "title": "Crypto",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "hadoota-arabic": {
         "title": "Hadoota",
         "theaters": [
@@ -1741,22 +1748,8 @@
           "city-stars"
         ]
       },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "jahim-al-abirin": {
-        "title": "Jahim Al-Abirin",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "ebenezer": {
+        "title": "Ebenezer",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1767,6 +1760,13 @@
         "theaters": [
           "sun-city",
           "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "theaters": [
+          "sun-city",
           "city-stars"
         ]
       },
@@ -1782,17 +1782,17 @@
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|maserati-the-brothers": false,
       "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|ebenezer": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|violent-night-2": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|crypto-arabic": false,
       "sun-city|jahim-al-abirin": false,
-      "sun-city|focker-in-law": false,
+      "sun-city|maserati-the-brothers": false,
+      "sun-city|violent-night-2": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|crypto-arabic": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|ebenezer": false,
       "sun-city|clayface": false,
+      "sun-city|focker-in-law": false,
       "sun-city-vip|clayface": false,
       "sun-city-vip|lela-bazit-khalis-arabic": false,
       "sun-city-vip|hadoota-arabic": false,
@@ -1816,7 +1816,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-06T13:40:22+00:00"
+    "lastRead": "2026-12-06T13:50:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
