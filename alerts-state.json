@@ -744,7 +744,22 @@
         "elc:city-stars:2026-12-12:1095:standard:clayface": "2026-12-12",
         "elc:city-stars:2026-12-12:1215:standard:clayface": "2026-12-12",
         "elc:city-stars:2026-12-12:1335:standard:clayface": "2026-12-12",
-        "elc:city-stars:2026-12-12:1455:standard:clayface": "2026-12-12"
+        "elc:city-stars:2026-12-12:1455:standard:clayface": "2026-12-12",
+        "elc:sun-city-vip:2026-12-10:615:vip:clayface": "2026-12-10",
+        "elc:sun-city-vip:2026-12-10:780:vip:clayface": "2026-12-10",
+        "elc:sun-city-vip:2026-12-10:945:vip:clayface": "2026-12-10",
+        "elc:sun-city:2026-12-10:1125:standard:clayface": "2026-12-10",
+        "elc:sun-city:2026-12-10:1305:standard:clayface": "2026-12-10",
+        "elc:sun-city-vip:2026-12-11:615:vip:clayface": "2026-12-11",
+        "elc:sun-city-vip:2026-12-11:780:vip:clayface": "2026-12-11",
+        "elc:sun-city-vip:2026-12-11:945:vip:clayface": "2026-12-11",
+        "elc:sun-city:2026-12-11:1125:standard:clayface": "2026-12-11",
+        "elc:sun-city:2026-12-11:1305:standard:clayface": "2026-12-11",
+        "elc:sun-city-vip:2026-12-12:615:vip:clayface": "2026-12-12",
+        "elc:sun-city-vip:2026-12-12:780:vip:clayface": "2026-12-12",
+        "elc:sun-city-vip:2026-12-12:945:vip:clayface": "2026-12-12",
+        "elc:sun-city:2026-12-12:1125:standard:clayface": "2026-12-12",
+        "elc:sun-city:2026-12-12:1305:standard:clayface": "2026-12-12"
       },
       "sceneSeeded": [
         "cfc",
@@ -1014,7 +1029,16 @@
         "elc:sun-city:2026-12-11:615:standard:ebenezer": "2026-12-11",
         "elc:sun-city:2026-12-11:1305:standard:ebenezer": "2026-12-11",
         "elc:sun-city:2026-12-12:615:standard:ebenezer": "2026-12-12",
-        "elc:sun-city:2026-12-12:1305:standard:ebenezer": "2026-12-12"
+        "elc:sun-city:2026-12-12:1305:standard:ebenezer": "2026-12-12",
+        "elc:sun-city:2026-12-10:780:standard:ebenezer": "2026-12-10",
+        "elc:sun-city:2026-12-10:945:standard:ebenezer": "2026-12-10",
+        "elc:sun-city:2026-12-10:1125:standard:ebenezer": "2026-12-10",
+        "elc:sun-city:2026-12-11:780:standard:ebenezer": "2026-12-11",
+        "elc:sun-city:2026-12-11:945:standard:ebenezer": "2026-12-11",
+        "elc:sun-city:2026-12-11:1125:standard:ebenezer": "2026-12-11",
+        "elc:sun-city:2026-12-12:780:standard:ebenezer": "2026-12-12",
+        "elc:sun-city:2026-12-12:945:standard:ebenezer": "2026-12-12",
+        "elc:sun-city:2026-12-12:1125:standard:ebenezer": "2026-12-12"
       },
       "sceneSeeded": [
         "cfc",
@@ -1769,9 +1793,9 @@
       "sun-city|jahim-al-abirin": false,
       "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
-      "sun-city-vip|hadoota-arabic": true,
-      "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|clayface": false,
+      "sun-city-vip|lela-bazit-khalis-arabic": true,
+      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
       "city-stars|matloub-aaeleyan": false,
       "city-stars|focker-in-law": false,
@@ -1792,7 +1816,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-06T02:30:14+00:00"
+    "lastRead": "2026-12-06T02:40:11+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
