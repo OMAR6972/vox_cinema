@@ -441,6 +441,11 @@
       "slug": "day-drinker",
       "title": "Day Drinker",
       "release": "01 April 2027"
+    },
+    {
+      "slug": "moana-arabic",
+      "title": "Moana",
+      "release": "08 July 2027"
     }
   ],
   "watches": {
@@ -1677,6 +1682,12 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "theaters": [
+          "sun-city"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "theaters": [
@@ -1690,10 +1701,32 @@
           "city-stars"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "maserati-the-brothers": {
+        "title": "Maserati: The Brothers",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
+        "theaters": [
+          "sun-city",
+          "city-stars"
         ]
       },
       "violent-night-2": {
@@ -1711,34 +1744,6 @@
           "city-stars"
         ]
       },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "maserati-the-brothers": {
-        "title": "Maserati: The Brothers",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "jahim-al-abirin": {
-        "title": "Jahim Al-Abirin",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "hadoota-arabic": {
         "title": "Hadoota",
         "theaters": [
@@ -1747,15 +1752,15 @@
           "city-stars"
         ]
       },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer",
+      "jahim-al-abirin": {
+        "title": "Jahim Al-Abirin",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1785,35 +1790,35 @@
       }
     },
     "buttons": {
+      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
+      "sun-city|maserati-the-brothers": false,
+      "sun-city|spider-man-brand-new-day-extended-footage": false,
+      "sun-city|ebenezer": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|violent-night-2": false,
       "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|crypto-arabic": false,
-      "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|maserati-the-brothers": false,
-      "sun-city|jahim-al-abirin": false,
       "sun-city|hadoota-arabic": true,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|ebenezer": false,
+      "sun-city|crypto-arabic": false,
+      "sun-city|jahim-al-abirin": false,
       "sun-city|focker-in-law": false,
       "sun-city|clayface": false,
       "sun-city-vip|clayface": false,
-      "sun-city-vip|lela-bazit-khalis-arabic": false,
-      "sun-city-vip|hadoota-arabic": false,
+      "sun-city-vip|lela-bazit-khalis-arabic": true,
+      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
-      "city-stars|maserati-the-brothers": false,
-      "city-stars|focker-in-law": false,
-      "city-stars|clayface": false,
-      "city-stars|ebenezer": false,
-      "city-stars|hexed": false,
       "city-stars|matloub-aaeleyan": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|violent-night-2": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|focker-in-law": false,
       "city-stars|hadoota-arabic": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|maserati-the-brothers": false,
+      "city-stars|ebenezer": false,
+      "city-stars|violent-night-2": false,
+      "city-stars|clayface": false,
       "city-stars|crypto-arabic": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|hexed": false,
       "city-stars|spider-man-brand-new-day-extended-footage": false,
       "city-stars|jahim-al-abirin": false
     },
@@ -1822,7 +1827,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-07T12:00:31+00:00"
+    "lastRead": "2026-12-07T12:20:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
