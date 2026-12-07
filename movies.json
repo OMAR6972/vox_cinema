@@ -581,17 +581,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
     },
     {
-      "slug": "moana-arabic",
-      "title": "Moana",
-      "status": "soon",
-      "poster": "posters/moana-arabic.jpg",
-      "sources": [
-        "vox"
-      ],
-      "release": "08 July 2027",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013364_1783916008682.jpg"
-    },
-    {
       "slug": "hexed-arabic",
       "title": "Hexed Arabic",
       "status": "now",
