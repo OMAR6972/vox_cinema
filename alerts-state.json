@@ -441,11 +441,6 @@
       "slug": "day-drinker",
       "title": "Day Drinker",
       "release": "01 April 2027"
-    },
-    {
-      "slug": "moana-arabic",
-      "title": "Moana",
-      "release": "08 July 2027"
     }
   ],
   "watches": {
@@ -1827,7 +1822,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-07T11:10:16+00:00"
+    "lastRead": "2026-12-07T11:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
