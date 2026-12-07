@@ -441,6 +441,11 @@
       "slug": "day-drinker",
       "title": "Day Drinker",
       "release": "01 April 2027"
+    },
+    {
+      "slug": "moana-arabic",
+      "title": "Moana",
+      "release": "08 July 2027"
     }
   ],
   "watches": {
@@ -1259,6 +1264,11 @@
         "slug": "the-odyssey-re-release",
         "title": "The Odyssey (Re-Release)",
         "release": "10 December 2026"
+      },
+      {
+        "slug": "moana-arabic",
+        "title": "Moana",
+        "release": "08 July 2027"
       }
     ]
   },
@@ -1379,7 +1389,8 @@
     "k-pop-the-debut": "https://assets.voxcinemas.com/posters/P_HO00013933_1796059465847.jpg",
     "monster-mia": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg",
     "travellers-hell-arabic": "https://assets.voxcinemas.com/posters/P_HO00013699_1792937580001.jpeg",
-    "the-odyssey-re-release": "/assets/images/placeholder-poster.webp"
+    "the-odyssey-re-release": "/assets/images/placeholder-poster.webp",
+    "moana-arabic": "https://assets.voxcinemas.com/posters/P_HO00013364_1783916008682.jpg"
   },
   "nowShowing": [
     {
@@ -1797,17 +1808,17 @@
       "sun-city-vip|lela-bazit-khalis-arabic": false,
       "sun-city-vip|hadoota-arabic": false,
       "sun-city-vip|matloub-aaeleyan": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|focker-in-law": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|maserati-the-brothers": false,
-      "city-stars|ebenezer": false,
-      "city-stars|violent-night-2": false,
+      "city-stars|focker-in-law": false,
       "city-stars|clayface": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|ebenezer": false,
       "city-stars|hexed": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|violent-night-2": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|spider-man-brand-new-day-extended-footage": false,
       "city-stars|jahim-al-abirin": false
     },
@@ -1816,7 +1827,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-07T07:00:18+00:00"
+    "lastRead": "2026-12-07T07:20:12+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
