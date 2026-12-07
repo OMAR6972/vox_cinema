@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-07",
     "2026-12-08",
     "2026-12-09",
     "2026-12-16",
@@ -646,21 +645,6 @@
     "clayface-pbda93": {
       "booked": [],
       "seen": {
-        "elc:city-stars:2026-12-07:615:standard:clayface": "2026-12-07",
-        "elc:city-stars:2026-12-07:795:standard:clayface": "2026-12-07",
-        "elc:city-stars:2026-12-07:960:standard:clayface": "2026-12-07",
-        "elc:city-stars:2026-12-07:1095:standard:clayface": "2026-12-07",
-        "elc:city-stars:2026-12-07:1215:standard:clayface": "2026-12-07",
-        "elc:city-stars:2026-12-07:1335:standard:clayface": "2026-12-07",
-        "elc:city-stars:2026-12-07:1455:standard:clayface": "2026-12-07",
-        "elc:sun-city:2026-12-07:615:standard:clayface": "2026-12-07",
-        "elc:sun-city:2026-12-07:780:standard:clayface": "2026-12-07",
-        "elc:sun-city:2026-12-07:945:standard:clayface": "2026-12-07",
-        "elc:sun-city:2026-12-07:1125:standard:clayface": "2026-12-07",
-        "elc:sun-city:2026-12-07:1305:standard:clayface": "2026-12-07",
-        "scene:cfc:2026-12-07:1200:standard:clayface": "2026-12-07",
-        "scene:cfc:2026-12-07:1335:standard:clayface": "2026-12-07",
-        "scene:cfc:2026-12-07:1470:standard:clayface": "2026-12-07",
         "elc:sun-city:2026-12-08:615:standard:clayface": "2026-12-08",
         "elc:sun-city:2026-12-08:780:standard:clayface": "2026-12-08",
         "elc:sun-city:2026-12-08:945:standard:clayface": "2026-12-08",
@@ -679,16 +663,9 @@
         "elc:city-stars:2026-12-08:1215:standard:clayface": "2026-12-08",
         "elc:city-stars:2026-12-08:1335:standard:clayface": "2026-12-08",
         "elc:city-stars:2026-12-08:1455:standard:clayface": "2026-12-08",
-        "elc:sun-city:2026-12-07:1455:standard:clayface": "2026-12-07",
-        "elc:sun-city-vip:2026-12-07:615:vip:clayface": "2026-12-07",
-        "elc:sun-city-vip:2026-12-07:780:vip:clayface": "2026-12-07",
-        "elc:sun-city-vip:2026-12-07:945:vip:clayface": "2026-12-07",
         "elc:sun-city-vip:2026-12-08:615:vip:clayface": "2026-12-08",
         "elc:sun-city-vip:2026-12-08:780:vip:clayface": "2026-12-08",
         "elc:sun-city-vip:2026-12-08:945:vip:clayface": "2026-12-08",
-        "scene:district5:2026-12-07:630:standard-deluxe:clayface": "2026-12-07",
-        "scene:district5:2026-12-07:1140:standard-deluxe:clayface": "2026-12-07",
-        "scene:district5:2026-12-07:1470:standard-deluxe:clayface": "2026-12-07",
         "scene:district5:2026-12-08:630:standard-deluxe:clayface": "2026-12-08",
         "scene:district5:2026-12-08:1140:standard-deluxe:clayface": "2026-12-08",
         "scene:district5:2026-12-08:1470:standard-deluxe:clayface": "2026-12-08",
@@ -975,7 +952,6 @@
     "how-to-rob-a-bank-c7f7": {
       "booked": [],
       "seen": {
-        "0047-280396": "2026-12-07",
         "0047-280398": "2026-12-08",
         "0047-280406": "2026-12-09"
       },
@@ -993,18 +969,11 @@
     "ebenezer-me": {
       "booked": [],
       "seen": {
-        "elc:sun-city:2026-12-07:615:standard:ebenezer": "2026-12-07",
-        "elc:sun-city:2026-12-07:780:standard:ebenezer": "2026-12-07",
-        "elc:sun-city:2026-12-07:945:standard:ebenezer": "2026-12-07",
-        "elc:sun-city:2026-12-07:1125:standard:ebenezer": "2026-12-07",
-        "elc:sun-city:2026-12-07:1305:standard:ebenezer": "2026-12-07",
         "elc:sun-city:2026-12-08:615:standard:ebenezer": "2026-12-08",
         "elc:sun-city:2026-12-08:780:standard:ebenezer": "2026-12-08",
         "elc:sun-city:2026-12-08:945:standard:ebenezer": "2026-12-08",
         "elc:sun-city:2026-12-08:1125:standard:ebenezer": "2026-12-08",
         "elc:sun-city:2026-12-08:1305:standard:ebenezer": "2026-12-08",
-        "elc:sun-city:2026-12-07:1455:standard:ebenezer": "2026-12-07",
-        "0047-280394": "2026-12-07",
         "0047-280404": "2026-12-09",
         "0047-280400": "2026-12-08",
         "elc:sun-city:2026-12-09:615:standard:ebenezer": "2026-12-09",
@@ -1798,17 +1767,17 @@
       "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|focker-in-law": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|maserati-the-brothers": false,
-      "city-stars|ebenezer": false,
-      "city-stars|violent-night-2": false,
+      "city-stars|focker-in-law": false,
       "city-stars|clayface": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|ebenezer": false,
       "city-stars|hexed": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|violent-night-2": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|spider-man-brand-new-day-extended-footage": false,
       "city-stars|jahim-al-abirin": false
     },
@@ -1817,7 +1786,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-07T19:10:24+00:00"
+    "lastRead": "2026-12-07T23:26:03+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
