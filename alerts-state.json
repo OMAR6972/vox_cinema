@@ -1259,21 +1259,10 @@
     "dates": [],
     "weekMovies": [],
     "newMovies": [],
-    "coming": [
-      {
-        "slug": "the-odyssey-re-release",
-        "title": "The Odyssey (Re-Release)",
-        "release": "10 December 2026"
-      },
-      {
-        "slug": "moana-arabic",
-        "title": "Moana",
-        "release": "08 July 2027"
-      }
-    ]
+    "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-06"
+    "lastSentDate": "2026-12-07"
   },
   "offset": 601723975,
   "failures": 0,
@@ -1827,7 +1816,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-07T15:50:14+00:00"
+    "lastRead": "2026-12-07T16:00:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
