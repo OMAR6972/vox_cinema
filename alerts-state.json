@@ -441,6 +441,11 @@
       "slug": "day-drinker",
       "title": "Day Drinker",
       "release": "01 April 2027"
+    },
+    {
+      "slug": "moana-arabic",
+      "title": "Moana",
+      "release": "08 July 2027"
     }
   ],
   "watches": {
@@ -1254,7 +1259,13 @@
     "dates": [],
     "weekMovies": [],
     "newMovies": [],
-    "coming": []
+    "coming": [
+      {
+        "slug": "moana-arabic",
+        "title": "Moana",
+        "release": "08 July 2027"
+      }
+    ]
   },
   "summary": {
     "lastSentDate": "2026-12-07"
@@ -1811,7 +1822,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-07T17:50:15+00:00"
+    "lastRead": "2026-12-07T18:00:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
