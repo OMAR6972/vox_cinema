@@ -3,6 +3,12 @@
   "dates": [
     "2026-12-08",
     "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-12",
+    "2026-12-13",
+    "2026-12-14",
+    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -369,6 +375,16 @@
     {
       "slug": "dune-part-two-re-release",
       "title": "Dune: Part Two (Re-Release)",
+      "release": "10 December 2026"
+    },
+    {
+      "slug": "above-the-below",
+      "title": "Above the Below",
+      "release": "10 December 2026"
+    },
+    {
+      "slug": "jumbo",
+      "title": "Jumbo",
       "release": "10 December 2026"
     },
     {
@@ -743,7 +759,19 @@
         "elc:city-stars:2026-12-14:1215:standard:clayface": "2026-12-14",
         "elc:sun-city:2026-12-14:1305:standard:clayface": "2026-12-14",
         "elc:city-stars:2026-12-14:1335:standard:clayface": "2026-12-14",
-        "elc:city-stars:2026-12-14:1455:standard:clayface": "2026-12-14"
+        "elc:city-stars:2026-12-14:1455:standard:clayface": "2026-12-14",
+        "scene:district5:2026-12-10:630:standard-deluxe:clayface": "2026-12-10",
+        "scene:district5:2026-12-10:1140:standard-deluxe:clayface": "2026-12-10",
+        "scene:district5:2026-12-10:1470:standard-deluxe:clayface": "2026-12-10",
+        "scene:district5:2026-12-11:630:standard-deluxe:clayface": "2026-12-11",
+        "scene:district5:2026-12-11:1140:standard-deluxe:clayface": "2026-12-11",
+        "scene:district5:2026-12-11:1470:standard-deluxe:clayface": "2026-12-11",
+        "scene:district5:2026-12-12:630:standard-deluxe:clayface": "2026-12-12",
+        "scene:district5:2026-12-12:1140:standard-deluxe:clayface": "2026-12-12",
+        "scene:district5:2026-12-12:1470:standard-deluxe:clayface": "2026-12-12",
+        "scene:district5:2026-12-13:630:standard-deluxe:clayface": "2026-12-13",
+        "scene:district5:2026-12-13:1140:standard-deluxe:clayface": "2026-12-13",
+        "scene:district5:2026-12-13:1470:standard-deluxe:clayface": "2026-12-13"
       },
       "sceneSeeded": [
         "cfc",
@@ -1241,16 +1269,10 @@
     "dates": [],
     "weekMovies": [],
     "newMovies": [],
-    "coming": [
-      {
-        "slug": "moana-arabic",
-        "title": "Moana",
-        "release": "08 July 2027"
-      }
-    ]
+    "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-07"
+    "lastSentDate": "2026-12-08"
   },
   "offset": 601723976,
   "failures": 0,
@@ -1367,7 +1389,9 @@
     "monster-mia": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg",
     "travellers-hell-arabic": "https://assets.voxcinemas.com/posters/P_HO00013699_1792937580001.jpeg",
     "the-odyssey-re-release": "/assets/images/placeholder-poster.webp",
-    "moana-arabic": "https://assets.voxcinemas.com/posters/P_HO00013364_1783916008682.jpg"
+    "moana-arabic": "https://assets.voxcinemas.com/posters/P_HO00013364_1783916008682.jpg",
+    "above-the-below": "https://assets.voxcinemas.com/posters/P_HO00013871_1796059396363.png",
+    "jumbo": "/assets/images/placeholder-poster.webp"
   },
   "nowShowing": [
     {
@@ -1659,10 +1683,11 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "hexed": {
+        "title": "Hexed",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "city-stars"
         ]
       },
       "the-cat-in-the-hat": {
@@ -1671,22 +1696,14 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
         ]
       },
-      "maserati-the-brothers": {
-        "title": "Maserati: The Brothers",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1699,15 +1716,8 @@
           "city-stars"
         ]
       },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "violent-night-2": {
-        "title": "Violent Night 2",
+      "maserati-the-brothers": {
+        "title": "Maserati: The Brothers",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1721,16 +1731,22 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
-      "crypto-arabic": {
-        "title": "Crypto",
+      "violent-night-2": {
+        "title": "Violent Night 2",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1743,10 +1759,11 @@
           "city-stars"
         ]
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "theaters": [
           "sun-city",
+          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1758,32 +1775,69 @@
           "city-stars"
         ]
       },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "matloub-aaeleyan": {
         "title": "Matloub Aaeleyan",
         "theaters": [
           "sun-city-vip",
           "city-stars"
         ]
+      },
+      "dune": {
+        "title": "Dune",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "above-the-below": {
+        "title": "Above the Below",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "grin": {
+        "title": "Grin",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "dune-part-two": {
+        "title": "Dune: Part Two",
+        "theaters": [
+          "city-stars"
+        ]
       }
     },
     "buttons": {
-      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|maserati-the-brothers": false,
-      "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|ebenezer": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|violent-night-2": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|hadoota-arabic": true,
+      "sun-city|the-cat-in-the-hat": false,
+      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|crypto-arabic": false,
+      "sun-city|ebenezer": false,
+      "sun-city|maserati-the-brothers": true,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|spider-man-brand-new-day-extended-footage": false,
+      "sun-city|violent-night-2": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|jahim-al-abirin": false,
-      "sun-city|focker-in-law": false,
+      "sun-city|hadoota-arabic": true,
       "sun-city|clayface": false,
-      "sun-city-vip|hadoota-arabic": true,
+      "sun-city|focker-in-law": false,
       "sun-city-vip|clayface": false,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
+      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
       "city-stars|maserati-the-brothers": false,
       "city-stars|focker-in-law": false,
@@ -1797,14 +1851,19 @@
       "city-stars|hadoota-arabic": false,
       "city-stars|crypto-arabic": false,
       "city-stars|spider-man-brand-new-day-extended-footage": false,
-      "city-stars|jahim-al-abirin": false
+      "city-stars|jahim-al-abirin": false,
+      "city-stars|dune": false,
+      "city-stars|bury-the-devil": false,
+      "city-stars|above-the-below": false,
+      "city-stars|grin": false,
+      "city-stars|dune-part-two": false
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-08T08:30:57+00:00"
+    "lastRead": "2026-12-08T20:49:10+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [

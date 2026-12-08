@@ -472,6 +472,31 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013768_1795158825707.jpg"
     },
     {
+      "slug": "above-the-below",
+      "title": "Above the Below",
+      "status": "soon",
+      "poster": "posters/above-the-below.png",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema"
+      ],
+      "release": "10 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796059396363.png"
+    },
+    {
+      "slug": "jumbo",
+      "title": "Jumbo",
+      "status": "soon",
+      "poster": "/assets/images/placeholder-poster.webp",
+      "sources": [
+        "vox"
+      ],
+      "release": "10 December 2026"
+    },
+    {
       "slug": "the-odyssey-re-release",
       "title": "The Odyssey (Re-Release)",
       "status": "soon",
@@ -616,6 +641,54 @@
       "sceneCinemas": [
         "Scene CFC",
         "Scene District 5"
+      ]
+    },
+    {
+      "slug": "bury-the-devil",
+      "title": "Bury the Devil",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema"
+      ]
+    },
+    {
+      "slug": "dune",
+      "title": "Dune",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema"
+      ]
+    },
+    {
+      "slug": "dune-part-two",
+      "title": "Dune: Part Two",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema"
+      ]
+    },
+    {
+      "slug": "grin",
+      "title": "Grin",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema"
       ]
     },
     {
