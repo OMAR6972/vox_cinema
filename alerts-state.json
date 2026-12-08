@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-08",
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
@@ -661,30 +660,9 @@
     "clayface-pbda93": {
       "booked": [],
       "seen": {
-        "elc:sun-city:2026-12-08:615:standard:clayface": "2026-12-08",
-        "elc:sun-city:2026-12-08:780:standard:clayface": "2026-12-08",
-        "elc:sun-city:2026-12-08:945:standard:clayface": "2026-12-08",
-        "elc:sun-city:2026-12-08:1125:standard:clayface": "2026-12-08",
-        "scene:cfc:2026-12-08:1200:standard:clayface": "2026-12-08",
-        "elc:sun-city:2026-12-08:1305:standard:clayface": "2026-12-08",
-        "scene:cfc:2026-12-08:1335:standard:clayface": "2026-12-08",
-        "scene:cfc:2026-12-08:1470:standard:clayface": "2026-12-08",
         "scene:cfc:2026-12-09:1200:standard:clayface": "2026-12-09",
         "scene:cfc:2026-12-09:1335:standard:clayface": "2026-12-09",
         "scene:cfc:2026-12-09:1470:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-08:615:standard:clayface": "2026-12-08",
-        "elc:city-stars:2026-12-08:795:standard:clayface": "2026-12-08",
-        "elc:city-stars:2026-12-08:960:standard:clayface": "2026-12-08",
-        "elc:city-stars:2026-12-08:1095:standard:clayface": "2026-12-08",
-        "elc:city-stars:2026-12-08:1215:standard:clayface": "2026-12-08",
-        "elc:city-stars:2026-12-08:1335:standard:clayface": "2026-12-08",
-        "elc:city-stars:2026-12-08:1455:standard:clayface": "2026-12-08",
-        "elc:sun-city-vip:2026-12-08:615:vip:clayface": "2026-12-08",
-        "elc:sun-city-vip:2026-12-08:780:vip:clayface": "2026-12-08",
-        "elc:sun-city-vip:2026-12-08:945:vip:clayface": "2026-12-08",
-        "scene:district5:2026-12-08:630:standard-deluxe:clayface": "2026-12-08",
-        "scene:district5:2026-12-08:1140:standard-deluxe:clayface": "2026-12-08",
-        "scene:district5:2026-12-08:1470:standard-deluxe:clayface": "2026-12-08",
         "scene:district5:2026-12-09:630:standard-deluxe:clayface": "2026-12-09",
         "scene:district5:2026-12-09:1140:standard-deluxe:clayface": "2026-12-09",
         "scene:district5:2026-12-09:1470:standard-deluxe:clayface": "2026-12-09",
@@ -771,7 +749,15 @@
         "scene:district5:2026-12-12:1470:standard-deluxe:clayface": "2026-12-12",
         "scene:district5:2026-12-13:630:standard-deluxe:clayface": "2026-12-13",
         "scene:district5:2026-12-13:1140:standard-deluxe:clayface": "2026-12-13",
-        "scene:district5:2026-12-13:1470:standard-deluxe:clayface": "2026-12-13"
+        "scene:district5:2026-12-13:1470:standard-deluxe:clayface": "2026-12-13",
+        "scene:cfc:2026-12-12:1335:standard:clayface": "2026-12-12",
+        "scene:cfc:2026-12-12:1470:standard:clayface": "2026-12-12",
+        "scene:cfc:2026-12-13:1200:standard:clayface": "2026-12-13",
+        "scene:cfc:2026-12-13:1335:standard:clayface": "2026-12-13",
+        "scene:cfc:2026-12-13:1470:standard:clayface": "2026-12-13",
+        "scene:cfc:2026-12-14:1200:standard:clayface": "2026-12-14",
+        "scene:cfc:2026-12-14:1335:standard:clayface": "2026-12-14",
+        "scene:cfc:2026-12-14:1470:standard:clayface": "2026-12-14"
       },
       "sceneSeeded": [
         "cfc",
@@ -992,7 +978,6 @@
     "how-to-rob-a-bank-c7f7": {
       "booked": [],
       "seen": {
-        "0047-280398": "2026-12-08",
         "0047-280406": "2026-12-09"
       },
       "sceneSeeded": [
@@ -1009,13 +994,7 @@
     "ebenezer-me": {
       "booked": [],
       "seen": {
-        "elc:sun-city:2026-12-08:615:standard:ebenezer": "2026-12-08",
-        "elc:sun-city:2026-12-08:780:standard:ebenezer": "2026-12-08",
-        "elc:sun-city:2026-12-08:945:standard:ebenezer": "2026-12-08",
-        "elc:sun-city:2026-12-08:1125:standard:ebenezer": "2026-12-08",
-        "elc:sun-city:2026-12-08:1305:standard:ebenezer": "2026-12-08",
         "0047-280404": "2026-12-09",
-        "0047-280400": "2026-12-08",
         "elc:sun-city:2026-12-09:615:standard:ebenezer": "2026-12-09",
         "elc:sun-city:2026-12-09:780:standard:ebenezer": "2026-12-09",
         "elc:sun-city:2026-12-09:945:standard:ebenezer": "2026-12-09",
@@ -1863,7 +1842,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-08T20:49:10+00:00"
+    "lastRead": "2026-12-08T22:01:12+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
