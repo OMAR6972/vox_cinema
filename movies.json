@@ -1,6 +1,21 @@
 {
   "movies": [
     {
+      "slug": "above-the-below",
+      "title": "Above the Below",
+      "status": "now",
+      "poster": "posters/above-the-below.jpg",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg"
+    },
+    {
       "slug": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "status": "now",
@@ -89,6 +104,21 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013100_1792992744914.jpg"
+    },
+    {
+      "slug": "grin",
+      "title": "Grin",
+      "status": "now",
+      "poster": "posters/grin.jpg",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013918_1795522326203.jpg"
     },
     {
       "slug": "hadoota-arabic",
@@ -238,14 +268,14 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013542_1790335408400.png"
     },
     {
-      "slug": "travellers-hell-arabic",
-      "title": "Traveller's Hell",
+      "slug": "the-odyssey-re-release",
+      "title": "The Odyssey (Re-Release)",
       "status": "now",
-      "poster": "posters/travellers-hell-arabic.jpeg",
+      "poster": "posters/the-odyssey-re-release.jpg",
       "sources": [
         "vox"
       ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013699_1792937580001.jpeg"
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013947_1796812993071.jpg"
     },
     {
       "slug": "violent-night-2",
@@ -476,10 +506,25 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013768_1795158825707.jpg"
     },
     {
-      "slug": "above-the-below",
-      "title": "Above the Below",
+      "slug": "jumbo",
+      "title": "Jumbo",
       "status": "soon",
-      "poster": "posters/above-the-below.png",
+      "poster": "posters/jumbo.jpg",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ],
+      "release": "10 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
+    },
+    {
+      "slug": "bury-the-devil",
+      "title": "Bury The Devil",
+      "status": "soon",
+      "poster": "posters/bury-the-devil.jpg",
       "sources": [
         "vox",
         "elc"
@@ -489,31 +534,7 @@
         "City Stars Cinema"
       ],
       "release": "10 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796059396363.png"
-    },
-    {
-      "slug": "jumbo",
-      "title": "Jumbo",
-      "status": "soon",
-      "poster": "/assets/images/placeholder-poster.webp",
-      "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "release": "10 December 2026"
-    },
-    {
-      "slug": "the-odyssey-re-release",
-      "title": "The Odyssey (Re-Release)",
-      "status": "soon",
-      "poster": "/assets/images/placeholder-poster.webp",
-      "sources": [
-        "vox"
-      ],
-      "release": "10 December 2026"
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg"
     },
     {
       "slug": "dune-part-three-preview-screening",
@@ -653,19 +674,6 @@
       ]
     },
     {
-      "slug": "bury-the-devil",
-      "title": "Bury the Devil",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ]
-    },
-    {
       "slug": "dune",
       "title": "Dune",
       "status": "now",
@@ -686,19 +694,6 @@
         "elc"
       ],
       "elcCinemas": [
-        "City Stars Cinema"
-      ]
-    },
-    {
-      "slug": "grin",
-      "title": "Grin",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
         "City Stars Cinema"
       ]
     },
