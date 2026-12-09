@@ -757,7 +757,19 @@
         "scene:cfc:2026-12-13:1470:standard:clayface": "2026-12-13",
         "scene:cfc:2026-12-14:1200:standard:clayface": "2026-12-14",
         "scene:cfc:2026-12-14:1335:standard:clayface": "2026-12-14",
-        "scene:cfc:2026-12-14:1470:standard:clayface": "2026-12-14"
+        "scene:cfc:2026-12-14:1470:standard:clayface": "2026-12-14",
+        "elc:sun-city-vip:2026-12-15:615:vip:clayface": "2026-12-15",
+        "elc:city-stars:2026-12-15:615:standard:clayface": "2026-12-15",
+        "elc:sun-city-vip:2026-12-15:780:vip:clayface": "2026-12-15",
+        "elc:city-stars:2026-12-15:795:standard:clayface": "2026-12-15",
+        "elc:sun-city-vip:2026-12-15:945:vip:clayface": "2026-12-15",
+        "elc:city-stars:2026-12-15:960:standard:clayface": "2026-12-15",
+        "elc:city-stars:2026-12-15:1095:standard:clayface": "2026-12-15",
+        "elc:sun-city:2026-12-15:1125:standard:clayface": "2026-12-15",
+        "elc:city-stars:2026-12-15:1215:standard:clayface": "2026-12-15",
+        "elc:sun-city:2026-12-15:1305:standard:clayface": "2026-12-15",
+        "elc:city-stars:2026-12-15:1335:standard:clayface": "2026-12-15",
+        "elc:city-stars:2026-12-15:1455:standard:clayface": "2026-12-15"
       },
       "sceneSeeded": [
         "cfc",
@@ -1024,7 +1036,12 @@
         "elc:sun-city:2026-12-14:780:standard:ebenezer": "2026-12-14",
         "elc:sun-city:2026-12-14:945:standard:ebenezer": "2026-12-14",
         "elc:sun-city:2026-12-14:1125:standard:ebenezer": "2026-12-14",
-        "elc:sun-city:2026-12-14:1305:standard:ebenezer": "2026-12-14"
+        "elc:sun-city:2026-12-14:1305:standard:ebenezer": "2026-12-14",
+        "elc:sun-city:2026-12-15:615:standard:ebenezer": "2026-12-15",
+        "elc:sun-city:2026-12-15:780:standard:ebenezer": "2026-12-15",
+        "elc:sun-city:2026-12-15:945:standard:ebenezer": "2026-12-15",
+        "elc:sun-city:2026-12-15:1125:standard:ebenezer": "2026-12-15",
+        "elc:sun-city:2026-12-15:1305:standard:ebenezer": "2026-12-15"
       },
       "sceneSeeded": [
         "cfc",
@@ -1662,11 +1679,10 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "hexed": {
-        "title": "Hexed",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
         ]
       },
       "the-cat-in-the-hat": {
@@ -1675,14 +1691,22 @@
           "sun-city"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "hexed": {
+        "title": "Hexed",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "city-stars"
         ]
       },
-      "crypto-arabic": {
-        "title": "Crypto",
+      "maserati-the-brothers": {
+        "title": "Maserati: The Brothers",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1695,8 +1719,15 @@
           "city-stars"
         ]
       },
-      "maserati-the-brothers": {
-        "title": "Maserati: The Brothers",
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "violent-night-2": {
+        "title": "Violent Night 2",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1710,22 +1741,16 @@
           "city-stars"
         ]
       },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "theaters": [
           "sun-city",
+          "sun-city-vip",
           "city-stars"
         ]
       },
-      "violent-night-2": {
-        "title": "Violent Night 2",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1738,11 +1763,10 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "focker-in-law": {
+        "title": "Focker In-Law",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1754,11 +1778,37 @@
           "city-stars"
         ]
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "jumbo": {
+        "title": "Jumbo",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "above-the-below": {
+        "title": "Above the Below",
         "theaters": [
           "sun-city",
           "city-stars"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "grin": {
+        "title": "Grin",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "the-odyssey": {
+        "title": "The Odyssey",
+        "theaters": [
+          "sun-city"
         ]
       },
       "matloub-aaeleyan": {
@@ -1774,24 +1824,6 @@
           "city-stars"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "above-the-below": {
-        "title": "Above the Below",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "grin": {
-        "title": "Grin",
-        "theaters": [
-          "city-stars"
-        ]
-      },
       "dune-part-two": {
         "title": "Dune: Part Two",
         "theaters": [
@@ -1800,23 +1832,28 @@
       }
     },
     "buttons": {
-      "sun-city|hexed": false,
-      "sun-city|the-cat-in-the-hat": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|crypto-arabic": false,
-      "sun-city|ebenezer": false,
+      "sun-city|the-cat-in-the-hat": false,
+      "sun-city|hexed": false,
       "sun-city|maserati-the-brothers": true,
-      "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|violent-night-2": false,
+      "sun-city|ebenezer": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|jahim-al-abirin": false,
+      "sun-city|violent-night-2": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|hadoota-arabic": true,
-      "sun-city|clayface": false,
+      "sun-city|crypto-arabic": false,
+      "sun-city|jahim-al-abirin": false,
       "sun-city|focker-in-law": false,
+      "sun-city|clayface": false,
+      "sun-city|jumbo": false,
+      "sun-city|above-the-below": false,
+      "sun-city|bury-the-devil": false,
+      "sun-city|grin": false,
+      "sun-city|the-odyssey": false,
+      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|clayface": false,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
-      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
       "city-stars|maserati-the-brothers": false,
       "city-stars|focker-in-law": false,
@@ -1842,7 +1879,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-08T22:01:12+00:00"
+    "lastRead": "2026-12-09T05:13:12+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [

@@ -362,7 +362,11 @@
       "status": "now",
       "poster": "posters/the-odyssey.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013488_1783655908489.jpg"
     },
@@ -481,6 +485,7 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "City Stars Cinema"
       ],
       "release": "10 December 2026",
@@ -492,7 +497,11 @@
       "status": "soon",
       "poster": "/assets/images/placeholder-poster.webp",
       "sources": [
-        "vox"
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
       ],
       "release": "10 December 2026"
     },
@@ -652,6 +661,7 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "City Stars Cinema"
       ]
     },
@@ -688,6 +698,7 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "City Stars Cinema"
       ]
     },
