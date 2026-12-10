@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-09",
     "2026-12-10",
     "2026-12-11",
     "2026-12-12",
@@ -375,44 +374,22 @@
     "the-odyssey-re-release": {
       "firstSeen": "2026-12-09T19:11:09+00:00",
       "title": "The Odyssey (Re-Release)"
+    },
+    "dune-part-one-re-release": {
+      "firstSeen": "2026-12-10T08:19:51+00:00",
+      "title": "Dune: Part One (Re-Release)"
+    },
+    "dune-part-two-re-release": {
+      "firstSeen": "2026-12-10T08:19:51+00:00",
+      "title": "Dune: Part Two (Re-Release)"
+    },
+    "bury-the-devil": {
+      "firstSeen": "2026-12-10T08:19:51+00:00",
+      "title": "Bury The Devil",
+      "source": "scene"
     }
   },
   "comingSoon": [
-    {
-      "slug": "dune-part-one-re-release",
-      "title": "Dune: Part One (Re-Release)",
-      "release": "10 December 2026"
-    },
-    {
-      "slug": "dune-part-two-re-release",
-      "title": "Dune: Part Two (Re-Release)",
-      "release": "10 December 2026"
-    },
-    {
-      "slug": "above-the-below",
-      "title": "Above the Below",
-      "release": "10 December 2026"
-    },
-    {
-      "slug": "grin",
-      "title": "Grin",
-      "release": "10 December 2026"
-    },
-    {
-      "slug": "jumbo",
-      "title": "Jumbo",
-      "release": "10 December 2026"
-    },
-    {
-      "slug": "bury-the-devil",
-      "title": "Bury The Devil",
-      "release": "10 December 2026"
-    },
-    {
-      "slug": "the-odyssey-re-release",
-      "title": "The Odyssey (Re-Release)",
-      "release": "10 December 2026"
-    },
     {
       "slug": "dune-part-three-preview-screening",
       "title": "Dune: Part Three -Preview Screening",
@@ -462,6 +439,11 @@
       "slug": "the-beekeeper-2",
       "title": "The Beekeeper 2",
       "release": "14 January 2027"
+    },
+    {
+      "slug": "river",
+      "title": "River",
+      "release": "21 January 2027"
     },
     {
       "slug": "narnia-the-magicians-nephew",
@@ -682,24 +664,6 @@
     "clayface-pbda93": {
       "booked": [],
       "seen": {
-        "scene:cfc:2026-12-09:1200:standard:clayface": "2026-12-09",
-        "scene:cfc:2026-12-09:1335:standard:clayface": "2026-12-09",
-        "scene:cfc:2026-12-09:1470:standard:clayface": "2026-12-09",
-        "scene:district5:2026-12-09:630:standard-deluxe:clayface": "2026-12-09",
-        "scene:district5:2026-12-09:1140:standard-deluxe:clayface": "2026-12-09",
-        "scene:district5:2026-12-09:1470:standard-deluxe:clayface": "2026-12-09",
-        "elc:sun-city-vip:2026-12-09:615:vip:clayface": "2026-12-09",
-        "elc:sun-city-vip:2026-12-09:780:vip:clayface": "2026-12-09",
-        "elc:sun-city-vip:2026-12-09:945:vip:clayface": "2026-12-09",
-        "elc:sun-city:2026-12-09:1125:standard:clayface": "2026-12-09",
-        "elc:sun-city:2026-12-09:1305:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-09:615:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-09:795:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-09:960:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-09:1095:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-09:1215:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-09:1335:standard:clayface": "2026-12-09",
-        "elc:city-stars:2026-12-09:1455:standard:clayface": "2026-12-09",
         "elc:city-stars:2026-12-10:615:standard:clayface": "2026-12-10",
         "elc:city-stars:2026-12-10:795:standard:clayface": "2026-12-10",
         "elc:city-stars:2026-12-10:960:standard:clayface": "2026-12-10",
@@ -794,7 +758,19 @@
         "elc:city-stars:2026-12-15:1455:standard:clayface": "2026-12-15",
         "elc:sun-city:2026-12-10:1455:standard:clayface": "2026-12-10",
         "elc:sun-city:2026-12-11:1455:standard:clayface": "2026-12-11",
-        "elc:sun-city:2026-12-14:1455:standard:clayface": "2026-12-14"
+        "elc:sun-city:2026-12-14:1455:standard:clayface": "2026-12-14",
+        "elc:sun-city-vip:2026-12-16:615:vip:clayface": "2026-12-16",
+        "elc:city-stars:2026-12-16:615:standard:clayface": "2026-12-16",
+        "elc:sun-city-vip:2026-12-16:780:vip:clayface": "2026-12-16",
+        "elc:city-stars:2026-12-16:795:standard:clayface": "2026-12-16",
+        "elc:sun-city-vip:2026-12-16:945:vip:clayface": "2026-12-16",
+        "elc:city-stars:2026-12-16:960:standard:clayface": "2026-12-16",
+        "elc:city-stars:2026-12-16:1095:standard:clayface": "2026-12-16",
+        "elc:sun-city:2026-12-16:1125:standard:clayface": "2026-12-16",
+        "elc:city-stars:2026-12-16:1215:standard:clayface": "2026-12-16",
+        "elc:sun-city:2026-12-16:1305:standard:clayface": "2026-12-16",
+        "elc:city-stars:2026-12-16:1335:standard:clayface": "2026-12-16",
+        "elc:city-stars:2026-12-16:1455:standard:clayface": "2026-12-16"
       },
       "sceneSeeded": [
         "cfc",
@@ -1014,9 +990,7 @@
     },
     "how-to-rob-a-bank-c7f7": {
       "booked": [],
-      "seen": {
-        "0047-280406": "2026-12-09"
-      },
+      "seen": {},
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -1031,12 +1005,6 @@
     "ebenezer-me": {
       "booked": [],
       "seen": {
-        "0047-280404": "2026-12-09",
-        "elc:sun-city:2026-12-09:615:standard:ebenezer": "2026-12-09",
-        "elc:sun-city:2026-12-09:780:standard:ebenezer": "2026-12-09",
-        "elc:sun-city:2026-12-09:945:standard:ebenezer": "2026-12-09",
-        "elc:sun-city:2026-12-09:1125:standard:ebenezer": "2026-12-09",
-        "elc:sun-city:2026-12-09:1305:standard:ebenezer": "2026-12-09",
         "elc:sun-city:2026-12-10:615:standard:ebenezer": "2026-12-10",
         "elc:sun-city:2026-12-10:1305:standard:ebenezer": "2026-12-10",
         "elc:sun-city:2026-12-11:615:standard:ebenezer": "2026-12-11",
@@ -1069,7 +1037,12 @@
         "elc:sun-city:2026-12-15:1305:standard:ebenezer": "2026-12-15",
         "elc:sun-city:2026-12-10:1455:standard:ebenezer": "2026-12-10",
         "elc:sun-city:2026-12-11:1455:standard:ebenezer": "2026-12-11",
-        "elc:sun-city:2026-12-14:1455:standard:ebenezer": "2026-12-14"
+        "elc:sun-city:2026-12-14:1455:standard:ebenezer": "2026-12-14",
+        "elc:sun-city:2026-12-16:615:standard:ebenezer": "2026-12-16",
+        "elc:sun-city:2026-12-16:780:standard:ebenezer": "2026-12-16",
+        "elc:sun-city:2026-12-16:945:standard:ebenezer": "2026-12-16",
+        "elc:sun-city:2026-12-16:1125:standard:ebenezer": "2026-12-16",
+        "elc:sun-city:2026-12-16:1305:standard:ebenezer": "2026-12-16"
       },
       "sceneSeeded": [
         "cfc",
@@ -1292,8 +1265,38 @@
   "roundup": {
     "dates": [],
     "weekMovies": [],
-    "newMovies": [],
-    "coming": []
+    "newMovies": [
+      {
+        "slug": "dune-part-one-re-release",
+        "title": "Dune: Part One (Re-Release)",
+        "firstDate": "2026-12-10",
+        "experiences": [
+          "Standard"
+        ]
+      },
+      {
+        "slug": "dune-part-two-re-release",
+        "title": "Dune: Part Two (Re-Release)",
+        "firstDate": "2026-12-10",
+        "experiences": [
+          "Standard"
+        ]
+      },
+      {
+        "slug": "bury-the-devil",
+        "title": "Bury The Devil",
+        "firstDate": null,
+        "experiences": [],
+        "source": "Scene CFC"
+      }
+    ],
+    "coming": [
+      {
+        "slug": "river",
+        "title": "River",
+        "release": "21 January 2027"
+      }
+    ]
   },
   "summary": {
     "lastSentDate": "2026-12-09"
@@ -1417,7 +1420,8 @@
     "above-the-below": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg",
     "jumbo": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg",
     "grin": "https://assets.voxcinemas.com/posters/P_HO00013918_1795522326203.jpg",
-    "bury-the-devil": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg"
+    "bury-the-devil": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg",
+    "river": "https://assets.voxcinemas.com/posters/P_HO00013832_1793871057328.jpg"
   },
   "nowShowing": [
     {
@@ -1532,16 +1536,21 @@
   "scene": {
     "baseline": true,
     "known": [
+      "above-the-below",
       "avengers-doomsday",
       "belkis-turkish",
       "best-pancakes-in-the-county",
+      "bury-the-devil",
       "clayface",
       "crypto-arabic",
+      "dune-part-one-re-release",
       "dune-part-three",
+      "dune-part-two-re-release",
       "ebenezer",
       "focker-in-law",
       "forgotten-island",
       "godzilla-minus-zero-japanese",
+      "grin",
       "hadoota-arabic",
       "heart-of-the-beast",
       "hexed",
@@ -1560,6 +1569,8 @@
       "the-cat-in-the-hat",
       "the-cat-in-the-hat-arabic",
       "the-hunger-games-sunrise-on-the-reaping",
+      "the-odyssey",
+      "the-odyssey-re-release",
       "verity",
       "violent-night-2",
       "wala-kan-ala-albal",
@@ -1610,13 +1621,6 @@
           "district5": "violent-night-2"
         }
       },
-      "spider-man-brand-new-brand-new-day": {
-        "title": "Spider-Man: (Brand New) Brand New Day",
-        "raws": {
-          "cfc": "spider-man-brand-new-brand-new-day",
-          "district5": "spider-man-brand-new-brand-new-day"
-        }
-      },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
@@ -1629,6 +1633,50 @@
         "raws": {
           "cfc": "matloub-aelyan",
           "district5": "matloub-aelyan"
+        }
+      },
+      "above-the-below": {
+        "title": "Above the Below",
+        "raws": {
+          "cfc": "above-the-below"
+        }
+      },
+      "the-odyssey-re-release": {
+        "title": "The Odyssey (Re-Release)",
+        "raws": {
+          "cfc": "the-odyssey-re-release"
+        }
+      },
+      "bury-the-devil": {
+        "title": "Bury The Devil",
+        "raws": {
+          "cfc": "bury-the-devil"
+        }
+      },
+      "grin": {
+        "title": "Grin",
+        "raws": {
+          "cfc": "grin"
+        }
+      },
+      "dune-part-two-re-release": {
+        "title": "Dune: Part Two (Re-Release)",
+        "raws": {
+          "cfc": "dune-part-two-re-release"
+        }
+      },
+      "dune-part-one-re-release": {
+        "title": "Dune: Part One (Re-Release)",
+        "raws": {
+          "cfc": "dune-part-one-re-release",
+          "district5": "dune-part-one-re-release"
+        }
+      },
+      "spider-man-brand-new-brand-new-day": {
+        "title": "Spider-Man: (Brand New) Brand New Day",
+        "raws": {
+          "cfc": "spider-man-brand-new-brand-new-day",
+          "district5": "spider-man-brand-new-brand-new-day"
         }
       },
       "hexed-arabic": {
@@ -1644,13 +1692,6 @@
           "district5": "hexed"
         }
       },
-      "you-can-see-everything": {
-        "title": "You Can See Everything",
-        "raws": {
-          "cfc": "you-can-see-everything",
-          "district5": "you-can-see-everything"
-        }
-      },
       "crypto-arabic": {
         "title": "Crypto",
         "raws": {
@@ -1662,19 +1703,6 @@
         "raws": {
           "cfc": "the-hunger-games-sunrise-on-the-reaping",
           "district5": "the-hunger-games-sunrise-on-the-reaping"
-        }
-      },
-      "belkis-turkish": {
-        "title": "Belkis",
-        "raws": {
-          "cfc": "belkis-turkish"
-        }
-      },
-      "i-play-rocky": {
-        "title": "I Play Rocky",
-        "raws": {
-          "cfc": "i-play-rocky",
-          "district5": "i-play-rocky"
         }
       },
       "ebenezer": {
@@ -1690,17 +1718,34 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
-      "clayface": {
-        "title": "Clayface",
+      "you-can-see-everything": {
+        "title": "You Can See Everything",
         "raws": {
-          "cfc": "clayface",
-          "district5": "clayface"
+          "district5": "you-can-see-everything"
+        }
+      },
+      "i-play-rocky": {
+        "title": "I Play Rocky",
+        "raws": {
+          "district5": "i-play-rocky"
         }
       },
       "the-cat-in-the-hat": {
         "title": "The Cat In The Hat",
         "raws": {
           "district5": "the-cat-in-the-hat"
+        }
+      },
+      "clayface": {
+        "title": "Clayface",
+        "raws": {
+          "district5": "clayface"
+        }
+      },
+      "the-odyssey": {
+        "title": "The Odyssey",
+        "raws": {
+          "district5": "the-odyssey"
         }
       }
     }
@@ -1728,18 +1773,16 @@
           "city-stars"
         ]
       },
-      "maserati-the-brothers": {
-        "title": "Maserati: The Brothers",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "spider-man-brand-new-day-extended-footage": {
         "title": "Spider-Man: Brand New Day - Extended Footage",
         "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
+        ]
+      },
+      "jumbo": {
+        "title": "Jumbo",
+        "theaters": [
+          "sun-city"
         ]
       },
       "ebenezer": {
@@ -1756,8 +1799,8 @@
           "city-stars"
         ]
       },
-      "violent-night-2": {
-        "title": "Violent Night 2",
+      "above-the-below": {
+        "title": "Above the Below",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1779,6 +1822,13 @@
           "city-stars"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "crypto-arabic": {
         "title": "Crypto",
         "theaters": [
@@ -1786,15 +1836,8 @@
           "city-stars"
         ]
       },
-      "jahim-al-abirin": {
-        "title": "Jahim Al-Abirin",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "grin": {
+        "title": "Grin",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1808,35 +1851,14 @@
           "city-stars"
         ]
       },
-      "jumbo": {
-        "title": "Jumbo",
+      "the-odyssey": {
+        "title": "The Odyssey",
         "theaters": [
           "sun-city"
         ]
       },
-      "above-the-below": {
-        "title": "Above the Below",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "grin": {
-        "title": "Grin",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "the-odyssey": {
-        "title": "The Odyssey",
+      "jahim-al-abirin": {
+        "title": "Jahim Al-Abirin",
         "theaters": [
           "sun-city"
         ]
@@ -1854,8 +1876,20 @@
           "city-stars"
         ]
       },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "theaters": [
+          "city-stars"
+        ]
+      },
       "dune-part-two": {
         "title": "Dune: Part Two",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "violent-night-2": {
+        "title": "Violent Night 2",
         "theaters": [
           "city-stars"
         ]
@@ -1865,51 +1899,45 @@
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|maserati-the-brothers": true,
       "sun-city|spider-man-brand-new-day-extended-footage": false,
+      "sun-city|jumbo": false,
       "sun-city|ebenezer": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|violent-night-2": false,
+      "sun-city|above-the-below": false,
       "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|hadoota-arabic": true,
-      "sun-city|crypto-arabic": false,
-      "sun-city|jahim-al-abirin": false,
-      "sun-city|focker-in-law": false,
-      "sun-city|clayface": false,
-      "sun-city|jumbo": false,
-      "sun-city|above-the-below": false,
       "sun-city|bury-the-devil": false,
+      "sun-city|crypto-arabic": false,
       "sun-city|grin": false,
+      "sun-city|clayface": false,
       "sun-city|the-odyssey": false,
+      "sun-city|jahim-al-abirin": false,
       "sun-city-vip|clayface": false,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
-      "city-stars|hexed": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|clayface": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|focker-in-law": false,
-      "city-stars|ebenezer": false,
       "city-stars|crypto-arabic": false,
-      "city-stars|violent-night-2": false,
-      "city-stars|maserati-the-brothers": false,
-      "city-stars|spider-man-brand-new-day-extended-footage": false,
-      "city-stars|jahim-al-abirin": false,
+      "city-stars|ebenezer": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|hexed": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|bury-the-devil": false,
+      "city-stars|matloub-aaeleyan": false,
       "city-stars|dune": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|focker-in-law": false,
+      "city-stars|clayface": false,
       "city-stars|grin": false,
       "city-stars|above-the-below": false,
-      "city-stars|dune-part-two": false
+      "city-stars|dune-part-two": false,
+      "city-stars|violent-night-2": false
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-09T19:11:09+00:00"
+    "lastRead": "2026-12-10T08:19:51+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [

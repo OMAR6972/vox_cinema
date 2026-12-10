@@ -7,7 +7,11 @@
       "poster": "posters/above-the-below.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -51,6 +55,21 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013816_1793880287431.jpg"
     },
     {
+      "slug": "dune-part-one-re-release",
+      "title": "Dune: Part One (Re-Release)",
+      "status": "now",
+      "poster": "posters/dune-part-one-re-release.jpg",
+      "sources": [
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013767_1795158819474.jpg"
+    },
+    {
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
       "status": "now",
@@ -66,24 +85,18 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013132_1795009844803.jpg"
     },
     {
-      "slug": "ebenezer",
-      "title": "Ebenezer",
+      "slug": "dune-part-two-re-release",
+      "title": "Dune: Part Two (Re-Release)",
       "status": "now",
-      "poster": "posters/ebenezer.jpg",
+      "poster": "posters/dune-part-two-re-release.jpg",
       "sources": [
         "vox",
-        "scene",
-        "elc"
+        "scene"
       ],
       "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
+        "Scene CFC"
       ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013804_1793271879769.jpg"
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013768_1795158825707.jpg"
     },
     {
       "slug": "focker-in-law",
@@ -100,7 +113,6 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013100_1792992744914.jpg"
@@ -112,7 +124,11 @@
       "poster": "posters/grin.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -161,16 +177,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013335_1795158985488.jpg"
     },
     {
-      "slug": "how-to-rob-a-bank",
-      "title": "How to Rob a Bank",
-      "status": "now",
-      "poster": "posters/how-to-rob-a-bank.jpg",
-      "sources": [
-        "vox"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013184_1793870929412.jpg"
-    },
-    {
       "slug": "lela-bazit-khalis-arabic",
       "title": "Lela Bazit Khalis",
       "status": "now",
@@ -184,26 +190,6 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013904_1795158862960.jpg"
-    },
-    {
-      "slug": "maserati-the-brothers",
-      "title": "Maserati: The Brothers",
-      "status": "now",
-      "poster": "posters/maserati-the-brothers.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013800_1796059122031.jpg"
     },
     {
       "slug": "matloub-3a2eleyain-arabic",
@@ -273,7 +259,11 @@
       "status": "now",
       "poster": "posters/the-odyssey-re-release.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013947_1796812993071.jpg"
     },
@@ -292,7 +282,6 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013590_1787744179734.jpg"
@@ -311,6 +300,26 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013648_1792992542800.jpg"
+    },
+    {
+      "slug": "ebenezer",
+      "title": "Ebenezer",
+      "status": "now",
+      "poster": "posters/ebenezer.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013804_1793271879769.jpg"
     },
     {
       "slug": "crypto-arabic",
@@ -341,7 +350,6 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013824_1793870958335.jpg"
@@ -357,6 +365,16 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013634_1789645703698.jpg"
     },
     {
+      "slug": "how-to-rob-a-bank",
+      "title": "How to Rob a Bank",
+      "status": "now",
+      "poster": "posters/how-to-rob-a-bank.jpg",
+      "sources": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013184_1793870929412.jpg"
+    },
+    {
       "slug": "clayface",
       "title": "Clayface",
       "status": "now",
@@ -367,7 +385,6 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -393,7 +410,11 @@
       "poster": "posters/the-odyssey.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema"
@@ -420,11 +441,7 @@
       "status": "now",
       "poster": "posters/belkis-turkish.jpg",
       "sources": [
-        "vox",
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
+        "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013780_1792992991396.jpg"
     },
@@ -458,7 +475,6 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene CFC",
         "Scene District 5"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013875_1795010215072.jpg"
@@ -482,59 +498,6 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
-    },
-    {
-      "slug": "dune-part-one-re-release",
-      "title": "Dune: Part One (Re-Release)",
-      "status": "soon",
-      "poster": "posters/dune-part-one-re-release.jpg",
-      "sources": [
-        "vox"
-      ],
-      "release": "10 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013767_1795158819474.jpg"
-    },
-    {
-      "slug": "dune-part-two-re-release",
-      "title": "Dune: Part Two (Re-Release)",
-      "status": "soon",
-      "poster": "posters/dune-part-two-re-release.jpg",
-      "sources": [
-        "vox"
-      ],
-      "release": "10 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013768_1795158825707.jpg"
-    },
-    {
-      "slug": "jumbo",
-      "title": "Jumbo",
-      "status": "soon",
-      "poster": "posters/jumbo.jpg",
-      "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "release": "10 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
-    },
-    {
-      "slug": "bury-the-devil",
-      "title": "Bury The Devil",
-      "status": "soon",
-      "poster": "posters/bury-the-devil.jpg",
-      "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "release": "10 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg"
     },
     {
       "slug": "dune-part-three-preview-screening",
@@ -603,6 +566,17 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013914_1795158883411.jpg"
     },
     {
+      "slug": "river",
+      "title": "River",
+      "status": "soon",
+      "poster": "posters/river.jpg",
+      "sources": [
+        "vox"
+      ],
+      "release": "21 January 2027",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013832_1793871057328.jpg"
+    },
+    {
       "slug": "narnia-the-magicians-nephew",
       "title": "Narnia: The Magician's Nephew",
       "status": "soon",
@@ -636,6 +610,24 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
     },
     {
+      "slug": "bury-the-devil",
+      "title": "Bury The Devil",
+      "status": "now",
+      "poster": "posters/bury-the-devil.jpg",
+      "sources": [
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg"
+    },
+    {
       "slug": "hexed-arabic",
       "title": "Hexed Arabic",
       "status": "now",
@@ -646,6 +638,23 @@
       "sceneCinemas": [
         "Scene CFC"
       ]
+    },
+    {
+      "slug": "maserati-the-brothers",
+      "title": "Maserati: The Brothers",
+      "status": "now",
+      "poster": "posters/maserati-the-brothers.jpg",
+      "sources": [
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "goneFrom": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013800_1796059122031.jpg"
     },
     {
       "slug": "matloub-aelyan",
@@ -706,9 +715,21 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
+        "Sun City Cinema"
       ]
+    },
+    {
+      "slug": "jumbo",
+      "title": "Jumbo",
+      "status": "now",
+      "poster": "posters/jumbo.jpg",
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
     },
     {
       "slug": "matloub-aaeleyan",
@@ -732,8 +753,7 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
+        "Sun City Cinema"
       ]
     }
   ],
