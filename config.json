@@ -175,7 +175,8 @@
       "recipients": [
         "me",
         "discord",
-        "p261fa5"
+        "p261fa5",
+        "p141a32"
       ],
       "cinemas": [
         "City Centre Almaza"
@@ -243,9 +244,12 @@
       "slug": "avengers-doomsday-infinity-vision",
       "title": "Avengers: Doomsday (Infinity Vision)",
       "recipients": [
-        "p609ad3"
+        "p609ad3",
+        "p141a32"
       ],
-      "cinemas": [],
+      "cinemas": [
+        "City Centre Almaza"
+      ],
       "dates": [],
       "weekdays": [],
       "times": [],
