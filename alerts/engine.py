@@ -98,7 +98,7 @@ class Engine:
         self.tg = telegram
         self.fetch = fetch           # fetch(path) -> html
         self.scene_fetch = scene_fetch   # fetch(url, xhr=False) -> html; None switches Scene off
-        self.elc = elc               # elcinema reader (.theater(id), .day(id, iso)); None switches Sun City / City Stars off
+        self.elc = elc               # elcinema reader (.theater(id), .day(id, iso)); None switches Sun City / City Stars / Americana Plaza off
         self.elc_ok = set()          # elcinema cinemas read completely in this run
         self.elc_events = []         # "a Buy tickets button just appeared" events found in this run
         self.scene_done = None       # slugs whose Scene showtimes were read this run (None = Scene not read at all)
@@ -573,9 +573,9 @@ class Engine:
                 by_title.setdefault(scene.norm(m["title"]), slug)
         return by_norm, by_title
 
-    # ---- elcinema (Sun City, City Stars) ----
+    # ---- elcinema (Sun City, City Stars, Americana Plaza) ----
     def crawl_elcinema(self, sessions, first_run, today):
-        """Reads every movie at Sun City and City Stars for every day elcinema offers, and adds the showtimes to
+        """Reads every movie at Sun City, City Stars and Americana Plaza for every day elcinema offers, and adds the showtimes to
         `sessions`. Also remembers, per cinema and movie, whether elcinema shows a Buy tickets button, and notes
         when one appears. Never raises: if elcinema is down (or blocks us) VOX and Scene alerts still go out."""
         self.elc_ok, self.elc_events = set(), []

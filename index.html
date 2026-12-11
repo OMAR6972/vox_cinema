@@ -213,7 +213,7 @@ function pretty(d) { var p = d.split("-"); return WD[new Date(+p[0], p[1] - 1, +
 function pt(t) { var p = t.split(":"), h = +p[0]; return ((h % 12) || 12) + ":" + p[1] + (h >= 12 ? " PM" : " AM"); }
 function movie(slug) { return S.movies.find(function (m) { return m.slug === slug; }); }
 function isScene(c) { return /^Scene /.test(c); }
-function isElc(c) { return /^(Sun City|City Stars) Cinema$/.test(c); }
+function isElc(c) { return /^(Sun City|City Stars|Americana Plaza) Cinema$/.test(c); }
 /* Where a movie can be watched: the bot records which cinema chains list it. Old data without that note counts as VOX. */
 function srcOf(m) { return m && m.sources && m.sources.length ? m.sources : ["vox"]; }
 function cinemasFor(m, w) {
@@ -232,7 +232,7 @@ function sourceNote(m) {
   var src = srcOf(m), gone = (m.goneFrom || []).indexOf("vox") >= 0;
   if (gone) return '<p class="eg" style="color:#b45309"><span class="warn"><svg class="ico" viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg></span> <b>No longer at VOX.</b> ' + (src.length ? "It is only at " + otherNames(m).join(" and ") + " now." : "") + '</p>';
   if (src.indexOf("vox") < 0) return '<p class="eg">Only at <b>' + esc(otherNames(m).join(" and ")) + '</b> (VOX does not list this movie).</p>';
-  var noBtn = (m.elcCinemas || []).length ? '<p class="eg"><span class="warn" style="color:var(--acc)"><svg class="ico" viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 0 0 6v3h18v-3a2 2 0 0 1 0-6V6H3z"/><path d="M14 6v12" stroke-dasharray="2 3"/></svg></span> <b>Sun City / City Stars</b> show times from elcinema. Some movies have no Buy tickets button there yet; the bot tells you when one appears.</p>' : "";
+  var noBtn = (m.elcCinemas || []).length ? '<p class="eg"><span class="warn" style="color:var(--acc)"><svg class="ico" viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 0 0 6v3h18v-3a2 2 0 0 1 0-6V6H3z"/><path d="M14 6v12" stroke-dasharray="2 3"/></svg></span> <b>Sun City / City Stars / Americana Plaza</b> show times from elcinema. Some movies have no Buy tickets button there yet; the bot tells you when one appears.</p>' : "";
   if (noBtn) return noBtn;
   return "";
 }

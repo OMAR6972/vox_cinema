@@ -641,7 +641,7 @@ def test_elcinema_panel_data_and_midnight_times():
     e.run()
     mv = {m["slug"]: m for m in e.movies_doc()["movies"]}
     assert mv["the-cat-in-the-hat"]["sources"] == ["elc"]
-    assert mv["the-cat-in-the-hat"]["elcCinemas"] == ["Sun City Cinema", "City Stars Cinema"]   # VIP is part of Sun City
+    assert mv["the-cat-in-the-hat"]["elcCinemas"] == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema"]   # VIP is part of Sun City
     assert "Sun City Cinema" in e.movies_doc()["cinemas"] and "City Stars Cinema" in e.movies_doc()["cinemas"]
     times = {s["time"] for lst in e.snapshot["sessions"].values() for s in lst if s["id"].startswith("elc:")}
     assert "12:00 AM" in times and "1:00 AM" in times
@@ -649,7 +649,7 @@ def test_elcinema_panel_data_and_midnight_times():
 
 def test_sun_city_vip_is_part_of_sun_city_and_told_apart_by_screen_type():
     from alerts import elcinema as E
-    assert E.CINEMAS == ["Sun City Cinema", "City Stars Cinema"]
+    assert E.CINEMAS == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema"]
     mv = E.parse_day(html("elc_day.html"))[0]
     vip = E.sessions_for(mv, "2026-10-28", "sun-city-vip", "the-cat-in-the-hat")
     reg = E.sessions_for(mv, "2026-10-28", "sun-city", "the-cat-in-the-hat")
@@ -767,3 +767,17 @@ def test_screen_types_are_remembered_when_a_cinema_is_skipped_in_a_run():
     e2 = make(SCFG(), st, vox, scene=sc)
     e2.run()
     assert e2.movies_doc()["expByCinema"].get("Scene CFC") == known["Scene CFC"]
+
+
+def test_americana_plaza_halls_are_one_cinema_told_apart_by_screen_type():
+    from alerts import elcinema as E
+    mv = E.parse_day(html("elc_day.html"))[0]
+    main = E.sessions_for(mv, "2026-12-12", "americana", "the-cat-in-the-hat")
+    imax = E.sessions_for(mv, "2026-12-12", "americana-imax", "the-cat-in-the-hat")
+    mx = E.sessions_for(mv, "2026-12-12", "americana-mx4d", "the-cat-in-the-hat")
+    assert {s["cinema"] for s in main + imax + mx} == {"Americana Plaza Cinema"}
+    assert {s["exp"] for s in imax} == {"IMAX"} and {s["exp"] for s in mx} == {"MX4D"}
+    assert imax[0]["place"] == "Americana Plaza Cinema (IMAX)" and main[0]["place"] == "Americana Plaza Cinema"
+    assert not {s["id"] for s in main} & {s["id"] for s in imax} & {s["id"] for s in mx}
+    assert main[0]["url"] == "https://elcinema.com/en/theater/3101133/"
+    assert E.THEATERS["americana-imax"]["id"] == 3101134 and E.THEATERS["americana-mx4d"]["id"] == 3101260
