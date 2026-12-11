@@ -757,7 +757,8 @@
         "elc:city-stars:2026-12-16:1215:standard:clayface": "2026-12-16",
         "elc:sun-city:2026-12-16:1305:standard:clayface": "2026-12-16",
         "elc:city-stars:2026-12-16:1335:standard:clayface": "2026-12-16",
-        "elc:city-stars:2026-12-16:1455:standard:clayface": "2026-12-16"
+        "elc:city-stars:2026-12-16:1455:standard:clayface": "2026-12-16",
+        "scene:cfc:2026-12-11:1485:standard:clayface": "2026-12-11"
       },
       "sceneSeeded": [
         "cfc",
@@ -988,20 +989,6 @@
       ],
       "filters": "[[], [], false]",
       "everHadSessions": true
-    },
-    "how-to-rob-a-bank-c7f7": {
-      "booked": [],
-      "seen": {},
-      "sceneSeeded": [
-        "cfc",
-        "district5",
-        "elc-city-stars",
-        "elc-sun-city",
-        "elc-sun-city-vip"
-      ],
-      "filters": "[[\"City Centre Almaza\", \"Sun City Cinema\"], [], false]",
-      "everHadSessions": true,
-      "introNonce": "fcff24c81ad9"
     },
     "ebenezer-me": {
       "booked": [],
@@ -1235,7 +1222,8 @@
         "scene:cfc:2026-12-23:1440:standard:dune-part-three": "2026-12-23",
         "scene:district5:2026-12-23:1470:imax:dune-part-three": "2026-12-23",
         "0028-568336": "2026-12-17",
-        "0028-568350": "2026-12-18"
+        "0028-568350": "2026-12-18",
+        "0028-568375": "2026-12-19"
       },
       "sceneSeeded": [
         "cfc",
@@ -1709,6 +1697,19 @@
           "district5": "the-hunger-games-sunrise-on-the-reaping"
         }
       },
+      "belkis-turkish": {
+        "title": "Belkis",
+        "raws": {
+          "cfc": "belkis-turkish"
+        }
+      },
+      "i-play-rocky": {
+        "title": "I Play Rocky",
+        "raws": {
+          "cfc": "i-play-rocky",
+          "district5": "i-play-rocky"
+        }
+      },
       "ebenezer": {
         "title": "Ebenezer",
         "raws": {
@@ -1722,28 +1723,23 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
+      "clayface": {
+        "title": "Clayface",
+        "raws": {
+          "cfc": "clayface",
+          "district5": "clayface"
+        }
+      },
       "you-can-see-everything": {
         "title": "You Can See Everything",
         "raws": {
           "district5": "you-can-see-everything"
         }
       },
-      "i-play-rocky": {
-        "title": "I Play Rocky",
-        "raws": {
-          "district5": "i-play-rocky"
-        }
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat In The Hat",
         "raws": {
           "district5": "the-cat-in-the-hat"
-        }
-      },
-      "clayface": {
-        "title": "Clayface",
-        "raws": {
-          "district5": "clayface"
         }
       },
       "the-odyssey": {
@@ -1917,8 +1913,8 @@
       "sun-city|the-odyssey": false,
       "sun-city|jahim-al-abirin": false,
       "sun-city-vip|clayface": false,
-      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|lela-bazit-khalis-arabic": true,
+      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
       "city-stars|clayface": false,
       "city-stars|lela-bazit-khalis-arabic": false,
@@ -1941,7 +1937,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-11T01:45:56+00:00"
+    "lastRead": "2026-12-11T14:38:48+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
