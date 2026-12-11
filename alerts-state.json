@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-10",
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
@@ -387,6 +386,10 @@
       "firstSeen": "2026-12-10T08:19:51+00:00",
       "title": "Bury The Devil",
       "source": "scene"
+    },
+    "jumbo": {
+      "firstSeen": "2026-12-11T01:45:56+00:00",
+      "title": "Jumbo"
     }
   },
   "comingSoon": [
@@ -664,13 +667,6 @@
     "clayface-pbda93": {
       "booked": [],
       "seen": {
-        "elc:city-stars:2026-12-10:615:standard:clayface": "2026-12-10",
-        "elc:city-stars:2026-12-10:795:standard:clayface": "2026-12-10",
-        "elc:city-stars:2026-12-10:960:standard:clayface": "2026-12-10",
-        "elc:city-stars:2026-12-10:1095:standard:clayface": "2026-12-10",
-        "elc:city-stars:2026-12-10:1215:standard:clayface": "2026-12-10",
-        "elc:city-stars:2026-12-10:1335:standard:clayface": "2026-12-10",
-        "elc:city-stars:2026-12-10:1455:standard:clayface": "2026-12-10",
         "elc:city-stars:2026-12-11:615:standard:clayface": "2026-12-11",
         "elc:city-stars:2026-12-11:795:standard:clayface": "2026-12-11",
         "elc:city-stars:2026-12-11:960:standard:clayface": "2026-12-11",
@@ -685,11 +681,6 @@
         "elc:city-stars:2026-12-12:1215:standard:clayface": "2026-12-12",
         "elc:city-stars:2026-12-12:1335:standard:clayface": "2026-12-12",
         "elc:city-stars:2026-12-12:1455:standard:clayface": "2026-12-12",
-        "elc:sun-city-vip:2026-12-10:615:vip:clayface": "2026-12-10",
-        "elc:sun-city-vip:2026-12-10:780:vip:clayface": "2026-12-10",
-        "elc:sun-city-vip:2026-12-10:945:vip:clayface": "2026-12-10",
-        "elc:sun-city:2026-12-10:1125:standard:clayface": "2026-12-10",
-        "elc:sun-city:2026-12-10:1305:standard:clayface": "2026-12-10",
         "elc:sun-city-vip:2026-12-11:615:vip:clayface": "2026-12-11",
         "elc:sun-city-vip:2026-12-11:780:vip:clayface": "2026-12-11",
         "elc:sun-city-vip:2026-12-11:945:vip:clayface": "2026-12-11",
@@ -724,9 +715,6 @@
         "elc:sun-city:2026-12-14:1305:standard:clayface": "2026-12-14",
         "elc:city-stars:2026-12-14:1335:standard:clayface": "2026-12-14",
         "elc:city-stars:2026-12-14:1455:standard:clayface": "2026-12-14",
-        "scene:district5:2026-12-10:630:standard-deluxe:clayface": "2026-12-10",
-        "scene:district5:2026-12-10:1140:standard-deluxe:clayface": "2026-12-10",
-        "scene:district5:2026-12-10:1470:standard-deluxe:clayface": "2026-12-10",
         "scene:district5:2026-12-11:630:standard-deluxe:clayface": "2026-12-11",
         "scene:district5:2026-12-11:1140:standard-deluxe:clayface": "2026-12-11",
         "scene:district5:2026-12-11:1470:standard-deluxe:clayface": "2026-12-11",
@@ -756,7 +744,6 @@
         "elc:sun-city:2026-12-15:1305:standard:clayface": "2026-12-15",
         "elc:city-stars:2026-12-15:1335:standard:clayface": "2026-12-15",
         "elc:city-stars:2026-12-15:1455:standard:clayface": "2026-12-15",
-        "elc:sun-city:2026-12-10:1455:standard:clayface": "2026-12-10",
         "elc:sun-city:2026-12-11:1455:standard:clayface": "2026-12-11",
         "elc:sun-city:2026-12-14:1455:standard:clayface": "2026-12-14",
         "elc:sun-city-vip:2026-12-16:615:vip:clayface": "2026-12-16",
@@ -784,7 +771,13 @@
     },
     "dune-part-two-re-release-a410": {
       "booked": [],
-      "seen": {},
+      "seen": {
+        "0047-281093": "2026-12-11",
+        "0047-281120": "2026-12-12",
+        "0047-281106": "2026-12-13",
+        "0047-281121": "2026-12-14",
+        "0047-281116": "2026-12-15"
+      },
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -792,11 +785,18 @@
         "elc-sun-city",
         "elc-sun-city-vip"
       ],
-      "filters": "[[\"City Centre Almaza\"], [\"IMAX\", \"Standard\"], false]"
+      "filters": "[[\"City Centre Almaza\"], [\"IMAX\", \"Standard\"], false]",
+      "everHadSessions": true
     },
     "dune-part-one-re-release-d0e7": {
       "booked": [],
-      "seen": {},
+      "seen": {
+        "0047-280585": "2026-12-11",
+        "0047-281119": "2026-12-12",
+        "0047-280591": "2026-12-13",
+        "0047-281122": "2026-12-14",
+        "0047-280597": "2026-12-15"
+      },
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -804,7 +804,8 @@
         "elc-sun-city",
         "elc-sun-city-vip"
       ],
-      "filters": "[[\"City Centre Almaza\"], [\"IMAX\", \"MAX\", \"Standard\"], false]"
+      "filters": "[[\"City Centre Almaza\"], [\"IMAX\", \"MAX\", \"Standard\"], false]",
+      "everHadSessions": true
     },
     "avengers-doomsday-infinity-vision-p609ad": {
       "booked": [],
@@ -1005,15 +1006,10 @@
     "ebenezer-me": {
       "booked": [],
       "seen": {
-        "elc:sun-city:2026-12-10:615:standard:ebenezer": "2026-12-10",
-        "elc:sun-city:2026-12-10:1305:standard:ebenezer": "2026-12-10",
         "elc:sun-city:2026-12-11:615:standard:ebenezer": "2026-12-11",
         "elc:sun-city:2026-12-11:1305:standard:ebenezer": "2026-12-11",
         "elc:sun-city:2026-12-12:615:standard:ebenezer": "2026-12-12",
         "elc:sun-city:2026-12-12:1305:standard:ebenezer": "2026-12-12",
-        "elc:sun-city:2026-12-10:780:standard:ebenezer": "2026-12-10",
-        "elc:sun-city:2026-12-10:945:standard:ebenezer": "2026-12-10",
-        "elc:sun-city:2026-12-10:1125:standard:ebenezer": "2026-12-10",
         "elc:sun-city:2026-12-11:780:standard:ebenezer": "2026-12-11",
         "elc:sun-city:2026-12-11:945:standard:ebenezer": "2026-12-11",
         "elc:sun-city:2026-12-11:1125:standard:ebenezer": "2026-12-11",
@@ -1035,7 +1031,6 @@
         "elc:sun-city:2026-12-15:945:standard:ebenezer": "2026-12-15",
         "elc:sun-city:2026-12-15:1125:standard:ebenezer": "2026-12-15",
         "elc:sun-city:2026-12-15:1305:standard:ebenezer": "2026-12-15",
-        "elc:sun-city:2026-12-10:1455:standard:ebenezer": "2026-12-10",
         "elc:sun-city:2026-12-11:1455:standard:ebenezer": "2026-12-11",
         "elc:sun-city:2026-12-14:1455:standard:ebenezer": "2026-12-14",
         "elc:sun-city:2026-12-16:615:standard:ebenezer": "2026-12-16",
@@ -1288,6 +1283,15 @@
         "firstDate": null,
         "experiences": [],
         "source": "Scene CFC"
+      },
+      {
+        "slug": "jumbo",
+        "title": "Jumbo",
+        "firstDate": "2026-12-11",
+        "experiences": [
+          "Standard",
+          "Kids"
+        ]
       }
     ],
     "coming": [
@@ -1680,7 +1684,7 @@
         }
       },
       "hexed-arabic": {
-        "title": "Hexed Arabic",
+        "title": "Hexed - Arabic (dubbed)",
         "raws": {
           "cfc": "hexed-arabic"
         }
@@ -1713,7 +1717,7 @@
         }
       },
       "the-cat-in-the-hat-arabic": {
-        "title": "The Cat In The Hat -Arabic DUB",
+        "title": "The Cat In The Hat - Arabic (dubbed)",
         "raws": {
           "cfc": "the-cat-in-the-hat-arabic"
         }
@@ -1913,22 +1917,22 @@
       "sun-city|the-odyssey": false,
       "sun-city|jahim-al-abirin": false,
       "sun-city-vip|clayface": false,
-      "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
+      "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|ebenezer": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|hexed": false,
+      "city-stars|clayface": false,
       "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|bury-the-devil": false,
+      "city-stars|ebenezer": false,
       "city-stars|matloub-aaeleyan": false,
+      "city-stars|crypto-arabic": false,
+      "city-stars|bury-the-devil": false,
       "city-stars|dune": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|hexed": false,
       "city-stars|focker-in-law": false,
-      "city-stars|clayface": false,
-      "city-stars|grin": false,
+      "city-stars|hadoota-arabic": false,
       "city-stars|above-the-below": false,
+      "city-stars|grin": false,
       "city-stars|dune-part-two": false,
       "city-stars|violent-night-2": false
     },
@@ -1937,7 +1941,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-10T08:19:51+00:00"
+    "lastRead": "2026-12-11T01:45:56+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [

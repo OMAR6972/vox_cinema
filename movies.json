@@ -55,6 +55,25 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013816_1793880287431.jpg"
     },
     {
+      "slug": "bury-the-devil",
+      "title": "Bury The Devil",
+      "status": "now",
+      "poster": "posters/bury-the-devil.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg"
+    },
+    {
       "slug": "dune-part-one-re-release",
       "title": "Dune: Part One (Re-Release)",
       "status": "now",
@@ -97,6 +116,26 @@
         "Scene CFC"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013768_1795158825707.jpg"
+    },
+    {
+      "slug": "ebenezer",
+      "title": "Ebenezer",
+      "status": "now",
+      "poster": "posters/ebenezer.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013804_1793271879769.jpg"
     },
     {
       "slug": "focker-in-law",
@@ -175,6 +214,20 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013335_1795158985488.jpg"
+    },
+    {
+      "slug": "jumbo",
+      "title": "Jumbo",
+      "status": "now",
+      "poster": "posters/jumbo.jpg",
+      "sources": [
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
     },
     {
       "slug": "lela-bazit-khalis-arabic",
@@ -300,26 +353,6 @@
         "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013648_1792992542800.jpg"
-    },
-    {
-      "slug": "ebenezer",
-      "title": "Ebenezer",
-      "status": "now",
-      "poster": "posters/ebenezer.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013804_1793271879769.jpg"
     },
     {
       "slug": "crypto-arabic",
@@ -610,26 +643,8 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
     },
     {
-      "slug": "bury-the-devil",
-      "title": "Bury The Devil",
-      "status": "now",
-      "poster": "posters/bury-the-devil.jpg",
-      "sources": [
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg"
-    },
-    {
       "slug": "hexed-arabic",
-      "title": "Hexed Arabic",
+      "title": "Hexed - Arabic (dubbed)",
       "status": "now",
       "poster": null,
       "sources": [
@@ -717,19 +732,6 @@
       "elcCinemas": [
         "Sun City Cinema"
       ]
-    },
-    {
-      "slug": "jumbo",
-      "title": "Jumbo",
-      "status": "now",
-      "poster": "posters/jumbo.jpg",
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
     },
     {
       "slug": "matloub-aaeleyan",
