@@ -1243,57 +1243,19 @@
     "pbda933": 1207666700,
     "p609ad3": 5523812581,
     "p822ce4": 1552981957,
-    "p2cab89": 5886126331
+    "p2cab89": 5886126331,
+    "p141a32": 6783140967
   },
   "roundup": {
     "dates": [],
     "weekMovies": [],
-    "newMovies": [
-      {
-        "slug": "dune-part-one-re-release",
-        "title": "Dune: Part One (Re-Release)",
-        "firstDate": "2026-12-10",
-        "experiences": [
-          "Standard"
-        ]
-      },
-      {
-        "slug": "dune-part-two-re-release",
-        "title": "Dune: Part Two (Re-Release)",
-        "firstDate": "2026-12-10",
-        "experiences": [
-          "Standard"
-        ]
-      },
-      {
-        "slug": "bury-the-devil",
-        "title": "Bury The Devil",
-        "firstDate": null,
-        "experiences": [],
-        "source": "Scene CFC"
-      },
-      {
-        "slug": "jumbo",
-        "title": "Jumbo",
-        "firstDate": "2026-12-11",
-        "experiences": [
-          "Standard",
-          "Kids"
-        ]
-      }
-    ],
-    "coming": [
-      {
-        "slug": "river",
-        "title": "River",
-        "release": "21 January 2027"
-      }
-    ]
+    "newMovies": [],
+    "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-09"
+    "lastSentDate": "2026-12-11"
   },
-  "offset": 601723976,
+  "offset": 601723978,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -1754,12 +1716,6 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "theaters": [
@@ -1773,20 +1729,27 @@
           "city-stars"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "spider-man-brand-new-day-extended-footage": {
         "title": "Spider-Man: Brand New Day - Extended Footage",
         "theaters": [
           "sun-city"
         ]
       },
-      "jumbo": {
-        "title": "Jumbo",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1799,8 +1762,16 @@
           "city-stars"
         ]
       },
-      "above-the-below": {
-        "title": "Above the Below",
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1814,23 +1785,14 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "jumbo": {
+        "title": "Jumbo",
         "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
+          "sun-city"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
+      "above-the-below": {
+        "title": "Above the Below",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1896,25 +1858,25 @@
       }
     },
     "buttons": {
-      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|jumbo": false,
-      "sun-city|ebenezer": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|above-the-below": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|hadoota-arabic": true,
+      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|bury-the-devil": false,
+      "sun-city|spider-man-brand-new-day-extended-footage": false,
       "sun-city|crypto-arabic": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|ebenezer": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|jumbo": false,
+      "sun-city|above-the-below": false,
       "sun-city|grin": false,
       "sun-city|clayface": false,
       "sun-city|the-odyssey": false,
       "sun-city|jahim-al-abirin": false,
       "sun-city-vip|clayface": false,
-      "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
+      "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
       "city-stars|clayface": false,
       "city-stars|lela-bazit-khalis-arabic": false,
@@ -1937,7 +1899,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-11T14:38:48+00:00"
+    "lastRead": "2026-12-11T17:16:08+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
