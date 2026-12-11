@@ -1,4 +1,4 @@
-"""Reads cinema pages on elcinema.com (Sun City, City Stars) and turns them into plain data.
+"""Reads cinema pages on elcinema.com (Sun City, City Stars, Americana Plaza) and turns them into plain data.
 
 elcinema is organised per cinema: one page per cinema shows every movie with its showtimes for ONE day, and a
 date dropdown loads the other days through a small POST. A movie row may carry an orange "Buy tickets" button
@@ -25,6 +25,12 @@ THEATERS = {
     # name and its showings are told apart by the screen type "VIP".
     "sun-city-vip": {"id": 3101257, "name": "Sun City Cinema", "exp": "VIP", "label": "Sun City Cinema (VIP)"},
     "city-stars": {"id": 3101050, "name": "City Stars Cinema"},
+    # Americana Plaza (Sheikh Zayed) is run by Premiere Cinemas. elcinema lists its halls as separate cinemas; to
+    # people it is one place, so they share the name and the IMAX / MX4D halls are told apart by screen type.
+    # (The CineComfort halls, 3101136, are marked closed on elcinema and are left out.)
+    "americana": {"id": 3101133, "name": "Americana Plaza Cinema"},
+    "americana-imax": {"id": 3101134, "name": "Americana Plaza Cinema", "exp": "IMAX", "label": "Americana Plaza Cinema (IMAX)"},
+    "americana-mx4d": {"id": 3101260, "name": "Americana Plaza Cinema", "exp": "MX4D", "label": "Americana Plaza Cinema (MX4D)"},
 }
 CINEMAS = list(dict.fromkeys(t["name"] for t in THEATERS.values()))
 
