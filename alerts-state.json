@@ -987,7 +987,7 @@
         "elc-sun-city",
         "elc-sun-city-vip"
       ],
-      "filters": "[[], [], false]",
+      "filters": "[[\"City Centre Almaza\"], [], false]",
       "everHadSessions": true
     },
     "ebenezer-me": {
@@ -1255,7 +1255,7 @@
   "summary": {
     "lastSentDate": "2026-12-11"
   },
-  "offset": 601723978,
+  "offset": 601723979,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -1899,7 +1899,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-11T17:16:08+00:00"
+    "lastRead": "2026-12-11T17:32:55+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
