@@ -87,32 +87,18 @@
       "alerts": {
         "dailySummary": true
       }
+    },
+    {
+      "id": "p141a32",
+      "name": "Ramadan",
+      "invite": "8297ed2ada7f62a4af9898ce",
+      "active": true,
+      "alerts": {
+        "dailySummary": true
+      }
     }
   ],
   "watches": [
-    {
-      "id": "how-to-rob-a-bank-c7f7",
-      "slug": "how-to-rob-a-bank",
-      "title": "How to Rob a Bank",
-      "recipients": [
-        "me",
-        "p93877b",
-        "discord"
-      ],
-      "cinemas": [
-        "City Centre Almaza",
-        "Sun City Cinema"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": true,
-      "introNonce": "fcff24c81ad9"
-    },
     {
       "id": "dune-part-two-re-release-a410",
       "slug": "dune-part-two-re-release",
