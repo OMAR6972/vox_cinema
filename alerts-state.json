@@ -1640,13 +1640,6 @@
           "cfc": "belkis-turkish"
         }
       },
-      "i-play-rocky": {
-        "title": "I Play Rocky",
-        "raws": {
-          "cfc": "i-play-rocky",
-          "district5": "i-play-rocky"
-        }
-      },
       "ebenezer": {
         "title": "Ebenezer",
         "raws": {
@@ -1665,6 +1658,12 @@
         "raws": {
           "cfc": "clayface",
           "district5": "clayface"
+        }
+      },
+      "i-play-rocky": {
+        "title": "I Play Rocky",
+        "raws": {
+          "district5": "i-play-rocky"
         }
       },
       "you-can-see-everything": {
@@ -1874,7 +1873,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-12T00:00:19+00:00"
+    "lastRead": "2026-12-12T00:10:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
