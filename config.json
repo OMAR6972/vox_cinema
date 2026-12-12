@@ -40,7 +40,7 @@
       "invite": "528235f7561e21e2ef8d243c",
       "active": true,
       "alerts": {
-        "dailySummary": true
+        "dailySummary": false
       }
     },
     {
