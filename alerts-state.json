@@ -1806,14 +1806,14 @@
           "city-stars"
         ]
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "dune": {
+        "title": "Dune",
         "theaters": [
           "city-stars"
         ]
       },
-      "dune": {
-        "title": "Dune",
+      "focker-in-law": {
+        "title": "Focker In-Law",
         "theaters": [
           "city-stars"
         ]
@@ -1852,17 +1852,17 @@
       "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|clayface": false,
       "sun-city-vip|matloub-aaeleyan": false,
-      "city-stars|focker-in-law": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|clayface": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|ebenezer": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|hexed": false,
       "city-stars|dune": false,
+      "city-stars|focker-in-law": false,
+      "city-stars|clayface": false,
+      "city-stars|ebenezer": false,
+      "city-stars|hexed": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|hadoota-arabic": false,
       "city-stars|bury-the-devil": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|above-the-below": false,
       "city-stars|grin": false,
       "city-stars|dune-part-two": false,
@@ -1873,7 +1873,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-12T05:20:13+00:00"
+    "lastRead": "2026-12-12T05:30:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
