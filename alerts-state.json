@@ -1690,14 +1690,14 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
           "sun-city"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "theaters": [
           "sun-city"
         ]
@@ -1709,22 +1709,27 @@
           "city-stars"
         ]
       },
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
+        "theaters": [
+          "sun-city"
+        ]
+      },
       "jumbo": {
         "title": "Jumbo",
         "theaters": [
           "sun-city"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "ebenezer": {
+        "title": "Ebenezer",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
-      "crypto-arabic": {
-        "title": "Crypto",
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1737,14 +1742,16 @@
           "city-stars"
         ]
       },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "lela-bazit-khalis-arabic": {
         "title": "Lela Bazit Khalis",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "theaters": [
           "sun-city",
           "sun-city-vip",
@@ -1758,15 +1765,8 @@
           "city-stars"
         ]
       },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1832,18 +1832,18 @@
       }
     },
     "buttons": {
-      "sun-city|the-cat-in-the-hat": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
+      "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|jumbo": false,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|crypto-arabic": false,
-      "sun-city|above-the-below": false,
       "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|bury-the-devil": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|jumbo": false,
       "sun-city|ebenezer": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|above-the-below": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|bury-the-devil": false,
+      "sun-city|crypto-arabic": false,
       "sun-city|grin": false,
       "sun-city|clayface": false,
       "sun-city|the-odyssey": false,
@@ -1873,7 +1873,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-12T04:20:25+00:00"
+    "lastRead": "2026-12-12T04:30:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
