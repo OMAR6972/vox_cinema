@@ -1727,6 +1727,13 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "hexed": {
+        "title": "Hexed",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
@@ -1739,23 +1746,11 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
           "city-stars"
-        ]
-      },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "jumbo": {
-        "title": "Jumbo",
-        "theaters": [
-          "sun-city"
         ]
       },
       "ebenezer": {
@@ -1765,11 +1760,32 @@
           "city-stars"
         ]
       },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
+        "theaters": [
+          "sun-city"
         ]
       },
       "above-the-below": {
@@ -1787,26 +1803,10 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "jumbo": {
+        "title": "Jumbo",
         "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
         ]
       },
       "grin": {
@@ -1882,18 +1882,18 @@
       }
     },
     "buttons": {
+      "sun-city|hexed": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|the-cat-in-the-hat": false,
-      "sun-city|hexed": false,
-      "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|jumbo": false,
-      "sun-city|ebenezer": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|ebenezer": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|crypto-arabic": false,
+      "sun-city|bury-the-devil": false,
+      "sun-city|spider-man-brand-new-day-extended-footage": false,
       "sun-city|above-the-below": false,
       "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|bury-the-devil": false,
-      "sun-city|crypto-arabic": false,
+      "sun-city|jumbo": false,
       "sun-city|grin": false,
       "sun-city|clayface": false,
       "sun-city|the-odyssey": false,
@@ -1905,19 +1905,19 @@
       "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
       "sun-city-vip|avengers-doomsday": true,
+      "city-stars|crypto-arabic": false,
+      "city-stars|ebenezer": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|hexed": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|bury-the-devil": false,
+      "city-stars|matloub-aaeleyan": false,
       "city-stars|dune": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|focker-in-law": false,
       "city-stars|clayface": false,
-      "city-stars|ebenezer": false,
-      "city-stars|hexed": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|bury-the-devil": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|above-the-below": false,
       "city-stars|grin": false,
+      "city-stars|above-the-below": false,
       "city-stars|dune-part-two": false,
       "city-stars|violent-night-2": false
     },
@@ -1926,7 +1926,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-13T10:30:14+00:00"
+    "lastRead": "2026-12-13T10:40:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
