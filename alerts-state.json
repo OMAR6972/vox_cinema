@@ -996,7 +996,12 @@
         "elc:sun-city:2026-12-19:780:standard:ebenezer": "2026-12-19",
         "elc:sun-city:2026-12-19:945:standard:ebenezer": "2026-12-19",
         "elc:sun-city:2026-12-19:1125:standard:ebenezer": "2026-12-19",
-        "elc:sun-city:2026-12-19:1305:standard:ebenezer": "2026-12-19"
+        "elc:sun-city:2026-12-19:1305:standard:ebenezer": "2026-12-19",
+        "elc:sun-city:2026-12-20:615:standard:ebenezer": "2026-12-20",
+        "elc:sun-city:2026-12-20:780:standard:ebenezer": "2026-12-20",
+        "elc:sun-city:2026-12-20:945:standard:ebenezer": "2026-12-20",
+        "elc:sun-city:2026-12-20:1125:standard:ebenezer": "2026-12-20",
+        "elc:sun-city:2026-12-20:1305:standard:ebenezer": "2026-12-20"
       },
       "sceneSeeded": [
         "cfc",
@@ -1211,7 +1216,12 @@
         "elc:sun-city:2026-12-19:780:standard:dune-part-three": "2026-12-19",
         "elc:sun-city:2026-12-19:945:standard:dune-part-three": "2026-12-19",
         "elc:sun-city:2026-12-19:1125:standard:dune-part-three": "2026-12-19",
-        "elc:sun-city:2026-12-19:1305:standard:dune-part-three": "2026-12-19"
+        "elc:sun-city:2026-12-19:1305:standard:dune-part-three": "2026-12-19",
+        "elc:sun-city:2026-12-20:615:standard:dune-part-three": "2026-12-20",
+        "elc:sun-city:2026-12-20:780:standard:dune-part-three": "2026-12-20",
+        "elc:sun-city:2026-12-20:945:standard:dune-part-three": "2026-12-20",
+        "elc:sun-city:2026-12-20:1125:standard:dune-part-three": "2026-12-20",
+        "elc:sun-city:2026-12-20:1305:standard:dune-part-three": "2026-12-20"
       },
       "sceneSeeded": [
         "cfc",
@@ -1710,12 +1720,6 @@
           "sun-city"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "hexed": {
         "title": "Hexed",
         "theaters": [
@@ -1723,10 +1727,17 @@
           "city-stars"
         ]
       },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "theaters": [
           "sun-city"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city",
+          "city-stars"
         ]
       },
       "jumbo": {
@@ -1735,10 +1746,11 @@
           "sun-city"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer",
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
+          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1746,21 +1758,6 @@
         "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
-          "city-stars"
-        ]
-      },
-      "above-the-below": {
-        "title": "Above the Below",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1772,8 +1769,8 @@
           "city-stars"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1781,6 +1778,19 @@
       },
       "crypto-arabic": {
         "title": "Crypto",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "spider-man-brand-new-day-extended-footage": {
+        "title": "Spider-Man: Brand New Day - Extended Footage",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "above-the-below": {
+        "title": "Above the Below",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1860,17 +1870,17 @@
     },
     "buttons": {
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|the-cat-in-the-hat": false,
       "sun-city|hexed": false,
-      "sun-city|spider-man-brand-new-day-extended-footage": false,
-      "sun-city|jumbo": false,
-      "sun-city|ebenezer": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|above-the-below": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|hadoota-arabic": true,
+      "sun-city|the-cat-in-the-hat": false,
       "sun-city|bury-the-devil": false,
+      "sun-city|jumbo": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|ebenezer": false,
       "sun-city|crypto-arabic": false,
+      "sun-city|spider-man-brand-new-day-extended-footage": false,
+      "sun-city|above-the-below": false,
       "sun-city|grin": false,
       "sun-city|clayface": false,
       "sun-city|the-odyssey": false,
@@ -1903,7 +1913,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-13T22:30:17+00:00"
+    "lastRead": "2026-12-13T22:40:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
