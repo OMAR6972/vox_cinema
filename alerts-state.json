@@ -1839,7 +1839,8 @@
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "sun-city-vip"
         ]
       },
       "dune-part-three": {
@@ -1903,6 +1904,7 @@
       "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|matloub-aaeleyan": false,
+      "sun-city-vip|avengers-doomsday": true,
       "city-stars|dune": false,
       "city-stars|focker-in-law": false,
       "city-stars|clayface": false,
@@ -1924,7 +1926,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-13T03:50:13+00:00"
+    "lastRead": "2026-12-13T04:00:25+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
