@@ -734,7 +734,10 @@
         "elc:sun-city-vip:2026-12-18:945:vip:clayface": "2026-12-18",
         "elc:sun-city-vip:2026-12-19:615:vip:clayface": "2026-12-19",
         "elc:sun-city-vip:2026-12-19:780:vip:clayface": "2026-12-19",
-        "elc:sun-city-vip:2026-12-19:945:vip:clayface": "2026-12-19"
+        "elc:sun-city-vip:2026-12-19:945:vip:clayface": "2026-12-19",
+        "scene:district5:2026-12-15:630:standard-deluxe:clayface": "2026-12-15",
+        "scene:district5:2026-12-15:1140:standard-deluxe:clayface": "2026-12-15",
+        "scene:district5:2026-12-15:1470:standard-deluxe:clayface": "2026-12-15"
       },
       "sceneSeeded": [
         "cfc",
@@ -1900,7 +1903,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-13T22:10:15+00:00"
+    "lastRead": "2026-12-13T22:20:13+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
