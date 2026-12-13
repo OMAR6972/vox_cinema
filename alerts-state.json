@@ -1596,7 +1596,8 @@
       "dune-part-two-re-release": {
         "title": "Dune: Part Two (Re-Release)",
         "raws": {
-          "cfc": "dune-part-two-re-release"
+          "cfc": "dune-part-two-re-release",
+          "district5": "dune-part-two-re-release"
         }
       },
       "dune-part-one-re-release": {
@@ -1879,7 +1880,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-13T01:40:17+00:00"
+    "lastRead": "2026-12-13T01:50:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -1919,6 +1920,5 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  },
-  "sceneError": "2026-12-13T01:40:17+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: HTTP 403; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: HTTP 403"
+  }
 }
