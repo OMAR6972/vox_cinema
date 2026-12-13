@@ -26,11 +26,15 @@
       "poster": "posters/avengers-doomsday.jpg",
       "sources": [
         "vox",
-        "scene"
+        "scene",
+        "elc"
       ],
       "sceneCinemas": [
         "Scene CFC",
         "Scene District 5"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013527_1784878779866.jpg"
     },
@@ -95,11 +99,15 @@
       "poster": "posters/dune-part-three.jpg",
       "sources": [
         "vox",
-        "scene"
+        "scene",
+        "elc"
       ],
       "sceneCinemas": [
         "Scene CFC",
         "Scene District 5"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013132_1795009844803.jpg"
     },
