@@ -1717,64 +1717,14 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "theaters": [
           "sun-city"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "jumbo": {
-        "title": "Jumbo",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
+      "hexed": {
+        "title": "Hexed",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1786,8 +1736,58 @@
           "sun-city"
         ]
       },
+      "jumbo": {
+        "title": "Jumbo",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "above-the-below": {
         "title": "Above the Below",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1867,17 +1867,17 @@
     },
     "buttons": {
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|hexed": false,
       "sun-city|the-cat-in-the-hat": false,
-      "sun-city|bury-the-devil": false,
-      "sun-city|jumbo": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|ebenezer": false,
-      "sun-city|crypto-arabic": false,
+      "sun-city|hexed": false,
       "sun-city|spider-man-brand-new-day-extended-footage": false,
+      "sun-city|jumbo": false,
+      "sun-city|ebenezer": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|above-the-below": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|bury-the-devil": false,
+      "sun-city|crypto-arabic": false,
       "sun-city|grin": false,
       "sun-city|clayface": false,
       "sun-city|the-odyssey": false,
@@ -1910,7 +1910,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-14T02:30:15+00:00"
+    "lastRead": "2026-12-14T02:40:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
