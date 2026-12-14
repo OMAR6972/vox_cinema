@@ -137,8 +137,7 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -273,8 +272,7 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
+        "Scene CFC"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013919_1795159425177.jpg"
     },
@@ -307,8 +305,7 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema"
@@ -454,11 +451,7 @@
       "poster": "posters/the-odyssey.jpg",
       "sources": [
         "vox",
-        "scene",
         "elc"
-      ],
-      "sceneCinemas": [
-        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema"
@@ -695,8 +688,7 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
+        "Scene CFC"
       ]
     },
     {

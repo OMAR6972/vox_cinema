@@ -1589,8 +1589,7 @@
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
-          "cfc": "matloub-aelyan",
-          "district5": "matloub-aelyan"
+          "cfc": "matloub-aelyan"
         }
       },
       "above-the-below": {
@@ -1634,8 +1633,7 @@
       "spider-man-brand-new-brand-new-day": {
         "title": "Spider-Man: (Brand New) Brand New Day",
         "raws": {
-          "cfc": "spider-man-brand-new-brand-new-day",
-          "district5": "spider-man-brand-new-brand-new-day"
+          "cfc": "spider-man-brand-new-brand-new-day"
         }
       },
       "hexed-arabic": {
@@ -1660,8 +1658,7 @@
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "raws": {
-          "cfc": "the-hunger-games-sunrise-on-the-reaping",
-          "district5": "the-hunger-games-sunrise-on-the-reaping"
+          "cfc": "the-hunger-games-sunrise-on-the-reaping"
         }
       },
       "belkis-turkish": {
@@ -1680,8 +1677,7 @@
       "ebenezer": {
         "title": "Ebenezer",
         "raws": {
-          "cfc": "ebenezer",
-          "district5": "ebenezer"
+          "cfc": "ebenezer"
         }
       },
       "the-cat-in-the-hat-arabic": {
@@ -1707,12 +1703,6 @@
         "title": "The Cat In The Hat",
         "raws": {
           "district5": "the-cat-in-the-hat"
-        }
-      },
-      "the-odyssey": {
-        "title": "The Odyssey",
-        "raws": {
-          "district5": "the-odyssey"
         }
       }
     }
@@ -1920,7 +1910,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-14T01:40:11+00:00"
+    "lastRead": "2026-12-14T01:50:13+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
