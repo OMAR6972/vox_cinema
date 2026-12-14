@@ -1228,7 +1228,8 @@
         "elc:sun-city:2026-12-20:780:standard:dune-part-three": "2026-12-20",
         "elc:sun-city:2026-12-20:945:standard:dune-part-three": "2026-12-20",
         "elc:sun-city:2026-12-20:1125:standard:dune-part-three": "2026-12-20",
-        "elc:sun-city:2026-12-20:1305:standard:dune-part-three": "2026-12-20"
+        "elc:sun-city:2026-12-20:1305:standard:dune-part-three": "2026-12-20",
+        "0028-568338": "2026-12-17"
       },
       "sceneSeeded": [
         "cfc",
@@ -1910,7 +1911,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-14T08:10:27+00:00"
+    "lastRead": "2026-12-14T08:20:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
