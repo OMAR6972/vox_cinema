@@ -749,7 +749,14 @@
         "elc:city-stars:2026-12-21:1095:standard:clayface": "2026-12-21",
         "elc:city-stars:2026-12-21:1215:standard:clayface": "2026-12-21",
         "elc:city-stars:2026-12-21:1335:standard:clayface": "2026-12-21",
-        "elc:city-stars:2026-12-21:1455:standard:clayface": "2026-12-21"
+        "elc:city-stars:2026-12-21:1455:standard:clayface": "2026-12-21",
+        "elc:city-stars:2026-12-22:615:standard:clayface": "2026-12-22",
+        "elc:city-stars:2026-12-22:795:standard:clayface": "2026-12-22",
+        "elc:city-stars:2026-12-22:960:standard:clayface": "2026-12-22",
+        "elc:city-stars:2026-12-22:1095:standard:clayface": "2026-12-22",
+        "elc:city-stars:2026-12-22:1215:standard:clayface": "2026-12-22",
+        "elc:city-stars:2026-12-22:1335:standard:clayface": "2026-12-22",
+        "elc:city-stars:2026-12-22:1455:standard:clayface": "2026-12-22"
       },
       "sceneSeeded": [
         "cfc",
@@ -1975,7 +1982,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-15T23:20:28+00:00"
+    "lastRead": "2026-12-15T23:30:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
