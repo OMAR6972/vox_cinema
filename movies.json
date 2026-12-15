@@ -1,25 +1,6 @@
 {
   "movies": [
     {
-      "slug": "above-the-below",
-      "title": "Above the Below",
-      "status": "now",
-      "poster": "posters/above-the-below.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg"
-    },
-    {
       "slug": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "status": "now",
@@ -640,6 +621,27 @@
       ],
       "release": "01 April 2027",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
+    },
+    {
+      "slug": "above-the-below",
+      "title": "Above the Below",
+      "status": "now",
+      "poster": "posters/above-the-below.jpg",
+      "sources": [
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "goneFrom": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg"
     },
     {
       "slug": "dune-part-one-re-release",
