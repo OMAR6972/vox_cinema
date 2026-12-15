@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-15",
     "2026-12-16",
     "2026-12-17",
     "2026-12-18",
@@ -695,18 +694,6 @@
     "clayface-pbda93": {
       "booked": [],
       "seen": {
-        "elc:sun-city-vip:2026-12-15:615:vip:clayface": "2026-12-15",
-        "elc:city-stars:2026-12-15:615:standard:clayface": "2026-12-15",
-        "elc:sun-city-vip:2026-12-15:780:vip:clayface": "2026-12-15",
-        "elc:city-stars:2026-12-15:795:standard:clayface": "2026-12-15",
-        "elc:sun-city-vip:2026-12-15:945:vip:clayface": "2026-12-15",
-        "elc:city-stars:2026-12-15:960:standard:clayface": "2026-12-15",
-        "elc:city-stars:2026-12-15:1095:standard:clayface": "2026-12-15",
-        "elc:sun-city:2026-12-15:1125:standard:clayface": "2026-12-15",
-        "elc:city-stars:2026-12-15:1215:standard:clayface": "2026-12-15",
-        "elc:sun-city:2026-12-15:1305:standard:clayface": "2026-12-15",
-        "elc:city-stars:2026-12-15:1335:standard:clayface": "2026-12-15",
-        "elc:city-stars:2026-12-15:1455:standard:clayface": "2026-12-15",
         "elc:sun-city-vip:2026-12-16:615:vip:clayface": "2026-12-16",
         "elc:city-stars:2026-12-16:615:standard:clayface": "2026-12-16",
         "elc:sun-city-vip:2026-12-16:780:vip:clayface": "2026-12-16",
@@ -749,9 +736,6 @@
         "elc:sun-city-vip:2026-12-19:615:vip:clayface": "2026-12-19",
         "elc:sun-city-vip:2026-12-19:780:vip:clayface": "2026-12-19",
         "elc:sun-city-vip:2026-12-19:945:vip:clayface": "2026-12-19",
-        "scene:district5:2026-12-15:630:standard-deluxe:clayface": "2026-12-15",
-        "scene:district5:2026-12-15:1140:standard-deluxe:clayface": "2026-12-15",
-        "scene:district5:2026-12-15:1470:standard-deluxe:clayface": "2026-12-15",
         "elc:city-stars:2026-12-20:615:standard:clayface": "2026-12-20",
         "elc:city-stars:2026-12-20:795:standard:clayface": "2026-12-20",
         "elc:city-stars:2026-12-20:960:standard:clayface": "2026-12-20",
@@ -759,9 +743,6 @@
         "elc:city-stars:2026-12-20:1215:standard:clayface": "2026-12-20",
         "elc:city-stars:2026-12-20:1335:standard:clayface": "2026-12-20",
         "elc:city-stars:2026-12-20:1455:standard:clayface": "2026-12-20",
-        "scene:cfc:2026-12-15:1200:standard:clayface": "2026-12-15",
-        "scene:cfc:2026-12-15:1335:standard:clayface": "2026-12-15",
-        "scene:cfc:2026-12-15:1470:standard:clayface": "2026-12-15",
         "elc:city-stars:2026-12-21:615:standard:clayface": "2026-12-21",
         "elc:city-stars:2026-12-21:795:standard:clayface": "2026-12-21",
         "elc:city-stars:2026-12-21:960:standard:clayface": "2026-12-21",
@@ -782,9 +763,7 @@
     },
     "dune-part-two-re-release-a410": {
       "booked": [],
-      "seen": {
-        "0047-281116": "2026-12-15"
-      },
+      "seen": {},
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -797,9 +776,7 @@
     },
     "dune-part-one-re-release-d0e7": {
       "booked": [],
-      "seen": {
-        "0047-280597": "2026-12-15"
-      },
+      "seen": {},
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -1009,11 +986,6 @@
     "ebenezer-me": {
       "booked": [],
       "seen": {
-        "elc:sun-city:2026-12-15:615:standard:ebenezer": "2026-12-15",
-        "elc:sun-city:2026-12-15:780:standard:ebenezer": "2026-12-15",
-        "elc:sun-city:2026-12-15:945:standard:ebenezer": "2026-12-15",
-        "elc:sun-city:2026-12-15:1125:standard:ebenezer": "2026-12-15",
-        "elc:sun-city:2026-12-15:1305:standard:ebenezer": "2026-12-15",
         "elc:sun-city:2026-12-16:615:standard:ebenezer": "2026-12-16",
         "elc:sun-city:2026-12-16:780:standard:ebenezer": "2026-12-16",
         "elc:sun-city:2026-12-16:945:standard:ebenezer": "2026-12-16",
@@ -1831,12 +1803,6 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
@@ -1868,14 +1834,7 @@
         "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars"
-        ]
-      },
-      "spider-man-brand-new-day-extended-footage": {
-        "title": "Spider-Man: Brand New Day - Extended Footage",
-        "theaters": [
-          "sun-city"
         ]
       },
       "hadoota-arabic": {
@@ -1920,20 +1879,6 @@
           "city-stars"
         ]
       },
-      "clayface": {
-        "title": "Clayface",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "the-odyssey": {
-        "title": "The Odyssey",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "jahim-al-abirin": {
         "title": "Jahim Al-Abirin",
         "theaters": [
@@ -1954,13 +1899,6 @@
           "sun-city-vip"
         ]
       },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
-        "theaters": [
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
       "dune": {
         "title": "Dune",
         "theaters": [
@@ -1969,6 +1907,18 @@
       },
       "focker-in-law": {
         "title": "Focker In-Law",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "clayface": {
+        "title": "Clayface",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
         "theaters": [
           "city-stars"
         ]
@@ -1987,28 +1937,21 @@
       }
     },
     "buttons": {
-      "sun-city|the-cat-in-the-hat": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|hexed": false,
       "sun-city|above-the-below": false,
       "sun-city|ebenezer": false,
       "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|spider-man-brand-new-day-extended-footage": false,
       "sun-city|hadoota-arabic": true,
       "sun-city|crypto-arabic": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|bury-the-devil": false,
       "sun-city|jumbo": false,
       "sun-city|grin": false,
-      "sun-city|clayface": false,
-      "sun-city|the-odyssey": false,
       "sun-city|jahim-al-abirin": false,
       "sun-city|avengers-doomsday": true,
       "sun-city|dune-part-three": true,
-      "sun-city-vip|clayface": false,
-      "sun-city-vip|lela-bazit-khalis-arabic": true,
       "sun-city-vip|hadoota-arabic": true,
-      "sun-city-vip|matloub-aaeleyan": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": false,
       "city-stars|dune": false,
@@ -2032,7 +1975,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-15T21:50:15+00:00"
+    "lastRead": "2026-12-15T22:00:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
