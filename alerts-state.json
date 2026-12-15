@@ -390,16 +390,6 @@
   },
   "comingSoon": [
     {
-      "slug": "avengers-doomsday",
-      "title": "Avengers: Doomsday",
-      "release": "16 December 2026"
-    },
-    {
-      "slug": "avengers-doomsday-infinity-vision",
-      "title": "Avengers: Doomsday (Infinity Vision)",
-      "release": "16 December 2026"
-    },
-    {
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
       "release": "17 December 2026"
@@ -2042,7 +2032,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-15T19:50:19+00:00"
+    "lastRead": "2026-12-15T20:00:39+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
