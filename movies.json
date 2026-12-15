@@ -632,6 +632,16 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013933_1796059465847.jpg"
     },
     {
+      "slug": "sonic-the-hedgehog-4",
+      "title": "Sonic The Hedgehog 4",
+      "status": "soon",
+      "poster": "/assets/images/placeholder-poster.webp",
+      "sources": [
+        "vox"
+      ],
+      "release": "18 March 2027"
+    },
+    {
       "slug": "day-drinker",
       "title": "Day Drinker",
       "status": "soon",
