@@ -78,21 +78,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013132_1795009844803.jpg"
     },
     {
-      "slug": "dune-part-two-re-release",
-      "title": "Dune: Part Two (Re-Release)",
-      "status": "now",
-      "poster": "posters/dune-part-two-re-release.jpg",
-      "sources": [
-        "vox",
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013768_1795158825707.jpg"
-    },
-    {
       "slug": "ebenezer",
       "title": "Ebenezer",
       "status": "now",
@@ -626,6 +611,23 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013767_1795158819474.jpg"
+    },
+    {
+      "slug": "dune-part-two-re-release",
+      "title": "Dune: Part Two (Re-Release)",
+      "status": "now",
+      "poster": "posters/dune-part-two-re-release.jpg",
+      "sources": [
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "goneFrom": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013768_1795158825707.jpg"
     },
     {
       "slug": "grin",
