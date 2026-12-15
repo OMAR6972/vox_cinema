@@ -132,25 +132,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013100_1792992744914.jpg"
     },
     {
-      "slug": "grin",
-      "title": "Grin",
-      "status": "now",
-      "poster": "posters/grin.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013918_1795522326203.jpg"
-    },
-    {
       "slug": "hadoota-arabic",
       "title": "Hadoota",
       "status": "now",
@@ -280,20 +261,6 @@
         "Sun City Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013542_1790335408400.png"
-    },
-    {
-      "slug": "the-odyssey-re-release",
-      "title": "The Odyssey (Re-Release)",
-      "status": "now",
-      "poster": "posters/the-odyssey-re-release.jpg",
-      "sources": [
-        "vox",
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013947_1796812993071.jpg"
     },
     {
       "slug": "violent-night-2",
@@ -661,6 +628,27 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013767_1795158819474.jpg"
     },
     {
+      "slug": "grin",
+      "title": "Grin",
+      "status": "now",
+      "poster": "posters/grin.jpg",
+      "sources": [
+        "scene",
+        "elc"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema"
+      ],
+      "goneFrom": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013918_1795522326203.jpg"
+    },
+    {
       "slug": "hexed-arabic",
       "title": "Hexed - Arabic (dubbed)",
       "status": "now",
@@ -701,6 +689,22 @@
         "Scene CFC",
         "Scene District 5"
       ]
+    },
+    {
+      "slug": "the-odyssey-re-release",
+      "title": "The Odyssey (Re-Release)",
+      "status": "now",
+      "poster": "posters/the-odyssey-re-release.jpg",
+      "sources": [
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "goneFrom": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013947_1796812993071.jpg"
     },
     {
       "slug": "wala-kan-ala-albal",
