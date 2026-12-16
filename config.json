@@ -305,6 +305,23 @@
       "includeSoldOut": false,
       "active": true,
       "intro": true
+    },
+    {
+      "id": "avengers-doomsday-infinity-vision-pb1c23",
+      "slug": "avengers-doomsday-infinity-vision",
+      "title": "Avengers: Doomsday (Infinity Vision)",
+      "recipients": [
+        "pb1c23a"
+      ],
+      "cinemas": [],
+      "dates": [],
+      "weekdays": [],
+      "times": [],
+      "flex": 30,
+      "experiences": [],
+      "includeSoldOut": false,
+      "active": true,
+      "intro": true
     }
   ]
 }
