@@ -1478,7 +1478,10 @@
         "scene:cfc:2026-12-23:1125:premiere:dune-part-three": "2026-12-23",
         "scene:cfc:2026-12-23:1230:4dx:dune-part-three": "2026-12-23",
         "scene:cfc:2026-12-23:1290:premiere:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:1455:premiere:dune-part-three": "2026-12-23"
+        "scene:cfc:2026-12-23:1455:premiere:dune-part-three": "2026-12-23",
+        "elc:sun-city-vip:2026-12-17:1455:vip:dune-part-three": "2026-12-17",
+        "elc:sun-city-vip:2026-12-18:1455:vip:dune-part-three": "2026-12-18",
+        "elc:sun-city-vip:2026-12-21:1455:vip:dune-part-three": "2026-12-21"
       },
       "sceneSeeded": [
         "cfc",
@@ -2024,7 +2027,7 @@
       "sun-city|jahim-al-abirin": false,
       "sun-city|dune-part-three": true,
       "sun-city-vip|avengers-doomsday": true,
-      "sun-city-vip|hadoota-arabic": false,
+      "sun-city-vip|hadoota-arabic": true,
       "sun-city-vip|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
       "city-stars|clayface": false,
@@ -2043,7 +2046,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T14:40:15+00:00"
+    "lastRead": "2026-12-16T14:50:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
