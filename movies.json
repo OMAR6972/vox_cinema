@@ -120,20 +120,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013335_1795158985488.jpg"
     },
     {
-      "slug": "jumbo",
-      "title": "Jumbo",
-      "status": "now",
-      "poster": "posters/jumbo.jpg",
-      "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
-    },
-    {
       "slug": "lela-bazit-khalis-arabic",
       "title": "Lela Bazit Khalis",
       "status": "now",
@@ -614,6 +600,22 @@
       "elcCinemas": [
         "Sun City Cinema"
       ]
+    },
+    {
+      "slug": "jumbo",
+      "title": "Jumbo",
+      "status": "now",
+      "poster": "posters/jumbo.jpg",
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ],
+      "goneFrom": [
+        "vox"
+      ],
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
     },
     {
       "slug": "matloub-aaeleyan",
