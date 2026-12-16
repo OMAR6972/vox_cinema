@@ -394,6 +394,11 @@
       "release": "17 December 2026"
     },
     {
+      "slug": "double-oh-7-arabic",
+      "title": "Double Oh 7",
+      "release": "17 December 2026"
+    },
+    {
       "slug": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "release": "24 December 2026"
@@ -1514,6 +1519,11 @@
         "slug": "visitation",
         "title": "Visitation",
         "release": "28 January 2027"
+      },
+      {
+        "slug": "double-oh-7-arabic",
+        "title": "Double Oh 7",
+        "release": "17 December 2026"
       }
     ]
   },
@@ -1643,7 +1653,8 @@
     "river": "https://assets.voxcinemas.com/posters/P_HO00013832_1797310426196.jpg",
     "sonic-the-hedgehog-4": "https://assets.voxcinemas.com/posters/P_HO00013956_1797404656988.jpg",
     "artificial": "/assets/images/placeholder-poster.webp",
-    "visitation": "/assets/images/placeholder-poster.webp"
+    "visitation": "/assets/images/placeholder-poster.webp",
+    "double-oh-7-arabic": "/assets/images/placeholder-poster.webp"
   },
   "nowShowing": [
     {
@@ -2037,7 +2048,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T12:00:19+00:00"
+    "lastRead": "2026-12-16T12:10:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
