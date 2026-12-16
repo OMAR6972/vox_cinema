@@ -1022,7 +1022,12 @@
         "elc:sun-city:2026-12-21:780:standard:ebenezer": "2026-12-21",
         "elc:sun-city:2026-12-21:945:standard:ebenezer": "2026-12-21",
         "elc:sun-city:2026-12-21:1125:standard:ebenezer": "2026-12-21",
-        "elc:sun-city:2026-12-21:1305:standard:ebenezer": "2026-12-21"
+        "elc:sun-city:2026-12-21:1305:standard:ebenezer": "2026-12-21",
+        "elc:sun-city:2026-12-22:615:standard:ebenezer": "2026-12-22",
+        "elc:sun-city:2026-12-22:780:standard:ebenezer": "2026-12-22",
+        "elc:sun-city:2026-12-22:945:standard:ebenezer": "2026-12-22",
+        "elc:sun-city:2026-12-22:1125:standard:ebenezer": "2026-12-22",
+        "elc:sun-city:2026-12-22:1305:standard:ebenezer": "2026-12-22"
       },
       "sceneSeeded": [
         "cfc",
@@ -1321,7 +1326,12 @@
         "elc:sun-city-vip:2026-12-22:780:vip:dune-part-three": "2026-12-22",
         "elc:sun-city-vip:2026-12-22:945:vip:dune-part-three": "2026-12-22",
         "elc:sun-city-vip:2026-12-22:1125:vip:dune-part-three": "2026-12-22",
-        "elc:sun-city-vip:2026-12-22:1305:vip:dune-part-three": "2026-12-22"
+        "elc:sun-city-vip:2026-12-22:1305:vip:dune-part-three": "2026-12-22",
+        "elc:sun-city:2026-12-22:615:standard:dune-part-three": "2026-12-22",
+        "elc:sun-city:2026-12-22:780:standard:dune-part-three": "2026-12-22",
+        "elc:sun-city:2026-12-22:945:standard:dune-part-three": "2026-12-22",
+        "elc:sun-city:2026-12-22:1125:standard:dune-part-three": "2026-12-22",
+        "elc:sun-city:2026-12-22:1305:standard:dune-part-three": "2026-12-22"
       },
       "sceneSeeded": [
         "cfc",
@@ -1729,6 +1739,13 @@
           "sun-city"
         ]
       },
+      "avengers-doomsday": {
+        "title": "Avengers: Doomsday",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
         "theaters": [
@@ -1736,8 +1753,8 @@
           "city-stars"
         ]
       },
-      "above-the-below": {
-        "title": "Above the Below",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1765,11 +1782,10 @@
           "city-stars"
         ]
       },
-      "crypto-arabic": {
-        "title": "Crypto",
+      "jumbo": {
+        "title": "Jumbo",
         "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
         ]
       },
       "wala-kan-ala-el-bal-arabic": {
@@ -1786,14 +1802,15 @@
           "city-stars"
         ]
       },
-      "jumbo": {
-        "title": "Jumbo",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "grin": {
         "title": "Grin",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "above-the-below": {
+        "title": "Above the Below",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1803,13 +1820,6 @@
         "title": "Jahim Al-Abirin",
         "theaters": [
           "sun-city"
-        ]
-      },
-      "avengers-doomsday": {
-        "title": "Avengers: Doomsday",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip"
         ]
       },
       "dune-part-three": {
@@ -1858,18 +1868,18 @@
     },
     "buttons": {
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
+      "sun-city|avengers-doomsday": true,
       "sun-city|hexed": false,
-      "sun-city|above-the-below": false,
-      "sun-city|ebenezer": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|hadoota-arabic": true,
       "sun-city|crypto-arabic": false,
+      "sun-city|ebenezer": false,
+      "sun-city|lela-bazit-khalis-arabic": false,
+      "sun-city|hadoota-arabic": false,
+      "sun-city|jumbo": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|bury-the-devil": false,
-      "sun-city|jumbo": false,
       "sun-city|grin": false,
+      "sun-city|above-the-below": false,
       "sun-city|jahim-al-abirin": false,
-      "sun-city|avengers-doomsday": true,
       "sun-city|dune-part-three": true,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|hadoota-arabic": false,
@@ -1895,7 +1905,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T02:20:13+00:00"
+    "lastRead": "2026-12-16T02:30:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
