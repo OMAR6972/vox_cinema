@@ -414,6 +414,11 @@
       "release": "31 December 2026"
     },
     {
+      "slug": "artificial",
+      "title": "Artificial",
+      "release": "07 January 2027"
+    },
+    {
       "slug": "children-of-blood-and-bone",
       "title": "Children of Blood and Bone",
       "release": "14 January 2027"
@@ -1393,7 +1398,13 @@
     "dates": [],
     "weekMovies": [],
     "newMovies": [],
-    "coming": []
+    "coming": [
+      {
+        "slug": "artificial",
+        "title": "Artificial",
+        "release": "07 January 2027"
+      }
+    ]
   },
   "summary": {
     "lastSentDate": "2026-12-15"
@@ -1519,7 +1530,8 @@
     "grin": "https://assets.voxcinemas.com/posters/P_HO00013918_1795522326203.jpg",
     "bury-the-devil": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg",
     "river": "https://assets.voxcinemas.com/posters/P_HO00013832_1797310426196.jpg",
-    "sonic-the-hedgehog-4": "https://assets.voxcinemas.com/posters/P_HO00013956_1797404656988.jpg"
+    "sonic-the-hedgehog-4": "https://assets.voxcinemas.com/posters/P_HO00013956_1797404656988.jpg",
+    "artificial": "/assets/images/placeholder-poster.webp"
   },
   "nowShowing": [
     {
@@ -1913,7 +1925,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T09:00:27+00:00"
+    "lastRead": "2026-12-16T09:10:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
