@@ -389,11 +389,6 @@
   },
   "comingSoon": [
     {
-      "slug": "dune-part-three",
-      "title": "Dune: Part Three",
-      "release": "17 December 2026"
-    },
-    {
       "slug": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "release": "24 December 2026"
@@ -2072,7 +2067,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T19:50:26+00:00"
+    "lastRead": "2026-12-16T20:00:29+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
