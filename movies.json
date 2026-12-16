@@ -381,16 +381,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
     },
     {
-      "slug": "double-oh-7-arabic",
-      "title": "Double Oh 7",
-      "status": "soon",
-      "poster": "/assets/images/placeholder-poster.webp",
-      "sources": [
-        "vox"
-      ],
-      "release": "17 December 2026"
-    },
-    {
       "slug": "jumanji-open-world",
       "title": "Jumanji: Open World",
       "status": "soon",
@@ -427,11 +417,12 @@
       "slug": "artificial",
       "title": "Artificial",
       "status": "soon",
-      "poster": "/assets/images/placeholder-poster.webp",
+      "poster": "posters/artificial.jpg",
       "sources": [
         "vox"
       ],
-      "release": "07 January 2027"
+      "release": "07 January 2027",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013968_1797425041988.jpg"
     },
     {
       "slug": "children-of-blood-and-bone",
