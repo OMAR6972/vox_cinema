@@ -15,7 +15,8 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013527_1784878779866.jpg"
     },
@@ -54,7 +55,8 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013132_1795009844803.jpg"
     },
@@ -85,15 +87,11 @@
       "poster": "posters/focker-in-law.jpg",
       "sources": [
         "vox",
-        "scene",
-        "elc"
+        "scene"
       ],
       "sceneCinemas": [
         "Scene CFC",
         "Scene District 5"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013100_1792992744914.jpg"
     },
@@ -210,11 +208,7 @@
       "status": "now",
       "poster": "posters/violent-night-2.jpg",
       "sources": [
-        "vox",
-        "elc"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
+        "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013590_1787744179734.jpg"
     },
@@ -527,8 +521,7 @@
         "Scene CFC"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
+        "Sun City Cinema"
       ],
       "goneFrom": [
         "vox"
@@ -582,37 +575,12 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
+        "Sun City Cinema"
       ],
       "goneFrom": [
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg"
-    },
-    {
-      "slug": "dune",
-      "title": "Dune",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
-      ]
-    },
-    {
-      "slug": "dune-part-two",
-      "title": "Dune: Part Two",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema"
-      ]
     },
     {
       "slug": "jahim-al-abirin",

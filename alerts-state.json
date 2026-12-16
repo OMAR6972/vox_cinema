@@ -1331,7 +1331,43 @@
         "elc:sun-city:2026-12-22:780:standard:dune-part-three": "2026-12-22",
         "elc:sun-city:2026-12-22:945:standard:dune-part-three": "2026-12-22",
         "elc:sun-city:2026-12-22:1125:standard:dune-part-three": "2026-12-22",
-        "elc:sun-city:2026-12-22:1305:standard:dune-part-three": "2026-12-22"
+        "elc:sun-city:2026-12-22:1305:standard:dune-part-three": "2026-12-22",
+        "elc:city-stars:2026-12-17:615:standard:dune-part-three": "2026-12-17",
+        "elc:city-stars:2026-12-17:795:standard:dune-part-three": "2026-12-17",
+        "elc:city-stars:2026-12-17:960:standard:dune-part-three": "2026-12-17",
+        "elc:city-stars:2026-12-17:1140:standard:dune-part-three": "2026-12-17",
+        "elc:city-stars:2026-12-17:1320:standard:dune-part-three": "2026-12-17",
+        "elc:city-stars:2026-12-17:1500:standard:dune-part-three": "2026-12-17",
+        "elc:city-stars:2026-12-18:615:standard:dune-part-three": "2026-12-18",
+        "elc:city-stars:2026-12-18:795:standard:dune-part-three": "2026-12-18",
+        "elc:city-stars:2026-12-18:960:standard:dune-part-three": "2026-12-18",
+        "elc:city-stars:2026-12-18:1140:standard:dune-part-three": "2026-12-18",
+        "elc:city-stars:2026-12-18:1320:standard:dune-part-three": "2026-12-18",
+        "elc:city-stars:2026-12-18:1500:standard:dune-part-three": "2026-12-18",
+        "elc:city-stars:2026-12-19:615:standard:dune-part-three": "2026-12-19",
+        "elc:city-stars:2026-12-19:795:standard:dune-part-three": "2026-12-19",
+        "elc:city-stars:2026-12-19:960:standard:dune-part-three": "2026-12-19",
+        "elc:city-stars:2026-12-19:1140:standard:dune-part-three": "2026-12-19",
+        "elc:city-stars:2026-12-19:1320:standard:dune-part-three": "2026-12-19",
+        "elc:city-stars:2026-12-19:1500:standard:dune-part-three": "2026-12-19",
+        "elc:city-stars:2026-12-20:615:standard:dune-part-three": "2026-12-20",
+        "elc:city-stars:2026-12-20:795:standard:dune-part-three": "2026-12-20",
+        "elc:city-stars:2026-12-20:960:standard:dune-part-three": "2026-12-20",
+        "elc:city-stars:2026-12-20:1140:standard:dune-part-three": "2026-12-20",
+        "elc:city-stars:2026-12-20:1320:standard:dune-part-three": "2026-12-20",
+        "elc:city-stars:2026-12-20:1500:standard:dune-part-three": "2026-12-20",
+        "elc:city-stars:2026-12-21:615:standard:dune-part-three": "2026-12-21",
+        "elc:city-stars:2026-12-21:795:standard:dune-part-three": "2026-12-21",
+        "elc:city-stars:2026-12-21:960:standard:dune-part-three": "2026-12-21",
+        "elc:city-stars:2026-12-21:1140:standard:dune-part-three": "2026-12-21",
+        "elc:city-stars:2026-12-21:1320:standard:dune-part-three": "2026-12-21",
+        "elc:city-stars:2026-12-21:1500:standard:dune-part-three": "2026-12-21",
+        "elc:city-stars:2026-12-22:615:standard:dune-part-three": "2026-12-22",
+        "elc:city-stars:2026-12-22:795:standard:dune-part-three": "2026-12-22",
+        "elc:city-stars:2026-12-22:960:standard:dune-part-three": "2026-12-22",
+        "elc:city-stars:2026-12-22:1140:standard:dune-part-three": "2026-12-22",
+        "elc:city-stars:2026-12-22:1320:standard:dune-part-three": "2026-12-22",
+        "elc:city-stars:2026-12-22:1500:standard:dune-part-three": "2026-12-22"
       },
       "sceneSeeded": [
         "cfc",
@@ -1743,7 +1779,8 @@
         "title": "Avengers: Doomsday",
         "theaters": [
           "sun-city",
-          "sun-city-vip"
+          "sun-city-vip",
+          "city-stars"
         ]
       },
       "hexed": {
@@ -1805,15 +1842,13 @@
       "grin": {
         "title": "Grin",
         "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
         ]
       },
       "above-the-below": {
         "title": "Above the Below",
         "theaters": [
-          "sun-city",
-          "city-stars"
+          "sun-city"
         ]
       },
       "jahim-al-abirin": {
@@ -1826,18 +1861,7 @@
         "title": "Dune: Part Three",
         "theaters": [
           "sun-city",
-          "sun-city-vip"
-        ]
-      },
-      "dune": {
-        "title": "Dune",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "theaters": [
+          "sun-city-vip",
           "city-stars"
         ]
       },
@@ -1849,18 +1873,6 @@
       },
       "matloub-aaeleyan": {
         "title": "Matloub Aaeleyan",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "dune-part-two": {
-        "title": "Dune: Part Two",
-        "theaters": [
-          "city-stars"
-        ]
-      },
-      "violent-night-2": {
-        "title": "Violent Night 2",
         "theaters": [
           "city-stars"
         ]
@@ -1884,8 +1896,7 @@
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|hadoota-arabic": false,
       "sun-city-vip|dune-part-three": false,
-      "city-stars|dune": false,
-      "city-stars|focker-in-law": false,
+      "city-stars|avengers-doomsday": false,
       "city-stars|clayface": false,
       "city-stars|ebenezer": false,
       "city-stars|hexed": false,
@@ -1893,19 +1904,16 @@
       "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|hadoota-arabic": false,
-      "city-stars|bury-the-devil": false,
       "city-stars|crypto-arabic": false,
-      "city-stars|above-the-below": false,
-      "city-stars|grin": false,
-      "city-stars|dune-part-two": false,
-      "city-stars|violent-night-2": false
+      "city-stars|bury-the-devil": false,
+      "city-stars|dune-part-three": false
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T08:30:16+00:00"
+    "lastRead": "2026-12-16T08:40:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
