@@ -580,34 +580,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg"
     },
     {
-      "slug": "jahim-al-abirin",
-      "title": "Jahim Al-Abirin",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ]
-    },
-    {
-      "slug": "jumbo",
-      "title": "Jumbo",
-      "status": "now",
-      "poster": "posters/jumbo.jpg",
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "goneFrom": [
-        "vox"
-      ],
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013943_1796797554231.jpg"
-    },
-    {
       "slug": "matloub-aaeleyan",
       "title": "Matloub Aaeleyan",
       "status": "now",
