@@ -96,6 +96,15 @@
       "alerts": {
         "dailySummary": true
       }
+    },
+    {
+      "id": "pb1c23a",
+      "name": "Nada Ashraf",
+      "invite": "861c15e6821c7d4d3d67f809",
+      "active": true,
+      "alerts": {
+        "dailySummary": false
+      }
     }
   ],
   "watches": [
