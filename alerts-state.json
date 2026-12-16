@@ -1929,18 +1929,18 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
           "sun-city",
           "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "theaters": [
+          "sun-city",
           "city-stars"
         ]
       },
@@ -1950,6 +1950,13 @@
           "sun-city"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "wala-kan-ala-el-bal-arabic": {
         "title": "Wala Kan Ala El-Bal",
         "theaters": [
@@ -1957,8 +1964,8 @@
           "city-stars"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1972,22 +1979,15 @@
           "city-stars"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "crypto-arabic": {
         "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -2034,15 +2034,15 @@
     },
     "buttons": {
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|hexed": false,
       "sun-city|avengers-doomsday": true,
+      "sun-city|hexed": false,
       "sun-city|jumbo": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|bury-the-devil": false,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|crypto-arabic": false,
       "sun-city|ebenezer": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|lela-bazit-khalis-arabic": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|bury-the-devil": false,
+      "sun-city|crypto-arabic": false,
       "sun-city|grin": false,
       "sun-city|above-the-below": false,
       "sun-city|jahim-al-abirin": false,
@@ -2067,7 +2067,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T20:00:29+00:00"
+    "lastRead": "2026-12-16T20:20:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
