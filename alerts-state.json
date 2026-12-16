@@ -1079,7 +1079,10 @@
         "elc:sun-city:2026-12-22:780:standard:ebenezer": "2026-12-22",
         "elc:sun-city:2026-12-22:945:standard:ebenezer": "2026-12-22",
         "elc:sun-city:2026-12-22:1125:standard:ebenezer": "2026-12-22",
-        "elc:sun-city:2026-12-22:1305:standard:ebenezer": "2026-12-22"
+        "elc:sun-city:2026-12-22:1305:standard:ebenezer": "2026-12-22",
+        "elc:sun-city:2026-12-17:1455:standard:ebenezer": "2026-12-17",
+        "elc:sun-city:2026-12-18:1455:standard:ebenezer": "2026-12-18",
+        "elc:sun-city:2026-12-21:1455:standard:ebenezer": "2026-12-21"
       },
       "sceneSeeded": [
         "cfc",
@@ -1896,18 +1899,18 @@
           "sun-city"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
           "sun-city",
           "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "theaters": [
-          "sun-city",
           "city-stars"
         ]
       },
@@ -1917,13 +1920,6 @@
           "sun-city"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "wala-kan-ala-el-bal-arabic": {
         "title": "Wala Kan Ala El-Bal",
         "theaters": [
@@ -1931,8 +1927,8 @@
           "city-stars"
         ]
       },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -1946,15 +1942,22 @@
           "city-stars"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
           "sun-city",
           "city-stars"
         ]
       },
-      "crypto-arabic": {
-        "title": "Crypto",
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -2001,15 +2004,15 @@
     },
     "buttons": {
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|avengers-doomsday": true,
       "sun-city|hexed": false,
+      "sun-city|avengers-doomsday": true,
       "sun-city|jumbo": false,
-      "sun-city|ebenezer": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|lela-bazit-khalis-arabic": false,
-      "sun-city|hadoota-arabic": false,
       "sun-city|bury-the-devil": false,
+      "sun-city|hadoota-arabic": true,
       "sun-city|crypto-arabic": false,
+      "sun-city|ebenezer": false,
+      "sun-city|lela-bazit-khalis-arabic": false,
       "sun-city|grin": false,
       "sun-city|above-the-below": false,
       "sun-city|jahim-al-abirin": false,
@@ -2034,7 +2037,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T11:40:14+00:00"
+    "lastRead": "2026-12-16T11:50:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
