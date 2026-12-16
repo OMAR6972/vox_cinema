@@ -1859,13 +1859,6 @@
           "district5": "wala-kan-ala-albal"
         }
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "raws": {
-          "cfc": "focker-in-law",
-          "district5": "focker-in-law"
-        }
-      },
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
@@ -1889,6 +1882,13 @@
         "title": "Hexed - Arabic (dubbed)",
         "raws": {
           "cfc": "hexed-arabic"
+        }
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "raws": {
+          "cfc": "focker-in-law",
+          "district5": "focker-in-law"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2067,7 +2067,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-16T20:30:22+00:00"
+    "lastRead": "2026-12-16T20:40:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
