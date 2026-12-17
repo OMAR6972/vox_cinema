@@ -1502,7 +1502,8 @@
         "0047-276937": "2026-12-20",
         "0028-568262": "2026-12-19",
         "0028-568263": "2026-12-19",
-        "0028-568216": "2026-12-23"
+        "0028-568216": "2026-12-23",
+        "0028-568342": "2026-12-18"
       },
       "sceneSeeded": [
         "cfc",
@@ -2329,7 +2330,10 @@
         "0047-281493": "2026-12-19",
         "0047-281466": "2026-12-19",
         "0047-281494": "2026-12-19",
-        "0047-276922": "2026-12-19"
+        "0047-276922": "2026-12-19",
+        "0047-281150": "2026-12-18",
+        "0047-276904": "2026-12-18",
+        "0047-281309": "2026-12-18"
       },
       "sceneSeeded": [
         "cfc",
@@ -2646,36 +2650,64 @@
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "raws": {
-          "cfc": "avengers-doomsday-infinity-vision-sx-4dx",
-          "district5": "avengers-doomsday-infinity-vision-sx-4dx"
+          "district5": "avengers-doomsday-infinity-vision-sx-4dx",
+          "cfc": "avengers-doomsday-infinity-vision-sx-4dx"
         }
       },
       "hadoota-arabic": {
         "title": "Hadoota",
         "raws": {
-          "cfc": "hadoota-arabic",
-          "district5": "hadoota-arabic"
+          "district5": "hadoota-arabic",
+          "cfc": "hadoota-arabic"
         }
       },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "raws": {
-          "cfc": "dune-part-three",
-          "district5": "dune-part-three"
+          "district5": "dune-part-three",
+          "cfc": "dune-part-three"
         }
       },
       "wala-kan-ala-albal": {
         "title": "Wala Kan Ala Albal",
         "raws": {
-          "cfc": "wala-kan-ala-albal",
-          "district5": "wala-kan-ala-albal"
+          "district5": "wala-kan-ala-albal",
+          "cfc": "wala-kan-ala-albal"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "district5": "hexed",
+          "cfc": "hexed"
+        }
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "raws": {
+          "district5": "focker-in-law",
+          "cfc": "focker-in-law"
+        }
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "raws": {
+          "district5": "the-hunger-games-sunrise-on-the-reaping",
+          "cfc": "the-hunger-games-sunrise-on-the-reaping"
+        }
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "raws": {
+          "district5": "ebenezer",
+          "cfc": "ebenezer"
         }
       },
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
-          "cfc": "matloub-aelyan",
-          "district5": "matloub-aelyan"
+          "district5": "matloub-aelyan",
+          "cfc": "matloub-aelyan"
         }
       },
       "bury-the-devil": {
@@ -2688,34 +2720,6 @@
         "title": "Grin",
         "raws": {
           "cfc": "grin"
-        }
-      },
-      "hexed": {
-        "title": "Hexed",
-        "raws": {
-          "cfc": "hexed",
-          "district5": "hexed"
-        }
-      },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "raws": {
-          "cfc": "focker-in-law",
-          "district5": "focker-in-law"
-        }
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "raws": {
-          "cfc": "the-hunger-games-sunrise-on-the-reaping",
-          "district5": "the-hunger-games-sunrise-on-the-reaping"
-        }
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "raws": {
-          "cfc": "ebenezer",
-          "district5": "ebenezer"
         }
       },
       "the-cat-in-the-hat-arabic": {
@@ -2841,16 +2845,16 @@
       "sun-city|above-the-below": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": true,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|hadoota-arabic": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|hexed": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|avengers-doomsday": false,
-      "city-stars|clayface": false,
       "city-stars|crypto-arabic": false,
       "city-stars|dune-part-three": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|clayface": false,
       "city-stars|ebenezer": false,
-      "city-stars|hexed": false,
       "city-stars|bury-the-devil": false
     },
     "online": {
@@ -2858,7 +2862,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-17T23:00:18+00:00"
+    "lastRead": "2026-12-17T23:10:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2898,5 +2902,6 @@
     "City Stars Cinema": [
       "Standard"
     ]
-  }
+  },
+  "sceneError": "2026-12-17T23:10:14+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: server error 500"
 }
