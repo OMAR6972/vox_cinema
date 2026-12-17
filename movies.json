@@ -91,6 +91,7 @@
         "elc"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -524,18 +525,6 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013918_1795522326203.jpg"
-    },
-    {
-      "slug": "hexed-arabic",
-      "title": "Hexed - Arabic (dubbed)",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ]
     },
     {
       "slug": "matloub-aelyan",

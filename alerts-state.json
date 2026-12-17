@@ -1612,7 +1612,8 @@
         "0028-568266": "2026-12-20",
         "0028-574334": "2026-12-20",
         "0047-281637": "2026-12-22",
-        "0028-568215": "2026-12-23"
+        "0028-568215": "2026-12-23",
+        "0047-276783": "2026-12-20"
       },
       "sceneSeeded": [
         "cfc",
@@ -1954,13 +1955,6 @@
           "district5": "wala-kan-ala-albal"
         }
       },
-      "matloub-aelyan": {
-        "title": "Matloub Aelyan",
-        "raws": {
-          "cfc": "matloub-aelyan",
-          "district5": "matloub-aelyan"
-        }
-      },
       "bury-the-devil": {
         "title": "Bury The Devil",
         "raws": {
@@ -1973,10 +1967,11 @@
           "cfc": "grin"
         }
       },
-      "hexed-arabic": {
-        "title": "Hexed - Arabic (dubbed)",
+      "hexed": {
+        "title": "Hexed",
         "raws": {
-          "cfc": "hexed-arabic"
+          "cfc": "hexed",
+          "district5": "hexed"
         }
       },
       "focker-in-law": {
@@ -2006,10 +2001,11 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
-      "hexed": {
-        "title": "Hexed",
+      "matloub-aelyan": {
+        "title": "Matloub Aelyan",
         "raws": {
-          "district5": "hexed"
+          "cfc": "matloub-aelyan",
+          "district5": "matloub-aelyan"
         }
       }
     }
@@ -2146,7 +2142,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-17T00:00:18+00:00"
+    "lastRead": "2026-12-17T00:10:28+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
