@@ -1026,7 +1026,12 @@
         "elc:sun-city:2026-12-22:1305:standard:ebenezer": "2026-12-22",
         "elc:sun-city:2026-12-17:1455:standard:ebenezer": "2026-12-17",
         "elc:sun-city:2026-12-18:1455:standard:ebenezer": "2026-12-18",
-        "elc:sun-city:2026-12-21:1455:standard:ebenezer": "2026-12-21"
+        "elc:sun-city:2026-12-21:1455:standard:ebenezer": "2026-12-21",
+        "elc:sun-city:2026-12-23:615:standard:ebenezer": "2026-12-23",
+        "elc:sun-city:2026-12-23:780:standard:ebenezer": "2026-12-23",
+        "elc:sun-city:2026-12-23:945:standard:ebenezer": "2026-12-23",
+        "elc:sun-city:2026-12-23:1125:standard:ebenezer": "2026-12-23",
+        "elc:sun-city:2026-12-23:1305:standard:ebenezer": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -1520,7 +1525,12 @@
         "elc:sun-city-vip:2026-12-23:780:vip:dune-part-three": "2026-12-23",
         "elc:sun-city-vip:2026-12-23:945:vip:dune-part-three": "2026-12-23",
         "elc:sun-city-vip:2026-12-23:1125:vip:dune-part-three": "2026-12-23",
-        "elc:sun-city-vip:2026-12-23:1305:vip:dune-part-three": "2026-12-23"
+        "elc:sun-city-vip:2026-12-23:1305:vip:dune-part-three": "2026-12-23",
+        "elc:sun-city:2026-12-23:615:standard:dune-part-three": "2026-12-23",
+        "elc:sun-city:2026-12-23:780:standard:dune-part-three": "2026-12-23",
+        "elc:sun-city:2026-12-23:945:standard:dune-part-three": "2026-12-23",
+        "elc:sun-city:2026-12-23:1125:standard:dune-part-three": "2026-12-23",
+        "elc:sun-city:2026-12-23:1305:standard:dune-part-three": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -2038,6 +2048,14 @@
           "city-stars"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer",
         "theaters": [
@@ -2092,14 +2110,6 @@
           "sun-city"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars"
-        ]
-      },
       "clayface": {
         "title": "Clayface",
         "theaters": [
@@ -2117,6 +2127,7 @@
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city|avengers-doomsday": true,
       "sun-city|hexed": false,
+      "sun-city|dune-part-three": true,
       "sun-city|ebenezer": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|lela-bazit-khalis-arabic": false,
@@ -2125,7 +2136,6 @@
       "sun-city|crypto-arabic": false,
       "sun-city|grin": false,
       "sun-city|above-the-below": false,
-      "sun-city|dune-part-three": true,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": false,
       "city-stars|dune-part-three": false,
@@ -2145,7 +2155,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-17T01:00:20+00:00"
+    "lastRead": "2026-12-17T01:10:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
