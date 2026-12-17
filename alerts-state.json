@@ -2115,14 +2115,14 @@
           "sun-city"
         ]
       },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
+      "clayface": {
+        "title": "Clayface",
         "theaters": [
           "city-stars"
         ]
       },
-      "clayface": {
-        "title": "Clayface",
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
         "theaters": [
           "city-stars"
         ]
@@ -2143,16 +2143,16 @@
       "sun-city|above-the-below": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|hadoota-arabic": false,
+      "city-stars|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
       "city-stars|clayface": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|dune-part-three": false,
       "city-stars|ebenezer": false,
       "city-stars|hexed": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|bury-the-devil": false
     },
     "online": {
@@ -2160,7 +2160,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-17T06:10:16+00:00"
+    "lastRead": "2026-12-17T06:20:13+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
