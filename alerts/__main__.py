@@ -8,6 +8,7 @@ import sys
 from check_showtimes import SCENE_HEADERS, VOX_HEADERS, fetch_page
 
 from .elcinema import Client as ElcinemaClient
+from . import vault
 from .engine import ROOT, Engine, read_json, write_json
 from .posters import cffi_download, sync_posters
 from .tg import Telegram
@@ -22,11 +23,18 @@ def main() -> int:
         return 1
     config = read_json(ROOT / "config.json", {"settings": {}, "people": [], "watches": []})
     state = read_json(ROOT / "alerts-state.json", {})
+    channels = {}
+    key = os.environ.get("DATA_KEY")
+    if key and (ROOT / "channels.enc").exists():
+        try:
+            channels = vault.load(ROOT / "channels.enc", key, {})[0] or {}
+        except vault.VaultError as e:  # a wrong key must not stop Telegram alerts
+            logging.warning("Discord channels skipped: %s", e)
     tg = Telegram(token)
     tg.start()
     eng = Engine(config, state, tg, lambda path: fetch_page(BASE + path, VOX_HEADERS),
                  owner_chat_id=os.environ.get("TELEGRAM_CHAT_ID"),
-                 discord_url=os.environ.get("DISCORD_WEBHOOK_URL"),
+                 discord_url=os.environ.get("DISCORD_WEBHOOK_URL"), channels=channels,
                  scene_fetch=lambda url, xhr=False: fetch_page(url, SCENE_HEADERS if xhr else VOX_HEADERS),
                  elc=ElcinemaClient())
     try:

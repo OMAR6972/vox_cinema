@@ -200,3 +200,9 @@ This is the rule behind the 🆕 marker. *Current limitation:* the messages don'
 - The panel card shows only the cinemas that list the movie and says **No longer at VOX** when VOX dropped it
   (`sources` / `goneFrom` in `movies.json`).
 - Not built: Scene posters for Scene-only movies, seat counts.
+
+## Several Discord channels (added 2026-12-18)
+- People tab > "+ Discord channel" can be pressed as many times as you like. Each channel is its own card with its own webhook link, ticked per movie like a person.
+- The links are NOT in config.json (the repo is public). They are stored scrambled in `channels.enc` (AES-GCM, same scheme as LMS Guardian's vault). The panel asks for a data passphrase once; the same word must be saved as the GitHub secret `DATA_KEY` so the bot can open the file.
+- The original channel (`discord: true`, link in the `DISCORD_WEBHOOK_URL` secret) keeps working unchanged. A channel added in the panel (`discord: "own"`) with no link yet receives nothing; it never falls back to the original channel.
+- Code: `alerts/vault.py`, `Engine.discord_link()`, `channels` argument of Engine, `DATA_KEY` in the workflow.

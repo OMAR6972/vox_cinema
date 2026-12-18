@@ -522,6 +522,38 @@ def test_discord_only_gets_watches_it_is_ticked_on():
     assert got == []
 
 
+def test_many_discord_channels_each_with_its_own_link():
+    vox, tg = FakeVox(), FakeTG()
+    a, b = "https://discord.com/api/webhooks/1/aaa", "https://discord.com/api/webhooks/2/bbb"
+    cfg = {"settings": {"summaryTime": "23:59"}, "people": [{"id": "me", "name": "Omar", "owner": True},
+           {"id": "old", "name": "Old", "discord": True, "isGroup": True},
+           {"id": "d1", "name": "One", "discord": "own", "isGroup": True},
+           {"id": "d2", "name": "Two", "discord": "own", "isGroup": True},
+           {"id": "d3", "name": "NoLink", "discord": "own", "isGroup": True},
+           {"id": "d4", "name": "BadLink", "discord": "own", "isGroup": True}],
+           "watches": [{"id": "w", "slug": "dune", "title": "Dune", "recipients": ["me", "old", "d1", "d3", "d4"]}]}
+    chans = {"d1": a, "d2": b, "d4": "https://evil.example/hook"}
+    st = Engine(cfg, {}, tg, vox, owner_chat_id="111", discord_url="https://hook", channels=chans,
+                now=NOW, sleep=lambda s: None).run()
+    vox.days["2026-10-28"].append(sess("zz", "2026-10-28", 21 * 60, slug="dune", cinema="Almaza"))
+    got = []
+    import alerts.engine as eng
+    eng.D.send = lambda url, html, **k: got.append(url)
+    Engine(cfg, st, tg, vox, owner_chat_id="111", discord_url="https://hook", channels=chans,
+           now=NOW, sleep=lambda s: None).run()
+    assert sorted(got) == sorted(["https://hook", a])  # old channel via secret, d1 via its own link; d2 not ticked, d3 no link, d4 invalid
+
+
+def test_channels_vault_round_trip(tmp_path):
+    from alerts import vault
+    f = tmp_path / "channels.enc"
+    f.write_text(vault.encrypt({"d1": "https://discord.com/api/webhooks/1/a"}, "pw"))
+    assert vault.load(f, "pw", {})[0] == {"d1": "https://discord.com/api/webhooks/1/a"}
+    import pytest
+    with pytest.raises(vault.VaultError):
+        vault.load(f, "wrong", {})
+
+
 # ---------------- elcinema: Sun City + City Stars ----------------
 
 class FakeElc:

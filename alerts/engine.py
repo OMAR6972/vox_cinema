@@ -91,7 +91,7 @@ def source_prefix(key) -> str:
 
 class Engine:
     def __init__(self, config, state, telegram, fetch, owner_chat_id=None, discord_url=None, now=None,
-                 sleep=time.sleep, delay=0.4, root=None, scene_fetch=None, elc=None):
+                 sleep=time.sleep, delay=0.4, root=None, scene_fetch=None, elc=None, channels=None):
         self.config = config
         self.config_dirty = migrate_config(config)  # True when the bot must save config.json
         self.state = {**default_state(), **state}
@@ -103,7 +103,8 @@ class Engine:
         self.elc_events = []         # "a Buy tickets button just appeared" events found in this run
         self.scene_done = None       # slugs whose Scene showtimes were read this run (None = Scene not read at all)
         self.owner_chat_id = owner_chat_id
-        self.discord_url = discord_url
+        self.discord_url = discord_url   # the original single channel (GitHub secret), used by a person with discord: true
+        self.channels = channels or {}   # person id -> webhook link of a channel added in the panel (from channels.enc)
         self.now = now or datetime.now(timezone.utc)
         self.sleep = sleep
         self.delay = delay
@@ -126,6 +127,17 @@ class Engine:
         if p.get("owner") and self.owner_chat_id:
             return self.owner_chat_id
         return p.get("chatId") or self.state["links"].get(p["id"])
+
+    def discord_link(self, p):
+        """The webhook link for a Discord channel person, or None.
+        A channel added in the panel has its own link in channels.enc; only the original channel
+        (discord: true) uses the DISCORD_WEBHOOK_URL secret. A new channel with no link yet gets nothing."""
+        if not p.get("discord"):
+            return None
+        own = self.channels.get(p["id"])
+        if own:
+            return own if D.valid_webhook(own) else None
+        return self.discord_url if p["discord"] is True else None
 
     def poster_path(self, slug):
         for f in sorted((self.root / "posters").glob(f"{slug}.*")):
@@ -151,19 +163,20 @@ class Engine:
                 ok = True
             except Exception as e:  # one person's failure must not block the others
                 log.warning("could not message %s on Telegram: %s", p.get("name"), e)
-        if p.get("discord") and self.discord_url:
+        url = self.discord_link(p)
+        if url:
             text = discord_html or html
             image = (self.state.get("posters") or {}).get(photo[0]) if photo else None
             try:
                 try:
-                    D.send(self.discord_url, text, **({"image": image} if image else {}))
+                    D.send(url, text, **({"image": image} if image else {}))
                 except RuntimeError:
                     if not image:
                         raise
-                    D.send(self.discord_url, text)
+                    D.send(url, text)
                 ok = True
-            except Exception as e:
-                log.warning("could not post to Discord: %s", e)
+            except Exception as e:  # the link is a secret: never log it
+                log.warning("could not post to Discord channel %s: %s", p.get("name"), e)
         self.sent += ok
         return ok
 

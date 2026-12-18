@@ -8,6 +8,12 @@ import requests
 
 from .textsplit import split_message
 
+HOOK_RE = re.compile(r"^https://(?:(?:canary|ptb)\.)?(?:discord|discordapp)\.com/api/webhooks/\d+/[\w-]+$")
+
+
+def valid_webhook(url) -> bool:
+    return bool(HOOK_RE.match(url or ""))
+
 
 def to_discord(html: str) -> str:
     """Telegram-style HTML -> Discord markdown."""
