@@ -2351,7 +2351,8 @@
         "0028-568395": "2026-12-20",
         "0047-276999": "2026-12-20",
         "0047-281153": "2026-12-18",
-        "elc:sun-city-vip:2026-12-18:1455:vip:avengers-doomsday": "2026-12-18"
+        "elc:sun-city-vip:2026-12-18:1455:vip:avengers-doomsday": "2026-12-18",
+        "0047-276974": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -2880,7 +2881,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T09:00:21+00:00"
+    "lastRead": "2026-12-18T09:10:28+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2921,5 +2922,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T09:00:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T09:10:28+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
