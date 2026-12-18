@@ -562,7 +562,8 @@
         "0028-568213": "2026-12-23",
         "0028-568267": "2026-12-20",
         "0028-568260": "2026-12-19",
-        "0028-568364": "2026-12-19"
+        "0028-568364": "2026-12-19",
+        "0028-568381": "2026-12-20"
       },
       "everHadSessions": true,
       "filters": "[[], [], false]",
@@ -2838,7 +2839,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T15:10:20+00:00"
+    "lastRead": "2026-12-18T15:20:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2879,5 +2880,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T15:10:20+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T15:20:18+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
