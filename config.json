@@ -119,78 +119,6 @@
   ],
   "watches": [
     {
-      "id": "dune-part-three-21a4",
-      "slug": "dune-part-three",
-      "title": "Dune: Part Three",
-      "recipients": [
-        "me"
-      ],
-      "cinemas": [
-        "City Centre Almaza",
-        "City Stars Cinema",
-        "Scene CFC",
-        "Scene District 5",
-        "Sun City Cinema"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [],
-      "includeSoldOut": true,
-      "active": true,
-      "intro": true
-    },
-    {
-      "id": "dune-part-two-re-release-a410",
-      "slug": "dune-part-two-re-release",
-      "title": "Dune: Part Two",
-      "recipients": [
-        "me",
-        "discord",
-        "p93877b"
-      ],
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [
-        "Standard",
-        "IMAX"
-      ],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": true
-    },
-    {
-      "id": "dune-part-one-re-release-d0e7",
-      "slug": "dune-part-one-re-release",
-      "title": "Dune: Part One",
-      "recipients": [
-        "me",
-        "p93877b",
-        "discord"
-      ],
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [
-        "IMAX",
-        "Standard",
-        "MAX"
-      ],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": true
-    },
-    {
       "id": "jumanji-open-world-94a1",
       "slug": "jumanji-open-world",
       "title": "Jumanji: Open World",
@@ -219,7 +147,8 @@
         "me",
         "discord",
         "p261fa5",
-        "d43d67a"
+        "d43d67a",
+        "p609ad3"
       ],
       "cinemas": [],
       "dates": [],
@@ -236,16 +165,15 @@
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
       "recipients": [
-        "me",
-        "p2a27be",
-        "discord",
-        "p261fa5",
-        "p822ce4"
+        "p2a27be"
       ],
       "cinemas": [
         "City Centre Almaza",
         "City Centre Alexandria",
-        "Scene CFC"
+        "Scene CFC",
+        "Sun City Cinema",
+        "Scene District 5",
+        "City Stars Cinema"
       ],
       "dates": [],
       "weekdays": [],
@@ -281,26 +209,6 @@
       "intro": true
     },
     {
-      "id": "avengers-doomsday-infinity-vision-p609ad",
-      "slug": "avengers-doomsday-infinity-vision",
-      "title": "Avengers: Doomsday (Infinity Vision)",
-      "recipients": [
-        "p609ad3",
-        "p141a32"
-      ],
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": true
-    },
-    {
       "id": "ebenezer-me",
       "slug": "ebenezer",
       "title": "Ebenezer",
@@ -326,9 +234,18 @@
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
       "recipients": [
-        "p2cab89"
+        "p2cab89",
+        "p261fa5",
+        "p822ce4",
+        "me",
+        "discord"
       ],
-      "cinemas": [],
+      "cinemas": [
+        "Sun City Cinema",
+        "Scene CFC",
+        "City Stars Cinema",
+        "City Centre Almaza"
+      ],
       "dates": [],
       "weekdays": [],
       "times": [],
