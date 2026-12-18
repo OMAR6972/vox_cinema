@@ -563,7 +563,9 @@
         "0028-568267": "2026-12-20",
         "0028-568260": "2026-12-19",
         "0028-568364": "2026-12-19",
-        "0028-568381": "2026-12-20"
+        "0028-568381": "2026-12-20",
+        "0032-169622": "2026-12-19",
+        "0028-568261": "2026-12-19"
       },
       "everHadSessions": true,
       "filters": "[[], [], false]",
@@ -1468,7 +1470,8 @@
         "0047-276796": "2026-12-23",
         "0047-276781": "2026-12-19",
         "0047-276784": "2026-12-20",
-        "0028-568364": "2026-12-19"
+        "0028-568364": "2026-12-19",
+        "0028-568261": "2026-12-19"
       },
       "sceneSeeded": [
         "cfc",
@@ -2340,7 +2343,7 @@
     "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-17"
+    "lastSentDate": "2026-12-18"
   },
   "offset": 601723993,
   "failures": 0,
@@ -2839,7 +2842,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T15:50:18+00:00"
+    "lastRead": "2026-12-18T16:10:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2880,5 +2883,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T15:50:18+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T16:10:20+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
