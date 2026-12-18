@@ -119,6 +119,30 @@
   ],
   "watches": [
     {
+      "id": "dune-part-three-21a4",
+      "slug": "dune-part-three",
+      "title": "Dune: Part Three",
+      "recipients": [
+        "me",
+        "d43d67a"
+      ],
+      "cinemas": [
+        "City Centre Almaza",
+        "City Stars Cinema",
+        "Scene CFC",
+        "Scene District 5",
+        "Sun City Cinema"
+      ],
+      "dates": [],
+      "weekdays": [],
+      "times": [],
+      "flex": 30,
+      "experiences": [],
+      "includeSoldOut": true,
+      "active": true,
+      "intro": true
+    },
+    {
       "id": "dune-part-two-re-release-a410",
       "slug": "dune-part-two-re-release",
       "title": "Dune: Part Two",
