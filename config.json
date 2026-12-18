@@ -115,6 +115,15 @@
       "alerts": {
         "dailySummary": true
       }
+    },
+    {
+      "id": "pa8d94c",
+      "name": "Dallash",
+      "invite": "82802cb18be76bfde5f5bd7f",
+      "active": true,
+      "alerts": {
+        "dailySummary": false
+      }
     }
   ],
   "watches": [
