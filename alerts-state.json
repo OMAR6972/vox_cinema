@@ -567,7 +567,8 @@
         "0032-169622": "2026-12-19",
         "0028-568261": "2026-12-19",
         "0032-169616": "2026-12-18",
-        "0028-568273": "2026-12-22"
+        "0028-568273": "2026-12-22",
+        "0028-568491": "2026-12-19"
       },
       "everHadSessions": true,
       "filters": "[[], [], false]",
@@ -1474,7 +1475,8 @@
         "0047-276784": "2026-12-20",
         "0028-568364": "2026-12-19",
         "0028-568261": "2026-12-19",
-        "0047-276905": "2026-12-18"
+        "0047-276905": "2026-12-18",
+        "0028-568491": "2026-12-19"
       },
       "sceneSeeded": [
         "cfc",
@@ -2316,7 +2318,9 @@
         "0028-568358": "2026-12-18",
         "0047-276901": "2026-12-18",
         "0047-276928": "2026-12-19",
-        "0047-276975": "2026-12-23"
+        "0047-276975": "2026-12-23",
+        "0047-276992": "2026-12-19",
+        "0047-281489": "2026-12-19"
       },
       "sceneSeeded": [
         "cfc",
@@ -2337,7 +2341,8 @@
     "p609ad3": 5523812581,
     "p822ce4": 1552981957,
     "p2cab89": 5886126331,
-    "pb1c23a": 1287332770
+    "pb1c23a": 1287332770,
+    "pa8d94c": 930425762
   },
   "roundup": {
     "dates": [],
@@ -2348,7 +2353,7 @@
   "summary": {
     "lastSentDate": "2026-12-18"
   },
-  "offset": 601723993,
+  "offset": 601723994,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -2845,7 +2850,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T17:00:21+00:00"
+    "lastRead": "2026-12-18T17:05:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2886,5 +2891,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T17:00:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T17:05:26+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
