@@ -2321,7 +2321,8 @@
         "0047-276928": "2026-12-19",
         "0047-276975": "2026-12-23",
         "0047-276992": "2026-12-19",
-        "0047-281489": "2026-12-19"
+        "0047-281489": "2026-12-19",
+        "0047-281337": "2026-12-18"
       },
       "sceneSeeded": [
         "cfc",
@@ -2851,7 +2852,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T18:40:20+00:00"
+    "lastRead": "2026-12-18T18:50:39+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2892,5 +2893,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T18:40:20+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: HTTP 403; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: HTTP 403"
+  "sceneError": "2026-12-18T18:50:39+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
