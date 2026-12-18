@@ -105,6 +105,16 @@
       "alerts": {
         "dailySummary": false
       }
+    },
+    {
+      "id": "d43d67a",
+      "name": "YOSHE",
+      "isGroup": true,
+      "discord": "own",
+      "active": true,
+      "alerts": {
+        "dailySummary": true
+      }
     }
   ],
   "watches": [
@@ -163,7 +173,8 @@
       "title": "Jumanji: Open World",
       "recipients": [
         "me",
-        "discord"
+        "discord",
+        "d43d67a"
       ],
       "cinemas": [
         "City Centre Almaza"
@@ -185,11 +196,9 @@
         "me",
         "discord",
         "p261fa5",
-        "p141a32"
+        "d43d67a"
       ],
-      "cinemas": [
-        "City Centre Almaza"
-      ],
+      "cinemas": [],
       "dates": [],
       "weekdays": [],
       "times": [],
