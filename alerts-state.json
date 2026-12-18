@@ -1515,7 +1515,8 @@
         "0047-276777": "2026-12-18",
         "0047-276774": "2026-12-18",
         "0047-281179": "2026-12-18",
-        "0032-169615": "2026-12-18"
+        "0032-169615": "2026-12-18",
+        "0032-169624": "2026-12-19"
       },
       "sceneSeeded": [
         "cfc",
@@ -2352,7 +2353,8 @@
         "0047-276999": "2026-12-20",
         "0047-281153": "2026-12-18",
         "elc:sun-city-vip:2026-12-18:1455:vip:avengers-doomsday": "2026-12-18",
-        "0047-276974": "2026-12-23"
+        "0047-276974": "2026-12-23",
+        "0028-568499": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -2881,7 +2883,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T11:00:27+00:00"
+    "lastRead": "2026-12-18T11:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2922,5 +2924,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T11:00:27+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T11:10:19+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: HTTP 403; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: HTTP 403"
 }
