@@ -1519,7 +1519,8 @@
         "0032-169624": "2026-12-19",
         "0047-276793": "2026-12-22",
         "0047-276792": "2026-12-22",
-        "0047-276971": "2026-12-22"
+        "0047-276971": "2026-12-22",
+        "0047-276916": "2026-12-19"
       },
       "sceneSeeded": [
         "cfc",
@@ -2359,7 +2360,8 @@
         "0047-276974": "2026-12-23",
         "0028-568499": "2026-12-23",
         "0028-568358": "2026-12-18",
-        "0047-276901": "2026-12-18"
+        "0047-276901": "2026-12-18",
+        "0047-276928": "2026-12-19"
       },
       "sceneSeeded": [
         "cfc",
@@ -2888,7 +2890,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T13:10:18+00:00"
+    "lastRead": "2026-12-18T13:20:28+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2929,5 +2931,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T13:10:18+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T13:20:28+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
