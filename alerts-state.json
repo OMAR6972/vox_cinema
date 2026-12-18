@@ -2850,7 +2850,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T17:05:26+00:00"
+    "lastRead": "2026-12-18T17:20:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2891,5 +2891,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T17:10:25+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T17:20:23+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
