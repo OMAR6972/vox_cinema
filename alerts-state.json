@@ -565,7 +565,9 @@
         "0028-568364": "2026-12-19",
         "0028-568381": "2026-12-20",
         "0032-169622": "2026-12-19",
-        "0028-568261": "2026-12-19"
+        "0028-568261": "2026-12-19",
+        "0032-169616": "2026-12-18",
+        "0028-568273": "2026-12-22"
       },
       "everHadSessions": true,
       "filters": "[[], [], false]",
@@ -1471,7 +1473,8 @@
         "0047-276781": "2026-12-19",
         "0047-276784": "2026-12-20",
         "0028-568364": "2026-12-19",
-        "0028-568261": "2026-12-19"
+        "0028-568261": "2026-12-19",
+        "0047-276905": "2026-12-18"
       },
       "sceneSeeded": [
         "cfc",
@@ -2883,5 +2886,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T16:46:56+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T16:50:18+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
