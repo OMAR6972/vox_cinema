@@ -1476,7 +1476,8 @@
         "0028-568364": "2026-12-19",
         "0028-568261": "2026-12-19",
         "0047-276905": "2026-12-18",
-        "0028-568491": "2026-12-19"
+        "0028-568491": "2026-12-19",
+        "0047-276973": "2026-12-22"
       },
       "sceneSeeded": [
         "cfc",
@@ -2850,7 +2851,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-18T17:20:23+00:00"
+    "lastRead": "2026-12-18T17:30:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2891,5 +2892,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-18T17:20:23+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-18T17:30:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
