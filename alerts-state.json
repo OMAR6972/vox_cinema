@@ -2593,7 +2593,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-19T19:30:22+00:00"
+    "lastRead": "2026-12-19T19:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2634,5 +2634,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-19T19:30:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  "sceneError": "2026-12-19T19:40:20+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: server error 522; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: server error 522"
 }
