@@ -2468,13 +2468,6 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
@@ -2483,16 +2476,22 @@
           "city-stars"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "hexed": {
+        "title": "Hexed",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars"
         ]
       },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -2512,22 +2511,23 @@
           "city-stars"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars"
+        ]
+      },
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
       "crypto-arabic": {
         "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -2560,15 +2560,15 @@
     },
     "buttons": {
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|hexed": false,
       "sun-city|avengers-doomsday": true,
-      "sun-city|dune-part-three": true,
-      "sun-city|lela-bazit-khalis-arabic": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|bury-the-devil": false,
-      "sun-city|crypto-arabic": false,
+      "sun-city|hexed": false,
       "sun-city|ebenezer": false,
       "sun-city|hadoota-arabic": true,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|bury-the-devil": false,
+      "sun-city|dune-part-three": true,
+      "sun-city|lela-bazit-khalis-arabic": false,
+      "sun-city|crypto-arabic": false,
       "sun-city|grin": false,
       "sun-city|above-the-below": false,
       "sun-city-vip|avengers-doomsday": true,
@@ -2590,7 +2590,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-19T07:00:24+00:00"
+    "lastRead": "2026-12-19T07:07:50+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2631,5 +2631,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-19T07:00:24+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-19T07:07:50+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
