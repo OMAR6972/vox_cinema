@@ -673,7 +673,13 @@
         "elc:city-stars:2026-12-27:960:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-27:1140:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-27:1320:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:1500:standard:dune-part-three": "2026-12-27"
+        "elc:city-stars:2026-12-27:1500:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-21:1455:standard:dune-part-three": "2026-12-21",
+        "elc:sun-city:2026-12-27:615:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:780:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:945:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:1125:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:1305:standard:dune-part-three": "2026-12-27"
       },
       "everHadSessions": true,
       "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\", \"City Stars Cinema\", \"Scene CFC\", \"Scene District 5\", \"Sun City Cinema\"], [\"GOLD\", \"IMAX\", \"MAX\", \"Premiere\", \"ScreenX\", \"Standard\"], false]",
@@ -793,7 +799,12 @@
         "elc:sun-city:2026-12-26:780:standard:ebenezer": "2026-12-26",
         "elc:sun-city:2026-12-26:945:standard:ebenezer": "2026-12-26",
         "elc:sun-city:2026-12-26:1125:standard:ebenezer": "2026-12-26",
-        "elc:sun-city:2026-12-26:1305:standard:ebenezer": "2026-12-26"
+        "elc:sun-city:2026-12-26:1305:standard:ebenezer": "2026-12-26",
+        "elc:sun-city:2026-12-27:615:standard:ebenezer": "2026-12-27",
+        "elc:sun-city:2026-12-27:780:standard:ebenezer": "2026-12-27",
+        "elc:sun-city:2026-12-27:945:standard:ebenezer": "2026-12-27",
+        "elc:sun-city:2026-12-27:1125:standard:ebenezer": "2026-12-27",
+        "elc:sun-city:2026-12-27:1305:standard:ebenezer": "2026-12-27"
       },
       "sceneSeeded": [
         "cfc",
@@ -1074,7 +1085,13 @@
         "elc:city-stars:2026-12-27:960:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-27:1140:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-27:1320:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:1500:standard:dune-part-three": "2026-12-27"
+        "elc:city-stars:2026-12-27:1500:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-21:1455:standard:dune-part-three": "2026-12-21",
+        "elc:sun-city:2026-12-27:615:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:780:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:945:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:1125:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city:2026-12-27:1305:standard:dune-part-three": "2026-12-27"
       },
       "sceneSeeded": [
         "cfc",
@@ -1726,7 +1743,20 @@
         "elc:city-stars:2026-12-27:1260:standard:avengers-doomsday": "2026-12-27",
         "elc:city-stars:2026-12-27:1320:standard:avengers-doomsday": "2026-12-27",
         "elc:city-stars:2026-12-27:1440:standard:avengers-doomsday": "2026-12-27",
-        "elc:city-stars:2026-12-27:1500:standard:avengers-doomsday": "2026-12-27"
+        "elc:city-stars:2026-12-27:1500:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:585:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:615:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:645:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:765:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:825:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:855:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:945:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:1020:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:1065:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:1125:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:1215:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:1275:standard:avengers-doomsday": "2026-12-27",
+        "elc:sun-city:2026-12-27:1305:standard:avengers-doomsday": "2026-12-27"
       },
       "sceneSeeded": [
         "cfc",
@@ -2128,6 +2158,12 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "theaters": [
+          "sun-city"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
         "theaters": [
@@ -2135,31 +2171,11 @@
           "city-stars"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
           "sun-city",
           "sun-city-vip",
-          "city-stars"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
-        "theaters": [
-          "sun-city",
           "city-stars"
         ]
       },
@@ -2172,6 +2188,13 @@
       },
       "ebenezer": {
         "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -2192,8 +2215,15 @@
           "city-stars"
         ]
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "theaters": [
           "sun-city",
           "city-stars"
@@ -2225,16 +2255,16 @@
       }
     },
     "buttons": {
-      "sun-city|hexed": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
+      "sun-city|hexed": false,
       "sun-city|avengers-doomsday": true,
-      "sun-city|bury-the-devil": false,
-      "sun-city|lela-bazit-khalis-arabic": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|ebenezer": false,
+      "sun-city|hadoota-arabic": true,
       "sun-city|dune-part-three": true,
       "sun-city|crypto-arabic": false,
-      "sun-city|hadoota-arabic": true,
+      "sun-city|lela-bazit-khalis-arabic": false,
+      "sun-city|bury-the-devil": false,
       "sun-city|grin": false,
       "sun-city|above-the-below": false,
       "sun-city-vip|avengers-doomsday": true,
@@ -2256,7 +2286,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-21T01:30:23+00:00"
+    "lastRead": "2026-12-21T01:40:37+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2297,5 +2327,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-21T01:33:56+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-21T01:40:37+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
