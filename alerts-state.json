@@ -954,7 +954,12 @@
         "elc:sun-city:2026-12-27:780:standard:dune-part-three": "2026-12-27",
         "elc:sun-city:2026-12-27:945:standard:dune-part-three": "2026-12-27",
         "elc:sun-city:2026-12-27:1125:standard:dune-part-three": "2026-12-27",
-        "elc:sun-city:2026-12-27:1305:standard:dune-part-three": "2026-12-27"
+        "elc:sun-city:2026-12-27:1305:standard:dune-part-three": "2026-12-27",
+        "elc:sun-city-vip:2026-12-28:615:vip:dune-part-three": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:780:vip:dune-part-three": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:945:vip:dune-part-three": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:1125:vip:dune-part-three": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:1305:vip:dune-part-three": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -1455,7 +1460,16 @@
         "0028-568446": "2026-12-23",
         "0028-568449": "2026-12-23",
         "0047-276978": "2026-12-23",
-        "0028-568431": "2026-12-22"
+        "0028-568431": "2026-12-22",
+        "elc:sun-city-vip:2026-12-28:585:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:615:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:765:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:825:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:945:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:1020:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:1125:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:1215:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:1305:vip:avengers-doomsday": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -1489,9 +1503,9 @@
     "lastSentDate": "2026-12-21"
   },
   "offset": 601723994,
-  "failures": 1,
+  "failures": 0,
   "warned": false,
-  "lastError": "2026-12-21T22:30:41+00:00 - failed to fetch https://egy.voxcinemas.com/showtimes after 3 attempts: HTTP 403",
+  "lastError": null,
   "trackingSince": "2026-10-29T02:23:15+00:00",
   "posters": {
     "bts-world-tour-arirang-in-s-o-paulo-delayed": "https://assets.voxcinemas.com/posters/P_HO00013745_1792240609627.jpg",
@@ -1986,7 +2000,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-21T22:20:21+00:00"
+    "lastRead": "2026-12-21T22:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2027,5 +2041,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-21T22:20:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-21T22:40:20+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
