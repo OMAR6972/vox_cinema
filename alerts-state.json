@@ -1761,7 +1761,8 @@
         "elc:sun-city:2026-12-27:1125:standard:avengers-doomsday": "2026-12-27",
         "elc:sun-city:2026-12-27:1215:standard:avengers-doomsday": "2026-12-27",
         "elc:sun-city:2026-12-27:1275:standard:avengers-doomsday": "2026-12-27",
-        "elc:sun-city:2026-12-27:1305:standard:avengers-doomsday": "2026-12-27"
+        "elc:sun-city:2026-12-27:1305:standard:avengers-doomsday": "2026-12-27",
+        "0047-276948": "2026-12-21"
       },
       "sceneSeeded": [
         "cfc",
@@ -2298,7 +2299,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-21T09:00:22+00:00"
+    "lastRead": "2026-12-21T09:10:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2339,5 +2340,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-21T09:00:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-21T09:10:18+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
