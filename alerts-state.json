@@ -3169,12 +3169,6 @@
           "americana"
         ]
       },
-      "dept-q": {
-        "title": "Dept. Q",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "matloub-aaeleyan": {
         "title": "Matloub Aaeleyan",
         "theaters": [
@@ -3206,7 +3200,6 @@
       "sun-city|a-mouse-hunt-for-christmas": false,
       "sun-city|jumanji-open-world": true,
       "sun-city|al-deif-rakam-11": false,
-      "sun-city|dept-q": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": true,
       "sun-city-vip|jumanji-open-world": true,
@@ -3250,7 +3243,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T21:30:20+00:00"
+    "lastRead": "2026-12-22T21:40:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3385,15 +3378,15 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3410,14 +3403,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3429,6 +3414,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -3453,7 +3446,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T21:30:20+00:00"
+    "lastRead": "2026-12-22T21:40:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {

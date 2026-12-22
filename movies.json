@@ -1184,23 +1184,6 @@
       }
     },
     {
-      "slug": "dept-q",
-      "title": "Dept. Q",
-      "status": "now",
-      "poster": null,
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "expByCinema": {
-        "Sun City Cinema": [
-          "Standard"
-        ]
-      }
-    },
-    {
       "slug": "matloub-aaeleyan",
       "title": "Matloub Aaeleyan",
       "status": "now",
