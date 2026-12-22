@@ -156,7 +156,8 @@ def _who(plan):
         for key in ("sessions", "matches", "others"):
             for s in blk.get(key) or []:
                 sid = str(s.get("id", ""))
-                names.add(s["cinema"] if sid.startswith("elc:") else "Scene" if sid.startswith("scene:") else "VOX")
+                names.add(s["cinema"] if sid.startswith("elc:") else "Scene" if sid.startswith("scene:") else
+                          "Renaissance" if sid.startswith("rns:") else "VOX")
     return " and ".join(sorted(names, reverse=True)) or "VOX"
 
 

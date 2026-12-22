@@ -36,7 +36,8 @@ def main() -> int:
                  owner_chat_id=os.environ.get("TELEGRAM_CHAT_ID"),
                  discord_url=os.environ.get("DISCORD_WEBHOOK_URL"), channels=channels,
                  scene_fetch=lambda url, xhr=False: fetch_page(url, SCENE_HEADERS if xhr else VOX_HEADERS),
-                 elc=ElcinemaClient())
+                 elc=ElcinemaClient(),
+                 rns_fetch=lambda url: fetch_page(url, VOX_HEADERS))
     try:
         if os.environ.get("VOX_TEST"):
             for p in eng.people:
