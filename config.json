@@ -180,11 +180,7 @@
       ],
       "cinemas": [
         "City Centre Almaza",
-        "City Centre Alexandria",
-        "Scene CFC",
-        "Sun City Cinema",
-        "Scene District 5",
-        "City Stars Cinema"
+        "City Centre Alexandria"
       ],
       "dates": [],
       "weekdays": [],
@@ -252,9 +248,6 @@
         "discord"
       ],
       "cinemas": [
-        "Sun City Cinema",
-        "Scene CFC",
-        "City Stars Cinema",
         "City Centre Almaza"
       ],
       "dates": [],
