@@ -690,7 +690,7 @@
         "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28"
       },
       "everHadSessions": true,
-      "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\"], [\"GOLD\", \"IMAX\", \"MAX\", \"Premiere\", \"ScreenX\", \"Standard\"], false]",
+      "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\"], [\"IMAX\"], false]",
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -1125,7 +1125,7 @@
         "rns-semouha",
         "rns-zagazig"
       ],
-      "filters": "[[\"City Centre Almaza\"], [], false]",
+      "filters": "[[\"City Centre Almaza\"], [\"IMAX\"], false]",
       "everHadSessions": true
     },
     "avengers-doomsday-infinity-vision-pb1c23": {
@@ -2858,7 +2858,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T18:30:21+00:00"
+    "lastRead": "2026-12-22T18:31:44+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2931,7 +2931,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T18:30:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T18:31:44+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -2948,7 +2948,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -2973,11 +2973,11 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
-          "dandy"
+          "san-stefano"
         ]
       },
       "the-cat-in-the-hat": {
@@ -2986,22 +2986,22 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty",
-          "san-stefano"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty",
-          "san-stefano"
+          "dandy"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3051,6 +3051,6 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T18:20:26+00:00"
+    "lastRead": "2026-12-22T18:31:44+00:00"
   }
 }
