@@ -11,6 +11,7 @@ from pathlib import Path
 
 from . import discord as D
 from . import formatter as F
+from . import friend
 from . import elcinema, renaissance, scene
 from .matcher import day_wanted, evaluate, has_day_pref, sessions_for_watch
 from .vox import (parse_coming_soon, parse_filters, parse_listing_titles, parse_posters, parse_showtimes_page,
@@ -23,7 +24,8 @@ ROOT = Path(__file__).resolve().parent.parent
 HELP = ("🎬 <b>VOX Alerts</b>\nI watch VOX Cinemas Egypt and Scene Cinemas (CFC and District 5) and message you the "
         "moment the movies you track get showtimes, plus a roundup whenever something new comes out.\n\n"
         "/movies - every movie showing now and coming soon, with Track / Stop buttons\n"
-        "/status - what I'm tracking for you\n\n"
+        "/status - what I'm tracking for you\n"
+        "/settings - choose cinemas, screen types, days and times for each movie\n\n"
         "⏳ " + F.WAIT_NOTE)
 LEGACY_NEWS = ("newWeek", "newMovies", "comingSoon")
 
@@ -229,7 +231,7 @@ class Engine:
             hit = pending.pop(h, None) if h else None
             if hit:
                 self.state["links"][p["id"]] = hit["chat"]
-                self.tg.send(hit["chat"], F.welcome_text(F.first_name(p)))
+                self.tg.send(hit["chat"], F.welcome_text(F.first_name(p)), friend.keyboard(self, p, hit["chat"]))
         for h in [k for k, v in pending.items() if v.get("at", 0) < cutoff]:
             del pending[h]
         if not pending:
@@ -260,6 +262,11 @@ class Engine:
 
     def handle_update(self, u):
         msg = u.get("message")
+        if msg and msg.get("web_app_data"):
+            p = self._by_chat(msg["chat"]["id"])
+            if p:
+                doc = read_json(self.root / "movies.json", {"movies": []})
+                friend.apply(self, p, msg["chat"]["id"], msg["web_app_data"].get("data") or "", doc)
         if msg and msg.get("text"):
             chat = msg["chat"]
             parts = msg["text"].strip().split()
@@ -270,7 +277,7 @@ class Engine:
                 if p:
                     self.state["links"][p["id"]] = chat["id"]
                     name = F.first_name(p)
-                    self.tg.send(chat["id"], F.welcome_text(name))
+                    self.tg.send(chat["id"], F.welcome_text(name), friend.keyboard(self, p, chat["id"]))
                 elif arg:
                     # A real invite code the bot doesn't know YET (the person was added but not saved before they
                     # pressed Start). Remember it; the next run links them as soon as the person is saved.
@@ -282,7 +289,14 @@ class Engine:
                     self.tg.send(chat["id"], F.NO_INVITE_TEXT)
             elif cmd == "/status":
                 p = self._by_chat(chat["id"])
-                self.tg.send(chat["id"], self.status_text(p) if p else F.NO_INVITE_TEXT)
+                self.tg.send(chat["id"], self.status_text(p) if p else F.NO_INVITE_TEXT,
+                             friend.keyboard(self, p, chat["id"]) if p else None)
+            elif cmd == "/settings":
+                p = self._by_chat(chat["id"])
+                if p:
+                    self.tg.send(chat["id"], F.SETTINGS_TEXT, friend.keyboard(self, p, chat["id"]))
+                else:
+                    self.tg.send(chat["id"], F.NO_INVITE_TEXT)
             elif cmd == "/movies":
                 p = self._by_chat(chat["id"])
                 if p:
@@ -324,7 +338,8 @@ class Engine:
             self.tell_admin(p, f"ℹ️ {p.get('name')} {'booked' if action == 'booked' else 'stopped tracking'} {w['title']}.")
         self.tg.answer_callback(qid, "Done")
         if not already:  # tapped several times while waiting: answer once
-            self.tg.send(chat_id, F.esc(F.booked_text(w["title"]) if action == "booked" else F.stopped_text(w["title"])))
+            self.tg.send(chat_id, F.esc(F.booked_text(w["title"]) if action == "booked" else F.stopped_text(w["title"])),
+                         friend.keyboard(self, p, chat_id))
 
     def _track(self, p, slug, chat_id, qid):
         watches = self.config.setdefault("watches", [])
@@ -346,6 +361,9 @@ class Engine:
         self.config_dirty = True
         self.tell_admin(p, f"ℹ️ {p.get('name')} is now tracking {title}.")
         self.tg.answer_callback(qid, "Tracking ✅")
+        kb = friend.keyboard(self, p, chat_id)
+        if kb:
+            self.tg.send(chat_id, F.track_done_text(title), kb, silent=True)
 
     def _roundup_off(self, p, chat_id, qid):
         was_on = roundup_on(p)
@@ -396,7 +414,7 @@ class Engine:
             if p.get("active") is False or not cid:
                 continue
             try:
-                self.tg.send(cid, F.announce_text(F.first_name(p)))
+                self.tg.send(cid, F.announce_text(F.first_name(p)), friend.keyboard(self, p, cid))
             except Exception as e:
                 log.warning("could not send the update note to %s: %s", p.get("name"), e)
 

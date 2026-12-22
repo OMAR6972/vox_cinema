@@ -30,6 +30,7 @@ class Telegram:
             self.api("setMyCommands", {"commands": [
                 {"command": "movies", "description": "Movies on now and coming soon: track or stop"},
                 {"command": "status", "description": "What am I tracking for you?"},
+                {"command": "settings", "description": "Your cinemas, screen types, days and times"},
                 {"command": "help", "description": "How this works"},
             ]})
         except RuntimeError:
@@ -44,8 +45,8 @@ class Telegram:
                     "link_preview_options": {"is_disabled": True}}
             if silent or n > 0:
                 body["disable_notification"] = True
-            if buttons and n == len(pieces) - 1:
-                body["reply_markup"] = {"inline_keyboard": buttons}
+            if buttons and n == len(pieces) - 1:   # a list = buttons under the message; a dict = a keyboard
+                body["reply_markup"] = buttons if isinstance(buttons, dict) else {"inline_keyboard": buttons}
             result = self.api("sendMessage", body)
         return result
 

@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>My movies</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<style>
+:root{
+  --bg:#eef5fc;--panel:#ffffff;--panel2:#e6f0fb;--fg:#10243a;--mute:#5a7088;--line:#d5e3f3;
+  --acc:#2f80d6;--acc-fg:#ffffff;--ok:#16803c;--bad:#c23b3b;--glow:rgba(47,128,214,.12);
+  --display:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;--body:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0d1824;--panel:#14263a;--panel2:#1b3149;--fg:#eaf3fc;--mute:#97aec6;--line:#25405c;
+  --acc:#6db4f5;--acc-fg:#06223e;--ok:#5fd68f;--bad:#ff9a92;--glow:rgba(109,180,245,.15);}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 var(--body);
+  padding-block:max(18px,env(safe-area-inset-top)) 40px;
+  padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right))}
+main{max-width:1180px;margin:0 auto;display:grid;gap:18px}
+[hidden]{display:none!important}
+h1,h2,h3{font-family:var(--display);margin:0;letter-spacing:-.02em}
+h1{font-size:1.9rem;font-weight:700}
+h2{font-size:1.2rem;font-weight:700}
+p{margin:0}
+.mute{color:var(--mute);font-size:.92rem}
+button,input,select{font:inherit;color:inherit}
+button{border:1px solid var(--line);background:var(--panel2);border-radius:12px;padding:9px 15px;cursor:pointer;font-weight:500;min-height:42px}
+button:hover{border-color:var(--mute)}
+button.primary{background:var(--acc);color:var(--acc-fg);border-color:var(--acc);font-weight:700}
+button.ghost{background:none}
+button.link{background:none;border:0;color:var(--acc);padding:4px 8px;min-height:0}
+input[type=text],input[type=password],input[type=date],input[type=time],input[type=number],input[type=search],select{
+  width:100%;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--panel);color:var(--fg);min-height:44px}
+input::placeholder{color:var(--mute)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>*{min-width:0}
+.between{justify-content:space-between}
+.head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.pill{display:inline-flex;gap:8px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:.88rem}
+.tabs{display:flex;gap:6px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:5px;width:max-content;max-width:100%}
+.tabs button{border:0;background:none;min-height:40px}
+.tabs button[aria-pressed=true]{background:var(--acc);color:var(--acc-fg);font-weight:700}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;gap:12px;box-shadow:0 1px 3px rgba(20,60,110,.06)}
+
+/* poster cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+@media (max-width:560px){.grid{grid-template-columns:repeat(2,1fr);gap:12px}.mc .act{flex-direction:column}}
+.mc{box-shadow:0 1px 3px rgba(20,60,110,.07);background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.mc.paused{opacity:.55}
+.poster{aspect-ratio:7/10;background:var(--panel2);position:relative;overflow:hidden}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;display:block;background:var(--panel2)}
+.poster .nop{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:16px;text-align:center;background:linear-gradient(160deg,var(--panel2),var(--glow));color:var(--mute)}
+.poster .nop svg{font-size:2.4rem;color:var(--acc);opacity:.8}
+.poster .nop b{font:700 .95rem/1.25 var(--display);color:var(--fg);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.poster .nop small{font-size:.75rem}
+.brand{display:flex;align-items:center;gap:12px}
+.logo{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--acc);color:var(--acc-fg);font-size:1.5rem}
+.warn{color:#b45309}.ico{vertical-align:-.2em}
+.mc .body{padding:10px 12px 12px;display:grid;gap:6px;flex:1}
+.mc .t{font-weight:700;line-height:1.15}
+.mc .s{font-size:.8rem;color:var(--mute);line-height:1.35}
+.mc .who{font-size:.78rem;color:var(--mute)}
+.mc .act{display:flex;gap:6px;margin-top:auto;flex-wrap:wrap}
+.mc .act button{flex:1;padding:7px 8px;min-height:38px;font-size:.88rem}
+.badge{position:absolute;top:8px;left:8px;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:99px;padding:2px 9px;font-size:.72rem;font-weight:700}
+.add{border:2px dashed var(--line);background:none;display:grid;place-items:center;min-height:220px;color:var(--mute);font-weight:700;cursor:pointer;border-radius:18px}
+.add:hover{border-color:var(--acc);color:var(--acc)}
+.add span{font-size:2.2rem;line-height:1;display:block;text-align:center}
+
+/* switch */
+.sw{position:relative;display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:.85rem;user-select:none}
+.sw input{position:absolute;opacity:0;width:0;height:0}
+.sw i{width:38px;height:22px;border-radius:99px;background:var(--line);position:relative;transition:.15s;flex:none}
+.sw i::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:var(--panel);transition:.15s}
+.sw input:checked+i{background:var(--acc)}
+.sw input:checked+i::after{left:19px;background:#fff}
+.sw input:focus-visible+i{outline:2px solid var(--acc);outline-offset:2px}
+
+/* modal */
+.veil{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:30;display:flex;align-items:flex-end;justify-content:center}
+.sheet{background:var(--bg);width:100%;max-width:720px;max-height:92dvh;overflow:auto;border-radius:22px 22px 0 0;padding:18px max(16px,env(safe-area-inset-left)) calc(24px + env(safe-area-inset-bottom));display:grid;gap:16px;align-content:start}
+@media (min-width:760px){.veil{align-items:center}.sheet{border-radius:22px}}
+.step{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:10px}
+.step h3{font-size:1.02rem;display:flex;gap:10px;align-items:center}
+.step .n{width:26px;height:26px;border-radius:50%;background:var(--acc);color:var(--acc-fg);display:grid;place-items:center;font-size:.85rem;flex:none}
+.eg{color:var(--mute);font-size:.88rem;background:var(--panel2);border-radius:10px;padding:7px 10px}
+.eg b{color:var(--fg)}
+.opts{display:grid;gap:8px}
+.tog{display:flex;gap:10px;align-items:flex-start;padding:8px 2px}
+.tog input{margin-top:4px;width:18px;height:18px;accent-color:var(--acc);flex:none}
+.tog small{display:block;color:var(--mute)}
+.chip{display:inline-flex;gap:6px;align-items:center;background:var(--panel2);border:1px solid var(--line);border-radius:99px;padding:5px 12px;font-size:.9rem;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--acc);color:var(--acc-fg);border-color:var(--acc);font-weight:700}
+.chip.x button{background:none;border:0;padding:0 2px;min-height:0}
+.who-chip{display:inline-flex;gap:8px;align-items:center;padding:4px 14px 4px 4px;border-radius:99px;border:1px solid var(--line);background:var(--panel2);cursor:pointer}
+.who-chip .av{width:30px;height:30px;border-radius:50%;background:var(--line);display:grid;place-items:center;font-weight:800;font-size:.85rem}
+.who-chip[aria-pressed=true]{border-color:var(--acc);background:var(--glow)}
+.who-chip[aria-pressed=true] .av{background:var(--acc);color:var(--acc-fg)}
+
+.pc .pa{aspect-ratio:3/2;display:grid;place-items:center;background:linear-gradient(160deg,var(--panel2),var(--glow))}
+.pc .av2{width:64px;height:64px;font-size:1.6rem}
+/* picker */
+.pick{cursor:pointer;text-align:left;padding:0;border-radius:14px;overflow:hidden;background:var(--panel);border:1px solid var(--line);min-height:0;display:block;width:100%}
+.pick .p{aspect-ratio:7/10}
+.pick .nm{padding:7px 9px;font-size:.82rem;font-weight:700;line-height:1.2}
+.pick:hover{border-color:var(--acc)}
+
+/* people */
+.person{display:grid;gap:10px}
+.av2{width:44px;height:44px;border-radius:50%;background:var(--acc);color:var(--acc-fg);display:grid;place-items:center;font:800 1.1rem var(--display);flex:none}
+.linkbox{background:var(--panel2);border-radius:12px;padding:10px 12px;font-size:.85rem;word-break:break-all}
+
+/* action bar: small buttons in the top bar */
+button.sm{min-height:36px;padding:6px 14px;font-size:.9rem;border-radius:10px}
+header.head{position:sticky;top:0;z-index:20;background:var(--bg);padding:10px 0;margin-top:-10px;align-items:center}
+.toast{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:40;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:9px 16px;box-shadow:0 6px 24px rgba(0,0,0,.25);max-width:min(560px,92vw);flex:none;min-height:0}
+.toast:empty{display:none}
+.msg{font-size:.9rem;min-height:1.2em;flex:1 1 100%}
+.msg.ok{color:var(--ok)}.msg.bad{color:var(--bad)}
+.dot{width:9px;height:9px;border-radius:50%;background:var(--mute)}
+.dot.g{background:var(--ok)}.dot.r{background:var(--bad)}.dot.y{background:#e0a61a}
+body{background:linear-gradient(180deg,var(--bg),var(--bg))}
+</style>
+</head>
+<body>
+<main id="app"><p class="mute">Loading…</p></main>
+<script>
+"use strict";
+/* A friend's own settings, opened from the bot's "My movies" button. No key, no server: Save hands the choice to
+   the bot through Telegram. The cinema helpers are the same as in index.html. */
+var WD = ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"];
+var S = { movies: [], cinemas: [], expBy: {}, mine: [], w: null };
+var TG = (window.Telegram || {}).WebApp;
+function $(id) { return document.getElementById(id); }
+function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
+function pretty(d) { var p = d.split("-"); return WD[new Date(+p[0], p[1] - 1, +p[2]).getDay()] + " " + (+p[2]) + "/" + (+p[1]); }
+function pt(t) { var p = t.split(":"), h = +p[0]; return ((h % 12) || 12) + ":" + p[1] + (h >= 12 ? " PM" : " AM"); }
+function isScene(c) { return /^Scene /.test(c); }
+function isRns(c) { return /^Renaissance /.test(c); }
+function isElc(c) { return /^(Sun City|City Stars|Americana Plaza) Cinema$/.test(c); }
+function chainOf(c) {
+  if (/^Scene /.test(c)) return "Scene";
+  if (/^Renaissance /.test(c)) return "Renaissance";
+  if (c === "Americana Plaza Cinema") return "Premiere";
+  if (/^City Centre |^Mall of Egypt$/.test(c)) return "VOX";
+  return c.replace(/ Cinema$/, "");
+}
+function branchName(c) { return c.replace(/^(Scene|Renaissance) /, "").replace(/^City Centre /, "").replace(/ Cinema$/, ""); }
+function srcOf(m) { return m && m.sources && m.sources.length ? m.sources : ["vox"]; }
+function cinemasFor(m, w) {
+  var src = srcOf(m), out = [];
+  S.cinemas.forEach(function (c) {
+    if (isScene(c)) { if (src.indexOf("scene") >= 0 && (!m.sceneCinemas || m.sceneCinemas.indexOf(c) >= 0)) out.push(c); }
+    else if (isRns(c)) { if (src.indexOf("rns") >= 0 && (!m.rnsCinemas || m.rnsCinemas.indexOf(c) >= 0)) out.push(c); }
+    else if (isElc(c)) { if (src.indexOf("elc") >= 0 && (!m.elcCinemas || m.elcCinemas.indexOf(c) >= 0)) out.push(c); }
+    else if (src.indexOf("vox") >= 0) out.push(c);
+  });
+  (w.cinemas || []).forEach(function (c) { if (out.indexOf(c) < 0) out.push(c); }); /* keep ticked ones so they can be unticked */
+  return out;
+}
+function otherNames(m) { return (m.sceneCinemas || []).concat(m.elcCinemas || [], m.rnsCinemas || []); }
+function toggleIn(arr, v) { var k = arr.indexOf(v); if (k >= 0) arr.splice(k, 1); else arr.push(v); }
+function addRange(list, fromId, toId, ordered) {
+  var a = $(fromId).value, b = $(toId).value;
+  if (!a || !b) return;
+  if (ordered && b < a) { var t = a; a = b; b = t; }   /* dates typed backwards; a time range may cross midnight */
+  if (!list.some(function (r) { return r[0] === a && r[1] === b; })) list.push([a, b]);
+  $(fromId).value = ""; $(toId).value = "";
+}
+
+function movie(slug) { return S.movies.find(function (m) { return m.slug === slug; }); }
+function readMine() {
+  var d = new URLSearchParams(location.search).get("d");
+  if (!d) return [];
+  try {
+    var bin = atob(d.replace(/-/g, "+").replace(/_/g, "/"));
+    return JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, function (c) { return c.charCodeAt(0); })));
+  } catch (e) { return []; }
+}
+function summary(w) {
+  var days = (w.dates || []).map(pretty).concat((w.dateRanges || []).map(function (r) { return pretty(r[0]) + " to " + pretty(r[1]); }));
+  if ((w.weekdays || []).length) days.push("every " + w.weekdays.map(function (d) { return WD[d]; }).join("/"));
+  var time = (w.timeRanges || []).length ? w.timeRanges.map(function (r) { return pt(r[0]) + " to " + pt(r[1]); }).join(", ")
+    : (w.times || []).length ? "around " + w.times.map(pt).join("/") : "Any time";
+  var bits = [days.join(", ") || "Any day", time, (w.cinemas || []).join(", ").replace(/City Centre /g, "") || "Any cinema"];
+  if ((w.experiences || []).length) bits.push(w.experiences.join(", "));
+  return bits.join(" · ");
+}
+
+function home() {
+  S.w = null;
+  $("app").innerHTML = '<h1>My movies</h1>' +
+    (S.mine.map(function (w, i) { return '<button type="button" class="step" data-mine="' + i + '" style="text-align:left"><b>' + esc(w.title) + '</b><br><span class="mute">' + esc(summary(w)) + '</span></button>'; }).join("") || '<p class="mute">You are not tracking any movie yet.</p>') +
+    '<h2>Add a movie</h2><input type="search" id="q" placeholder="Search movies…" autocomplete="off"><div id="found" style="display:grid;gap:8px"></div>';
+  function paint() {
+    var q = $("q").value.trim().toLowerCase();
+    var mine = S.mine.map(function (w) { return w.slug; });
+    $("found").innerHTML = S.movies.filter(function (m) { return mine.indexOf(m.slug) < 0 && (!q || m.title.toLowerCase().indexOf(q) >= 0); })
+      .map(function (m) { return '<button type="button" data-add="' + esc(m.slug) + '" style="text-align:left">' + esc(m.title) + (m.status === "soon" ? ' <span class="mute">· soon</span>' : "") + '</button>'; }).join("");
+  }
+  $("q").addEventListener("input", paint); paint(); scrollTo(0, 0);
+}
+
+function chip(attr, val, on, label) { return '<button type="button" class="chip" ' + attr + '="' + esc(val) + '" aria-pressed="' + on + '">' + label + '</button>'; }
+function edit(w, isNew) {
+  S.w = w;
+  ["cinemas","experiences","dates","dateRanges","weekdays","times","timeRanges"].forEach(function (k) { w[k] = w[k] || []; });
+  S.cins = cinemasFor(movie(w.slug), w);
+  $("app").innerHTML =
+    '<div class="row between"><h2>' + esc(w.title) + '</h2><button type="button" class="ghost" id="back">Back</button></div>' +
+    '<div class="step"><h3><span class="n">1</span>Which days?</h3><p class="eg">Leave empty for <b>any day</b>.</p>' +
+      '<div class="row">' + WD.map(function (n, d) { return chip("data-wd", d, w.weekdays.indexOf(d) >= 0, n); }).join("") + '</div>' +
+      '<div class="row"><input type="date" id="e_date" style="max-width:200px"><button type="button" id="e_addDate">Add date</button></div>' +
+      '<div class="row"><label class="mute">From <input type="date" id="e_dfrom" style="max-width:180px"></label><label class="mute">To <input type="date" id="e_dto" style="max-width:180px"></label><button type="button" id="e_addDates">Add range</button></div>' +
+      '<div class="row" id="e_dates"></div></div>' +
+    '<div class="step"><h3><span class="n">2</span>What time?</h3><p class="eg">Leave empty for <b>any time</b>. <b>Around a time</b> still lists the other times too. <b>Between two times</b> sends only shows in that range.</p>' +
+      '<select id="e_tmode" style="max-width:240px"><option value="near">Around a time</option><option value="range"' + (w.timeRanges.length ? " selected" : "") + '>Only between two times</option></select>' +
+      '<div class="row" id="e_near"><input type="time" id="e_time" style="max-width:160px"><button type="button" id="e_addTime">Add time</button>' +
+      '<select id="e_flex" style="max-width:180px">' + [15, 30, 60, 90, 120].map(function (n) { return '<option value="' + n + '"' + (n === (w.flex || 30) ? " selected" : "") + '>± ' + n + ' min</option>'; }).join("") + '</select></div>' +
+      '<div class="row" id="e_range"><label class="mute">From <input type="time" id="e_tfrom" style="max-width:150px"></label><label class="mute">To <input type="time" id="e_tto" style="max-width:150px"></label><button type="button" id="e_addRange">Add range</button></div>' +
+      '<div class="row" id="e_times"></div></div>' +
+    '<div class="step"><h3><span class="n">3</span>Which cinema?</h3><p class="eg">Pick the cinema, then the branch. Add nothing for <b>any</b> of them.</p>' +
+      '<div class="row"><select id="e_chain" style="max-width:220px"></select><select id="e_branch" style="max-width:260px" hidden></select></div><div class="row" id="e_cin"></div></div>' +
+    '<div class="step"><h3><span class="n">4</span>Which screen type?</h3><p class="eg">Tap nothing for <b>every</b> type.</p><div class="row" id="e_exp"></div></div>' +
+    '<div class="step"><h3><span class="n">5</span>Extras</h3>' +
+      '<label class="tog"><input type="checkbox" id="e_sold"' + (w.includeSoldOut ? " checked" : "") + '><span>Include sold-out times</span></label>' +
+      '<label class="tog"><input type="checkbox" id="e_now"' + (isNew ? " checked" : "") + '><span>Send me what’s out right now</span></label></div>' +
+    '<p class="mute">After saving, this screen closes. The bot confirms in the chat in about a minute.</p>' +
+    '<button type="button" class="primary" id="e_ok">Save</button>' + (isNew ? "" : '<button type="button" id="e_stop">Stop tracking this movie</button>') +
+    '<p class="msg" id="e_msg"></p>';
+  paintChips(); paintCinemas(""); paintExps(); scrollTo(0, 0);
+}
+function paintExps() {
+  var w = S.w, mine = (movie(w.slug) || {}).expByCinema || {};
+  var cins = w.cinemas.length ? w.cinemas : S.cins;
+  var now = {}, all = {};
+  cins.forEach(function (n) {
+    (mine[n] || S.expBy[n] || []).forEach(function (c) { (now[c] = now[c] || []).push(n); });
+    (S.expBy[n] || []).concat(mine[n] || []).forEach(function (c) { all[c] = 1; });
+  });
+  w.experiences.forEach(function (c) { now[c] = now[c] || []; });   /* something already ticked stays visible */
+  function chip(c, where) {
+    return '<button type="button" class="chip" data-exp="' + esc(c) + '" aria-pressed="' + (w.experiences.indexOf(c) >= 0) + '">' + esc(c) +
+      (cins.length > 1 && where && where.length ? ' <small style="opacity:.65">· ' + esc(where.join(", ")) + '</small>' : '') + '</button>';
+  }
+  var first = Object.keys(now).sort(), rest = Object.keys(all).filter(function (c) { return !now[c]; }).sort();
+  $("e_exp").innerHTML = first.map(function (c) { return chip(c, now[c]); }).join("") +
+    (rest.length ? '<p class="mute" style="flex-basis:100%">Not showing this movie there right now (tick one to hear when it does):</p>' + rest.map(function (c) { return chip(c); }).join("") : "") ||
+    '<span class="mute">Screen types appear after the bot’s first check.</span>';
+}
+function paintCinemas(chain) {
+  var w = S.w, cins = S.cins, chains = [];
+  cins.forEach(function (c) { if (chains.indexOf(chainOf(c)) < 0) chains.push(chainOf(c)); });
+  $("e_chain").innerHTML = '<option value="">Add a cinema…</option>' + chains.map(function (n) { return '<option' + (n === chain ? " selected" : "") + '>' + esc(n) + '</option>'; }).join("");
+  var list = chain ? cins.filter(function (c) { return chainOf(c) === chain; }) : [];
+  var left = list.filter(function (c) { return w.cinemas.indexOf(c) < 0; });
+  $("e_branch").hidden = !chain;
+  $("e_branch").innerHTML = '<option value="">' + (left.length ? "Choose a branch…" : "All branches added") + '</option>' +
+    (left.length > 1 ? '<option value="*">All ' + esc(chain) + ' branches</option>' : '') +
+    left.map(function (c) { return '<option value="' + esc(c) + '">' + esc(branchName(c)) + '</option>'; }).join("");
+  $("e_cin").innerHTML = w.cinemas.map(function (c, k) {
+    var full = branchName(c) === chainOf(c) ? chainOf(c) : chainOf(c) + " · " + branchName(c);
+    return '<span class="chip x">' + esc(full) + ' <button type="button" data-rc="' + k + '" aria-label="remove">×</button></span>';
+  }).join("") || '<span class="mute">Any cinema</span>';
+  if ($("e_exp").innerHTML) paintExps();
+}
+function paintChips() {
+  var w = S.w;
+  function x(text, attr, k) { return '<span class="chip x">' + esc(text) + ' <button type="button" ' + attr + '="' + k + '" aria-label="remove">×</button></span>'; }
+  var range = $("e_tmode").value === "range";
+  $("e_near").hidden = range; $("e_range").hidden = !range;
+  $("e_dates").innerHTML = w.dates.map(function (d, k) { return x(pretty(d), "data-rd", k); }).join("") +
+    w.dateRanges.map(function (r, k) { return x(pretty(r[0]) + " to " + pretty(r[1]), "data-rdr", k); }).join("");
+  $("e_times").innerHTML = range ? w.timeRanges.map(function (r, k) { return x(pt(r[0]) + " to " + pt(r[1]), "data-rtr", k); }).join("")
+    : w.times.map(function (t, k) { return x(pt(t), "data-rt", k); }).join("");
+}
+
+function send(data) {
+  var text = JSON.stringify(data);
+  if (!TG || !TG.initDataUnsafe || !TG.sendData) { $("e_msg").textContent = "Open this from the bot: tap ⚙️ My movies under the chat."; return; }
+  if (new TextEncoder().encode(text).length > 4096) { $("e_msg").textContent = "That is too many choices at once. Remove some."; return; }
+  TG.sendData(text);   /* closes this screen; the bot answers in the chat */
+}
+$("app").addEventListener("change", function (e) {
+  var w = S.w, v = e.target.value;
+  if (!w) return;
+  function add(c) { if (w.cinemas.indexOf(c) < 0) w.cinemas.push(c); }
+  if (e.target.id === "e_tmode") paintChips();
+  if (e.target.id === "e_chain") {
+    var list = S.cins.filter(function (c) { return chainOf(c) === v; });
+    if (list.length === 1 && branchName(list[0]) === v) { add(list[0]); paintCinemas(""); }
+    else paintCinemas(v);
+  } else if (e.target.id === "e_branch" && v) {
+    var chain = $("e_chain").value;
+    if (v === "*") S.cins.forEach(function (c) { if (chainOf(c) === chain) add(c); }); else add(v);
+    paintCinemas(chain);
+  }
+});
+$("app").addEventListener("click", function (e) {
+  var b = e.target.closest("button"); if (!b) return;
+  var v, w = S.w;
+  if ((v = b.getAttribute("data-mine")) != null) return edit(JSON.parse(JSON.stringify(S.mine[+v])), false);
+  if ((v = b.getAttribute("data-add")) != null) return edit({ slug: v, title: movie(v).title, flex: 30 }, true);
+  if (!w) return;
+  if (b.id === "back") return home();
+  if ((v = b.getAttribute("data-wd")) != null) { toggleIn(w.weekdays, +v); b.setAttribute("aria-pressed", w.weekdays.indexOf(+v) >= 0); }
+  else if ((v = b.getAttribute("data-exp")) != null) { toggleIn(w.experiences, v); b.setAttribute("aria-pressed", w.experiences.indexOf(v) >= 0); }
+  else if ((v = b.getAttribute("data-rc")) != null) { w.cinemas.splice(+v, 1); paintCinemas($("e_chain").value); }
+  else if ((v = b.getAttribute("data-rd")) != null) { w.dates.splice(+v, 1); paintChips(); }
+  else if ((v = b.getAttribute("data-rt")) != null) { w.times.splice(+v, 1); paintChips(); }
+  else if ((v = b.getAttribute("data-rdr")) != null) { w.dateRanges.splice(+v, 1); paintChips(); }
+  else if ((v = b.getAttribute("data-rtr")) != null) { w.timeRanges.splice(+v, 1); paintChips(); }
+  else if (b.id === "e_addDates") { addRange(w.dateRanges, "e_dfrom", "e_dto", true); paintChips(); }
+  else if (b.id === "e_addRange") { addRange(w.timeRanges, "e_tfrom", "e_tto", false); paintChips(); }
+  else if (b.id === "e_addDate") { var d = $("e_date").value; if (d && w.dates.indexOf(d) < 0) { w.dates.push(d); w.dates.sort(); $("e_date").value = ""; paintChips(); } }
+  else if (b.id === "e_addTime") { var t = $("e_time").value; if (t && w.times.indexOf(t) < 0) { w.times.push(t); w.times.sort(); $("e_time").value = ""; paintChips(); } }
+  else if (b.id === "e_stop") send({ op: "stop", id: w.id });
+  else if (b.id === "e_ok") {
+    addRange(w.dateRanges, "e_dfrom", "e_dto", true);
+    if ($("e_tmode").value === "range") { addRange(w.timeRanges, "e_tfrom", "e_tto", false); w.times = []; }
+    else w.timeRanges = [];
+    var out = { op: "save", id: w.id, slug: w.slug, flex: +$("e_flex").value, includeSoldOut: $("e_sold").checked, sendNow: $("e_now").checked };
+    ["cinemas","experiences","dates","dateRanges","weekdays","times","timeRanges"].forEach(function (k) { if (w[k].length) out[k] = w[k]; });
+    send(out);
+  }
+});
+
+if (TG) { TG.ready(); TG.expand(); if (TG.colorScheme) document.documentElement.setAttribute("data-theme", TG.colorScheme); }
+S.mine = readMine();
+fetch("movies.json?t=" + Date.now()).then(function (r) { return r.json(); }).then(function (m) {
+  S.movies = m.movies || []; S.cinemas = m.cinemas || []; S.expBy = m.expByCinema || {}; home();
+}).catch(function () { $("app").innerHTML = '<p class="mute">Could not load the movie list. Close and open again.</p>'; });
+</script>
+</body>
+</html>

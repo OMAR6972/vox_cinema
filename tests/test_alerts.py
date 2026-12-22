@@ -884,3 +884,57 @@ def test_panel_gets_each_movies_own_screen_types():
     e.run()
     mine = [m for m in e.movies_doc()["movies"] if m.get("expByCinema")]
     assert mine and all(set(v) <= set(e.movies_doc()["expByCinema"][c]) for m in mine for c, v in m["expByCinema"].items())
+
+
+def friend_engine(tmp_path, watches):
+    c = CFG()
+    c["people"].append({"id": "pal", "name": "Pal", "chatId": "222"})
+    c["watches"] = watches
+    (tmp_path / "movies.json").write_text(json.dumps({"movies": [{"slug": "m", "title": "M"}], "cinemas": ["C", "D"],
+                                                      "experiences": ["IMAX", "Standard"]}))
+    e = make(c)
+    e.root = tmp_path
+    return e
+
+
+def web(e, chat, **data):
+    e.handle_update({"update_id": 1, "message": {"chat": {"id": chat}, "web_app_data": {"data": json.dumps(data)}}})
+
+
+def test_friend_saving_a_shared_watch_gets_an_own_copy_and_only_known_values(tmp_path):
+    shared = {"id": "w1", "slug": "m", "title": "M", "recipients": ["me", "pal"], "cinemas": ["C"]}
+    e = friend_engine(tmp_path, [shared])
+    web(e, "222", op="save", id="w1", cinemas=["D", "Nowhere"], experiences=["IMAX"], weekdays=[5, 9],
+        timeRanges=[["18:00", "23:00"], ["x", "y"]], dateRanges=[["2026-12-30", "2026-12-24"]], flex=7)
+    assert e._watch("w1")["recipients"] == ["me"] and e._watch("w1")["cinemas"] == ["C"]
+    own = next(w for w in e.config["watches"] if w["recipients"] == ["pal"])
+    assert (own["cinemas"], own["experiences"], own["weekdays"], own["flex"]) == (["D"], ["IMAX"], [5], 30)
+    assert own["timeRanges"] == [["18:00", "23:00"]] and own["dateRanges"] == [["2026-12-24", "2026-12-30"]]
+    assert e.config_dirty and "Saved" in [t for c, t, _ in e.tg.sent if c == "222"][-1]
+
+
+def test_friend_cannot_touch_other_peoples_watches_and_can_stop_their_own(tmp_path):
+    theirs = {"id": "w1", "slug": "m", "title": "M", "recipients": ["me"], "cinemas": ["C"]}
+    e = friend_engine(tmp_path, [theirs])
+    web(e, "222", op="stop", id="w1")
+    assert e._watch("w1")["recipients"] == ["me"]
+    web(e, "222", op="save", id="w1", slug="m", cinemas=["D"], sendNow=True)
+    assert e._watch("w1") == {**theirs, "recipients": ["me"], "cinemas": ["C"]}
+    own = next(w for w in e.config["watches"] if w["recipients"] == ["pal"])
+    assert own["intro"] is True
+    web(e, "222", op="stop", id=own["id"])
+    assert own["recipients"] == []
+    web(e, "999", op="save", slug="m")   # a stranger
+    assert len(e.config["watches"]) == 2
+
+
+def test_settings_button_carries_the_persons_watches_only_in_private_chats(tmp_path):
+    import base64
+    from alerts import friend
+    e = friend_engine(tmp_path, [{"id": "w1", "slug": "m", "title": "M", "recipients": ["pal"]},
+                                 {"id": "w2", "slug": "m", "title": "Other", "recipients": ["me"]}])
+    pal = e.person("pal")
+    url = friend.keyboard(e, pal, "222")["keyboard"][0][0]["web_app"]["url"]
+    d = url.split("?d=")[1]
+    assert [w["id"] for w in json.loads(base64.urlsafe_b64decode(d + "=" * (-len(d) % 4)))] == ["w1"]
+    assert friend.keyboard(e, pal, "-100123") is None

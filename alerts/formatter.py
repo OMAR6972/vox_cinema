@@ -407,21 +407,27 @@ NO_INVITE_TEXT = ("Hi! I don't know you yet. Open the personal invite link you w
                   "(Pressing Start in this chat won't work without that link.)")
 
 
+SETTINGS_TEXT = "Tap ⚙️ My movies below to choose your cinemas, screen types, days and times."
+
+
+def track_done_text(title):
+    return f"Tracking {esc(title)}. Tap ⚙️ My movies below to choose cinemas, screen types, days and times."
+
+
 def welcome_text(name):
     return (f"✅ Hi {esc(name)}, you're connected!\n\n"
             "I watch VOX and Scene Cinemas and message you here the moment the movies you track get showtimes. "
             "When something new comes out, you also get a roundup.\n\n"
             "🎬 /movies - see every movie on now and coming soon, and pick what to track\n"
-            "👀 /status - what I'm tracking for you\n\n"
+            "👀 /status - what I'm tracking for you\n"
+            "⚙️ My movies (the button below) - your own cinemas, screen types, days and times\n\n"
             "⏳ " + esc(WAIT_NOTE))
 
 
 def announce_text(name):
     return (f"👋 Hey {esc(name)}! Something new in VOX Alerts:\n\n"
-            "🎬 /movies - see every movie on now at VOX and Scene Cinemas, plus what's coming soon. "
-            "Tap ➕ Track on any movie and I'll message you when it gets showtimes, or 🔕 Stop on one you track.\n"
-            "👀 /status - what I'm tracking for you\n\n"
-            "☀️ The roundup now comes only when something new is out (a new week, new movies, Coming Soon additions).\n\n"
+            "⚙️ Tap My movies below to choose, for each movie, your own cinemas (now also Renaissance and Americana "
+            "Plaza), screen types, days or a date range, and times or a time range.\n\n"
             "⏳ " + esc(WAIT_NOTE))
 
 
