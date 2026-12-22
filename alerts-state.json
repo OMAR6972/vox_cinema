@@ -2904,7 +2904,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T20:20:21+00:00"
+    "lastRead": "2026-12-22T20:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2977,7 +2977,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T20:20:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T20:30:23+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -3039,15 +3039,15 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3063,13 +3063,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3081,6 +3074,13 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "grin": {
@@ -3097,7 +3097,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T20:20:21+00:00"
+    "lastRead": "2026-12-22T20:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
