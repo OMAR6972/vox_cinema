@@ -9,7 +9,7 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
   changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
-  seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
+  newFor:'New for your films', newTimes:'{n} new', seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
   whichHall:"The cinema doesn't say which hall this is. Pick the one on your ticket", hall:'Hall', hallNo:'No seat layout for this hall yet', seatNote:'The seat layout is the real one. Screen size and distances are estimates. This does not show which seats are free',
   drag:'Drag the picture to look around', good:'Good view', ok:'Fair', bad:'Poor', screenHere:'Screen', tooClose:'Very close to the screen', toSide:'Well off to the side', farBack:'Far from the screen', close:'A bit close', bitFar:'A bit far', fine:'Comfortable distance and angle',
   forward:'One row forward', backward:'One row back', toLeft:'Seat to the left', toRight:'Seat to the right', remember:'Choose seat {s} again on the booking site', no3d:"This device can't draw 3D. The seat map and the numbers still work"};
@@ -21,7 +21,7 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
   changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
-  seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
+  newFor:'الجديد في أفلامك', newTimes:'{n} جديد', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
   whichHall:'السينما لا تذكر رقم القاعة. اختر القاعة المكتوبة على تذكرتك', hall:'القاعة', hallNo:'لا يوجد رسم لكراسي هذه القاعة بعد', seatNote:'توزيع الكراسي حقيقي. مقاس الشاشة والمسافات تقديرية. ولا يوضح الرسم الكراسي المتاحة',
   drag:'اسحب الصورة لتنظر حولك', good:'رؤية ممتازة', ok:'مقبولة', bad:'ضعيفة', screenHere:'الشاشة', tooClose:'قريب جداً من الشاشة', toSide:'على الجانب', farBack:'بعيد عن الشاشة', close:'قريب قليلاً', bitFar:'بعيد قليلاً', fine:'مسافة وزاوية مريحة',
   forward:'صف للأمام', backward:'صف للخلف', toLeft:'الكرسي الذي على اليسار', toRight:'الكرسي الذي على اليمين', remember:'اختر كرسي {s} مرة أخرى في موقع الحجز', no3d:'هذا الجهاز لا يعرض 3D. رسم الكراسي والأرقام تعمل'};
@@ -103,6 +103,22 @@ function byCinema(shows) {
     `<div class="screen"><div>${bdi(e)}${priceText(list) ? `<span class="mute" style="display:block;white-space:nowrap">${priceText(list)}</span>` : ''}</div><div class="times">${list.map(s => `<a class="${s.a ? '' : 'off'}" href="${esc(showLink(s))}">${clock(s.t)}</a>`).join('')}</div></div>`).join('')}</section>`).join('');
 }
 
+// What has appeared for saved films since they were last opened. It lives on this device only.
+const showKey = s => [s.d, s.c, s.e, s.t].join('|');
+const showsOf = slug => upcoming().filter(s => s.m === slug);
+function markSeen(slug) {
+  const seen = store.get('seen', {}), today = now().day;
+  // times already seen stay remembered until their day passes, so a cinema that drops out for a run isn't news again
+  seen[slug] = [...new Set([...(seen[slug] || []).filter(k => k.slice(0, 10) >= today), ...showsOf(slug).map(showKey)])];
+  store.set('seen', seen);
+}
+function fresh(slug) {
+  const seen = store.get('seen', {})[slug];
+  if (!seen) { markSeen(slug); return []; }   // just saved: what is there now is not news
+  const old = new Set(seen);
+  return showsOf(slug).filter(s => !old.has(showKey(s)));
+}
+
 const findShow = (slug, day, cinema, screen, t) => DATA.shows.find(x => x.m === slug && x.d === day && x.c === cinema && x.e === screen && x.t === +t);
 
 // The seat view's files are only fetched when someone first looks at a show.
@@ -162,6 +178,10 @@ const VIEWS = {
     playing.sort((a, b) => (S.saved.includes(b.slug) - S.saved.includes(a.slug)) || count(b.slug) - count(a.slug) || a.title.localeCompare(b.title));
     const soon = DATA.movies.filter(m => m.status === 'soon' && !up.some(s => s.m === m.slug));
     let html = header(L('today'), date(n.day, {weekday:'long', day:'numeric', month:'long'}));
+    const news = S.saved.map(slug => [slug, fresh(slug)]).filter(([, list]) => list.length);
+    if (news.length) html += `<section class="col"><h2>${L('newFor')}</h2>${news.map(([slug, list]) => {
+      const first = list.map(s => s.d).sort()[0], where = [...new Set(list.map(s => s.c))];
+      return `<a class="line" href="#film/${encodeURIComponent(slug)}/${first}">${poster(film(slug), 'thumb')}<span class="col g4 grow"><span class="name">${bdi(film(slug).title)}</span><span class="mute">${L('newTimes').replace('{n}', list.length)} · ${date(first, {weekday:'short', day:'numeric', month:'short'})} · ${where.slice(0, 2).map(bdi).join(S.lang === 'ar' ? '، ' : ', ')}${where.length > 2 ? ' +' + (where.length - 2) : ''}</span></span></a>`; }).join('')}</section>`;
     if (next) {
       const m = film(next.m), mins = next.t - n.min;
       const when = mins < 60 ? L('inmin').replace('{n}', mins) : L('inhr').replace('{h}', Math.floor(mins / 60)).replace('{n}', mins % 60);
@@ -175,6 +195,7 @@ const VIEWS = {
   },
 
   film(slug, day) {
+    if (S.saved.includes(slug)) markSeen(slug);
     const m = film(slug), mine = upcoming().filter(s => s.m === slug);
     if (day) S.day = day;
     const days = pickDay([...new Set(mine.map(s => s.d))].sort());
@@ -318,7 +339,7 @@ document.addEventListener('click', e => {
   else if (d.theme) store.set('theme', S.theme = d.theme);
   else if (d.accent) store.set('accent', S.accent = d.accent);
   else if (d.lang) store.set('lang', S.lang = d.lang);
-  else if (d.save) store.set('saved', S.saved = S.saved.includes(d.save) ? S.saved.filter(x => x !== d.save) : [...S.saved, d.save]);
+  else if (d.save) { store.set('saved', S.saved = S.saved.includes(d.save) ? S.saved.filter(x => x !== d.save) : [...S.saved, d.save]); if (S.saved.includes(d.save)) markSeen(d.save); }
   else if (d.star) store.set('off', S.off = S.off.includes(d.star) ? S.off.filter(x => x !== d.star) : [...S.off, d.star]);
   else if (d.send) {
     const [, slug, day, cinema, screen, t] = d.send.split('/').map(decodeURIComponent);
