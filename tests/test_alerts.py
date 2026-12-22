@@ -76,9 +76,9 @@ class FakeVox:
 
 
 
-def make(cfg, state=None, vox=None, tg=None, scene=None, elc=None):
+def make(cfg, state=None, vox=None, tg=None, scene=None, elc=None, rns_fetch=None):
     return Engine(cfg, state or {}, tg or FakeTG(), vox or FakeVox(), owner_chat_id="111", now=NOW, sleep=lambda s: None,
-                  scene_fetch=scene, elc=elc)
+                  scene_fetch=scene, elc=elc, rns_fetch=rns_fetch)
 
 
 class FakeScene:
@@ -673,7 +673,7 @@ def test_elcinema_panel_data_and_midnight_times():
     e.run()
     mv = {m["slug"]: m for m in e.movies_doc()["movies"]}
     assert mv["the-cat-in-the-hat"]["sources"] == ["elc"]
-    assert mv["the-cat-in-the-hat"]["elcCinemas"] == ["Sun City Cinema", "City Stars Cinema"]   # VIP is part of Sun City
+    assert mv["the-cat-in-the-hat"]["elcCinemas"] == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema"]   # VIP is part of Sun City
     assert "Sun City Cinema" in e.movies_doc()["cinemas"] and "City Stars Cinema" in e.movies_doc()["cinemas"]
     times = {s["time"] for lst in e.snapshot["sessions"].values() for s in lst if s["id"].startswith("elc:")}
     assert "12:00 AM" in times and "1:00 AM" in times
@@ -681,7 +681,7 @@ def test_elcinema_panel_data_and_midnight_times():
 
 def test_sun_city_vip_is_part_of_sun_city_and_told_apart_by_screen_type():
     from alerts import elcinema as E
-    assert E.CINEMAS == ["Sun City Cinema", "City Stars Cinema"]
+    assert E.CINEMAS == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema"]
     mv = E.parse_day(html("elc_day.html"))[0]
     vip = E.sessions_for(mv, "2026-10-28", "sun-city-vip", "the-cat-in-the-hat")
     reg = E.sessions_for(mv, "2026-10-28", "sun-city", "the-cat-in-the-hat")
@@ -799,3 +799,56 @@ def test_screen_types_are_remembered_when_a_cinema_is_skipped_in_a_run():
     e2 = make(SCFG(), st, vox, scene=sc)
     e2.run()
     assert e2.movies_doc()["expByCinema"].get("Scene CFC") == known["Scene CFC"]
+
+
+def test_americana_plaza_halls_are_one_cinema_told_apart_by_screen_type():
+    from alerts import elcinema as E
+    mv = E.parse_day(html("elc_day.html"))[0]
+    main = E.sessions_for(mv, "2026-12-12", "americana", "the-cat-in-the-hat")
+    imax = E.sessions_for(mv, "2026-12-12", "americana-imax", "the-cat-in-the-hat")
+    mx = E.sessions_for(mv, "2026-12-12", "americana-mx4d", "the-cat-in-the-hat")
+    assert {s["cinema"] for s in main + imax + mx} == {"Americana Plaza Cinema"}
+    assert {s["exp"] for s in imax} == {"IMAX"} and {s["exp"] for s in mx} == {"MX4D"}
+    assert imax[0]["place"] == "Americana Plaza Cinema (IMAX)" and main[0]["place"] == "Americana Plaza Cinema"
+    assert not {s["id"] for s in main} & {s["id"] for s in imax} & {s["id"] for s in mx}
+    assert main[0]["url"] == "https://elcinema.com/en/theater/3101133/"
+    assert E.THEATERS["americana-imax"]["id"] == 3101134 and E.THEATERS["americana-mx4d"]["id"] == 3101260
+
+
+# ---------------- Renaissance ----------------
+
+def RNS(url):
+    return html("rns_day.html")
+
+
+def test_renaissance_page_is_read_with_hall_types_sold_out_and_after_midnight():
+    from alerts import renaissance as R
+    assert R.parse_dates(RNS("")) == ["2026-10-28", "2026-10-29"]
+    mv = R.parse_day(RNS(""))[0]
+    assert mv["title"] == "The Cat in the Hat" and mv["slug"] == "the-cat-in-the-hat"
+    ss = R.sessions_for(mv, "2026-10-28", "madinaty", "the-cat-in-the-hat")
+    assert [(s["exp"], s["time"], s["available"]) for s in ss] == [
+        ("VIP", "8:15 PM", False), ("VIP", "11:00 PM", True), ("Standard", "9:30 PM", True), ("Standard", "1:15 AM", True)]
+    assert ss[1]["url"].endswith("/booking/aaa") and ss[0]["url"].endswith("/cinemas/madinty/28-10-2026")
+    assert {s["cinema"] for s in ss} == {"Renaissance Madinaty"} and ss[3]["min"] > ss[2]["min"]
+
+
+def test_renaissance_is_listed_for_the_panel_and_does_not_flood_a_watch_that_already_exists():
+    from alerts import renaissance as R
+    state = {}
+    e = make(ECFG(), state=state)
+    e.run()                                            # before Renaissance existed
+    e = make(ECFG(), state=e.state, rns_fetch=RNS)
+    e.run()
+    assert not [t for _, t, _ in e.tg.sent if "Renaissance" in t] and not [c for _, _, c in e.tg.photos if "Renaissance" in c]
+    mv = {m["slug"]: m for m in e.movies_doc()["movies"]}["the-cat-in-the-hat"]
+    assert "rns" in mv["sources"] and mv["rnsCinemas"] == R.CINEMAS
+    assert set(R.CINEMAS) <= set(e.movies_doc()["cinemas"])
+
+
+def test_renaissance_down_does_not_stop_the_run():
+    def boom(url):
+        raise RuntimeError("blocked")
+    e = make(ECFG(), rns_fetch=boom)
+    e.run()
+    assert "blocked" in e.state["rns"]["error"] and not e.rns_ok

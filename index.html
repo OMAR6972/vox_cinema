@@ -253,26 +253,37 @@ function pretty(d) { var p = d.split("-"); return WD[new Date(+p[0], p[1] - 1, +
 function pt(t) { var p = t.split(":"), h = +p[0]; return ((h % 12) || 12) + ":" + p[1] + (h >= 12 ? " PM" : " AM"); }
 function movie(slug) { return S.movies.find(function (m) { return m.slug === slug; }); }
 function isScene(c) { return /^Scene /.test(c); }
-function isElc(c) { return /^(Sun City|City Stars) Cinema$/.test(c); }
+function isElc(c) { return /^(Sun City|City Stars|Americana Plaza) Cinema$/.test(c); }
 /* Where a movie can be watched: the bot records which cinema chains list it. Old data without that note counts as VOX. */
+function isRns(c) { return /^Renaissance /.test(c); }
+/* Chains with branches: pick the chain first, then the branch. Cinemas that stand alone are their own entry. */
+function chainOf(c) {
+  if (/^Scene /.test(c)) return "Scene";
+  if (/^Renaissance /.test(c)) return "Renaissance";
+  if (c === "Americana Plaza Cinema") return "Premiere";
+  if (/^City Centre |^Mall of Egypt$/.test(c)) return "VOX";
+  return c.replace(/ Cinema$/, "");
+}
+function branchName(c) { return c.replace(/^(Scene|Renaissance) /, "").replace(/^City Centre /, "").replace(/ Cinema$/, ""); }
 function srcOf(m) { return m && m.sources && m.sources.length ? m.sources : ["vox"]; }
 function cinemasFor(m, w) {
   var src = srcOf(m), out = [];
   S.cinemas.forEach(function (c) {
     if (isScene(c)) { if (src.indexOf("scene") >= 0 && (!m.sceneCinemas || m.sceneCinemas.indexOf(c) >= 0)) out.push(c); }
+    else if (isRns(c)) { if (src.indexOf("rns") >= 0 && (!m.rnsCinemas || m.rnsCinemas.indexOf(c) >= 0)) out.push(c); }
     else if (isElc(c)) { if (src.indexOf("elc") >= 0 && (!m.elcCinemas || m.elcCinemas.indexOf(c) >= 0)) out.push(c); }
     else if (src.indexOf("vox") >= 0) out.push(c);
   });
   (w.cinemas || []).forEach(function (c) { if (out.indexOf(c) < 0) out.push(c); }); /* keep ticked ones so they can be unticked */
   return out;
 }
-function otherNames(m) { return (m.sceneCinemas || []).concat(m.elcCinemas || []); }
+function otherNames(m) { return (m.sceneCinemas || []).concat(m.elcCinemas || [], m.rnsCinemas || []); }
 function sourceNote(m) {
   if (!m) return "";
   var src = srcOf(m), gone = (m.goneFrom || []).indexOf("vox") >= 0;
   if (gone) return '<p class="eg" style="color:#b45309"><span class="warn"><svg class="ico" viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></svg></span> <b>No longer at VOX.</b> ' + (src.length ? "It is only at " + otherNames(m).join(" and ") + " now." : "") + '</p>';
   if (src.indexOf("vox") < 0) return '<p class="eg">Only at <b>' + esc(otherNames(m).join(" and ")) + '</b> (VOX does not list this movie).</p>';
-  var noBtn = (m.elcCinemas || []).length ? '<p class="eg"><span class="warn" style="color:var(--acc)"><svg class="ico" viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 0 0 6v3h18v-3a2 2 0 0 1 0-6V6H3z"/><path d="M14 6v12" stroke-dasharray="2 3"/></svg></span> <b>Sun City / City Stars</b> show times from elcinema. Some movies have no Buy tickets button there yet; the bot tells you when one appears.</p>' : "";
+  var noBtn = (m.elcCinemas || []).length ? '<p class="eg"><span class="warn" style="color:var(--acc)"><svg class="ico" viewBox="0 0 24 24" width="1.1em" height="1.1em" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9a2 2 0 0 0 0 6v3h18v-3a2 2 0 0 1 0-6V6H3z"/><path d="M14 6v12" stroke-dasharray="2 3"/></svg></span> <b>Sun City / City Stars / Americana Plaza</b> show times from elcinema. Some movies have no Buy tickets button there yet; the bot tells you when one appears.</p>' : "";
   if (noBtn) return noBtn;
   return "";
 }
@@ -354,8 +365,8 @@ function openEditor(i, slug) {
       '<div class="row"><input type="time" id="e_time" style="max-width:160px"><button type="button" id="e_addTime">Add time</button>' +
       '<select id="e_flex" style="max-width:180px">' + [15, 30, 60, 90, 120].map(function (n) { return '<option value="' + n + '"' + (n === (w.flex || 30) ? " selected" : "") + '>± ' + n + ' min</option>'; }).join("") + '</select></div><div class="row" id="e_times"></div></div>' +
 
-    '<div class="step"><h3><span class="n">3</span>Which cinema?</h3><p class="eg">Example: tick only <b>City Centre Almaza</b> and shows elsewhere are ignored. Only cinemas that actually show this movie are listed. Leave empty for <b>any</b> of them.</p><div class="row" id="e_cin">' +
-      cins.map(function (c) { return '<button type="button" class="chip" data-cin="' + esc(c) + '" aria-pressed="' + (w.cinemas.indexOf(c) >= 0) + '">' + esc(c) + '</button>'; }).join("") + '</div></div>' +
+    '<div class="step"><h3><span class="n">3</span>Which cinema?</h3><p class="eg">Pick the cinema first, for example <b>VOX</b> or <b>Renaissance</b>, then the branch. You can add several. Only cinemas that actually show this movie are listed. Add nothing for <b>any</b> of them.</p>' +
+      '<div class="row"><select id="e_chain" style="max-width:220px"></select><select id="e_branch" style="max-width:260px" hidden></select></div><div class="row" id="e_cin"></div></div>' +
 
     '<div class="step"><h3><span class="n">4</span>Which screen type?</h3><p class="eg">Example: tap <b>IMAX</b> to hear only about IMAX shows. Tap nothing to hear about <b>every</b> type.</p><div class="row" id="e_exp">' +
       (exps.map(function (c) { var where = cins.filter(function (n) { return (S.expBy[n] || []).indexOf(c) >= 0; }); return '<button type="button" class="chip" data-exp="' + esc(c) + '" aria-pressed="' + (w.experiences.indexOf(c) >= 0) + '">' + esc(c) + (where.length ? ' <small style="opacity:.65">· ' + esc(where.join(", ")) + '</small>' : '') + '</button>'; }).join("") || '<span class="mute">Screen types appear after the bot’s first check.</span>') + '</div></div>' +
@@ -370,7 +381,24 @@ function openEditor(i, slug) {
 
     '<div class="row"><button class="primary" id="e_ok" style="flex:1 1 160px">' + (isNew ? "Add movie" : "Done") + '</button>' + (isNew ? "" : '<button id="e_del">Delete</button>') + '</div><p class="msg" id="e_msg"></p>';
   $("veil").hidden = false;
+  S.ed.cins = cins;
   paintChips();
+  paintCinemas("");
+}
+function paintCinemas(chain) {
+  var w = S.ed.w, cins = S.ed.cins, chains = [];
+  cins.forEach(function (c) { if (chains.indexOf(chainOf(c)) < 0) chains.push(chainOf(c)); });
+  $("e_chain").innerHTML = '<option value="">Add a cinema…</option>' + chains.map(function (n) { return '<option' + (n === chain ? " selected" : "") + '>' + esc(n) + '</option>'; }).join("");
+  var list = chain ? cins.filter(function (c) { return chainOf(c) === chain; }) : [];
+  var left = list.filter(function (c) { return w.cinemas.indexOf(c) < 0; });
+  $("e_branch").hidden = !chain;
+  $("e_branch").innerHTML = '<option value="">' + (left.length ? "Choose a branch…" : "All branches added") + '</option>' +
+    (left.length > 1 ? '<option value="*">All ' + esc(chain) + ' branches</option>' : '') +
+    left.map(function (c) { return '<option value="' + esc(c) + '">' + esc(branchName(c)) + '</option>'; }).join("");
+  $("e_cin").innerHTML = w.cinemas.map(function (c, k) {
+    var full = branchName(c) === chainOf(c) ? chainOf(c) : chainOf(c) + " · " + branchName(c);
+    return '<span class="chip x">' + esc(full) + ' <button type="button" data-rc="' + k + '" aria-label="remove">×</button></span>';
+  }).join("") || '<span class="mute">Any cinema</span>';
 }
 function paintChips() {
   var w = S.ed.w;
@@ -379,6 +407,20 @@ function paintChips() {
 }
 function toggleIn(arr, v) { var k = arr.indexOf(v); if (k >= 0) arr.splice(k, 1); else arr.push(v); }
 
+$("veil").addEventListener("change", function (e) {
+  if (!S.ed) return;
+  var w = S.ed.w, v = e.target.value;
+  function add(c) { if (w.cinemas.indexOf(c) < 0) w.cinemas.push(c); }
+  if (e.target.id === "e_chain") {
+    var list = S.ed.cins.filter(function (c) { return chainOf(c) === v; });
+    if (list.length === 1 && branchName(list[0]) === v) { add(list[0]); paintCinemas(""); }   /* a cinema with no branches */
+    else paintCinemas(v);
+  } else if (e.target.id === "e_branch" && v) {
+    var chain = $("e_chain").value;
+    if (v === "*") S.ed.cins.forEach(function (c) { if (chainOf(c) === chain) add(c); }); else add(v);
+    paintCinemas(chain);
+  }
+});
 $("veil").addEventListener("click", function (e) {
   var t = e.target;
   if (t.id === "veil" || t.hasAttribute("data-close")) { $("veil").hidden = true; S.ed = null; S.pi = null; return; }
@@ -388,7 +430,7 @@ $("veil").addEventListener("click", function (e) {
   var w = S.ed.w, b = t.closest("button"); if (!b) return;
   var v;
   if ((v = b.getAttribute("data-wd")) != null) { toggleIn(w.weekdays, +v); b.setAttribute("aria-pressed", w.weekdays.indexOf(+v) >= 0); }
-  else if ((v = b.getAttribute("data-cin")) != null) { toggleIn(w.cinemas, v); b.setAttribute("aria-pressed", w.cinemas.indexOf(v) >= 0); }
+  else if ((v = b.getAttribute("data-rc")) != null) { w.cinemas.splice(+v, 1); paintCinemas($("e_chain").value); }
   else if ((v = b.getAttribute("data-exp")) != null) { toggleIn(w.experiences, v); b.setAttribute("aria-pressed", w.experiences.indexOf(v) >= 0); }
   else if ((v = b.getAttribute("data-rec")) != null) { toggleIn(w.recipients, v); b.setAttribute("aria-pressed", w.recipients.indexOf(v) >= 0); }
   else if ((v = b.getAttribute("data-rd")) != null) { w.dates.splice(+v, 1); paintChips(); }

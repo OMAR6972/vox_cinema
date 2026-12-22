@@ -11,7 +11,7 @@ from pathlib import Path
 
 from . import discord as D
 from . import formatter as F
-from . import elcinema, scene
+from . import elcinema, renaissance, scene
 from .matcher import day_wanted, evaluate, has_day_pref, sessions_for_watch
 from .vox import (parse_coming_soon, parse_filters, parse_listing_titles, parse_posters, parse_showtimes_page,
                   showtimes_path)
@@ -80,25 +80,29 @@ def default_state():
 
 
 def is_vox(s) -> bool:
-    """True for a VOX showing (Scene and elcinema ids carry their own prefix)."""
-    return not str(s["id"]).startswith(("scene:", "elc:"))
+    """True for a VOX showing (the other chains' ids carry their own prefix)."""
+    return not str(s["id"]).startswith(("scene:", "elc:", "rns:"))
 
 
 def source_prefix(key) -> str:
     """The id prefix of the showings a source key stands for: a Scene branch ('cfc') or 'elc-sun-city'."""
-    return f"elc:{key[4:]}:" if key.startswith("elc-") else f"scene:{key}:"
+    if key.startswith(("elc-", "rns-")):
+        return f"{key[:3]}:{key[4:]}:"
+    return f"scene:{key}:"
 
 
 class Engine:
     def __init__(self, config, state, telegram, fetch, owner_chat_id=None, discord_url=None, now=None,
-                 sleep=time.sleep, delay=0.4, root=None, scene_fetch=None, elc=None, channels=None):
+                 sleep=time.sleep, delay=0.4, root=None, scene_fetch=None, elc=None, channels=None, rns_fetch=None):
         self.config = config
         self.config_dirty = migrate_config(config)  # True when the bot must save config.json
         self.state = {**default_state(), **state}
         self.tg = telegram
         self.fetch = fetch           # fetch(path) -> html
         self.scene_fetch = scene_fetch   # fetch(url, xhr=False) -> html; None switches Scene off
-        self.elc = elc               # elcinema reader (.theater(id), .day(id, iso)); None switches Sun City / City Stars off
+        self.elc = elc               # elcinema reader (.theater(id), .day(id, iso)); None switches Sun City / City Stars / Americana Plaza off
+        self.rns_fetch = rns_fetch   # rns_fetch(url) -> html; None switches Renaissance off
+        self.rns_ok = set()          # Renaissance branches read completely in this run
         self.elc_ok = set()          # elcinema cinemas read completely in this run
         self.elc_events = []         # "a Buy tickets button just appeared" events found in this run
         self.scene_done = None       # slugs whose Scene showtimes were read this run (None = Scene not read at all)
@@ -241,6 +245,7 @@ class Engine:
             if m["slug"] == slug:
                 return m["title"]
         sc = (self.state.get("scene", {}).get("listing") or {}).get(slug) or (self.state.get("elc", {}).get("listing") or {}).get(slug)
+        sc = sc or (self.state.get("rns", {}).get("listing") or {}).get(slug)
         if sc and sc.get("title"):
             return sc["title"]
         return (self.state["knownMovies"].get(slug) or {}).get("title") or slug.replace("-", " ").title()
@@ -452,6 +457,7 @@ class Engine:
         st["lastError"] = None
         new_scene = self.crawl_scene(sessions, first_run, today)
         self.crawl_elcinema(sessions, first_run, today)
+        self.crawl_renaissance(sessions, today)
         self.snapshot = {"sessions": sessions, "movies": movies}
         # Remember every screen type each cinema has shown. Some cinemas are only read every few minutes, and the
         # panel's screen-type list must not lose (say) Sun City's VIP on the runs that skip them.
@@ -584,11 +590,15 @@ class Engine:
             by_norm.setdefault(scene.norm(slug), slug)
             if (m or {}).get("title"):
                 by_title.setdefault(scene.norm(m["title"]), slug)
+        for chain in ("scene", "elc", "rns"):
+            for slug, m in (st.get(chain, {}).get("listing") or {}).items():
+                by_norm.setdefault(scene.norm(slug), slug)
+                by_title.setdefault(scene.norm(m.get("title", "")), slug)
         return by_norm, by_title
 
-    # ---- elcinema (Sun City, City Stars) ----
+    # ---- elcinema (Sun City, City Stars, Americana Plaza) ----
     def crawl_elcinema(self, sessions, first_run, today):
-        """Reads every movie at Sun City and City Stars for every day elcinema offers, and adds the showtimes to
+        """Reads every movie at Sun City, City Stars and Americana Plaza for every day elcinema offers, and adds the showtimes to
         `sessions`. Also remembers, per cinema and movie, whether elcinema shows a Buy tickets button, and notes
         when one appears. Never raises: if elcinema is down (or blocks us) VOX and Scene alerts still go out."""
         self.elc_ok, self.elc_events = set(), []
@@ -598,7 +608,7 @@ class Engine:
         ec = st.setdefault("elc", {"baseline": False, "listing": {}, "buttons": {}, "online": {}})
         minutes = (self.config.get("settings") or {}).get("elcMinutes", 5)   # be gentle: not every minute
         last = ec.get("lastRead")
-        if minutes and last:
+        if minutes and last and not self._needs_fresh_read():
             try:
                 age = (self.now - datetime.fromisoformat(last)).total_seconds()
             except ValueError:
@@ -670,6 +680,70 @@ class Engine:
             ec["lastRead"] = self.now.isoformat(timespec="seconds")
         self._set_off_vox(sessions)
 
+    def _needs_fresh_read(self) -> bool:
+        """A watch that is new, was just edited, or had "Send now" pressed must see every cinema in this run.
+        Otherwise the cinemas skipped this time would look brand new at the next read."""
+        seen = self.state.get("watches", {})
+        for w in self.config.get("watches", []):
+            if not w.get("active", True):
+                continue
+            st = seen.get(w["id"], {})
+            fkey = json.dumps([sorted(w.get("cinemas") or []), sorted(w.get("experiences") or []),
+                               bool(w.get("includeSoldOut"))])
+            if "seen" not in st or st.get("filters") not in (None, fkey):
+                return True
+            if w.get("introNonce") and w.get("introNonce") != st.get("introNonce"):
+                return True
+        return False
+
+    # ---- Renaissance ----
+    def crawl_renaissance(self, sessions, today):
+        """Adds every Renaissance branch's showtimes to `sessions`. Never raises: if the site is down or blocks us
+        the other chains' alerts still go out."""
+        self.rns_ok = set()
+        if not self.rns_fetch:
+            return
+        st = self.state.setdefault("rns", {"listing": {}})
+        minutes = (self.config.get("settings") or {}).get("rnsMinutes", 10)   # 8 branches x 10 days: not every minute
+        if minutes and st.get("lastRead") and not self._needs_fresh_read():
+            try:
+                if (self.now - datetime.fromisoformat(st["lastRead"])).total_seconds() < minutes * 60:
+                    return
+            except ValueError:
+                pass
+        read, errors = renaissance.read_branches(self.rns_fetch, today)
+        for e in errors:
+            log.warning("Renaissance %s", e)
+        if errors:
+            st["error"] = f"{self.now.isoformat(timespec='seconds')} - " + "; ".join(errors)
+        else:
+            st.pop("error", None)
+        if not read:
+            return
+        by_norm, by_title = self._slug_maps(sessions)
+        listing, posters = {}, self.state.setdefault("posters", {})
+        for key, days in read.items():
+            self.rns_ok.add(key)
+            for iso, movies in days.items():
+                for mv in movies:
+                    n = scene.norm(mv["title"])
+                    slug = by_title.get(n) or by_norm.get(n) or by_norm.get(scene.norm(mv["slug"])) or scene.norm(mv["slug"])
+                    by_title.setdefault(n, slug)
+                    sessions.setdefault(iso, []).extend(renaissance.sessions_for(mv, iso, key, slug))
+                    entry = listing.setdefault(slug, {"title": mv["title"], "branches": []})
+                    if key not in entry["branches"]:
+                        entry["branches"].append(key)
+                    if mv.get("poster"):
+                        posters.setdefault(slug, mv["poster"])
+        for slug, m in (st.get("listing") or {}).items():   # a branch we could not read keeps what we knew
+            for key in m.get("branches", []):
+                if key not in read:
+                    entry = listing.setdefault(slug, {"title": m["title"], "branches": []})
+                    entry["branches"].append(key)
+        st["listing"] = listing
+        st["lastRead"] = self.now.isoformat(timespec="seconds")
+        self._set_off_vox(sessions)
+
     def send_button_events(self):
         """'Booking is now open': a Buy tickets button appeared for a movie somebody tracks at that cinema."""
         today = today_cairo(self.now)
@@ -710,6 +784,9 @@ class Engine:
                 th = [elcinema.THEATERS[k] for k in m["theaters"] if k in elcinema.THEATERS]
                 if th:
                     F.OFF_VOX[slug] = (" & ".join(dict.fromkeys(t["name"] for t in th)), elcinema.theater_url(th[0]["id"]))
+        for slug, m in (self.state.get("rns", {}).get("listing") or {}).items():
+            if slug not in vox_now and slug not in F.OFF_VOX and m.get("branches"):
+                F.OFF_VOX[slug] = ("Renaissance", renaissance.branch_url(m["branches"][0]))
 
     def _keep_scene_listing(self):
         """No Scene branch could be read: keep showing its movies as they were last time."""
@@ -739,7 +816,7 @@ class Engine:
         fkey = json.dumps([sorted(w.get("cinemas") or []), sorted(w.get("experiences") or []), bool(w.get("includeSoldOut"))])
         seeded = st.get("sceneSeeded")
         seeded = ["cfc"] if seeded is True else list(seeded or [])
-        ready = [br for br in scene.BRANCHES if self.scene_ready(w["slug"], br)] + [f"elc-{k}" for k in sorted(self.elc_ok)]
+        ready = [br for br in scene.BRANCHES if self.scene_ready(w["slug"], br)] + [f"elc-{k}" for k in sorted(self.elc_ok)] + [f"rns-{k}" for k in sorted(self.rns_ok)]
         if first_look and not intro:
             st["filters"] = fkey
             st["seen"] = {s["id"]: s["date"] for s in sessions}
@@ -872,16 +949,19 @@ class Engine:
         posters = self.state.get("posters", {})
         listing = (self.state.get("scene", {}).get("listing") or {})
         elc = (self.state.get("elc", {}).get("listing") or {})
+        rns = (self.state.get("rns", {}).get("listing") or {})
         on_vox = set(showing) | {m["slug"] for m in self.state.get("nowShowing", [])} | {m["slug"] for m in self.state["comingSoon"]}
         known = self.state["knownMovies"]
 
         def entry(slug, title, status, **extra):
-            sources = (["vox"] if slug in on_vox else []) + (["scene"] if slug in listing else []) + (["elc"] if slug in elc else [])
+            sources = (["vox"] if slug in on_vox else []) + (["scene"] if slug in listing else []) + (["elc"] if slug in elc else []) + (["rns"] if slug in rns else [])
             e = {"slug": slug, "title": title, "status": status, "poster": posters.get(slug), "sources": sources}
             if slug in listing:
                 e["sceneCinemas"] = [scene.BRANCHES[b]["name"] for b in listing[slug]["raws"]]
             if slug in elc:
                 e["elcCinemas"] = list(dict.fromkeys(elcinema.THEATERS[k]["name"] for k in elc[slug]["theaters"] if k in elcinema.THEATERS))
+            if slug in rns:
+                e["rnsCinemas"] = [renaissance.BRANCHES[k]["name"] for k in rns[slug]["branches"] if k in renaissance.BRANCHES]
             if slug not in on_vox and (known.get(slug) or {}).get("source", "vox") == "vox" and slug in known:
                 e["goneFrom"] = ["vox"]   # VOX used to list it and no longer does
             e.update(extra)
@@ -906,8 +986,13 @@ class Engine:
             if slug not in seen:
                 out.append(entry(slug, m["title"], "now"))
                 seen.add(slug)
+        for slug, m in sorted(rns.items(), key=lambda kv: kv[1]["title"].lower()):
+            if slug not in seen:
+                out.append(entry(slug, m["title"], "now"))
+                seen.add(slug)
         cinemas = sorted({c for v in showing.values() for c in v["cinemas"] if c} | ({scene.BRANCHES[b]["name"] for m in listing.values() for b in m["raws"]})
-                         | {elcinema.THEATERS[k]["name"] for m in elc.values() for k in m["theaters"] if k in elcinema.THEATERS})
+                         | {elcinema.THEATERS[k]["name"] for m in elc.values() for k in m["theaters"] if k in elcinema.THEATERS}
+                         | {renaissance.BRANCHES[k]["name"] for m in rns.values() for k in m["branches"] if k in renaissance.BRANCHES})
         # screen types from EVERY cinema (VOX, Scene, Sun City, City Stars), and which cinemas have each one
         by_cinema = {c: set(v) for c, v in (self.state.get("expSeen") or {}).items()}
         for lst in sess.values():
