@@ -2868,7 +2868,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T18:50:21+00:00"
+    "lastRead": "2026-12-22T19:00:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2941,7 +2941,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T18:50:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T19:00:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -2983,17 +2983,11 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
+          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -3010,11 +3004,17 @@
           "san-stefano"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty",
-          "san-stefano"
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world": {
@@ -3061,7 +3061,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T18:42:46+00:00"
+    "lastRead": "2026-12-22T19:00:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
