@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:04:27+00:00",
+  "updated": "2026-12-22T23:09:00+00:00",
   "movies": [
     {
       "slug": "avengers-doomsday",
@@ -5675,7 +5675,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b25b09c434200007b00f639",
+      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59c",
       "p": [
         150,
         180,
@@ -5691,7 +5691,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59c",
+      "u": "https://rnscinemas.com/en/booking/6b25b09c434200007b00f639",
       "p": [
         150,
         180,
@@ -5739,7 +5739,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b25b09c434200007b00f63b",
+      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59e",
       "p": [
         150,
         180,
@@ -5755,7 +5755,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59e",
+      "u": "https://rnscinemas.com/en/booking/6b25b09c434200007b00f63b",
       "p": [
         150,
         180,
@@ -6592,7 +6592,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b21589a834b00002900b5f4",
+      "u": "https://rnscinemas.com/en/booking/6b2560c1834b0000290134ca",
       "p": [
         165,
         180
@@ -6606,7 +6606,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2560c1834b0000290134ca",
+      "u": "https://rnscinemas.com/en/booking/6b21589a834b00002900b5f4",
       "p": [
         165,
         180
@@ -7008,7 +7008,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1edc5d99290000db006f8a",
+      "u": "https://rnscinemas.com/en/booking/6b1edbc299290000db006f2f",
       "p": [
         110
       ]
@@ -7021,7 +7021,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1edbc299290000db006f2f",
+      "u": "https://rnscinemas.com/en/booking/6b1edc5d99290000db006f8a",
       "p": [
         110
       ]
@@ -11401,6 +11401,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281566",
       "p": [
+        200,
         230
       ]
     },
@@ -11414,6 +11415,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281540",
       "p": [
+        200,
         230
       ]
     },
@@ -11427,6 +11429,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-277008",
       "p": [
+        200,
         230
       ]
     },
@@ -11440,6 +11443,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281562",
       "p": [
+        200,
         230
       ]
     },
@@ -11453,6 +11457,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281567",
       "p": [
+        200,
         230
       ]
     },
@@ -11466,6 +11471,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281541",
       "p": [
+        200,
         230
       ]
     },
@@ -11479,6 +11485,7 @@
       "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-277009",
       "p": [
+        200,
         230
       ]
     },
@@ -11492,6 +11499,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281563",
       "p": [
+        200,
         230
       ]
     },
@@ -11505,6 +11513,7 @@
       "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281568",
       "p": [
+        200,
         230
       ]
     },
@@ -11518,6 +11527,7 @@
       "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281542",
       "p": [
+        200,
         230
       ]
     },
@@ -11531,6 +11541,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-277010",
       "p": [
+        200,
         230
       ]
     },
@@ -11544,6 +11555,7 @@
       "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281564",
       "p": [
+        200,
         230
       ]
     },
@@ -11557,6 +11569,7 @@
       "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281569",
       "p": [
+        200,
         230
       ]
     },
@@ -11570,6 +11583,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281543",
       "p": [
+        200,
         230
       ]
     },
@@ -11583,6 +11597,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-277011",
       "p": [
+        200,
         230
       ]
     },
@@ -11596,6 +11611,7 @@
       "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281565",
       "p": [
+        200,
         230
       ]
     },
@@ -11691,6 +11707,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-276794",
       "p": [
+        200,
         230
       ]
     },
@@ -11704,6 +11721,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-276795",
       "p": [
+        200,
         230
       ]
     },
@@ -11717,6 +11735,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-276796",
       "p": [
+        200,
         230
       ]
     },
@@ -11730,6 +11749,7 @@
       "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-276797",
       "p": [
+        200,
         230
       ]
     },
@@ -11877,6 +11897,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281548",
       "p": [
+        200,
         230
       ]
     },
@@ -11890,6 +11911,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281549",
       "p": [
+        200,
         230
       ]
     },
@@ -11903,6 +11925,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281558",
       "p": [
+        200,
         230
       ]
     },
@@ -11916,6 +11939,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281550",
       "p": [
+        200,
         230
       ]
     },
@@ -11929,6 +11953,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281559",
       "p": [
+        200,
         230
       ]
     },
@@ -11942,6 +11967,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281551",
       "p": [
+        200,
         230
       ]
     },
@@ -11955,6 +11981,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281560",
       "p": [
+        200,
         230
       ]
     },
@@ -11968,6 +11995,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281552",
       "p": [
+        200,
         230
       ]
     },
@@ -11981,6 +12009,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281561",
       "p": [
+        200,
         230
       ]
     },
@@ -12059,6 +12088,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281570",
       "p": [
+        200,
         230
       ]
     },
@@ -12072,6 +12102,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281572",
       "p": [
+        200,
         230
       ]
     },
@@ -12085,6 +12116,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281573",
       "p": [
+        200,
         230
       ]
     },
@@ -12098,6 +12130,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281574",
       "p": [
+        200,
         230
       ]
     },
@@ -12111,6 +12144,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281576",
       "p": [
+        200,
         230
       ]
     },
@@ -12124,6 +12158,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281578",
       "p": [
+        200,
         230
       ]
     },
@@ -12137,6 +12172,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281580",
       "p": [
+        200,
         230
       ]
     },
@@ -12150,6 +12186,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281679",
       "p": [
+        200,
         230
       ]
     },
@@ -12163,6 +12200,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281571",
       "p": [
+        200,
         230
       ]
     },
@@ -12176,6 +12214,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281575",
       "p": [
+        200,
         230
       ]
     },
@@ -12189,6 +12228,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281577",
       "p": [
+        200,
         230
       ]
     },
@@ -12202,6 +12242,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281579",
       "p": [
+        200,
         230
       ]
     },
@@ -12650,7 +12691,7 @@
       "h": "vox",
       "e": "MAX",
       "t": 1170,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-568215",
       "p": [
         220,
@@ -19144,7 +19185,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004913",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00d1155000093004942",
       "p": [
         150,
         180,
@@ -19160,7 +19201,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00d1155000093004942",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004913",
       "p": [
         150,
         180,
@@ -19192,7 +19233,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004914",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004943",
       "p": [
         150,
         180,
@@ -19208,7 +19249,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004943",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004914",
       "p": [
         150,
         180,
@@ -19240,7 +19281,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004915",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004944",
       "p": [
         150,
         180,
@@ -19256,7 +19297,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004944",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004915",
       "p": [
         150,
         180,
@@ -19304,7 +19345,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004916",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004945",
       "p": [
         150,
         180,
@@ -19320,7 +19361,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004945",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004916",
       "p": [
         150,
         180,
@@ -19352,7 +19393,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004917",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004946",
       "p": [
         150,
         180,
@@ -19368,7 +19409,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004946",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004917",
       "p": [
         150,
         180,
@@ -19400,7 +19441,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004918",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004947",
       "p": [
         150,
         180,
@@ -19416,7 +19457,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004947",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004918",
       "p": [
         150,
         180,
@@ -23931,6 +23972,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282177",
       "p": [
+        200,
         230
       ]
     },
@@ -23944,6 +23986,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281790",
       "p": [
+        200,
         230
       ]
     },
@@ -23957,6 +24000,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281762",
       "p": [
+        200,
         230
       ]
     },
@@ -23970,6 +24014,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281791",
       "p": [
+        200,
         230
       ]
     },
@@ -23983,6 +24028,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281763",
       "p": [
+        200,
         230
       ]
     },
@@ -23996,6 +24042,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281792",
       "p": [
+        200,
         230
       ]
     },
@@ -24009,6 +24056,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281764",
       "p": [
+        200,
         230
       ]
     },
@@ -24022,6 +24070,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281793",
       "p": [
+        200,
         230
       ]
     },
@@ -24035,6 +24084,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281765",
       "p": [
+        200,
         230
       ]
     },
@@ -24129,6 +24179,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281708",
       "p": [
+        200,
         230
       ]
     },
@@ -24142,6 +24193,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281709",
       "p": [
+        200,
         230
       ]
     },
@@ -24155,6 +24207,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281710",
       "p": [
+        200,
         230
       ]
     },
@@ -24168,6 +24221,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281711",
       "p": [
+        200,
         230
       ]
     },
@@ -24249,6 +24303,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282049",
       "p": [
+        200,
         230
       ]
     },
@@ -24262,6 +24317,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282050",
       "p": [
+        200,
         230
       ]
     },
@@ -24275,6 +24331,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282015",
       "p": [
+        200,
         230
       ]
     },
@@ -24288,6 +24345,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282051",
       "p": [
+        200,
         230
       ]
     },
@@ -24301,6 +24359,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282016",
       "p": [
+        200,
         230
       ]
     },
@@ -24314,6 +24373,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282052",
       "p": [
+        200,
         230
       ]
     },
@@ -24327,6 +24387,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282017",
       "p": [
+        200,
         230
       ]
     },
@@ -24340,6 +24401,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282053",
       "p": [
+        200,
         230
       ]
     },
@@ -24353,6 +24415,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282018",
       "p": [
+        200,
         230
       ]
     },
@@ -24366,6 +24429,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281916",
       "p": [
+        200,
         230
       ]
     },
@@ -24379,6 +24443,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281918",
       "p": [
+        200,
         230
       ]
     },
@@ -24392,6 +24457,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281953",
       "p": [
+        200,
         230
       ]
     },
@@ -24405,6 +24471,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281955",
       "p": [
+        200,
         230
       ]
     },
@@ -24418,6 +24485,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281954",
       "p": [
+        200,
         230
       ]
     },
@@ -24431,6 +24499,7 @@
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281952",
       "p": [
+        200,
         230
       ]
     },
@@ -28667,7 +28736,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005418",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533a",
       "p": [
         80
       ]
@@ -28680,20 +28749,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533a",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005419",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005418",
       "p": [
         80
       ]
@@ -28717,9 +28773,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005419",
       "p": [
         80
       ]
@@ -28743,9 +28799,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541a",
       "p": [
         80
       ]
@@ -28769,9 +28825,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541b",
       "p": [
         80
       ]
@@ -28795,9 +28851,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541d",
       "p": [
         80
       ]
@@ -28811,6 +28867,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533e",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-25",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541c",
       "p": [
         80
       ]
@@ -30171,7 +30240,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004919",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004948",
       "p": [
         150,
         180,
@@ -30187,7 +30256,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004948",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004919",
       "p": [
         150,
         180,
@@ -30219,7 +30288,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004949",
       "p": [
         150,
         180,
@@ -30235,7 +30304,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004949",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491a",
       "p": [
         150,
         180,
@@ -30267,7 +30336,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494a",
       "p": [
         150,
         180,
@@ -30283,7 +30352,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494a",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491b",
       "p": [
         150,
         180,
@@ -30331,7 +30400,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494b",
       "p": [
         150,
         180,
@@ -30347,7 +30416,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494b",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491c",
       "p": [
         150,
         180,
@@ -30379,7 +30448,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494c",
       "p": [
         150,
         180,
@@ -30395,7 +30464,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494c",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491d",
       "p": [
         150,
         180,
@@ -30427,7 +30496,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491e",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494d",
       "p": [
         150,
         180,
@@ -30443,7 +30512,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494d",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491e",
       "p": [
         150,
         180,
@@ -42094,7 +42163,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b6",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61d",
       "p": [
         110
       ]
@@ -42107,7 +42176,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61d",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b6",
       "p": [
         110
       ]
@@ -42250,7 +42319,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b8",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61f",
       "p": [
         110
       ]
@@ -42263,7 +42332,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61f",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b8",
       "p": [
         110
       ]
@@ -50721,7 +50790,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004926",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004954",
       "p": [
         150,
         180,
@@ -50737,7 +50806,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004954",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004926",
       "p": [
         150,
         180,
@@ -50769,7 +50838,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004927",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004955",
       "p": [
         150,
         180,
@@ -50785,7 +50854,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004955",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004927",
       "p": [
         150,
         180,
@@ -50817,7 +50886,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004928",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004956",
       "p": [
         150,
         180,
@@ -50833,7 +50902,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004956",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004928",
       "p": [
         150,
         180,
@@ -50881,7 +50950,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004929",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004957",
       "p": [
         150,
         180,
@@ -50897,7 +50966,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004957",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004929",
       "p": [
         150,
         180,
@@ -50929,7 +50998,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004958",
       "p": [
         150,
         180,
@@ -50945,7 +51014,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004958",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492a",
       "p": [
         150,
         180,
@@ -50977,7 +51046,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004959",
       "p": [
         150,
         180,
@@ -50993,7 +51062,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004959",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492b",
       "p": [
         150,
         180,
@@ -59334,7 +59403,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00534c",
       "p": [
         80
       ]
@@ -59347,20 +59416,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00534c",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-28",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542a",
       "p": [
         80
       ]
@@ -59384,9 +59440,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542b",
       "p": [
         80
       ]
@@ -59410,9 +59466,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542c",
       "p": [
         80
       ]
@@ -59436,9 +59492,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542f",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542d",
       "p": [
         80
       ]
@@ -59462,9 +59518,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542e",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542f",
       "p": [
         80
       ]
@@ -59478,6 +59534,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005350",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-28",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542e",
       "p": [
         80
       ]
@@ -68760,7 +68829,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
       "p": [
         80
       ]
@@ -68773,20 +68842,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
       "p": [
         80
       ]
@@ -68810,9 +68866,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
       "p": [
         80
       ]
@@ -68836,9 +68892,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
       "p": [
         80
       ]
@@ -68862,9 +68918,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
       "p": [
         80
       ]
@@ -68888,9 +68944,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
       "p": [
         80
       ]
@@ -68904,6 +68960,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005434",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-29",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
       "p": [
         80
       ]
@@ -70184,7 +70253,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004960",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004932",
       "p": [
         150,
         180,
@@ -70200,7 +70269,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004932",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004960",
       "p": [
         150,
         180,
@@ -70232,7 +70301,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004961",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004933",
       "p": [
         150,
         180,
@@ -70248,7 +70317,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004933",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004961",
       "p": [
         150,
         180,
@@ -70280,7 +70349,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004962",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004934",
       "p": [
         150,
         180,
@@ -70296,7 +70365,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004934",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004962",
       "p": [
         150,
         180,
@@ -70344,7 +70413,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004963",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004935",
       "p": [
         150,
         180,
@@ -70360,7 +70429,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004935",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004963",
       "p": [
         150,
         180,
@@ -70392,7 +70461,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004964",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004936",
       "p": [
         150,
         180,
@@ -70408,7 +70477,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004936",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004964",
       "p": [
         150,
         180,
@@ -70440,7 +70509,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004965",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004937",
       "p": [
         150,
         180,
@@ -70456,7 +70525,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004937",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004965",
       "p": [
         150,
         180,
@@ -74614,7 +74683,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
       "p": [
         80
       ]
@@ -74627,7 +74696,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
       "p": [
         80
       ]
@@ -74653,7 +74722,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
       "p": [
         80
       ]
@@ -74666,7 +74735,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
       "p": [
         80
       ]
@@ -74692,7 +74761,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
       "p": [
         80
       ]
@@ -74705,7 +74774,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
       "p": [
         80
       ]
@@ -74731,7 +74800,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
       "p": [
         80
       ]
@@ -74744,7 +74813,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
       "p": [
         80
       ]
@@ -74770,7 +74839,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
       "p": [
         80
       ]
@@ -74783,7 +74852,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
       "p": [
         80
       ]
@@ -74809,7 +74878,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
       "p": [
         80
       ]
@@ -74822,7 +74891,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
       "p": [
         80
       ]
@@ -75902,7 +75971,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004966",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004938",
       "p": [
         150,
         180,
@@ -75918,7 +75987,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004938",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004966",
       "p": [
         150,
         180,
@@ -75966,7 +76035,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004967",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004939",
       "p": [
         150,
         180,
@@ -75982,7 +76051,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004939",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004967",
       "p": [
         150,
         180,
@@ -76030,7 +76099,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004968",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493a",
       "p": [
         150,
         180,
@@ -76046,7 +76115,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004968",
       "p": [
         150,
         180,
@@ -76110,7 +76179,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004969",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493b",
       "p": [
         150,
         180,
@@ -76126,7 +76195,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004969",
       "p": [
         150,
         180,
@@ -76174,7 +76243,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496a",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493c",
       "p": [
         150,
         180,
@@ -76190,7 +76259,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496a",
       "p": [
         150,
         180,
@@ -76238,7 +76307,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496b",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493d",
       "p": [
         150,
         180,
@@ -76254,7 +76323,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496b",
       "p": [
         150,
         180,
@@ -77288,7 +77357,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a639",
+      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d2",
       "p": [
         110
       ]
@@ -77301,7 +77370,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d2",
+      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a639",
       "p": [
         110
       ]
@@ -77444,7 +77513,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a63b",
+      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d4",
       "p": [
         110
       ]
@@ -77457,7 +77526,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d4",
+      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a63b",
       "p": [
         110
       ]
