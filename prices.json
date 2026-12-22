@@ -1,0 +1,55 @@
+{
+  "Renaissance Al Rehab|Standard": {
+    "p": [
+      90,
+      120
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  },
+  "Renaissance Banha|Standard": {
+    "p": [
+      90
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  },
+  "Renaissance Banha|VIP": {
+    "p": [
+      90
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  },
+  "Renaissance Dandy Mall|Standard": {
+    "p": [
+      80
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  },
+  "Renaissance Downtown|Standard": {
+    "p": [
+      90
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  },
+  "Renaissance Madinaty|Standard": {
+    "p": [
+      150,
+      180
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  },
+  "Renaissance Madinaty|VIP": {
+    "p": [
+      150,
+      180,
+      275
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  },
+  "Renaissance San Stefano|Standard": {
+    "p": [
+      165,
+      180
+    ],
+    "at": "2026-12-22T22:15:20+00:00"
+  }
+}
