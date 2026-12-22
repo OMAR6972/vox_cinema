@@ -2382,7 +2382,22 @@
         "rns:madinaty:2026-12-30:1245:vip:avengers-doomsday": "2026-12-30",
         "rns:dandy:2026-12-30:1350:standard:avengers-doomsday": "2026-12-30",
         "rns:madinaty:2026-12-30:1410:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1440:vip:avengers-doomsday": "2026-12-30"
+        "rns:madinaty:2026-12-30:1440:vip:avengers-doomsday": "2026-12-30",
+        "rns:madinaty:2026-12-24:690:vip:avengers-doomsday": "2026-12-24",
+        "rns:madinaty:2026-12-24:885:vip:avengers-doomsday": "2026-12-24",
+        "rns:madinaty:2026-12-24:1080:vip:avengers-doomsday": "2026-12-24",
+        "rns:madinaty:2026-12-24:1275:vip:avengers-doomsday": "2026-12-24",
+        "rns:madinaty:2026-12-24:1470:vip:avengers-doomsday": "2026-12-24",
+        "rns:madinaty:2026-12-25:690:vip:avengers-doomsday": "2026-12-25",
+        "rns:madinaty:2026-12-25:885:vip:avengers-doomsday": "2026-12-25",
+        "rns:madinaty:2026-12-25:1080:vip:avengers-doomsday": "2026-12-25",
+        "rns:madinaty:2026-12-25:1275:vip:avengers-doomsday": "2026-12-25",
+        "rns:madinaty:2026-12-25:1470:vip:avengers-doomsday": "2026-12-25",
+        "rns:madinaty:2026-12-26:690:vip:avengers-doomsday": "2026-12-26",
+        "rns:madinaty:2026-12-26:885:vip:avengers-doomsday": "2026-12-26",
+        "rns:madinaty:2026-12-26:1080:vip:avengers-doomsday": "2026-12-26",
+        "rns:madinaty:2026-12-26:1275:vip:avengers-doomsday": "2026-12-26",
+        "rns:madinaty:2026-12-26:1470:vip:avengers-doomsday": "2026-12-26"
       },
       "sceneSeeded": [
         "cfc",
@@ -3014,7 +3029,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T20:50:20+00:00"
+    "lastRead": "2026-12-22T21:00:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3087,7 +3102,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T20:50:20+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T21:00:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -3168,17 +3183,10 @@
         "branches": [
           "madinaty",
           "downtown",
+          "dandy",
           "san-stefano",
           "semouha",
           "banha"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3192,6 +3200,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -3216,7 +3232,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T20:50:20+00:00"
+    "lastRead": "2026-12-22T21:00:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3591,6 +3607,9 @@
       },
       "Renaissance Banha": {
         "VIP": "2026-12-30"
+      },
+      "Renaissance Dandy Mall": {
+        "Standard": "2026-12-29"
       }
     },
     "al-deif-rakam-11": {
