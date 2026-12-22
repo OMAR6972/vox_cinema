@@ -1,158 +1,166 @@
 {
- "Renaissance Al Rehab|Standard": {
-  "p": [
-   90,
-   120
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Banha|Standard": {
-  "p": [
-   90
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Banha|VIP": {
-  "p": [
-   90
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Dandy Mall|Standard": {
-  "p": [
-   80
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Downtown|Standard": {
-  "p": [
-   90
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Madinaty|Standard": {
-  "p": [
-   150,
-   180
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Madinaty|VIP": {
-  "p": [
-   150,
-   180,
-   275
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance San Stefano|Standard": {
-  "p": [
-   165,
-   180
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance San Stefano|VIP": {
-  "p": [
-   165
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Semouha|Standard": {
-  "p": [
-   110
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "Renaissance Zagazig|Standard": {
-  "p": [
-   90
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Alexandria|MAX": {
-  "p": [
-   180,
-   210
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Alexandria|Standard": {
-  "p": [
-   150,
-   160,
-   190
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Almaza|4DX": {
-  "p": [
-   280
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Almaza|GOLD": {
-  "p": [
-   350
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Almaza|IMAX": {
-  "p": [
-   230,
-   260
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Almaza|Kids": {
-  "p": [
-   190
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Almaza|MAX": {
-  "p": [
-   220,
-   245
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX City Centre Almaza|Standard": {
-  "p": [
-   230
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX Mall of Egypt|4DX": {
-  "p": [
-   280
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX Mall of Egypt|GOLD": {
-  "p": [
-   350
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX Mall of Egypt|Kids": {
-  "p": [
-   190
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX Mall of Egypt|MAX": {
-  "p": [
-   220,
-   245
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- },
- "VOX Mall of Egypt|Standard": {
-  "p": [
-   200,
-   230
-  ],
-  "at": "2026-01-01T00:00:00+00:00"
- }
+  "Renaissance Al Rehab|Standard": {
+    "p": [
+      90,
+      120,
+      145,
+      160
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance Banha|Standard": {
+    "p": [
+      90,
+      120
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance Banha|VIP": {
+    "p": [
+      90,
+      175
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance Dandy Mall|Standard": {
+    "p": [
+      80
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance Downtown|Standard": {
+    "p": [
+      90,
+      120
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance Madinaty|Standard": {
+    "p": [
+      150,
+      180,
+      220,
+      275
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance Madinaty|VIP": {
+    "p": [
+      150,
+      180,
+      220,
+      275
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance San Stefano|Standard": {
+    "p": [
+      165,
+      180
+    ],
+    "at": "2026-12-22T22:57:57+00:00"
+  },
+  "Renaissance San Stefano|VIP": {
+    "p": [
+      165
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "Renaissance Semouha|Standard": {
+    "p": [
+      110
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "Renaissance Zagazig|Standard": {
+    "p": [
+      90
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Alexandria|MAX": {
+    "p": [
+      180,
+      210
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Alexandria|Standard": {
+    "p": [
+      150,
+      160,
+      190
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Almaza|4DX": {
+    "p": [
+      280
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Almaza|GOLD": {
+    "p": [
+      350
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Almaza|IMAX": {
+    "p": [
+      230,
+      260
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Almaza|Kids": {
+    "p": [
+      190
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Almaza|MAX": {
+    "p": [
+      220,
+      245
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX City Centre Almaza|Standard": {
+    "p": [
+      230
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX Mall of Egypt|4DX": {
+    "p": [
+      280
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX Mall of Egypt|GOLD": {
+    "p": [
+      350
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX Mall of Egypt|Kids": {
+    "p": [
+      190
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX Mall of Egypt|MAX": {
+    "p": [
+      220,
+      245
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  },
+  "VOX Mall of Egypt|Standard": {
+    "p": [
+      200,
+      230
+    ],
+    "at": "2026-01-01T00:00:00+00:00"
+  }
 }
