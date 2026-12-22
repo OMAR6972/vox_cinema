@@ -790,10 +790,10 @@ SEAT_MAP_POLLS = 15
 SEAT_MAP_POLL_DELAY = 3
 
 
-def vox_read_seats(st: Showtime, category: str, fetch) -> Optional[list[str]]:
-    """Read a guest seat map with cookies; GET only, never select or hold seats."""
+def vox_seat_map(href: str, fetch) -> str:
+    """The guest seat map page of one booking link; GET only, never select or hold seats."""
     with fetch.session() as get:
-        response = get(st.href, VOX_HEADERS)
+        response = get(href, VOX_HEADERS)
         if "/guest/processing" in response.url:
             base = response.url.split("/guest/processing")[0]
         else:
@@ -817,7 +817,12 @@ def vox_read_seats(st: Showtime, category: str, fetch) -> Optional[list[str]]:
                 break
         else:
             raise RuntimeError(f"VOX seat processing never ready after {SEAT_MAP_POLLS} polls")
-    soup = BeautifulSoup(response.body, "html.parser")
+    return response.body
+
+
+def vox_read_seats(st: Showtime, category: str, fetch) -> Optional[list[str]]:
+    """The labels of the free seats of one category on a showtime's seat map."""
+    soup = BeautifulSoup(vox_seat_map(st.href, fetch), "html.parser")
     # A full house gets a message page instead of a seating plan: no seats free.
     message = soup.select_one("#seats .message.error")
     if message and "sold out" in message.get_text(" ").casefold():

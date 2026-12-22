@@ -9,12 +9,13 @@ import copy
 import logging
 from datetime import datetime, timezone
 
-from . import elcinema, renaissance, scene
+from . import elcinema, prices as seat_prices, renaissance, scene
 from .engine import ROOT, Engine, read_json, write_json
 from .vtime import today_cairo
 
 log = logging.getLogger("vox_site")
 OUT = "showtimes.json"
+PRICES = "prices.json"      # VOX and Renaissance prices, remembered for two weeks
 
 
 def chain_of(sid: str) -> str:
@@ -105,7 +106,9 @@ def build(eng: Engine, old: dict, scene_prices: dict | None = None) -> dict:
 
 
 def main() -> int:
-    from check_showtimes import SCENE_HEADERS, VOX_HEADERS, fetch_page
+    import time
+
+    from check_showtimes import SCENE_HEADERS, VOX_HEADERS, PacedFetch, booking_session, fetch_page
     from .vox import BASE
 
     logging.basicConfig(level=logging.INFO, format="%(message)s")
@@ -121,6 +124,13 @@ def main() -> int:
         log.warning("Scene prices skipped: %s", e)
         prices = {}
     doc = build(eng, old, prices)
+    paced = PacedFetch(fetch_page, time.sleep, booking_session)
+    cache = read_json(ROOT / PRICES, {})
+    if seat_prices.refresh(cache, doc["shows"], eng.now, today_cairo(eng.now),
+                           {"vox": lambda url: seat_prices.read_vox(url, paced),
+                            "rns": lambda url: seat_prices.read_rns(url, paced)}):
+        write_json(ROOT / PRICES, cache)
+    seat_prices.add_to(doc["shows"], cache)
     for chain in ("vox", "scene", "elc", "rns"):
         log.info("%s: %d times", chain, sum(r["h"] == chain for r in doc["shows"]))
     if any(doc[k] != old.get(k) for k in doc):
