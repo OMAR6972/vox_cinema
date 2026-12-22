@@ -1,0 +1,205 @@
+{
+ "cfc": {
+  "listing": [
+   [
+    "wala-kan-ala-albal",
+    "Wala Kan Ala Albal"
+   ],
+   [
+    "matloub-aelyan",
+    "Matloub Aelyan"
+   ],
+   [
+    "heart-of-the-beast",
+    "Heart of the Beast"
+   ],
+   [
+    "avengers-endgame-encore",
+    "Avengers: Endgame Encore (Re-Release)"
+   ],
+   [
+    "spider-man-brand-new-day",
+    "Spider-Man: Brand New Day  (2D)"
+   ],
+   [
+    "clayface",
+    "Clayface"
+   ],
+   [
+    "whalefall",
+    "Whalefall"
+   ],
+   [
+    "no-paradise-if-you-are-killed-by-a-woman",
+    "No Paradise if You Are Killed by a Woman"
+   ],
+   [
+    "infiltrate",
+    "Infiltrate"
+   ],
+   [
+    "the-dino-family",
+    "The Dino Family"
+   ],
+   [
+    "soy",
+    "Soy"
+   ],
+   [
+    "street-fighter",
+    "Street Fighter"
+   ],
+   [
+    "other-mommy",
+    "Other Mommy"
+   ],
+   [
+    "digger",
+    "Digger"
+   ],
+   [
+    "verity",
+    "Verity"
+   ],
+   [
+    "resident_evil",
+    "Resident Evil"
+   ],
+   [
+    "mahmoud_eltany",
+    "Mahmoud Eltany"
+   ],
+   [
+    "the-odyssey",
+    "The Odyssey"
+   ]
+  ],
+  "page_title": "Resident Evil",
+  "days": {
+   "2026-10-27": [
+    [
+     "Standard",
+     "12:30 AM",
+     true
+    ]
+   ],
+   "2026-10-28": [
+    [
+     "Standard",
+     "10:30 AM",
+     true
+    ],
+    [
+     "Standard",
+     "1:00 PM",
+     true
+    ],
+    [
+     "Standard",
+     "3:15 PM",
+     true
+    ],
+    [
+     "Standard",
+     "5:30 PM",
+     true
+    ],
+    [
+     "Standard",
+     "8:00 PM",
+     true
+    ],
+    [
+     "Standard",
+     "10:15 PM",
+     true
+    ],
+    [
+     "Standard",
+     "12:30 AM",
+     true
+    ]
+   ]
+  }
+ },
+ "district5": {
+  "listing": [
+   [
+    "wala-kan-ala-albal",
+    "Wala Kan Ala Albal"
+   ],
+   [
+    "matloub-aelyan",
+    "Matloub Aelyan"
+   ],
+   [
+    "avengers-endgame-encore",
+    "Avengers: Endgame Encore (Re-Release)"
+   ],
+   [
+    "heart-of-the-beast",
+    "Heart of the Beast"
+   ],
+   [
+    "clayface",
+    "Clayface"
+   ],
+   [
+    "street-fighter",
+    "Street Fighter"
+   ],
+   [
+    "the-dino-family",
+    "The Dino Family"
+   ],
+   [
+    "whalefall",
+    "Whalefall"
+   ],
+   [
+    "other-mommy",
+    "Other Mommy"
+   ],
+   [
+    "verity",
+    "Verity"
+   ],
+   [
+    "resident_evil",
+    "Resident Evil"
+   ],
+   [
+    "the_magic_faraway_tree",
+    "The Magic Faraway Tree"
+   ],
+   [
+    "mahmoud_eltany",
+    "Mahmoud Eltany"
+   ],
+   [
+    "the-odyssey",
+    "The Odyssey"
+   ]
+  ],
+  "page_title": "Resident Evil",
+  "days": {
+   "2026-10-28": [
+    [
+     "Standard & Deluxe",
+     "8:00 PM",
+     true
+    ],
+    [
+     "Standard & Deluxe",
+     "10:00 PM",
+     true
+    ],
+    [
+     "Standard & Deluxe",
+     "12:15 AM",
+     true
+    ]
+   ]
+  }
+ }
+}

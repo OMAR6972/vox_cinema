@@ -594,13 +594,11 @@ class Engine:
                     continue
                 try:
                     self.sleep(self.delay)
-                    title, dates = scene.parse_movie_page(self.scene_fetch(scene.public_movie_url(br, raw), False), raw)
-                    for d in dates:
-                        if d < today:
-                            continue
-                        self.sleep(self.delay)
-                        sessions.setdefault(d, []).extend(scene.parse_fragment(
-                            self.scene_fetch(scene.movie_url(br, raw, d), True), d, slug, canon[slug]["title"] or title, raw, br))
+                    _, days = scene.parse_movie_page(self.scene_fetch(scene.public_movie_url(br, raw), False),
+                                                     slug, canon[slug]["title"], raw, br)
+                    for d, found in days.items():
+                        if d >= today:
+                            sessions.setdefault(d, []).extend(found)
                     self.scene_done.add((slug, br))
                 except Exception as e:
                     log.warning("Scene %s showtimes for %s skipped: %s", br, slug, e)

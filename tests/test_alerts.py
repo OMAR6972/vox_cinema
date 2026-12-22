@@ -1,3 +1,4 @@
+import pytest
 import json
 from datetime import datetime, timezone
 from pathlib import Path
@@ -81,28 +82,37 @@ def make(cfg, state=None, vox=None, tg=None, scene=None, elc=None, rns_fetch=Non
                   scene_fetch=scene, elc=elc, rns_fetch=rns_fetch)
 
 
+def scene_page(data):
+    return f"<html><script>\nwindow.SCENE_BRANCH_PROGRAM = {json.dumps(data)};\n</script></html>"
+
+
 class FakeScene:
-    """Serves the saved Scene pages for both branches. Tests can add a time or a movie to what 'the site' shows."""
+    """Serves both branches in Scene's page format. Tests can add a time or a movie to what 'the site' shows."""
     def __init__(self):
-        self.b = {k: {"home": html(f"scene_home_{n}.html"), "page": html(f"scene_movie_{n}.html"),
-                      "days": {"27-10-2026": html(f"scene_movie_{n}_27-10-2026.html"), "28-10-2026": html(f"scene_movie_{n}_28-10-2026.html")}}
-                  for k, n in (("cfc", "cfc"), ("district5", "district5"))}
+        self.b = json.loads(html("scene_programs.json"))
         self.down = set()
 
     def add_time(self, label="11:45 PM", day="28-10-2026", branch="cfc"):
-        d = self.b[branch]["days"]
-        d[day] = d[day].replace("</ul>", f'<li><a href="https://x/showtime-new1">{label} </a></li></ul>', 1)
+        iso = f"{day[6:]}-{day[3:5]}-{day[:2]}"
+        exp = self.b[branch]["days"][iso][0][0]
+        self.b[branch]["days"][iso].append([exp, label, True])
 
     def add_movie(self, slug, title, branch="cfc"):
-        self.b[branch]["home"] += f'<a href="/movie-details/{slug}.html" title="{title}">{title}</a>'
+        self.b[branch]["listing"].append([slug, title])
 
     def __call__(self, url, xhr=False):
-        br = "district5" if "district5." in url else "cfc"
+        br = "district5" if "/english/d5" in url else "cfc"
         if br in self.down or "all" in self.down:
             raise RuntimeError("Scene is down")
-        if "business_day=" in url:
-            return self.b[br]["days"][url.split("business_day=")[1][:10]]
-        return self.b[br]["page"] if "/movie-details/" in url else self.b[br]["home"]
+        data = self.b[br]
+        if "/movie-details/" not in url:
+            return scene_page({"films": [{"slug": s, "title": t} for s, t in data["listing"]]})
+        days = {}
+        for iso, shows in data["days"].items():
+            days[iso] = [{"format": exp, "shows": [{"time": t, "event_id": f"e{n}", "hall": "Screen 1",
+                                                    "seats": {"sold": not ok, "left": 5 if ok else 0}}]}
+                         for n, (exp, t, ok) in enumerate(shows)]
+        return scene_page({"online_orders": True, "film": {"title": data["page_title"], "days": days}})
 
 
 def CFG():
@@ -369,12 +379,22 @@ def SCFG():
 def test_scene_reader():
     from alerts import scene
     assert scene.norm("resident_evil") == scene.norm("Resident-Evil") == "resident-evil"
-    ss = scene.parse_fragment(html("scene_movie_cfc_28-10-2026.html"), "2026-10-28", "resident-evil", "Resident Evil", "resident_evil")
-    assert len(ss) == 7 and ss[0]["cinema"] == "Scene CFC" and ss[0]["time"] == "10:30 AM" and ss[-1]["time"] == "12:30 AM"
-    assert all(s["id"].startswith("scene:cfc:2026-10-28:") for s in ss) and len({s["id"] for s in ss}) == 7
-    assert scene.parse_fragment("   ", "2026-10-28", "x", "X", "x") == []
-    sold = scene.parse_fragment(html("scene_movie_district5_soldout.html"), "2026-10-28", "x", "X", "x")
-    assert [s["available"] for s in sold] == [False, False, True]
+    show = lambda t, left, eid: {"time": t, "event_id": eid, "hall": "Screen 8", "seats": {"sold": left == 0, "left": left}}
+    page = scene_page({"online_orders": True, "film": {"title": "Dune", "days": {"2026-10-28": [
+        {"format": "Standard", "shows": [show("10:30 AM", 40, "a"), show("12:15 AM", 3, "b"), show("7:00 PM", 0, "c"),
+                                         show("9:00 PM", 0, "d"), show("9:00 PM", 2, "e")]},
+        {"format": "Premiere", "shows": [show("9:00 PM", 2, "f")]}]}}})
+    title, days = scene.parse_movie_page(page, "dune", "Dune", "dune-x", "district5")
+    ss = {(s["exp"], s["time"]): s for s in days["2026-10-28"]}
+    assert title == "Dune" and len(ss) == 5 == len(days["2026-10-28"])
+    assert ss["Standard", "10:30 AM"]["id"] == "scene:district5:2026-10-28:630:standard:dune"
+    assert ss["Standard", "12:15 AM"]["min"] == 24 * 60 + 15
+    assert not ss["Standard", "7:00 PM"]["available"] and "?" not in ss["Standard", "7:00 PM"]["url"]
+    assert ss["Standard", "9:00 PM"]["available"] and "event=e" in ss["Standard", "9:00 PM"]["url"]
+    assert ss["Standard", "9:00 PM"]["url"].startswith("https://scenecinemas.com/english/d5/movie-details/dune-x.html?")
+    with pytest.raises(RuntimeError):
+        scene.parse_listing("<html>a new design</html>")
+    assert scene.parse_listing(scene_page({"films": [{"slug": "a", "title": "A"}]}) ) == [("a", "A")]
 
 
 def test_scene_first_run_silent_then_new_time_alerts_with_scene_wording():
@@ -387,7 +407,7 @@ def test_scene_first_run_silent_then_new_time_alerts_with_scene_wording():
     msg = "\n".join(t for _, t, _ in tg.sent)
     assert "11:45 PM" in msg and "Scene CFC" in msg and "Scene just" in msg and "VOX just" not in msg
     assert "10:30 AM" not in msg  # older times are not repeated
-    assert "times on Scene CFC" in msg and "cfc.scenecinemas.com/movie-details/resident_evil.html" in msg
+    assert "times on Scene CFC" in msg and "scenecinemas.com/english/cfc/movie-details/resident_evil.html" in msg
 
 
 def test_scene_added_later_is_recorded_silently_once():
