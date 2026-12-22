@@ -666,7 +666,17 @@
         "0047-281682": "2026-12-24",
         "elc:sun-city:2026-12-24:1455:standard:dune-part-three": "2026-12-24",
         "elc:sun-city:2026-12-25:1455:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-28:1455:standard:dune-part-three": "2026-12-28"
+        "elc:sun-city:2026-12-28:1455:standard:dune-part-three": "2026-12-28",
+        "elc:city-stars:2026-12-24:600:standard:dune-part-three": "2026-12-24",
+        "elc:city-stars:2026-12-24:780:standard:dune-part-three": "2026-12-24",
+        "elc:city-stars:2026-12-25:600:standard:dune-part-three": "2026-12-25",
+        "elc:city-stars:2026-12-25:780:standard:dune-part-three": "2026-12-25",
+        "elc:city-stars:2026-12-26:600:standard:dune-part-three": "2026-12-26",
+        "elc:city-stars:2026-12-26:780:standard:dune-part-three": "2026-12-26",
+        "elc:city-stars:2026-12-27:600:standard:dune-part-three": "2026-12-27",
+        "elc:city-stars:2026-12-27:780:standard:dune-part-three": "2026-12-27",
+        "elc:city-stars:2026-12-28:600:standard:dune-part-three": "2026-12-28",
+        "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28"
       },
       "everHadSessions": true,
       "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\", \"City Stars Cinema\", \"Scene CFC\", \"Scene District 5\", \"Sun City Cinema\"], [\"GOLD\", \"IMAX\", \"MAX\", \"Premiere\", \"ScreenX\", \"Standard\"], false]",
@@ -1030,7 +1040,17 @@
         "0047-281682": "2026-12-24",
         "elc:sun-city:2026-12-24:1455:standard:dune-part-three": "2026-12-24",
         "elc:sun-city:2026-12-25:1455:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-28:1455:standard:dune-part-three": "2026-12-28"
+        "elc:sun-city:2026-12-28:1455:standard:dune-part-three": "2026-12-28",
+        "elc:city-stars:2026-12-24:600:standard:dune-part-three": "2026-12-24",
+        "elc:city-stars:2026-12-24:780:standard:dune-part-three": "2026-12-24",
+        "elc:city-stars:2026-12-25:600:standard:dune-part-three": "2026-12-25",
+        "elc:city-stars:2026-12-25:780:standard:dune-part-three": "2026-12-25",
+        "elc:city-stars:2026-12-26:600:standard:dune-part-three": "2026-12-26",
+        "elc:city-stars:2026-12-26:780:standard:dune-part-three": "2026-12-26",
+        "elc:city-stars:2026-12-27:600:standard:dune-part-three": "2026-12-27",
+        "elc:city-stars:2026-12-27:780:standard:dune-part-three": "2026-12-27",
+        "elc:city-stars:2026-12-28:600:standard:dune-part-three": "2026-12-28",
+        "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -1604,7 +1624,17 @@
         "elc:sun-city:2026-12-27:1185:standard:avengers-doomsday": "2026-12-27",
         "elc:sun-city:2026-12-28:1185:standard:avengers-doomsday": "2026-12-28",
         "elc:sun-city:2026-12-28:1365:standard:avengers-doomsday": "2026-12-28",
-        "elc:sun-city:2026-12-28:1455:standard:avengers-doomsday": "2026-12-28"
+        "elc:sun-city:2026-12-28:1455:standard:avengers-doomsday": "2026-12-28",
+        "elc:city-stars:2026-12-24:600:standard:avengers-doomsday": "2026-12-24",
+        "elc:city-stars:2026-12-24:780:standard:avengers-doomsday": "2026-12-24",
+        "elc:city-stars:2026-12-25:600:standard:avengers-doomsday": "2026-12-25",
+        "elc:city-stars:2026-12-25:780:standard:avengers-doomsday": "2026-12-25",
+        "elc:city-stars:2026-12-26:600:standard:avengers-doomsday": "2026-12-26",
+        "elc:city-stars:2026-12-26:780:standard:avengers-doomsday": "2026-12-26",
+        "elc:city-stars:2026-12-27:600:standard:avengers-doomsday": "2026-12-27",
+        "elc:city-stars:2026-12-27:780:standard:avengers-doomsday": "2026-12-27",
+        "elc:city-stars:2026-12-28:600:standard:avengers-doomsday": "2026-12-28",
+        "elc:city-stars:2026-12-28:780:standard:avengers-doomsday": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -2095,13 +2125,15 @@
       "king-hindi": {
         "title": "King",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "city-stars"
         ]
       },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "city-stars"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -2119,7 +2151,8 @@
       "al-deif-rakam-11": {
         "title": "Al Deif Rakam 11",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "city-stars"
         ]
       },
       "dept-q": {
@@ -2162,24 +2195,27 @@
       "sun-city|dept-q": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": true,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|avengers-doomsday": false,
-      "city-stars|clayface": false,
       "city-stars|crypto-arabic": false,
-      "city-stars|dune-part-three": false,
+      "city-stars|avengers-doomsday": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|ebenezer": false,
       "city-stars|hexed": false,
-      "city-stars|bury-the-devil": false
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|dune-part-three": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|clayface": false,
+      "city-stars|bury-the-devil": false,
+      "city-stars|king-hindi": false,
+      "city-stars|the-angry-birds-movie-3": false,
+      "city-stars|al-deif-rakam-11": false
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-22T17:30:20+00:00"
+    "lastRead": "2026-12-22T17:40:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2220,5 +2256,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T17:30:20+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-22T17:40:19+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }

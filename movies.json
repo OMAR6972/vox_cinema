@@ -382,7 +382,8 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "City Stars Cinema"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
@@ -397,7 +398,8 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "City Stars Cinema"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013882_1795009604028.jpg"
@@ -634,7 +636,8 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "City Stars Cinema"
       ]
     },
     {
