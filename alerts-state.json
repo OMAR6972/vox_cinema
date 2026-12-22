@@ -2868,7 +2868,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T19:40:22+00:00"
+    "lastRead": "2026-12-22T19:50:30+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2941,7 +2941,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T19:40:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T19:50:30+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -2970,17 +2970,17 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3003,15 +3003,15 @@
           "zagazig"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3061,7 +3061,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T19:40:22+00:00"
+    "lastRead": "2026-12-22T19:50:30+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
