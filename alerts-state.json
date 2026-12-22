@@ -679,7 +679,7 @@
         "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28"
       },
       "everHadSessions": true,
-      "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\", \"City Stars Cinema\", \"Scene CFC\", \"Scene District 5\", \"Sun City Cinema\"], [\"GOLD\", \"IMAX\", \"MAX\", \"Premiere\", \"ScreenX\", \"Standard\"], false]",
+      "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\"], [\"GOLD\", \"IMAX\", \"MAX\", \"Premiere\", \"ScreenX\", \"Standard\"], false]",
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -1059,7 +1059,7 @@
         "elc-sun-city",
         "elc-sun-city-vip"
       ],
-      "filters": "[[\"City Centre Almaza\", \"City Stars Cinema\", \"Scene CFC\", \"Sun City Cinema\"], [], false]",
+      "filters": "[[\"City Centre Almaza\"], [], false]",
       "everHadSessions": true
     },
     "avengers-doomsday-infinity-vision-pb1c23": {
@@ -2256,5 +2256,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T17:50:23+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-22T17:53:14+00:00 - cfc: failed to fetch https://cfc.scenecinemas.com/ after 3 attempts: HTTP 403; district5: failed to fetch https://district5.scenecinemas.com/ after 3 attempts: HTTP 403"
 }
