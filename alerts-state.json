@@ -2227,7 +2227,17 @@
         "rns:rehab:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30",
         "rns:banha:2026-12-30:1440:vip:avengers-doomsday": "2026-12-30",
         "rns:semouha:2026-12-30:1485:standard:avengers-doomsday": "2026-12-30",
-        "rns:zagazig:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30"
+        "rns:zagazig:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30",
+        "elc:americana-mx4d:2026-12-24:660:mx4d:avengers-doomsday": "2026-12-24",
+        "elc:americana-mx4d:2026-12-24:1080:mx4d:avengers-doomsday": "2026-12-24",
+        "elc:americana-mx4d:2026-12-25:660:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:americana-mx4d:2026-12-25:1080:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:americana-mx4d:2026-12-26:660:mx4d:avengers-doomsday": "2026-12-26",
+        "elc:americana-mx4d:2026-12-26:1080:mx4d:avengers-doomsday": "2026-12-26",
+        "elc:americana-mx4d:2026-12-27:660:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:americana-mx4d:2026-12-27:1080:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:americana-mx4d:2026-12-28:660:mx4d:avengers-doomsday": "2026-12-28",
+        "elc:americana-mx4d:2026-12-28:1080:mx4d:avengers-doomsday": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -2858,7 +2868,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T18:31:44+00:00"
+    "lastRead": "2026-12-22T18:40:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2931,7 +2941,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T18:32:46+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T18:40:16+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -3052,5 +3062,295 @@
       }
     },
     "lastRead": "2026-12-22T18:31:44+00:00"
+  },
+  "movieExp": {
+    "avengers-doomsday-infinity-vision": {
+      "City Centre Alexandria": {
+        "MAX": "2026-12-23"
+      },
+      "City Centre Almaza": {
+        "MAX": "2026-12-24",
+        "4DX": "2026-12-24",
+        "Standard": "2026-12-24"
+      },
+      "Mall of Egypt": {
+        "MAX": "2026-12-23",
+        "4DX": "2026-12-23",
+        "Standard": "2026-12-23"
+      }
+    },
+    "dune-part-three": {
+      "City Centre Alexandria": {
+        "Standard": "2026-12-23"
+      },
+      "City Centre Almaza": {
+        "IMAX": "2026-12-24",
+        "GOLD": "2026-12-24",
+        "4DX": "2026-12-23"
+      },
+      "Mall of Egypt": {
+        "GOLD": "2026-12-23",
+        "Standard": "2026-12-23",
+        "4DX": "2026-12-23"
+      },
+      "Sun City Cinema": {
+        "Standard": "2026-12-28",
+        "VIP": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28",
+        "IMAX": "2026-12-28",
+        "MX4D": "2026-12-23"
+      }
+    },
+    "hadoota-arabic": {
+      "City Centre Alexandria": {
+        "Standard": "2026-12-23"
+      },
+      "City Centre Almaza": {
+        "Standard": "2026-12-24"
+      },
+      "Mall of Egypt": {
+        "GOLD": "2026-12-23",
+        "Standard": "2026-12-23"
+      },
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "lela-bazit-khalis-arabic": {
+      "City Centre Alexandria": {
+        "Standard": "2026-12-23"
+      },
+      "City Centre Almaza": {
+        "Standard": "2026-12-24"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-23"
+      },
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "hexed": {
+      "City Centre Almaza": {
+        "Kids": "2026-12-23",
+        "Standard": "2026-12-24"
+      },
+      "Mall of Egypt": {
+        "Kids": "2026-12-23"
+      },
+      "Sun City Cinema": {
+        "Standard": "2026-12-23"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-23"
+      }
+    },
+    "wala-kan-ala-el-bal-arabic": {
+      "City Centre Almaza": {
+        "Standard": "2026-12-24"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-23"
+      },
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "matloub-3a2eleyain-arabic": {
+      "City Centre Almaza": {
+        "Standard": "2026-12-24"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-23"
+      }
+    },
+    "avengers-doomsday": {
+      "City Centre Alexandria": {
+        "Standard": "2026-12-23"
+      },
+      "City Centre Almaza": {
+        "GOLD": "2026-12-24",
+        "Standard": "2026-12-24"
+      },
+      "Mall of Egypt": {
+        "GOLD": "2026-12-23",
+        "Standard": "2026-12-23"
+      },
+      "Sun City Cinema": {
+        "Standard": "2026-12-28",
+        "VIP": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28",
+        "MX4D": "2026-12-28"
+      }
+    },
+    "the-hunger-games-sunrise-on-the-reaping": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-23"
+      },
+      "City Centre Alexandria": {
+        "Standard": "2026-12-23"
+      },
+      "City Centre Almaza": {
+        "Standard": "2026-12-23"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-23"
+      }
+    },
+    "bury-the-devil": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-23"
+      }
+    },
+    "ebenezer": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-23"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "crypto-arabic": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "grin": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-23"
+      }
+    },
+    "above-the-below": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-23"
+      }
+    },
+    "matloub-aaeleyan": {
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "clayface": {
+      "City Stars Cinema": {
+        "Standard": "2026-12-23"
+      }
+    },
+    "the-cat-in-the-hat": {
+      "Mall of Egypt": {
+        "Kids": "2026-12-23"
+      }
+    },
+    "king-hindi": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "the-angry-birds-movie-3": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "a-mouse-hunt-for-christmas": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "jumanji-open-world": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "al-deif-rakam-11": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "dept-q": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-28"
+      }
+    },
+    "bts-world-tour-arirang-in-jakarta-live-viewing": {
+      "City Centre Alexandria": {
+        "Standard": "2026-12-29"
+      },
+      "City Centre Almaza": {
+        "MAX": "2026-12-29",
+        "Standard": "2026-12-29"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-29"
+      }
+    }
   }
 }
