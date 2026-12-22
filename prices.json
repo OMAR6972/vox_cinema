@@ -50,5 +50,56 @@
       165
     ],
     "at": "2026-12-22T22:05:52+00:00"
+  },
+  "Renaissance San Stefano|VIP": {
+    "p": [
+      165
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
+  },
+  "Renaissance Semouha|Standard": {
+    "p": [
+      110
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
+  },
+  "Renaissance Zagazig|Standard": {
+    "p": [
+      90
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
+  },
+  "VOX City Centre Alexandria|MAX": {
+    "p": [
+      180,
+      210
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
+  },
+  "VOX City Centre Alexandria|Standard": {
+    "p": [
+      400,
+      450
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
+  },
+  "VOX City Centre Almaza|4DX": {
+    "p": [
+      280
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
+  },
+  "VOX City Centre Almaza|GOLD": {
+    "p": [
+      350
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
+  },
+  "VOX City Centre Almaza|IMAX": {
+    "p": [
+      230,
+      260
+    ],
+    "at": "2026-12-22T22:08:20+00:00"
   }
 }
