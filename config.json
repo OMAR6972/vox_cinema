@@ -187,12 +187,7 @@
       "times": [],
       "flex": 30,
       "experiences": [
-        "MAX",
-        "IMAX",
-        "GOLD",
-        "Standard",
-        "ScreenX",
-        "Premiere"
+        "IMAX"
       ],
       "includeSoldOut": false,
       "active": true,
@@ -254,7 +249,9 @@
       "weekdays": [],
       "times": [],
       "flex": 30,
-      "experiences": [],
+      "experiences": [
+        "IMAX"
+      ],
       "includeSoldOut": false,
       "active": true,
       "intro": true
