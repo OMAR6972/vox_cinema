@@ -3161,7 +3161,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-22T23:10:18+00:00"
+    "lastRead": "2026-12-22T23:20:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3259,7 +3259,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3291,10 +3291,11 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3304,15 +3305,14 @@
           "dandy"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
-          "madinaty",
-          "san-stefano"
+          "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3329,6 +3329,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3340,14 +3348,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -3372,7 +3372,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T23:10:18+00:00"
+    "lastRead": "2026-12-22T23:20:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
