@@ -85,7 +85,8 @@ def build(eng: Engine, old: dict) -> dict:
         movies.append({"slug": m["slug"], "title": m["title"], "status": m["status"],
                        "release": m.get("release"),
                        "poster": poster if poster.startswith(("posters/", "https://")) else ""})
-    return {"movies": movies, "shows": shows, "missed": sorted({r["c"] for r in shows if failed(r)})}
+    down = elc_bad | rns_bad | {b["name"] for k, b in scene.BRANCHES.items() if k not in eng.scene_ok}
+    return {"movies": movies, "shows": shows, "missed": sorted(down | {r["c"] for r in shows if failed(r)})}
 
 
 def main() -> int:

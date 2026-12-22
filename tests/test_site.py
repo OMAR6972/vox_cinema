@@ -62,3 +62,10 @@ def test_build_keeps_scene_times_when_scene_is_down(tmp_path):
     doc, _ = build(tmp_path, scene, old)
     assert any(r["c"] == "Scene CFC" for r in doc["shows"])
     assert "Scene CFC" in doc["missed"]
+
+
+def test_a_cinema_that_is_down_is_named_even_with_no_old_times(tmp_path):
+    scene = FakeScene()
+    scene.down = {"all"}
+    doc, _ = build(tmp_path, scene)
+    assert {"Scene CFC", "Scene District 5"} <= set(doc["missed"])
