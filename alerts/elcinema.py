@@ -112,7 +112,7 @@ def sessions_for(movie: dict, iso: str, key: str, slug: str, online: bool = True
             "available": True,                      # elcinema never says "sold out"
             "nobook": not movie["button"],          # no orange Buy tickets button on elcinema (yet)
             "noOnline": not online,                 # the cinema does not sell tickets online on elcinema at all
-            "url": movie["button"] or theater_url(th["id"]),
+            "url": theater_url(th["id"]),          # elcinema refuses its booking pages from Egypt; the cinema page opens
         })
     return out
 
