@@ -2237,7 +2237,43 @@
         "elc:americana-mx4d:2026-12-27:660:mx4d:avengers-doomsday": "2026-12-27",
         "elc:americana-mx4d:2026-12-27:1080:mx4d:avengers-doomsday": "2026-12-27",
         "elc:americana-mx4d:2026-12-28:660:mx4d:avengers-doomsday": "2026-12-28",
-        "elc:americana-mx4d:2026-12-28:1080:mx4d:avengers-doomsday": "2026-12-28"
+        "elc:americana-mx4d:2026-12-28:1080:mx4d:avengers-doomsday": "2026-12-28",
+        "rns:dandy:2026-12-24:630:standard:avengers-doomsday": "2026-12-24",
+        "rns:dandy:2026-12-24:810:standard:avengers-doomsday": "2026-12-24",
+        "rns:dandy:2026-12-24:1020:standard:avengers-doomsday": "2026-12-24",
+        "rns:dandy:2026-12-24:1230:standard:avengers-doomsday": "2026-12-24",
+        "rns:zagazig:2026-12-24:1320:standard:avengers-doomsday": "2026-12-24",
+        "rns:dandy:2026-12-24:1440:standard:avengers-doomsday": "2026-12-24",
+        "rns:dandy:2026-12-25:630:standard:avengers-doomsday": "2026-12-25",
+        "rns:dandy:2026-12-25:810:standard:avengers-doomsday": "2026-12-25",
+        "rns:dandy:2026-12-25:1020:standard:avengers-doomsday": "2026-12-25",
+        "rns:dandy:2026-12-25:1230:standard:avengers-doomsday": "2026-12-25",
+        "rns:dandy:2026-12-25:1440:standard:avengers-doomsday": "2026-12-25",
+        "rns:dandy:2026-12-26:630:standard:avengers-doomsday": "2026-12-26",
+        "rns:dandy:2026-12-26:810:standard:avengers-doomsday": "2026-12-26",
+        "rns:dandy:2026-12-26:1020:standard:avengers-doomsday": "2026-12-26",
+        "rns:dandy:2026-12-26:1230:standard:avengers-doomsday": "2026-12-26",
+        "rns:dandy:2026-12-26:1440:standard:avengers-doomsday": "2026-12-26",
+        "rns:dandy:2026-12-27:630:standard:avengers-doomsday": "2026-12-27",
+        "rns:dandy:2026-12-27:810:standard:avengers-doomsday": "2026-12-27",
+        "rns:dandy:2026-12-27:1020:standard:avengers-doomsday": "2026-12-27",
+        "rns:dandy:2026-12-27:1230:standard:avengers-doomsday": "2026-12-27",
+        "rns:dandy:2026-12-27:1440:standard:avengers-doomsday": "2026-12-27",
+        "rns:dandy:2026-12-28:630:standard:avengers-doomsday": "2026-12-28",
+        "rns:dandy:2026-12-28:810:standard:avengers-doomsday": "2026-12-28",
+        "rns:dandy:2026-12-28:1020:standard:avengers-doomsday": "2026-12-28",
+        "rns:dandy:2026-12-28:1230:standard:avengers-doomsday": "2026-12-28",
+        "rns:dandy:2026-12-28:1440:standard:avengers-doomsday": "2026-12-28",
+        "rns:dandy:2026-12-29:630:standard:avengers-doomsday": "2026-12-29",
+        "rns:dandy:2026-12-29:810:standard:avengers-doomsday": "2026-12-29",
+        "rns:dandy:2026-12-29:1020:standard:avengers-doomsday": "2026-12-29",
+        "rns:dandy:2026-12-29:1230:standard:avengers-doomsday": "2026-12-29",
+        "rns:dandy:2026-12-29:1440:standard:avengers-doomsday": "2026-12-29",
+        "rns:dandy:2026-12-30:630:standard:avengers-doomsday": "2026-12-30",
+        "rns:dandy:2026-12-30:810:standard:avengers-doomsday": "2026-12-30",
+        "rns:dandy:2026-12-30:1020:standard:avengers-doomsday": "2026-12-30",
+        "rns:dandy:2026-12-30:1230:standard:avengers-doomsday": "2026-12-30",
+        "rns:dandy:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -2868,7 +2904,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T20:10:20+00:00"
+    "lastRead": "2026-12-22T20:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2941,7 +2977,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T20:10:20+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T20:20:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -2970,13 +3006,6 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2988,6 +3017,13 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty",
+          "dandy"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3003,15 +3039,15 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3027,6 +3063,13 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3038,13 +3081,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "san-stefano"
         ]
       },
       "grin": {
@@ -3061,7 +3097,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T20:10:20+00:00"
+    "lastRead": "2026-12-22T20:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3250,7 +3286,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2026-12-23"
+        "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
         "VIP": "2026-12-30"
