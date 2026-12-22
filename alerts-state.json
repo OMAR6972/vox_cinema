@@ -528,9 +528,20 @@
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ]
     },
     "dune-part-three": {
@@ -683,9 +694,20 @@
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ]
     },
     "jumanji-open-world-94a1": {
@@ -694,9 +716,20 @@
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ],
       "filters": "[[\"City Centre Almaza\"], [], false]"
     },
@@ -756,9 +789,20 @@
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ],
       "filters": "[[], [], false]",
       "everHadSessions": true
@@ -805,9 +849,20 @@
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ],
       "filters": "[[\"City Centre Almaza\", \"Sun City Cinema\"], [], false]",
       "everHadSessions": true
@@ -1055,9 +1110,20 @@
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ],
       "filters": "[[\"City Centre Almaza\"], [], false]",
       "everHadSessions": true
@@ -1126,9 +1192,20 @@
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ],
       "filters": "[[], [], false]",
       "everHadSessions": true
@@ -1634,14 +1711,541 @@
         "elc:city-stars:2026-12-27:600:standard:avengers-doomsday": "2026-12-27",
         "elc:city-stars:2026-12-27:780:standard:avengers-doomsday": "2026-12-27",
         "elc:city-stars:2026-12-28:600:standard:avengers-doomsday": "2026-12-28",
-        "elc:city-stars:2026-12-28:780:standard:avengers-doomsday": "2026-12-28"
+        "elc:city-stars:2026-12-28:780:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-22:645:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:660:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:675:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:840:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:855:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana-mx4d:2026-12-22:855:mx4d:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:870:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:885:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1035:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1065:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1080:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1095:standard:avengers-doomsday": "2026-12-22",
+        "rns:downtown:2026-12-22:1230:standard:avengers-doomsday": "2026-12-22",
+        "rns:dandy:2026-12-22:1230:standard:avengers-doomsday": "2026-12-22",
+        "rns:san-stefano:2026-12-22:1230:vip:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1245:standard:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1245:vip:avengers-doomsday": "2026-12-22",
+        "rns:rehab:2026-12-22:1245:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1260:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana-mx4d:2026-12-22:1260:mx4d:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1275:standard:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1275:vip:avengers-doomsday": "2026-12-22",
+        "rns:san-stefano:2026-12-22:1275:vip:avengers-doomsday": "2026-12-22",
+        "rns:semouha:2026-12-22:1275:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1290:standard:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1290:vip:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1305:standard:avengers-doomsday": "2026-12-22",
+        "rns:san-stefano:2026-12-22:1320:vip:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1380:vip:avengers-doomsday": "2026-12-22",
+        "rns:downtown:2026-12-22:1380:standard:avengers-doomsday": "2026-12-22",
+        "rns:dandy:2026-12-22:1380:standard:avengers-doomsday": "2026-12-22",
+        "rns:banha:2026-12-22:1380:vip:avengers-doomsday": "2026-12-22",
+        "rns:zagazig:2026-12-22:1380:standard:avengers-doomsday": "2026-12-22",
+        "rns:banha:2026-12-22:1395:vip:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1410:vip:avengers-doomsday": "2026-12-22",
+        "rns:san-stefano:2026-12-22:1410:vip:avengers-doomsday": "2026-12-22",
+        "rns:semouha:2026-12-22:1410:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1425:standard:avengers-doomsday": "2026-12-22",
+        "rns:san-stefano:2026-12-22:1425:vip:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1440:vip:avengers-doomsday": "2026-12-22",
+        "rns:rehab:2026-12-22:1440:standard:avengers-doomsday": "2026-12-22",
+        "rns:downtown:2026-12-22:1440:standard:avengers-doomsday": "2026-12-22",
+        "rns:dandy:2026-12-22:1440:standard:avengers-doomsday": "2026-12-22",
+        "rns:banha:2026-12-22:1440:vip:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1455:standard:avengers-doomsday": "2026-12-22",
+        "rns:san-stefano:2026-12-22:1455:vip:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1470:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana-mx4d:2026-12-22:1470:mx4d:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1470:vip:avengers-doomsday": "2026-12-22",
+        "rns:semouha:2026-12-22:1470:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1485:standard:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1500:standard:avengers-doomsday": "2026-12-22",
+        "rns:san-stefano:2026-12-22:1500:vip:avengers-doomsday": "2026-12-22",
+        "elc:americana:2026-12-22:1515:standard:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1515:vip:avengers-doomsday": "2026-12-22",
+        "rns:downtown:2026-12-23:600:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:600:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:615:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:615:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:615:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:630:vip:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:630:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:630:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:645:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:645:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:660:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:660:vip:avengers-doomsday": "2026-12-23",
+        "rns:rehab:2026-12-23:660:standard:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:660:standard:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:660:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:660:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:675:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:675:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:690:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:720:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:720:standard:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:780:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:780:vip:avengers-doomsday": "2026-12-23",
+        "rns:zagazig:2026-12-23:780:standard:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:795:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:795:vip:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:810:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:825:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:825:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:840:vip:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:840:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:840:vip:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:840:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:855:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana-mx4d:2026-12-23:855:mx4d:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:855:vip:avengers-doomsday": "2026-12-23",
+        "rns:rehab:2026-12-23:855:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:855:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:870:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:885:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:885:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:900:vip:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:900:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:900:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:900:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:930:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:960:vip:avengers-doomsday": "2026-12-23",
+        "rns:zagazig:2026-12-23:960:standard:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:975:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:975:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:990:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:990:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1020:vip:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:1020:standard:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:1020:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1020:vip:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:1020:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1035:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1050:vip:avengers-doomsday": "2026-12-23",
+        "rns:rehab:2026-12-23:1050:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1065:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1065:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1080:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1080:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1080:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:1080:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1095:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1140:vip:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:1140:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1140:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1170:vip:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:1170:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:1170:vip:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:1185:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:1200:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:1200:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1215:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1215:vip:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:1230:standard:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:1230:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1230:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1245:vip:avengers-doomsday": "2026-12-23",
+        "rns:rehab:2026-12-23:1245:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana-mx4d:2026-12-23:1260:mx4d:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1275:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1275:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1275:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:1275:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1290:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1290:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1305:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1320:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1380:vip:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:1380:standard:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:1380:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:1380:vip:avengers-doomsday": "2026-12-23",
+        "rns:zagazig:2026-12-23:1380:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:1395:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1410:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1410:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:1410:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1425:vip:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1440:vip:avengers-doomsday": "2026-12-23",
+        "rns:rehab:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
+        "rns:dandy:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
+        "rns:banha:2026-12-23:1440:vip:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1455:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana-mx4d:2026-12-23:1470:mx4d:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1470:vip:avengers-doomsday": "2026-12-23",
+        "rns:semouha:2026-12-23:1470:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1485:standard:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1500:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1500:vip:avengers-doomsday": "2026-12-23",
+        "elc:americana:2026-12-23:1515:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1515:vip:avengers-doomsday": "2026-12-23",
+        "rns:downtown:2026-12-24:600:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:600:vip:avengers-doomsday": "2026-12-24",
+        "rns:semouha:2026-12-24:615:standard:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:615:vip:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:645:vip:avengers-doomsday": "2026-12-24",
+        "elc:americana:2026-12-24:660:standard:avengers-doomsday": "2026-12-24",
+        "rns:rehab:2026-12-24:660:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:675:vip:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:750:vip:avengers-doomsday": "2026-12-24",
+        "rns:downtown:2026-12-24:780:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:780:vip:avengers-doomsday": "2026-12-24",
+        "rns:semouha:2026-12-24:780:standard:avengers-doomsday": "2026-12-24",
+        "rns:zagazig:2026-12-24:780:standard:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:810:vip:avengers-doomsday": "2026-12-24",
+        "elc:americana-mx4d:2026-12-24:855:mx4d:avengers-doomsday": "2026-12-24",
+        "rns:rehab:2026-12-24:855:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:870:vip:avengers-doomsday": "2026-12-24",
+        "elc:americana:2026-12-24:885:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:960:vip:avengers-doomsday": "2026-12-24",
+        "rns:semouha:2026-12-24:960:standard:avengers-doomsday": "2026-12-24",
+        "rns:zagazig:2026-12-24:960:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:975:vip:avengers-doomsday": "2026-12-24",
+        "rns:downtown:2026-12-24:990:standard:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:990:vip:avengers-doomsday": "2026-12-24",
+        "rns:rehab:2026-12-24:1050:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1050:vip:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:1080:vip:avengers-doomsday": "2026-12-24",
+        "elc:americana:2026-12-24:1095:standard:avengers-doomsday": "2026-12-24",
+        "rns:downtown:2026-12-24:1110:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1140:vip:avengers-doomsday": "2026-12-24",
+        "rns:semouha:2026-12-24:1140:standard:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:1170:vip:avengers-doomsday": "2026-12-24",
+        "rns:downtown:2026-12-24:1200:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1230:vip:avengers-doomsday": "2026-12-24",
+        "rns:rehab:2026-12-24:1245:standard:avengers-doomsday": "2026-12-24",
+        "elc:americana-mx4d:2026-12-24:1260:mx4d:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:1260:vip:avengers-doomsday": "2026-12-24",
+        "rns:downtown:2026-12-24:1290:standard:avengers-doomsday": "2026-12-24",
+        "elc:americana:2026-12-24:1305:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1305:vip:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1320:vip:avengers-doomsday": "2026-12-24",
+        "rns:semouha:2026-12-24:1320:standard:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:1350:vip:avengers-doomsday": "2026-12-24",
+        "rns:downtown:2026-12-24:1410:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1410:vip:avengers-doomsday": "2026-12-24",
+        "rns:rehab:2026-12-24:1440:standard:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-24:1440:vip:avengers-doomsday": "2026-12-24",
+        "elc:americana-mx4d:2026-12-24:1470:mx4d:avengers-doomsday": "2026-12-24",
+        "rns:semouha:2026-12-24:1485:standard:avengers-doomsday": "2026-12-24",
+        "rns:zagazig:2026-12-24:1500:standard:avengers-doomsday": "2026-12-24",
+        "elc:americana:2026-12-24:1515:standard:avengers-doomsday": "2026-12-24",
+        "rns:downtown:2026-12-25:600:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:600:vip:avengers-doomsday": "2026-12-25",
+        "rns:semouha:2026-12-25:615:standard:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:615:vip:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:645:vip:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:660:standard:avengers-doomsday": "2026-12-25",
+        "rns:rehab:2026-12-25:660:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:675:vip:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:750:vip:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-25:780:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:780:vip:avengers-doomsday": "2026-12-25",
+        "rns:semouha:2026-12-25:780:standard:avengers-doomsday": "2026-12-25",
+        "rns:zagazig:2026-12-25:780:standard:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:810:vip:avengers-doomsday": "2026-12-25",
+        "elc:americana-mx4d:2026-12-25:855:mx4d:avengers-doomsday": "2026-12-25",
+        "rns:rehab:2026-12-25:855:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:870:vip:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:885:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:960:vip:avengers-doomsday": "2026-12-25",
+        "rns:semouha:2026-12-25:960:standard:avengers-doomsday": "2026-12-25",
+        "rns:zagazig:2026-12-25:960:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:975:vip:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-25:990:standard:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:990:vip:avengers-doomsday": "2026-12-25",
+        "rns:rehab:2026-12-25:1050:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1050:vip:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:1080:vip:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1095:standard:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-25:1110:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1140:vip:avengers-doomsday": "2026-12-25",
+        "rns:semouha:2026-12-25:1140:standard:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:1170:vip:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-25:1200:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1230:vip:avengers-doomsday": "2026-12-25",
+        "rns:rehab:2026-12-25:1245:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana-mx4d:2026-12-25:1260:mx4d:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:1260:vip:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-25:1290:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1305:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1305:vip:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1320:vip:avengers-doomsday": "2026-12-25",
+        "rns:semouha:2026-12-25:1320:standard:avengers-doomsday": "2026-12-25",
+        "rns:zagazig:2026-12-25:1320:standard:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:1350:vip:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-25:1410:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1410:vip:avengers-doomsday": "2026-12-25",
+        "rns:rehab:2026-12-25:1440:standard:avengers-doomsday": "2026-12-25",
+        "rns:banha:2026-12-25:1440:vip:avengers-doomsday": "2026-12-25",
+        "elc:americana-mx4d:2026-12-25:1470:mx4d:avengers-doomsday": "2026-12-25",
+        "rns:semouha:2026-12-25:1485:standard:avengers-doomsday": "2026-12-25",
+        "rns:zagazig:2026-12-25:1500:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1515:standard:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-26:600:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:600:vip:avengers-doomsday": "2026-12-26",
+        "rns:semouha:2026-12-26:615:standard:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:615:vip:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:645:vip:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:660:standard:avengers-doomsday": "2026-12-26",
+        "rns:rehab:2026-12-26:660:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:675:vip:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:750:vip:avengers-doomsday": "2026-12-26",
+        "rns:downtown:2026-12-26:780:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:780:vip:avengers-doomsday": "2026-12-26",
+        "rns:semouha:2026-12-26:780:standard:avengers-doomsday": "2026-12-26",
+        "rns:zagazig:2026-12-26:780:standard:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:810:vip:avengers-doomsday": "2026-12-26",
+        "elc:americana-mx4d:2026-12-26:855:mx4d:avengers-doomsday": "2026-12-26",
+        "rns:rehab:2026-12-26:855:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:870:vip:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:885:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:960:vip:avengers-doomsday": "2026-12-26",
+        "rns:semouha:2026-12-26:960:standard:avengers-doomsday": "2026-12-26",
+        "rns:zagazig:2026-12-26:960:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:975:vip:avengers-doomsday": "2026-12-26",
+        "rns:downtown:2026-12-26:990:standard:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:990:vip:avengers-doomsday": "2026-12-26",
+        "rns:rehab:2026-12-26:1050:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:1050:vip:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:1080:vip:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:1095:standard:avengers-doomsday": "2026-12-26",
+        "rns:downtown:2026-12-26:1110:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:1140:vip:avengers-doomsday": "2026-12-26",
+        "rns:semouha:2026-12-26:1140:standard:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:1170:vip:avengers-doomsday": "2026-12-26",
+        "rns:downtown:2026-12-26:1200:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:1230:vip:avengers-doomsday": "2026-12-26",
+        "rns:rehab:2026-12-26:1245:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana-mx4d:2026-12-26:1260:mx4d:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:1260:vip:avengers-doomsday": "2026-12-26",
+        "rns:downtown:2026-12-26:1290:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:1305:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:1305:vip:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:1320:vip:avengers-doomsday": "2026-12-26",
+        "rns:semouha:2026-12-26:1320:standard:avengers-doomsday": "2026-12-26",
+        "rns:zagazig:2026-12-26:1320:standard:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:1350:vip:avengers-doomsday": "2026-12-26",
+        "rns:downtown:2026-12-26:1410:standard:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-26:1410:vip:avengers-doomsday": "2026-12-26",
+        "rns:rehab:2026-12-26:1440:standard:avengers-doomsday": "2026-12-26",
+        "rns:banha:2026-12-26:1440:vip:avengers-doomsday": "2026-12-26",
+        "elc:americana-mx4d:2026-12-26:1470:mx4d:avengers-doomsday": "2026-12-26",
+        "rns:semouha:2026-12-26:1485:standard:avengers-doomsday": "2026-12-26",
+        "rns:zagazig:2026-12-26:1500:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:1515:standard:avengers-doomsday": "2026-12-26",
+        "rns:downtown:2026-12-27:600:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:600:vip:avengers-doomsday": "2026-12-27",
+        "rns:semouha:2026-12-27:615:standard:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:615:vip:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:645:vip:avengers-doomsday": "2026-12-27",
+        "elc:americana:2026-12-27:660:standard:avengers-doomsday": "2026-12-27",
+        "rns:rehab:2026-12-27:660:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:675:vip:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:750:vip:avengers-doomsday": "2026-12-27",
+        "rns:downtown:2026-12-27:780:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:780:vip:avengers-doomsday": "2026-12-27",
+        "rns:semouha:2026-12-27:780:standard:avengers-doomsday": "2026-12-27",
+        "rns:zagazig:2026-12-27:780:standard:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:810:vip:avengers-doomsday": "2026-12-27",
+        "elc:americana-mx4d:2026-12-27:855:mx4d:avengers-doomsday": "2026-12-27",
+        "rns:rehab:2026-12-27:855:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:870:vip:avengers-doomsday": "2026-12-27",
+        "elc:americana:2026-12-27:885:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:960:vip:avengers-doomsday": "2026-12-27",
+        "rns:semouha:2026-12-27:960:standard:avengers-doomsday": "2026-12-27",
+        "rns:zagazig:2026-12-27:960:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:975:vip:avengers-doomsday": "2026-12-27",
+        "rns:downtown:2026-12-27:990:standard:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:990:vip:avengers-doomsday": "2026-12-27",
+        "rns:rehab:2026-12-27:1050:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:1050:vip:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:1080:vip:avengers-doomsday": "2026-12-27",
+        "elc:americana:2026-12-27:1095:standard:avengers-doomsday": "2026-12-27",
+        "rns:downtown:2026-12-27:1110:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:1140:vip:avengers-doomsday": "2026-12-27",
+        "rns:semouha:2026-12-27:1140:standard:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:1170:vip:avengers-doomsday": "2026-12-27",
+        "rns:downtown:2026-12-27:1200:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:1230:vip:avengers-doomsday": "2026-12-27",
+        "rns:rehab:2026-12-27:1245:standard:avengers-doomsday": "2026-12-27",
+        "elc:americana-mx4d:2026-12-27:1260:mx4d:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:1260:vip:avengers-doomsday": "2026-12-27",
+        "rns:downtown:2026-12-27:1290:standard:avengers-doomsday": "2026-12-27",
+        "elc:americana:2026-12-27:1305:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:1305:vip:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:1320:vip:avengers-doomsday": "2026-12-27",
+        "rns:semouha:2026-12-27:1320:standard:avengers-doomsday": "2026-12-27",
+        "rns:zagazig:2026-12-27:1320:standard:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:1350:vip:avengers-doomsday": "2026-12-27",
+        "rns:downtown:2026-12-27:1410:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-27:1410:vip:avengers-doomsday": "2026-12-27",
+        "rns:rehab:2026-12-27:1440:standard:avengers-doomsday": "2026-12-27",
+        "rns:banha:2026-12-27:1440:vip:avengers-doomsday": "2026-12-27",
+        "elc:americana-mx4d:2026-12-27:1470:mx4d:avengers-doomsday": "2026-12-27",
+        "rns:semouha:2026-12-27:1485:standard:avengers-doomsday": "2026-12-27",
+        "rns:zagazig:2026-12-27:1500:standard:avengers-doomsday": "2026-12-27",
+        "elc:americana:2026-12-27:1515:standard:avengers-doomsday": "2026-12-27",
+        "rns:downtown:2026-12-28:600:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:600:vip:avengers-doomsday": "2026-12-28",
+        "rns:semouha:2026-12-28:615:standard:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:615:vip:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:645:vip:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:660:standard:avengers-doomsday": "2026-12-28",
+        "rns:rehab:2026-12-28:660:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:675:vip:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:750:vip:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2026-12-28:780:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:780:vip:avengers-doomsday": "2026-12-28",
+        "rns:semouha:2026-12-28:780:standard:avengers-doomsday": "2026-12-28",
+        "rns:zagazig:2026-12-28:780:standard:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:810:vip:avengers-doomsday": "2026-12-28",
+        "elc:americana-mx4d:2026-12-28:855:mx4d:avengers-doomsday": "2026-12-28",
+        "rns:rehab:2026-12-28:855:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:870:vip:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:885:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:960:vip:avengers-doomsday": "2026-12-28",
+        "rns:semouha:2026-12-28:960:standard:avengers-doomsday": "2026-12-28",
+        "rns:zagazig:2026-12-28:960:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:975:vip:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2026-12-28:990:standard:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:990:vip:avengers-doomsday": "2026-12-28",
+        "rns:rehab:2026-12-28:1050:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:1050:vip:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:1080:vip:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1095:standard:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2026-12-28:1110:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:1140:vip:avengers-doomsday": "2026-12-28",
+        "rns:semouha:2026-12-28:1140:standard:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:1170:vip:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2026-12-28:1200:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:1230:vip:avengers-doomsday": "2026-12-28",
+        "rns:rehab:2026-12-28:1245:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana-mx4d:2026-12-28:1260:mx4d:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:1260:vip:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2026-12-28:1290:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1305:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:1305:vip:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:1320:vip:avengers-doomsday": "2026-12-28",
+        "rns:semouha:2026-12-28:1320:standard:avengers-doomsday": "2026-12-28",
+        "rns:zagazig:2026-12-28:1320:standard:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:1350:vip:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2026-12-28:1410:standard:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-28:1410:vip:avengers-doomsday": "2026-12-28",
+        "rns:rehab:2026-12-28:1440:standard:avengers-doomsday": "2026-12-28",
+        "rns:banha:2026-12-28:1440:vip:avengers-doomsday": "2026-12-28",
+        "elc:americana-mx4d:2026-12-28:1470:mx4d:avengers-doomsday": "2026-12-28",
+        "rns:semouha:2026-12-28:1485:standard:avengers-doomsday": "2026-12-28",
+        "rns:zagazig:2026-12-28:1500:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1515:standard:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2026-12-29:600:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:600:vip:avengers-doomsday": "2026-12-29",
+        "rns:semouha:2026-12-29:615:standard:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:615:vip:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:645:vip:avengers-doomsday": "2026-12-29",
+        "rns:rehab:2026-12-29:660:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:675:vip:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:750:vip:avengers-doomsday": "2026-12-29",
+        "rns:downtown:2026-12-29:780:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:780:vip:avengers-doomsday": "2026-12-29",
+        "rns:semouha:2026-12-29:780:standard:avengers-doomsday": "2026-12-29",
+        "rns:zagazig:2026-12-29:780:standard:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:810:vip:avengers-doomsday": "2026-12-29",
+        "rns:rehab:2026-12-29:855:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:870:vip:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:960:vip:avengers-doomsday": "2026-12-29",
+        "rns:semouha:2026-12-29:960:standard:avengers-doomsday": "2026-12-29",
+        "rns:zagazig:2026-12-29:960:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:975:vip:avengers-doomsday": "2026-12-29",
+        "rns:downtown:2026-12-29:990:standard:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:990:vip:avengers-doomsday": "2026-12-29",
+        "rns:rehab:2026-12-29:1050:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:1050:vip:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:1080:vip:avengers-doomsday": "2026-12-29",
+        "rns:downtown:2026-12-29:1110:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:1140:vip:avengers-doomsday": "2026-12-29",
+        "rns:semouha:2026-12-29:1140:standard:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:1170:vip:avengers-doomsday": "2026-12-29",
+        "rns:downtown:2026-12-29:1200:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:1230:vip:avengers-doomsday": "2026-12-29",
+        "rns:rehab:2026-12-29:1245:standard:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:1260:vip:avengers-doomsday": "2026-12-29",
+        "rns:downtown:2026-12-29:1290:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:1305:vip:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:1320:vip:avengers-doomsday": "2026-12-29",
+        "rns:semouha:2026-12-29:1320:standard:avengers-doomsday": "2026-12-29",
+        "rns:zagazig:2026-12-29:1320:standard:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:1350:vip:avengers-doomsday": "2026-12-29",
+        "rns:downtown:2026-12-29:1410:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:1410:vip:avengers-doomsday": "2026-12-29",
+        "rns:rehab:2026-12-29:1440:standard:avengers-doomsday": "2026-12-29",
+        "rns:banha:2026-12-29:1440:vip:avengers-doomsday": "2026-12-29",
+        "rns:semouha:2026-12-29:1485:standard:avengers-doomsday": "2026-12-29",
+        "rns:zagazig:2026-12-29:1500:standard:avengers-doomsday": "2026-12-29",
+        "rns:downtown:2026-12-30:600:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:600:vip:avengers-doomsday": "2026-12-30",
+        "rns:semouha:2026-12-30:615:standard:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:615:vip:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:645:vip:avengers-doomsday": "2026-12-30",
+        "rns:rehab:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:675:vip:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:750:vip:avengers-doomsday": "2026-12-30",
+        "rns:downtown:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:780:vip:avengers-doomsday": "2026-12-30",
+        "rns:semouha:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
+        "rns:zagazig:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:810:vip:avengers-doomsday": "2026-12-30",
+        "rns:rehab:2026-12-30:855:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:870:vip:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:960:vip:avengers-doomsday": "2026-12-30",
+        "rns:semouha:2026-12-30:960:standard:avengers-doomsday": "2026-12-30",
+        "rns:zagazig:2026-12-30:960:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:975:vip:avengers-doomsday": "2026-12-30",
+        "rns:downtown:2026-12-30:990:standard:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:990:vip:avengers-doomsday": "2026-12-30",
+        "rns:rehab:2026-12-30:1050:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:1050:vip:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:1080:vip:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:1140:vip:avengers-doomsday": "2026-12-30",
+        "rns:semouha:2026-12-30:1140:standard:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:1170:vip:avengers-doomsday": "2026-12-30",
+        "rns:downtown:2026-12-30:1200:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:1230:vip:avengers-doomsday": "2026-12-30",
+        "rns:rehab:2026-12-30:1245:standard:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:1260:vip:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:1305:vip:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:1320:vip:avengers-doomsday": "2026-12-30",
+        "rns:semouha:2026-12-30:1320:standard:avengers-doomsday": "2026-12-30",
+        "rns:zagazig:2026-12-30:1320:standard:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:1350:vip:avengers-doomsday": "2026-12-30",
+        "rns:downtown:2026-12-30:1410:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-30:1410:vip:avengers-doomsday": "2026-12-30",
+        "rns:rehab:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-30:1440:vip:avengers-doomsday": "2026-12-30",
+        "rns:semouha:2026-12-30:1485:standard:avengers-doomsday": "2026-12-30",
+        "rns:zagazig:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
         "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
         "elc-city-stars",
         "elc-sun-city",
-        "elc-sun-city-vip"
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
       ],
       "filters": "[[], [], false]",
       "everHadSessions": true
@@ -1794,7 +2398,9 @@
     "double-oh-7-arabic": "/assets/images/placeholder-poster.webp",
     "the-angry-birds-movie-3-arabic": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg",
     "al-deif-11-arabic": "/assets/images/placeholder-poster.webp",
-    "king-hindi": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
+    "king-hindi": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg",
+    "leila-bazet-khales": "https://rnscinemas.com/image/6ad3d4bdd31ae8ce7e09e403",
+    "the-guest-no-11": "https://rnscinemas.com/image/6b206bb7584ea3853d05fbf5"
   },
   "nowShowing": [
     {
@@ -2042,14 +2648,16 @@
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "americana"
         ]
       },
       "hexed": {
         "title": "Hexed",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "avengers-doomsday": {
@@ -2057,14 +2665,17 @@
         "theaters": [
           "sun-city",
           "sun-city-vip",
-          "city-stars"
+          "city-stars",
+          "americana",
+          "americana-mx4d"
         ]
       },
       "lela-bazit-khalis-arabic": {
         "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "dune-part-three": {
@@ -2072,21 +2683,26 @@
         "theaters": [
           "sun-city",
           "sun-city-vip",
-          "city-stars"
+          "city-stars",
+          "americana",
+          "americana-imax",
+          "americana-mx4d"
         ]
       },
       "hadoota-arabic": {
         "title": "Hadoota",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "wala-kan-ala-el-bal-arabic": {
         "title": "Wala Kan Ala El-Bal",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "bury-the-devil": {
@@ -2100,7 +2716,8 @@
         "title": "Ebenezer",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "crypto-arabic": {
@@ -2113,7 +2730,8 @@
       "grin": {
         "title": "Grin",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "americana"
         ]
       },
       "above-the-below": {
@@ -2126,33 +2744,38 @@
         "title": "King",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "americana"
         ]
       },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "theaters": [
-          "sun-city"
+          "sun-city",
+          "americana"
         ]
       },
       "al-deif-rakam-11": {
         "title": "Al Deif Rakam 11",
         "theaters": [
           "sun-city",
-          "city-stars"
+          "city-stars",
+          "americana"
         ]
       },
       "dept-q": {
@@ -2208,14 +2831,34 @@
       "city-stars|bury-the-devil": false,
       "city-stars|king-hindi": false,
       "city-stars|the-angry-birds-movie-3": false,
-      "city-stars|al-deif-rakam-11": false
+      "city-stars|al-deif-rakam-11": false,
+      "americana|avengers-doomsday": true,
+      "americana|the-hunger-games-sunrise-on-the-reaping": false,
+      "americana|hexed": false,
+      "americana|ebenezer": true,
+      "americana|hadoota-arabic": true,
+      "americana|lela-bazit-khalis-arabic": true,
+      "americana|dune-part-three": true,
+      "americana|wala-kan-ala-el-bal-arabic": false,
+      "americana|grin": false,
+      "americana|jumanji-open-world": false,
+      "americana|a-mouse-hunt-for-christmas": false,
+      "americana|the-angry-birds-movie-3": false,
+      "americana|king-hindi": false,
+      "americana|al-deif-rakam-11": false,
+      "americana-imax|dune-part-three": true,
+      "americana-mx4d|dune-part-three": true,
+      "americana-mx4d|avengers-doomsday": true
     },
     "online": {
       "sun-city": true,
       "city-stars": false,
-      "sun-city-vip": true
+      "sun-city-vip": true,
+      "americana": true,
+      "americana-imax": true,
+      "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T18:10:20+00:00"
+    "lastRead": "2026-12-22T18:20:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2254,7 +2897,160 @@
     ],
     "City Stars Cinema": [
       "Standard"
+    ],
+    "Americana Plaza Cinema": [
+      "Standard",
+      "IMAX",
+      "MX4D"
+    ],
+    "Renaissance Madinaty": [
+      "VIP",
+      "Standard"
+    ],
+    "Renaissance Al Rehab": [
+      "Standard"
+    ],
+    "Renaissance Downtown": [
+      "Standard"
+    ],
+    "Renaissance Dandy Mall": [
+      "Standard"
+    ],
+    "Renaissance San Stefano": [
+      "VIP",
+      "Standard"
+    ],
+    "Renaissance Semouha": [
+      "Standard"
+    ],
+    "Renaissance Banha": [
+      "Standard",
+      "VIP"
+    ],
+    "Renaissance Zagazig": [
+      "Standard"
     ]
   },
-  "sceneError": "2026-12-22T18:10:20+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-22T18:20:26+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "rns": {
+    "listing": {
+      "avengers-doomsday": {
+        "title": "Avengers: Doomsday",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "grin": {
+        "title": "Grin",
+        "branches": [
+          "dandy",
+          "semouha"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "san-stefano"
+        ]
+      }
+    },
+    "lastRead": "2026-12-22T18:20:26+00:00"
+  }
 }

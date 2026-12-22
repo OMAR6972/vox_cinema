@@ -8,7 +8,8 @@
       "sources": [
         "vox",
         "scene",
-        "elc"
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene District 5",
@@ -16,7 +17,18 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Al Rehab",
+        "Renaissance Downtown",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano",
+        "Renaissance Semouha",
+        "Renaissance Banha",
+        "Renaissance Zagazig"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013527_1784878779866.jpg"
     },
@@ -48,7 +60,8 @@
       "sources": [
         "vox",
         "scene",
-        "elc"
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene District 5",
@@ -56,7 +69,18 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Al Rehab",
+        "Renaissance Downtown",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano",
+        "Renaissance Semouha",
+        "Renaissance Banha",
+        "Renaissance Zagazig"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013132_1795009844803.jpg"
     },
@@ -76,7 +100,8 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013755_1793793510180.jpg"
     },
@@ -88,7 +113,8 @@
       "sources": [
         "vox",
         "scene",
-        "elc"
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene District 5",
@@ -96,7 +122,12 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance San Stefano"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013335_1795158985488.jpg"
     },
@@ -111,7 +142,8 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013904_1795158862960.jpg"
     },
@@ -131,7 +163,11 @@
       "status": "now",
       "poster": "posters/the-cat-in-the-hat.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "rns"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00012362_1793613218305.jpg"
     },
@@ -143,14 +179,20 @@
       "sources": [
         "vox",
         "scene",
-        "elc"
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene District 5",
         "Scene CFC"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance San Stefano"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013542_1790335408400.png"
     },
@@ -165,7 +207,8 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013648_1792992542800.jpg"
     },
@@ -192,7 +235,8 @@
       "sources": [
         "vox",
         "scene",
-        "elc"
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene District 5",
@@ -200,7 +244,12 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance San Stefano"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013804_1793271879769.jpg"
     },
@@ -364,10 +413,19 @@
       "poster": "posters/jumanji-open-world.jpg",
       "sources": [
         "vox",
-        "elc"
+        "elc",
+        "rns"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Downtown",
+        "Renaissance San Stefano",
+        "Renaissance Semouha",
+        "Renaissance Banha"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013552_1792992941546.jpg"
@@ -379,11 +437,16 @@
       "poster": "posters/king-hindi.jpg",
       "sources": [
         "vox",
-        "elc"
+        "elc",
+        "rns"
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance San Stefano"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
@@ -395,11 +458,17 @@
       "poster": "posters/the-angry-birds-movie-3.jpg",
       "sources": [
         "vox",
-        "elc"
+        "elc",
+        "rns"
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance San Stefano"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013882_1795009604028.jpg"
@@ -542,7 +611,8 @@
       "poster": "posters/bury-the-devil.jpg",
       "sources": [
         "scene",
-        "elc"
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene CFC"
@@ -550,6 +620,10 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Dandy Mall"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg"
     },
@@ -560,13 +634,19 @@
       "poster": "posters/grin.jpg",
       "sources": [
         "scene",
-        "elc"
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene CFC"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Dandy Mall",
+        "Renaissance Semouha"
       ],
       "goneFrom": [
         "vox"
@@ -608,7 +688,8 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema"
+        "Sun City Cinema",
+        "Americana Plaza Cinema"
       ]
     },
     {
@@ -637,7 +718,8 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
       ]
     },
     {
@@ -663,13 +745,62 @@
       "elcCinemas": [
         "City Stars Cinema"
       ]
+    },
+    {
+      "slug": "the-guest-no-11",
+      "title": "الضيف 11",
+      "status": "now",
+      "poster": "posters/the-guest-no-11.jpg",
+      "sources": [
+        "rns"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Al Rehab",
+        "Renaissance Downtown",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano",
+        "Renaissance Semouha",
+        "Renaissance Banha",
+        "Renaissance Zagazig"
+      ],
+      "remote": "https://rnscinemas.com/image/6b206bb7584ea3853d05fbf5"
+    },
+    {
+      "slug": "leila-bazet-khales",
+      "title": "ليله باظت خالص",
+      "status": "now",
+      "poster": "posters/leila-bazet-khales.jpg",
+      "sources": [
+        "rns"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Al Rehab",
+        "Renaissance Downtown",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano",
+        "Renaissance Semouha",
+        "Renaissance Banha",
+        "Renaissance Zagazig"
+      ],
+      "remote": "https://rnscinemas.com/image/6ad3d4bdd31ae8ce7e09e403"
     }
   ],
   "cinemas": [
+    "Americana Plaza Cinema",
     "City Centre Alexandria",
     "City Centre Almaza",
     "City Stars Cinema",
     "Mall of Egypt",
+    "Renaissance Al Rehab",
+    "Renaissance Banha",
+    "Renaissance Dandy Mall",
+    "Renaissance Downtown",
+    "Renaissance Madinaty",
+    "Renaissance San Stefano",
+    "Renaissance Semouha",
+    "Renaissance Zagazig",
     "Scene CFC",
     "Scene District 5",
     "Sun City Cinema"
@@ -680,6 +811,7 @@
     "IMAX",
     "Kids",
     "MAX",
+    "MX4D",
     "Premiere",
     "ScreenX",
     "Standard",
@@ -687,6 +819,11 @@
     "VIP"
   ],
   "expByCinema": {
+    "Americana Plaza Cinema": [
+      "IMAX",
+      "MX4D",
+      "Standard"
+    ],
     "City Centre Alexandria": [
       "MAX",
       "Standard"
@@ -707,6 +844,33 @@
       "GOLD",
       "Kids",
       "MAX",
+      "Standard"
+    ],
+    "Renaissance Al Rehab": [
+      "Standard"
+    ],
+    "Renaissance Banha": [
+      "Standard",
+      "VIP"
+    ],
+    "Renaissance Dandy Mall": [
+      "Standard"
+    ],
+    "Renaissance Downtown": [
+      "Standard"
+    ],
+    "Renaissance Madinaty": [
+      "Standard",
+      "VIP"
+    ],
+    "Renaissance San Stefano": [
+      "Standard",
+      "VIP"
+    ],
+    "Renaissance Semouha": [
+      "Standard"
+    ],
+    "Renaissance Zagazig": [
       "Standard"
     ],
     "Scene CFC": [
