@@ -39,3 +39,7 @@ jobs:
             git commit -m "chore: website showtimes"
             for i in 1 2 3; do git pull --rebase && git push && break; sleep 3; done
           fi
+      # Tells the sender to look for new times. It needs no key and a failure does not matter: the next run tries again.
+      - name: Send website notifications
+        if: github.ref_name == 'main'
+        run: sleep 15 && curl -sS -m 60 -X POST https://svulttkcjbkyfyyjmqgz.supabase.co/functions/v1/cinema-notify -d '{}' || true

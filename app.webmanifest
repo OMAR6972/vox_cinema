@@ -1,0 +1,2 @@
+{"name": "Showtimes", "short_name": "Showtimes", "start_url": "app.html", "scope": "./", "display": "standalone",
+ "background_color": "#141416", "theme_color": "#141416", "icons": [{"src": "logo.png", "sizes": "512x512", "type": "image/png"}]}

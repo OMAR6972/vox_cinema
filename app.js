@@ -9,7 +9,7 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
   changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
-  newFor:'New for your films', newTimes:'{n} new', seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
+  newFor:'New for your films', newTimes:'{n} new', account:'Account', whySignIn:'Sign in to keep your films and cinemas on every device', withGoogle:'Continue with Google', email:'Email', password:'Password', signIn:'Sign in', signUp:'Create account', signOut:'Sign out', signedAs:'Signed in as', checkMail:'Check your email, confirm the address, then sign in', badLogin:'That did not work. Check the email and password (6 characters or more)', working:'One moment…', notify:'Notifications', notifyOn:'Turn on notifications', notifyOff:'Turn off notifications', notifyWhy:'Get told when your saved films get new times, even when this page is closed', notifyBlocked:'Notifications are blocked for this site. Allow them in the browser settings', notifyIphone:'On iPhone: tap Share, then Add to Home Screen, and open the app from there', notifyNone:'This browser cannot show notifications', notifyFail:'That did not work. In Brave, turn on Google services for push messaging in the privacy settings', seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
   whichHall:"The cinema doesn't say which hall this is. Pick the one on your ticket", hall:'Hall', hallNo:'No seat layout for this hall yet', seatNote:'The seat layout is the real one. Screen size and distances are estimates. This does not show which seats are free',
   drag:'Drag the picture to look around', good:'Good view', ok:'Fair', bad:'Poor', screenHere:'Screen', tooClose:'Very close to the screen', toSide:'Well off to the side', farBack:'Far from the screen', close:'A bit close', bitFar:'A bit far', fine:'Comfortable distance and angle',
   forward:'One row forward', backward:'One row back', toLeft:'Seat to the left', toRight:'Seat to the right', remember:'Choose seat {s} again on the booking site', no3d:"This device can't draw 3D. The seat map and the numbers still work"};
@@ -21,7 +21,7 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
   changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
-  newFor:'الجديد في أفلامك', newTimes:'{n} جديد', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
+  newFor:'الجديد في أفلامك', newTimes:'{n} جديد', account:'الحساب', whySignIn:'سجّل الدخول لتبقى أفلامك وسينماتك على كل أجهزتك', withGoogle:'المتابعة بحساب جوجل', email:'البريد الإلكتروني', password:'كلمة السر', signIn:'تسجيل الدخول', signUp:'إنشاء حساب', signOut:'تسجيل الخروج', signedAs:'مسجّل الدخول باسم', checkMail:'افتح بريدك وأكّد العنوان ثم سجّل الدخول', badLogin:'لم ينجح ذلك. راجع البريد وكلمة السر (6 حروف على الأقل)', working:'لحظة…', notify:'الإشعارات', notifyOn:'تشغيل الإشعارات', notifyOff:'إيقاف الإشعارات', notifyWhy:'نخبرك عند ظهور مواعيد جديدة لأفلامك المحفوظة، حتى لو كانت الصفحة مغلقة', notifyBlocked:'الإشعارات محظورة لهذا الموقع. اسمح بها من إعدادات المتصفح', notifyIphone:'على آيفون: اضغط مشاركة ثم إضافة إلى الشاشة الرئيسية وافتح التطبيق من هناك', notifyNone:'هذا المتصفح لا يعرض الإشعارات', notifyFail:'لم ينجح ذلك. في Brave شغّل خدمات جوجل للرسائل الفورية من إعدادات الخصوصية', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
   whichHall:'السينما لا تذكر رقم القاعة. اختر القاعة المكتوبة على تذكرتك', hall:'القاعة', hallNo:'لا يوجد رسم لكراسي هذه القاعة بعد', seatNote:'توزيع الكراسي حقيقي. مقاس الشاشة والمسافات تقديرية. ولا يوضح الرسم الكراسي المتاحة',
   drag:'اسحب الصورة لتنظر حولك', good:'رؤية ممتازة', ok:'مقبولة', bad:'ضعيفة', screenHere:'الشاشة', tooClose:'قريب جداً من الشاشة', toSide:'على الجانب', farBack:'بعيد عن الشاشة', close:'قريب قليلاً', bitFar:'بعيد قليلاً', fine:'مسافة وزاوية مريحة',
   forward:'صف للأمام', backward:'صف للخلف', toLeft:'الكرسي الذي على اليسار', toRight:'الكرسي الذي على اليمين', remember:'اختر كرسي {s} مرة أخرى في موقع الحجز', no3d:'هذا الجهاز لا يعرض 3D. رسم الكراسي والأرقام تعمل'};
@@ -47,7 +47,8 @@ const safeUrl = u => /^https:\/\//.test(u || '') ? u : '';
 
 const store = {
   get(k, d) { try { return JSON.parse(localStorage.getItem('showtimes.' + k)) ?? d; } catch { return d; } },
-  set(k, v) { try { localStorage.setItem('showtimes.' + k, JSON.stringify(v)); } catch { /* private mode */ } }};
+  set(k, v) { try { localStorage.setItem('showtimes.' + k, JSON.stringify(v)); } catch { /* private mode */ }
+    window.Account?.changed(k); }};
 
 const S = {lang: store.get('lang', (navigator.language || '').startsWith('ar') ? 'ar' : 'en'), theme: store.get('theme', 'Charcoal'),
   accent: store.get('accent', 'Pink'), saved: store.get('saved', []), off: store.get('off', []), day: null, type: 'All', slot: 'anyTime', q: '', cinema: '', hall: '', people: false, ratings: false};
@@ -267,7 +268,18 @@ const VIEWS = {
 
   you() {
     const light = S.theme === 'Light';
-    return `${header(L('you'))}<div class="narrow col" style="gap:24px">
+    const who = window.Account?.user();
+    const account = !window.Account ? '' : `<section class="col g12"><h2>${L('account')}</h2>${who
+      ? `<span class="mute">${L('signedAs')} ${bdi(who)}</span><button class="btn" data-signout>${L('signOut')}</button>`
+      : `<span class="mute">${L('whySignIn')}</span><button class="btn primary" data-google>${L('withGoogle')}</button>
+        <form id="signin" class="col g8"><label class="field"><input name="email" type="email" required autocomplete="email" aria-label="${L('email')}" placeholder="${L('email')}"></label>
+        <label class="field"><input name="password" type="password" required minlength="6" autocomplete="current-password" aria-label="${L('password')}" placeholder="${L('password')}"></label>
+        <div class="row"><button class="btn grow" name="in">${L('signIn')}</button><button class="btn grow" name="up">${L('signUp')}</button></div>
+        <span class="mute" id="signmsg" role="status"></span></form>`}</section>`;
+    const state = who ? window.Account.push() : null, iphone = /iPhone|iPad|iPod/.test(navigator.userAgent);
+    const notify = !state ? '' : `<section class="col g12"><h2>${L('notify')}</h2><span class="mute">${L(state === 'none' ? (iphone ? 'notifyIphone' : 'notifyNone') : state === 'blocked' ? 'notifyBlocked' : 'notifyWhy')}</span>${
+      state === 'on' || state === 'off' ? `<button class="btn ${state === 'off' ? 'primary' : ''}" data-push="${state}">${L(state === 'on' ? 'notifyOff' : 'notifyOn')}</button><span class="mute" id="pushmsg" role="status"></span>` : ''}</section>`;
+    return `${header(L('you'))}<div class="narrow col" style="gap:24px">${account}${notify}
       <section class="col g12"><h2>${L('theme')}</h2><div class="swatches">${Object.entries(THEMES).map(([k, v]) => `<button data-theme="${k}" aria-pressed="${k === S.theme}"><span style="background:${v.bg}"></span>${L(k)}</button>`).join('')}</div></section>
       <section class="col g12"><h2>${L('accent')}</h2><div class="row">${Object.entries(ACCENTS).map(([k, v]) => `<button class="dot" data-accent="${k}" aria-pressed="${k === S.accent}" aria-label="${L(k)}"><span style="background:${v[light ? 2 : 0]}"></span></button>`).join('')}</div></section>
       <section class="col g12"><h2>${L('language')}</h2><div class="seg"><button data-lang="en" aria-pressed="${S.lang === 'en'}" lang="en">English</button><button data-lang="ar" aria-pressed="${S.lang === 'ar'}" lang="ar">العربية</button></div></section>
@@ -320,8 +332,18 @@ function render() {
 
 document.addEventListener('click', e => {
   const b = e.target.closest('button');
-  if (!b) return;
+  if (!b || b.form) return;
   const d = b.dataset;
+  if ('google' in d) { window.Account.google(); return; }
+  if (d.push) {
+    b.disabled = true;
+    window.Account[d.push === 'on' ? 'pushOff' : 'pushOn']().then(render, e => {
+      console.warn('push', e.message); b.disabled = false;
+      const m = document.getElementById('pushmsg'); if (m) m.textContent = L('notifyFail');
+    });
+    return;
+  }
+  if ('signout' in d) { window.Account.signOut().then(render); return; }
   // The seat view changes in place: drawing the page again would rebuild the 3D scene.
   if (SEATS && d.seat) { sit(SEATS.h.seats[+d.seat]); return; }
   if (SEATS && d.step) { const [x, z] = d.step.split(',').map(Number); sit(window.Seats.step(SEATS.h, SEATS.seat, z, x)); return; }
@@ -357,8 +379,27 @@ document.addEventListener('click', e => {
 document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelector('#stage.full [data-full]')?.click(); });
 document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('results').innerHTML = results(); } });
 document.addEventListener('change', e => { if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } if (e.target.matches('[data-hall]')) { S.hall = e.target.value; render(); } });
+document.addEventListener('submit', async e => {
+  if (e.target.id !== 'signin') return;
+  e.preventDefault();
+  const f = e.target, say = t => { const m = f.querySelector('#signmsg'); if (m) m.textContent = t; };
+  const email = f.email.value.trim(), password = f.password.value;
+  say(L('working'));
+  try {
+    if (e.submitter?.name === 'up') { if (!await window.Account.signUp(email, password)) { say(L('checkMail')); return; } }
+    else await window.Account.signIn(email, password);
+    render();
+  } catch { say(L('badLogin')); }
+});
+// What arrives from the account replaces the settings in memory.
+function reload() {
+  Object.assign(S, {saved: store.get('saved', []), off: store.get('off', []), theme: store.get('theme', 'Charcoal'),
+    accent: store.get('accent', 'Pink'), lang: store.get('lang', S.lang)});
+  if (!SEATS && !document.activeElement?.matches('input')) render(); else theme();
+}
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
+if (window.Account) { window.Account.onData = reload; window.Account.start().then(render); }
 render();
 fetch('showtimes.json', {cache: 'no-cache'}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(d => { DATA = d; BY = Object.fromEntries(d.movies.map(m => [m.slug, m])); render(); })
