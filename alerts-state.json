@@ -2397,7 +2397,15 @@
         "rns:madinaty:2026-12-26:885:vip:avengers-doomsday": "2026-12-26",
         "rns:madinaty:2026-12-26:1080:vip:avengers-doomsday": "2026-12-26",
         "rns:madinaty:2026-12-26:1275:vip:avengers-doomsday": "2026-12-26",
-        "rns:madinaty:2026-12-26:1470:vip:avengers-doomsday": "2026-12-26"
+        "rns:madinaty:2026-12-26:1470:vip:avengers-doomsday": "2026-12-26",
+        "elc:sun-city-vip:2026-12-24:780:vip:avengers-doomsday": "2026-12-24",
+        "elc:sun-city-vip:2026-12-24:1455:vip:avengers-doomsday": "2026-12-24",
+        "elc:sun-city-vip:2026-12-25:780:vip:avengers-doomsday": "2026-12-25",
+        "elc:sun-city-vip:2026-12-25:1455:vip:avengers-doomsday": "2026-12-25",
+        "elc:sun-city-vip:2026-12-26:780:vip:avengers-doomsday": "2026-12-26",
+        "elc:sun-city-vip:2026-12-27:780:vip:avengers-doomsday": "2026-12-27",
+        "elc:sun-city-vip:2026-12-28:780:vip:avengers-doomsday": "2026-12-28",
+        "elc:sun-city-vip:2026-12-28:1455:vip:avengers-doomsday": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -2938,6 +2946,7 @@
         "title": "Jumanji: Open World",
         "theaters": [
           "sun-city",
+          "sun-city-vip",
           "americana"
         ]
       },
@@ -2989,6 +2998,7 @@
       "sun-city|dept-q": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": true,
+      "sun-city-vip|jumanji-open-world": true,
       "city-stars|crypto-arabic": false,
       "city-stars|avengers-doomsday": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
@@ -3029,7 +3039,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T21:00:21+00:00"
+    "lastRead": "2026-12-22T21:10:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3102,7 +3112,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T21:00:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T21:10:18+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -3588,7 +3598,8 @@
     },
     "jumanji-open-world": {
       "Sun City Cinema": {
-        "Standard": "2026-12-28"
+        "Standard": "2026-12-28",
+        "VIP": "2026-12-28"
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-28"
