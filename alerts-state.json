@@ -2941,7 +2941,7 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T18:40:16+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T18:42:46+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -2958,7 +2958,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -2983,11 +2983,11 @@
           "zagazig"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty",
-          "san-stefano"
+          "dandy"
         ]
       },
       "the-cat-in-the-hat": {
@@ -2996,22 +2996,22 @@
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3061,7 +3061,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T18:31:44+00:00"
+    "lastRead": "2026-12-22T18:42:46+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3104,6 +3104,30 @@
         "Standard": "2026-12-28",
         "IMAX": "2026-12-28",
         "MX4D": "2026-12-23"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance Downtown": {
+        "Standard": "2026-12-29"
+      },
+      "Renaissance Dandy Mall": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Semouha": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Banha": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Al Rehab": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Zagazig": {
+        "Standard": "2026-12-30"
       }
     },
     "hadoota-arabic": {
@@ -3163,6 +3187,9 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-23"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-23"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
@@ -3212,6 +3239,30 @@
       "Americana Plaza Cinema": {
         "Standard": "2026-12-28",
         "MX4D": "2026-12-28"
+      },
+      "Renaissance Madinaty": {
+        "VIP": "2026-12-23"
+      },
+      "Renaissance Al Rehab": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Downtown": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Dandy Mall": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance San Stefano": {
+        "VIP": "2026-12-30"
+      },
+      "Renaissance Semouha": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Banha": {
+        "VIP": "2026-12-30"
+      },
+      "Renaissance Zagazig": {
+        "Standard": "2026-12-30"
       }
     },
     "the-hunger-games-sunrise-on-the-reaping": {
@@ -3229,6 +3280,12 @@
       },
       "Mall of Egypt": {
         "Standard": "2026-12-23"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-29"
       }
     },
     "bury-the-devil": {
@@ -3236,6 +3293,12 @@
         "Standard": "2026-12-28"
       },
       "City Stars Cinema": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance Dandy Mall": {
         "Standard": "2026-12-23"
       }
     },
@@ -3248,6 +3311,12 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-28"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-23"
       }
     },
     "crypto-arabic": {
@@ -3263,6 +3332,12 @@
         "Standard": "2026-12-28"
       },
       "Americana Plaza Cinema": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance Dandy Mall": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance Semouha": {
         "Standard": "2026-12-23"
       }
     },
@@ -3295,6 +3370,9 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-28"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-30"
       }
     },
     "the-angry-birds-movie-3": {
@@ -3306,6 +3384,9 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-28"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-30"
       }
     },
     "a-mouse-hunt-for-christmas": {
@@ -3322,6 +3403,21 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-28"
+      },
+      "Renaissance Madinaty": {
+        "VIP": "2026-12-30"
+      },
+      "Renaissance Downtown": {
+        "Standard": "2026-12-29"
+      },
+      "Renaissance San Stefano": {
+        "VIP": "2026-12-30"
+      },
+      "Renaissance Semouha": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Banha": {
+        "VIP": "2026-12-30"
       }
     },
     "al-deif-rakam-11": {
@@ -3350,6 +3446,58 @@
       },
       "Mall of Egypt": {
         "Standard": "2026-12-29"
+      }
+    },
+    "leila-bazet-khales": {
+      "Renaissance Madinaty": {
+        "Standard": "2026-12-31"
+      },
+      "Renaissance Al Rehab": {
+        "Standard": "2026-12-29"
+      },
+      "Renaissance Downtown": {
+        "Standard": "2026-12-31"
+      },
+      "Renaissance Dandy Mall": {
+        "Standard": "2026-12-31"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-31"
+      },
+      "Renaissance Semouha": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Banha": {
+        "Standard": "2026-12-31"
+      },
+      "Renaissance Zagazig": {
+        "Standard": "2026-12-31"
+      }
+    },
+    "the-guest-no-11": {
+      "Renaissance Dandy Mall": {
+        "Standard": "2026-12-23"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Al Rehab": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Downtown": {
+        "Standard": "2026-12-29"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-26"
+      },
+      "Renaissance Semouha": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance Banha": {
+        "VIP": "2026-12-30"
+      },
+      "Renaissance Zagazig": {
+        "Standard": "2026-12-30"
       }
     }
   }

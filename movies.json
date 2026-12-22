@@ -49,6 +49,30 @@
           "GOLD",
           "Standard"
         ],
+        "Renaissance Al Rehab": [
+          "Standard"
+        ],
+        "Renaissance Banha": [
+          "VIP"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Downtown": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "VIP"
+        ],
+        "Renaissance San Stefano": [
+          "VIP"
+        ],
+        "Renaissance Semouha": [
+          "Standard"
+        ],
+        "Renaissance Zagazig": [
+          "Standard"
+        ],
         "Sun City Cinema": [
           "Standard",
           "VIP"
@@ -155,6 +179,30 @@
           "GOLD",
           "Standard"
         ],
+        "Renaissance Al Rehab": [
+          "Standard"
+        ],
+        "Renaissance Banha": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Downtown": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ],
+        "Renaissance Semouha": [
+          "Standard"
+        ],
+        "Renaissance Zagazig": [
+          "Standard"
+        ],
         "Sun City Cinema": [
           "Standard",
           "VIP"
@@ -241,6 +289,9 @@
         ],
         "Mall of Egypt": [
           "Kids"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
         ],
         "Sun City Cinema": [
           "Standard"
@@ -357,6 +408,12 @@
         "Mall of Egypt": [
           "Standard"
         ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ],
         "Sun City Cinema": [
           "Standard"
         ]
@@ -440,6 +497,12 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -639,6 +702,21 @@
         "Americana Plaza Cinema": [
           "Standard"
         ],
+        "Renaissance Banha": [
+          "VIP"
+        ],
+        "Renaissance Downtown": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "VIP"
+        ],
+        "Renaissance San Stefano": [
+          "VIP"
+        ],
+        "Renaissance Semouha": [
+          "Standard"
+        ],
         "Sun City Cinema": [
           "Standard"
         ]
@@ -669,6 +747,9 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -702,6 +783,9 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -867,6 +951,12 @@
         "City Stars Cinema": [
           "Standard"
         ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
         "Sun City Cinema": [
           "Standard"
         ]
@@ -899,6 +989,12 @@
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Semouha": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -1052,11 +1148,37 @@
         "Renaissance Banha",
         "Renaissance Zagazig"
       ],
+      "expByCinema": {
+        "Renaissance Al Rehab": [
+          "Standard"
+        ],
+        "Renaissance Banha": [
+          "VIP"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Downtown": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ],
+        "Renaissance Semouha": [
+          "Standard"
+        ],
+        "Renaissance Zagazig": [
+          "Standard"
+        ]
+      },
       "remote": "https://rnscinemas.com/image/6b206bb7584ea3853d05fbf5"
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "حدوته",
+      "title": "ليله باظت خالص",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
@@ -1072,6 +1194,32 @@
         "Renaissance Banha",
         "Renaissance Zagazig"
       ],
+      "expByCinema": {
+        "Renaissance Al Rehab": [
+          "Standard"
+        ],
+        "Renaissance Banha": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Downtown": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ],
+        "Renaissance Semouha": [
+          "Standard"
+        ],
+        "Renaissance Zagazig": [
+          "Standard"
+        ]
+      },
       "remote": "https://rnscinemas.com/image/6ad3d4bdd31ae8ce7e09e403"
     }
   ],
