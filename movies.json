@@ -12,8 +12,8 @@
         "rns"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -53,6 +53,7 @@
           "Standard"
         ],
         "Renaissance Banha": [
+          "Standard",
           "VIP"
         ],
         "Renaissance Dandy Mall": [
@@ -62,6 +63,7 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
+          "Standard",
           "VIP"
         ],
         "Renaissance San Stefano": [
@@ -72,6 +74,16 @@
         ],
         "Renaissance Zagazig": [
           "Standard"
+        ],
+        "Scene CFC": [
+          "4DX",
+          "Premiere",
+          "ScreenX",
+          "Standard"
+        ],
+        "Scene District 5": [
+          "Premiere",
+          "Standard & Deluxe"
         ],
         "Sun City Cinema": [
           "Standard",
@@ -139,8 +151,8 @@
         "rns"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -203,6 +215,15 @@
         "Renaissance Zagazig": [
           "Standard"
         ],
+        "Scene CFC": [
+          "4DX",
+          "Premiere",
+          "Standard"
+        ],
+        "Scene District 5": [
+          "IMAX with Laser",
+          "Premiere"
+        ],
         "Sun City Cinema": [
           "Standard",
           "VIP"
@@ -221,8 +242,8 @@
         "elc"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -264,8 +285,8 @@
         "rns"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -390,8 +411,8 @@
         "rns"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -469,8 +490,8 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013100_1792992744914.jpg"
     },
@@ -486,8 +507,8 @@
         "rns"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -510,6 +531,12 @@
         ],
         "Renaissance San Stefano": [
           "Standard"
+        ],
+        "Scene CFC": [
+          "Standard"
+        ],
+        "Scene District 5": [
+          "Standard & Deluxe"
         ],
         "Sun City Cinema": [
           "Standard"
@@ -690,8 +717,13 @@
       "poster": "posters/jumanji-open-world.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc",
         "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -726,6 +758,14 @@
         ],
         "Renaissance Semouha": [
           "Standard"
+        ],
+        "Scene CFC": [
+          "Premiere",
+          "Standard"
+        ],
+        "Scene District 5": [
+          "Premiere",
+          "Standard & Deluxe"
         ],
         "Sun City Cinema": [
           "Standard",
@@ -785,8 +825,12 @@
       "poster": "posters/the-angry-birds-movie-3.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc",
         "rns"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -1027,6 +1071,18 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013918_1795522326203.jpg"
     },
     {
+      "slug": "guest-no-11",
+      "title": "Guest 11",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
+      ]
+    },
+    {
       "slug": "matloub-aelyan",
       "title": "Matloub Aelyan",
       "status": "now",
@@ -1035,8 +1091,8 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ]
     },
     {
@@ -1048,8 +1104,8 @@
         "scene"
       ],
       "sceneCinemas": [
-        "Scene District 5",
-        "Scene CFC"
+        "Scene CFC",
+        "Scene District 5"
       ]
     },
     {
@@ -1276,6 +1332,7 @@
     "4DX",
     "GOLD",
     "IMAX",
+    "IMAX with Laser",
     "Kids",
     "MAX",
     "MX4D",
@@ -1348,6 +1405,7 @@
     ],
     "Scene District 5": [
       "IMAX",
+      "IMAX with Laser",
       "Premiere",
       "Standard & Deluxe"
     ],

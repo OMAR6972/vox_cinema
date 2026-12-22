@@ -380,6 +380,11 @@
     "jumbo": {
       "firstSeen": "2026-12-11T01:45:56+00:00",
       "title": "Jumbo"
+    },
+    "guest-no-11": {
+      "firstSeen": "2026-12-22T21:30:20+00:00",
+      "title": "Guest 11",
+      "source": "scene"
     }
   },
   "comingSoon": [
@@ -2405,7 +2410,183 @@
         "elc:sun-city-vip:2026-12-26:780:vip:avengers-doomsday": "2026-12-26",
         "elc:sun-city-vip:2026-12-27:780:vip:avengers-doomsday": "2026-12-27",
         "elc:sun-city-vip:2026-12-28:780:vip:avengers-doomsday": "2026-12-28",
-        "elc:sun-city-vip:2026-12-28:1455:vip:avengers-doomsday": "2026-12-28"
+        "elc:sun-city-vip:2026-12-28:1455:vip:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-22:615:premiere:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-22:690:standard:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-22:780:premiere:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-22:870:standard:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-22:1050:standard:avengers-doomsday": "2026-12-22",
+        "scene:district5:2026-12-22:1140:standard-deluxe:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-22:1275:standard:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-22:1290:standard:avengers-doomsday": "2026-12-22",
+        "scene:district5:2026-12-22:1305:standard-deluxe:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-22:1410:standard:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1440:standard:avengers-doomsday": "2026-12-22",
+        "rns:banha:2026-12-22:1440:standard:avengers-doomsday": "2026-12-22",
+        "scene:district5:2026-12-22:1470:standard-deluxe:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1470:standard:avengers-doomsday": "2026-12-22",
+        "rns:madinaty:2026-12-22:1515:standard:avengers-doomsday": "2026-12-22",
+        "scene:cfc:2026-12-23:615:premiere:avengers-doomsday": "2026-12-23",
+        "scene:cfc:2026-12-23:690:standard:avengers-doomsday": "2026-12-23",
+        "scene:cfc:2026-12-23:780:premiere:avengers-doomsday": "2026-12-23",
+        "scene:cfc:2026-12-23:870:standard:avengers-doomsday": "2026-12-23",
+        "scene:cfc:2026-12-23:1050:standard:avengers-doomsday": "2026-12-23",
+        "scene:cfc:2026-12-23:1410:standard:avengers-doomsday": "2026-12-23",
+        "scene:cfc:2026-12-24:630:screenx:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:630:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:630:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:630:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:660:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:720:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:795:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:795:premiere:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:825:screenx:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:825:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:840:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:900:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:960:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:960:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1020:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1035:screenx:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1035:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1080:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1125:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1125:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1200:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1230:screenx:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1230:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1260:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1290:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1290:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1380:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1440:screenx:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1440:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1455:premiere:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1455:premiere:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-25:630:screenx:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:630:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:630:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:630:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:660:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:720:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:795:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:795:premiere:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:825:screenx:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:825:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:840:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:900:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:960:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:960:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1020:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1035:screenx:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1035:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1080:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1125:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1125:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1200:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1230:screenx:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1230:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1260:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1290:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1290:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1380:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1440:screenx:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1440:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1455:premiere:avengers-doomsday": "2026-12-25",
+        "scene:district5:2026-12-25:1455:premiere:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-26:630:screenx:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:630:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:630:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:630:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:660:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:720:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:795:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:795:premiere:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:825:screenx:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:825:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:840:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:900:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:960:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:960:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1020:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1035:screenx:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1035:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1080:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1125:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1125:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1200:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1230:screenx:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1230:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1260:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1290:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1290:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1380:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1440:screenx:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1440:standard-deluxe:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1455:premiere:avengers-doomsday": "2026-12-26",
+        "scene:district5:2026-12-26:1455:premiere:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-27:630:screenx:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:630:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:630:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:630:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:660:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:720:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:795:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:795:premiere:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:825:screenx:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:825:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:840:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:900:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:960:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:960:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1020:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1035:screenx:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1035:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1080:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1125:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1125:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1200:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1230:screenx:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1230:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1260:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1290:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1290:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1380:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1440:screenx:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1440:standard-deluxe:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1455:premiere:avengers-doomsday": "2026-12-27",
+        "scene:district5:2026-12-27:1455:premiere:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-28:630:screenx:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:630:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:630:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:630:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:660:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:720:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:795:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:795:premiere:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:825:screenx:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:825:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:840:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:900:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:960:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:960:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1020:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1035:screenx:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1035:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1080:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1125:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1125:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1200:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1230:screenx:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1230:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1260:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1290:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1290:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1380:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1440:screenx:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1440:standard-deluxe:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1455:premiere:avengers-doomsday": "2026-12-28",
+        "scene:district5:2026-12-28:1455:premiere:avengers-doomsday": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -2443,16 +2624,24 @@
   "roundup": {
     "dates": [],
     "weekMovies": [],
-    "newMovies": [],
+    "newMovies": [
+      {
+        "slug": "guest-no-11",
+        "title": "Guest 11",
+        "firstDate": null,
+        "experiences": [],
+        "source": "Scene District 5"
+      }
+    ],
     "coming": []
   },
   "summary": {
     "lastSentDate": "2026-12-22"
   },
   "offset": 601723994,
-  "failures": 1,
+  "failures": 0,
   "warned": false,
-  "lastError": "2026-12-22T21:20:40+00:00 - failed to fetch https://egy.voxcinemas.com/showtimes after 3 attempts: HTTP 403",
+  "lastError": null,
   "trackingSince": "2026-10-29T02:23:15+00:00",
   "posters": {
     "bts-world-tour-arirang-in-s-o-paulo-delayed": "https://assets.voxcinemas.com/posters/P_HO00013745_1792240609627.jpg",
@@ -2709,12 +2898,14 @@
       "forgotten-island",
       "godzilla-minus-zero-japanese",
       "grin",
+      "guest-no-11",
       "hadoota-arabic",
       "heart-of-the-beast",
       "hexed",
       "hexed-arabic",
       "how-to-rob-a-bank",
       "i-play-rocky",
+      "jumanji-open-world",
       "lela-bazit-khalis-arabic",
       "maserati-the-brothers",
       "matloub-aelyan",
@@ -2724,6 +2915,7 @@
       "resident-evil",
       "sophia-arabic",
       "spider-man-brand-new-brand-new-day",
+      "the-angry-birds-movie-3",
       "the-cat-in-the-hat",
       "the-cat-in-the-hat-arabic",
       "the-hunger-games-sunrise-on-the-reaping",
@@ -2740,64 +2932,64 @@
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "raws": {
-          "district5": "avengers-doomsday-infinity-vision-sx-4dx",
-          "cfc": "avengers-doomsday-infinity-vision-sx-4dx"
-        }
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "raws": {
-          "district5": "hadoota-arabic",
-          "cfc": "hadoota-arabic"
+          "cfc": "avengers-doomsday-infinity-vision-sx-4dx",
+          "district5": "avengers-doomsday-infinity-vision-sx-4dx"
         }
       },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "raws": {
-          "district5": "dune-part-three",
-          "cfc": "dune-part-three"
+          "cfc": "dune-part-three",
+          "district5": "dune-part-three"
         }
       },
-      "wala-kan-ala-albal": {
-        "title": "Wala Kan Ala Albal",
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World",
         "raws": {
-          "district5": "wala-kan-ala-albal",
-          "cfc": "wala-kan-ala-albal"
+          "cfc": "jumanji-open-world",
+          "district5": "jumanji-open-world"
         }
       },
-      "hexed": {
-        "title": "Hexed",
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "raws": {
-          "district5": "hexed",
-          "cfc": "hexed"
+          "cfc": "hadoota-arabic",
+          "district5": "hadoota-arabic"
         }
       },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
-          "district5": "focker-in-law",
-          "cfc": "focker-in-law"
-        }
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "raws": {
-          "district5": "the-hunger-games-sunrise-on-the-reaping",
-          "cfc": "the-hunger-games-sunrise-on-the-reaping"
-        }
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "raws": {
-          "district5": "ebenezer",
-          "cfc": "ebenezer"
+          "cfc": "focker-in-law",
+          "district5": "focker-in-law"
         }
       },
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
-          "district5": "matloub-aelyan",
-          "cfc": "matloub-aelyan"
+          "cfc": "matloub-aelyan",
+          "district5": "matloub-aelyan"
+        }
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "raws": {
+          "cfc": "ebenezer",
+          "district5": "ebenezer"
+        }
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "raws": {
+          "cfc": "the-hunger-games-sunrise-on-the-reaping",
+          "district5": "the-hunger-games-sunrise-on-the-reaping"
+        }
+      },
+      "wala-kan-ala-albal": {
+        "title": "Wala Kan Ala Albal",
+        "raws": {
+          "cfc": "wala-kan-ala-albal",
+          "district5": "wala-kan-ala-albal"
         }
       },
       "bury-the-devil": {
@@ -2812,10 +3004,29 @@
           "cfc": "grin"
         }
       },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "cfc": "hexed",
+          "district5": "hexed"
+        }
+      },
       "the-cat-in-the-hat-arabic": {
         "title": "The Cat In The Hat - Arabic (dubbed)",
         "raws": {
           "cfc": "the-cat-in-the-hat-arabic"
+        }
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "raws": {
+          "district5": "the-angry-birds-movie-3"
+        }
+      },
+      "guest-no-11": {
+        "title": "Guest 11",
+        "raws": {
+          "district5": "guest-no-11"
         }
       }
     }
@@ -3039,7 +3250,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T21:10:18+00:00"
+    "lastRead": "2026-12-22T21:30:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3070,7 +3281,8 @@
     "Scene District 5": [
       "Standard & Deluxe",
       "IMAX",
-      "Premiere"
+      "Premiere",
+      "IMAX with Laser"
     ],
     "Sun City Cinema": [
       "Standard",
@@ -3112,7 +3324,6 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T21:10:18+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
@@ -3141,6 +3352,19 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3152,19 +3376,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty",
-          "dandy"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3199,6 +3410,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3212,12 +3431,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3228,12 +3445,6 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -3242,7 +3453,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T21:00:21+00:00"
+    "lastRead": "2026-12-22T21:30:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3309,6 +3520,15 @@
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
+      },
+      "Scene CFC": {
+        "Premiere": "2026-12-28",
+        "4DX": "2026-12-23",
+        "Standard": "2026-12-28"
+      },
+      "Scene District 5": {
+        "IMAX with Laser": "2026-12-28",
+        "Premiere": "2026-12-28"
       }
     },
     "hadoota-arabic": {
@@ -3425,7 +3645,8 @@
         "MX4D": "2026-12-28"
       },
       "Renaissance Madinaty": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-22"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-30"
@@ -3443,10 +3664,21 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-22"
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
+      },
+      "Scene CFC": {
+        "Premiere": "2026-12-28",
+        "Standard": "2026-12-23",
+        "ScreenX": "2026-12-28",
+        "4DX": "2026-12-23"
+      },
+      "Scene District 5": {
+        "Standard & Deluxe": "2026-12-28",
+        "Premiere": "2026-12-28"
       }
     },
     "the-hunger-games-sunrise-on-the-reaping": {
@@ -3501,6 +3733,12 @@
       },
       "Renaissance San Stefano": {
         "Standard": "2026-12-23"
+      },
+      "Scene CFC": {
+        "Standard": "2026-12-23"
+      },
+      "Scene District 5": {
+        "Standard & Deluxe": "2026-12-22"
       }
     },
     "crypto-arabic": {
@@ -3621,6 +3859,14 @@
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-29"
+      },
+      "Scene CFC": {
+        "Standard": "2026-12-30",
+        "Premiere": "2026-12-30"
+      },
+      "Scene District 5": {
+        "Standard & Deluxe": "2026-12-30",
+        "Premiere": "2026-12-30"
       }
     },
     "al-deif-rakam-11": {
