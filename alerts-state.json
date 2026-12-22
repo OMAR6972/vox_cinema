@@ -1584,7 +1584,8 @@
         "0047-281792": "2026-12-24",
         "0047-281764": "2026-12-24",
         "0047-281793": "2026-12-24",
-        "0047-281765": "2026-12-24"
+        "0047-281765": "2026-12-24",
+        "0047-276981": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -2105,7 +2106,7 @@
       "sun-city|bury-the-devil": false,
       "sun-city|ebenezer": false,
       "sun-city|hadoota-arabic": true,
-      "sun-city|lela-bazit-khalis-arabic": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|dune-part-three": true,
       "sun-city|crypto-arabic": false,
@@ -2130,7 +2131,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-22T12:30:24+00:00"
+    "lastRead": "2026-12-22T12:50:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2171,5 +2172,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T12:30:24+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-22T12:50:17+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
