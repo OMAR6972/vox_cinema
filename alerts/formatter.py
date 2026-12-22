@@ -401,6 +401,8 @@ WAIT_NOTE = ("When you send me a command or tap a button, give me about a minute
              "I answer at my next check of the cinemas.")
 
 
+USED_INVITE_TEXT = ("This invite link was already used, so it no longer works. "
+                    "Ask the person who sent it for a new one.")
 PENDING_START_TEXT = ("👋 Almost there! I got your Start, but I'm still being set up for you. "
                       "You'll get a \"you're connected\" message here within a few minutes. No need to press anything again.")
 NO_INVITE_TEXT = ("Hi! I don't know you yet. Open the personal invite link you were sent and press Start there. "

@@ -938,3 +938,16 @@ def test_settings_button_carries_the_persons_watches_only_in_private_chats(tmp_p
     d = url.split("?d=")[1]
     assert [w["id"] for w in json.loads(base64.urlsafe_b64decode(d + "=" * (-len(d) % 4)))] == ["w1"]
     assert friend.keyboard(e, pal, "-100123") is None
+
+
+def test_an_invite_link_cannot_be_reused_by_another_chat():
+    tg = FakeTG()
+    cfg = CFG()
+    cfg["people"].append({"id": "g", "name": "Hegab", "invite": "newtok"})
+    st = make(cfg, tg=tg).run()
+    tg.sent.clear()
+    tg.queue = [{"update_id": i, "message": {"chat": {"id": c}, "text": "/start newtok"}}
+                for i, c in ((50, 555), (51, 999))]
+    st = make(cfg, st, tg=tg).run()
+    assert st["links"]["g"] == 555
+    assert [t for c, t, *_ in tg.sent if str(c) == "999"] == [F.USED_INVITE_TEXT]

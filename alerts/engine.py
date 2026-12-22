@@ -229,7 +229,7 @@ class Engine:
         for p in self.people:
             h = token_hash(p["invite"]) if p.get("invite") else None
             hit = pending.pop(h, None) if h else None
-            if hit:
+            if hit and not self.chat_id(p):   # never moves someone who is already connected
                 self.state["links"][p["id"]] = hit["chat"]
                 self.tg.send(hit["chat"], F.welcome_text(F.first_name(p)), friend.keyboard(self, p, hit["chat"]))
         for h in [k for k, v in pending.items() if v.get("at", 0) < cutoff]:
@@ -274,7 +274,10 @@ class Engine:
             arg = parts[1] if len(parts) > 1 else None
             if cmd == "/start":
                 p = next((x for x in self.people if arg and x.get("invite") == arg), None)
-                if p:
+                if p and self.chat_id(p) and str(self.chat_id(p)) != str(chat["id"]):
+                    # An invite link works once: the codes sit in a public file, so a second chat must not take over.
+                    self.tg.send(chat["id"], F.USED_INVITE_TEXT)
+                elif p:
                     self.state["links"][p["id"]] = chat["id"]
                     name = F.first_name(p)
                     self.tg.send(chat["id"], F.welcome_text(name), friend.keyboard(self, p, chat["id"]))
