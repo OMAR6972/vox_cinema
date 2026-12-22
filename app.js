@@ -8,7 +8,11 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   share:'Send to friends', copied:'Copied. Paste it in your chat', search:'Film or cinema', anyTime:'Any time', soonStart:'Next 2 hours', tonight:'From 6 PM', late:'After midnight',
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
-  changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed'};
+  changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
+  seeSeats:'See the seats in 3D', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
+  whichHall:"The cinema doesn't say which hall this is. Pick the one on your ticket", hall:'Hall', hallNo:'No seat layout for this hall yet', seatNote:'The seat layout is the real one. Screen size and distances are estimates. This does not show which seats are free',
+  drag:'Drag the picture to look around', good:'Good view', ok:'Fair', bad:'Poor', screenHere:'Screen', tooClose:'Very close to the screen', toSide:'Well off to the side', farBack:'Far from the screen', close:'A bit close', bitFar:'A bit far', fine:'Comfortable distance and angle',
+  forward:'One row forward', backward:'One row back', toLeft:'Seat to the left', toRight:'Seat to the right', remember:'Choose seat {s} again on the booking site', no3d:"This device can't draw 3D. The seat map and the numbers still work"};
 const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض الآن', soon:'قريباً', book:'احجز', home:'الرئيسية', find:'بحث', cinemas:'السينمات', you:'حسابي',
   all:'الكل', times:'المواعيد', back:'رجوع', inmin:'بعد {n} دقيقة', inhr:'بعد {h} ساعة و{n} دقيقة', save:'احفظ', saved:'محفوظ', savedFilms:'أفلام محفوظة', noSaved:'لا توجد أفلام محفوظة',
   none:'لا توجد مواعيد في هذا اليوم في سينماتك', noNext:'لا توجد عروض أخرى اليوم في سينماتك', cinema:'السينما', screen:'القاعة', day:'اليوم', time:'الوقت',
@@ -16,7 +20,11 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   share:'أرسل لأصحابك', copied:'تم النسخ. الصقه في المحادثة', search:'فيلم أو سينما', anyTime:'أي وقت', soonStart:'خلال ساعتين', tonight:'من 6 مساءً', late:'بعد منتصف الليل',
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
-  changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً'};
+  changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
+  seeSeats:'شاهد الكراسي 3D', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
+  whichHall:'السينما لا تذكر رقم القاعة. اختر القاعة المكتوبة على تذكرتك', hall:'القاعة', hallNo:'لا يوجد رسم لكراسي هذه القاعة بعد', seatNote:'توزيع الكراسي حقيقي. مقاس الشاشة والمسافات تقديرية. ولا يوضح الرسم الكراسي المتاحة',
+  drag:'اسحب الصورة لتنظر حولك', good:'رؤية ممتازة', ok:'مقبولة', bad:'ضعيفة', screenHere:'الشاشة', tooClose:'قريب جداً من الشاشة', toSide:'على الجانب', farBack:'بعيد عن الشاشة', close:'قريب قليلاً', bitFar:'بعيد قليلاً', fine:'مسافة وزاوية مريحة',
+  forward:'صف للأمام', backward:'صف للخلف', toLeft:'الكرسي الذي على اليسار', toRight:'الكرسي الذي على اليمين', remember:'اختر كرسي {s} مرة أخرى في موقع الحجز', no3d:'هذا الجهاز لا يعرض 3D. رسم الكراسي والأرقام تعمل'};
 
 const THEMES = {
   Charcoal:{bg:'#141416',card:'#1E1E21',line:'rgba(255,255,255,.09)',text:'#F2F2F3',sec:'#C4C4C9',mute:'#909097'},
@@ -42,7 +50,7 @@ const store = {
   set(k, v) { try { localStorage.setItem('showtimes.' + k, JSON.stringify(v)); } catch { /* private mode */ } }};
 
 const S = {lang: store.get('lang', (navigator.language || '').startsWith('ar') ? 'ar' : 'en'), theme: store.get('theme', 'Charcoal'),
-  accent: store.get('accent', 'Pink'), saved: store.get('saved', []), off: store.get('off', []), day: null, type: 'All', slot: 'anyTime', q: '', cinema: ''};
+  accent: store.get('accent', 'Pink'), saved: store.get('saved', []), off: store.get('off', []), day: null, type: 'All', slot: 'anyTime', q: '', cinema: '', hall: ''};
 let DATA = null, BY = {};
 const L = k => (S.lang === 'ar' ? AR : EN)[k];
 const locale = () => S.lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB';
@@ -95,6 +103,52 @@ function byCinema(shows) {
     `<div class="screen"><div>${bdi(e)}${priceText(list) ? `<span class="mute" style="display:block;white-space:nowrap">${priceText(list)}</span>` : ''}</div><div class="times">${list.map(s => `<a class="${s.a ? '' : 'off'}" href="${esc(showLink(s))}">${clock(s.t)}</a>`).join('')}</div></div>`).join('')}</section>`).join('');
 }
 
+const findShow = (slug, day, cinema, screen, t) => DATA.shows.find(x => x.m === slug && x.d === day && x.c === cinema && x.e === screen && x.t === +t);
+
+// The seat view's files are only fetched when someone first looks at a show.
+let HALLS = null, SEATS = null, loadingSeats = null;
+const script = src => new Promise((ok, no) => { const e = document.createElement('script'); e.src = src; e.onload = ok; e.onerror = no; document.head.append(e); });
+function loadSeats() {
+  loadingSeats ||= Promise.all([script('seats.js'), fetch('halls.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })])
+    .then(([, halls]) => { HALLS = halls; render(); })
+    .catch(() => { loadingSeats = null; });
+}
+const hallsFor = s => HALLS ? window.Seats.candidates(HALLS, s) : [];
+
+function seatPanel() {
+  const {h, seat} = SEATS;
+  const rows = document.getElementById('seatinfo');
+  const item = (k, v) => `<span class="mute">${L(k)}</span><span><bdi>${Math.round(v)}°</bdi></span>`;
+  rows.innerHTML = `<div class="row"><span class="grow" style="font-size:28px;font-weight:600">${L('seat')} <bdi>${esc(seat.label)}</bdi></span><span class="tone ${seat.tone}">${L(seat.tone)}</span></div>
+    <span style="font-size:14px">${L(seat.issue || 'fine')}</span><div class="figures">${item('screenFills', seat.angle)}${item('offCentre', seat.side)}${item('lookUp', Math.max(0, seat.up))}</div>`;
+  const map = document.getElementById('seatmap');
+  map.querySelectorAll('[aria-pressed=true]').forEach(b => b.setAttribute('aria-pressed', 'false'));
+  map.children[h.seats.indexOf(seat)]?.setAttribute('aria-pressed', 'true');
+  const note = document.getElementById('remember');
+  if (note) note.textContent = L('remember').replace('{s}', seat.label);
+}
+function sit(seat) { SEATS.seat = seat; SEATS.view?.sit(seat); seatPanel(); }
+
+function mountSeats(slug, day, cinema, screen, t) {
+  const canvas = document.getElementById('hall3d');
+  if (!canvas) return;
+  const s = findShow(slug, day, cinema, screen, t), halls = hallsFor(s);
+  const hall = halls.find(x => x.n === S.hall) || halls[0];
+  const h = window.Seats.build(hall, s.e);
+  SEATS = {h, seat: h.best, view: null};
+  const map = document.getElementById('seatmap');
+  map.style.gridTemplateColumns = `repeat(${h.columns}, 1fr)`;
+  map.innerHTML = h.seats.map((x, i) => `<button class="${x.tone}${x === h.best ? ' best' : ''}" data-seat="${i}" aria-label="${esc(x.label)}" title="${esc(x.label)}" aria-pressed="false" style="grid-column:${x.col + 1};grid-row:${x.depth + 1}"></button>`).join('');
+  seatPanel();
+  const here = SEATS;
+  (window.THREE ? Promise.resolve() : script('three.min.js')).then(() => {
+    if (SEATS !== here || !canvas.isConnected) return;
+    const css = getComputedStyle(document.documentElement);
+    here.view = window.Seats.view(canvas, h, {seat: '#6d2230', picked: css.getPropertyValue('--acc').trim()}, film(slug).poster && film(slug).poster.startsWith('posters/') ? film(slug).poster : '');
+    if (here.seat !== h.best) here.view.sit(here.seat);
+  }).catch(() => { document.getElementById('draghint').textContent = L('no3d'); canvas.hidden = true; });
+}
+
 const VIEWS = {
   home() {
     const up = upcoming(), n = now();
@@ -135,7 +189,7 @@ const VIEWS = {
   },
 
   show(slug, day, cinema, screen, t) {
-    const s = DATA.shows.find(x => x.m === slug && x.d === day && x.c === cinema && x.e === screen && x.t === +t);
+    const s = findShow(slug, day, cinema, screen, t);
     const back = `<a class="back" href="#film/${encodeURIComponent(slug)}">${icon('back', 'dir')}${L('times')}</a>`;
     if (!s) return back + `<span class="mute">${L('gone')}</span>`;
     const m = film(slug), url = safeUrl(s.u);
@@ -145,7 +199,30 @@ const VIEWS = {
       <div style="padding:8px 16px 16px;display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;font-size:14px"><span class="mute">${L('cinema')}</span><span>${bdi(s.c)}</span><span class="mute">${L('screen')}</span><span>${bdi(s.e)}</span>${s.p ? `<span class="mute">${L('price')}</span><span>${priceText([s])}</span>` : ''}</div></div>
       ${note ? `<span class="mute">${note}</span>` : ''}
       ${url ? `<a class="btn ${canBook ? 'primary' : 'quiet'}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${L(canBook ? 'bookSite' : 'openSite')}</a>` : ''}
+      ${hallsFor(s).length ? `<a class="btn quiet" href="${esc(showLink(s).replace('#show/', '#seats/'))}">${L('seeSeats')}</a>` : ''}
       <button class="btn quiet" data-send="${esc(showLink(s))}">${icon('share', 'dir')}${L('share')}</button></div>`;
+  },
+
+  seats(slug, day, cinema, screen, t) {
+    const s = findShow(slug, day, cinema, screen, t);
+    const back = `<a class="back" href="#show/${[slug, day, cinema, screen, t].map(encodeURIComponent).join('/')}">${icon('back', 'dir')}${L('time')}</a>`;
+    if (!HALLS) return back + `<span class="mute">${L('loading')}</span>`;
+    const halls = s ? hallsFor(s) : [];
+    if (!halls.length) return back + `<span class="mute">${L(s ? 'hallNo' : 'gone')}</span>`;
+    const i = Math.max(0, halls.findIndex(h => h.n === S.hall));
+    const url = safeUrl(s.u), canBook = s.a && !s.n && s.h !== 'elc';
+    const arrows = [['forward', 0, -1, '↑'], ['toLeft', -1, 0, '←'], ['backward', 0, 1, '↓'], ['toRight', 1, 0, '→']];
+    return `${back}<div class="col g4"><h1>${L('seats')}</h1><span class="mute">${[bdi(film(slug).title), bdi(s.c), bdi(halls[i].n), clock(s.t)].map(x => `<span style="display:inline-block">${x}</span>`).join(' · ')}</span></div>
+      ${halls.length > 1 ? `<label class="col g8"><span class="mute">${L('whichHall')}</span><select class="pick" data-hall aria-label="${L('hall')}">${halls.map((h, n) => `<option value="${esc(h.n)}" ${n === i ? 'selected' : ''}>${esc(h.n)}</option>`).join('')}</select></label>` : ''}
+      <div class="seatview"><div class="col g12"><canvas id="hall3d" role="img" aria-label="${L('fromSeat')}"></canvas>
+        <div class="seg"><button data-view3d="seat" aria-pressed="true">${L('fromSeat')}</button><button data-view3d="hall" aria-pressed="false">${L('wholeHall')}</button></div>
+        <span class="mute" id="draghint">${L('drag')}</span></div>
+      <div class="col g12"><div class="ticket seatinfo" id="seatinfo" aria-live="polite"></div>
+        <div class="map" dir="ltr"><span class="mapscreen">${L('screenHere')}</span><div id="seatmap"></div></div>
+        <div class="legend">${['good', 'ok', 'bad'].map(k => `<span><i class="${k}"></i>${L(k)}</span>`).join('')}</div>
+        <div class="arrows" dir="ltr">${arrows.map(([k, x, z, sign]) => `<button class="btn quiet" data-step="${x},${z}" aria-label="${L(k)}">${sign}</button>`).join('')}<button class="btn quiet" data-best>${L('bestSeat')}</button></div>
+        ${url && canBook ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${L('bookSite')}</a><span class="mute" id="remember"></span>` : ''}
+        <span class="mute">${L('seatNote')}</span></div></div>`;
   },
 
   find() {
@@ -206,16 +283,25 @@ function render() {
   theme();
   const [view, ...args] = location.hash.slice(1).split('/').map(x => { try { return decodeURIComponent(x); } catch { return x; } });
   const name = Object.hasOwn(VIEWS, view) ? view : 'home';
-  const tab = name === 'film' || name === 'show' ? 'home' : name;
+  const tab = ['film', 'show', 'seats'].includes(name) ? 'home' : name;
+  SEATS?.view?.stop();
+  SEATS = null;
   document.getElementById('tabs').innerHTML = ['home', 'find', 'cinemas', 'you'].map(k => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ''}>${icon(k)}${L(k)}</a>`).join('');
   document.getElementById('app').dataset.view = name;
+  if (DATA && (name === 'show' || name === 'seats') && !HALLS) loadSeats();
   document.getElementById('app').innerHTML = DATA ? VIEWS[name](...args) : `<span class="mute">${L('loading')}</span>`;
+  if (DATA && name === 'seats' && HALLS) mountSeats(...args);
 }
 
 document.addEventListener('click', e => {
   const b = e.target.closest('button');
   if (!b) return;
   const d = b.dataset;
+  // The seat view changes in place: drawing the page again would rebuild the 3D scene.
+  if (SEATS && d.seat) { sit(SEATS.h.seats[+d.seat]); return; }
+  if (SEATS && d.step) { const [x, z] = d.step.split(',').map(Number); sit(window.Seats.step(SEATS.h, SEATS.seat, z, x)); return; }
+  if (SEATS && 'best' in d) { sit(SEATS.h.best); return; }
+  if (SEATS && d.view3d) { SEATS.view?.mode(d.view3d); b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); return; }
   if (d.day) {
     S.day = d.day;
     // a shared link can carry a day; drop it so the tapped day wins
@@ -241,7 +327,7 @@ document.addEventListener('click', e => {
   render();
 });
 document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('results').innerHTML = results(); } });
-document.addEventListener('change', e => { if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } });
+document.addEventListener('change', e => { if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } if (e.target.matches('[data-hall]')) { S.hall = e.target.value; render(); } });
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
 render();
