@@ -29,6 +29,37 @@ async function token() {
   return s.access;
 }
 
+// Notifications: each device registers itself, and the cinema-notify function does the sending.
+const NOTIFY = '/functions/v1/cinema-notify';
+const canPush = () => 'serviceWorker' in navigator && 'PushManager' in window && 'Notification' in window;
+const bytes = s => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0));
+const device = async () => (await navigator.serviceWorker.getRegistration())?.pushManager.getSubscription();
+const save = (sub, t) => call('/rest/v1/cinema_push', {token: t, headers: {Prefer: 'resolution=merge-duplicates'},
+  body: {endpoint: sub.endpoint, user_id: read('session').id, sub: sub.toJSON(), lang: read('lang') === 'ar' ? 'ar' : 'en'}});
+
+async function pushOn() {
+  if (await Notification.requestPermission() !== 'granted') return 'blocked';   // must be the first thing after the tap
+  await navigator.serviceWorker.register('sw.js');
+  const ready = await navigator.serviceWorker.ready, {key} = await call(NOTIFY);
+  const subscribe = () => ready.pushManager.subscribe({userVisibleOnly: true, applicationServerKey: bytes(key)});
+  await sync();
+  const t = await token();
+  let sub = await subscribe();
+  try { await save(sub, t); }
+  catch { await sub.unsubscribe(); sub = await subscribe(); await save(sub, t); }   // it belonged to another account
+  write('push', sub.endpoint);
+  call(NOTIFY, {token: t, body: {hello: true}}).catch(e => console.warn('hello', e.message));
+  call(NOTIFY, {body: {}}).catch(() => {});   // remembers today's times, so only later ones are news
+  return 'on';
+}
+
+async function pushOff() {
+  const sub = await device().catch(() => null), endpoint = read('push');
+  write('push');
+  if (endpoint && read('session')) await call('/rest/v1/cinema_push?endpoint=eq.' + encodeURIComponent(endpoint), {token: await token(), method: 'DELETE'});
+  await sub?.unsubscribe();
+}
+
 const union = (a = [], b = []) => [...new Set([...a, ...b])];
 // First sign-in on a device: keep what both sides had. The account's look wins.
 function merge(mine, theirs) {
@@ -64,8 +95,12 @@ const sync = () => running = running.then(syncNow).catch(e => console.warn('sync
 window.Account = {
   onData: null,
   user: () => read('session')?.email || null,
+  // 'on', 'off', 'blocked' by the browser, or 'none' where the browser cannot (an iPhone tab, for one)
+  push() { return !canPush() ? 'none' : Notification.permission === 'denied' ? 'blocked' : read('push') && Notification.permission === 'granted' ? 'on' : 'off'; },
+  pushOn, pushOff,
   changed(key) {
     if (!SYNCED.includes(key) || !read('session')) return;
+    if (key === 'lang' && read('push')) device().then(async sub => sub && save(sub, await token())).catch(() => {});
     write('dirty', true);
     clearTimeout(timer); timer = setTimeout(sync, 800);
   },
@@ -85,6 +120,7 @@ window.Account = {
   },
   async signOut() {
     clearTimeout(timer); await sync();
+    await pushOff().catch(e => console.warn('push', e.message));
     const t = read('session')?.access;
     write('session');
     // once everything is in the account, take it off this device, so the next person does not get it
@@ -100,6 +136,9 @@ window.Account = {
       write('verifier');
     }
     await sync();
+    // the notification language follows the page, and a changed subscription is sent again
+    const sub = read('push') && read('session') ? await device().catch(() => null) : null;
+    if (sub) { write('push', sub.endpoint); await save(sub, await token()).catch(e => console.warn('push', e.message)); }
     document.addEventListener('visibilitychange', () => { if (!document.hidden) sync(); });
   }};
 })();

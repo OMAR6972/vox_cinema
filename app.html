@@ -7,6 +7,7 @@
 <title>Showtimes</title>
 <link rel="icon" href="logo.png">
 <link rel="apple-touch-icon" href="logo.png">
+<link rel="manifest" href="app.webmanifest">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
 <style>
 :root{--bg:#141416;--card:#1E1E21;--line:rgba(255,255,255,.09);--text:#F2F2F3;--sec:#C4C4C9;--mute:#909097;--acc:#F61B55;--on:#16060A}
@@ -41,7 +42,7 @@ svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:
 .btn{min-height:48px;border-radius:10px;display:flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:600;text-align:center;padding:0 12px}
 .primary{background:var(--acc);color:var(--on)}
 #app .btn:not(.primary){border:1px solid var(--line)}
-#app form .btn,#app [data-google],#app [data-signout]{width:100%}
+#app form .btn,#app [data-google],#app [data-signout],#app [data-push]{width:100%}
 .quiet{border:1px solid var(--line);font-weight:400;font-size:14px}
 .link{color:var(--acc);font-weight:500;font-size:14px;min-height:44px;display:flex;align-items:center;gap:8px}
 .back{align-self:flex-start;display:flex;align-items:center;gap:4px;min-height:44px;margin-block:-8px;color:var(--sec);font-size:14px}
