@@ -18,6 +18,9 @@ BRANCHES = {
     "district5": {"base": "https://scenecinemas.com/english/d5", "name": "Scene District 5"},
 }
 CINEMAS = [b["name"] for b in BRANCHES.values()]
+# Scene keeps its ticket prices in one table inside the script that runs its booking screen.
+PRICES_URL = "https://scenecinemas.com/assets/branch/js/booking.js"
+PRICE_KEYS = {"cfc": "cfc", "d5": "district5"}
 SOURCE = "scene"
 
 
@@ -40,6 +43,22 @@ def program(html: str) -> dict:
     if not m:
         raise RuntimeError("the page has no programme data. The page layout may have changed.")
     return json.JSONDecoder().raw_decode(html, m.end())[0]
+
+
+def parse_prices(script: str) -> dict:
+    """{branch: {screen type: [ticket prices in EGP, lowest first]}}. Raises when the table is not there."""
+    table = re.search(r"const PRICES = \{(.*?)\n  \};", script, re.S)
+    out = {}
+    if table:
+        parts = re.split(r"^\s*(cfc|d5): \{", table[1], flags=re.M)
+        for key, body in zip(parts[1::2], parts[2::2]):
+            for quoted, plain, seats in re.findall(r"(?:'([^']+)'|(\w[\w ]*)): \[(.*?)\]", body, re.S):
+                prices = sorted({int(x) for x in re.findall(r"price:\s*(\d+)", seats)})
+                if prices:
+                    out.setdefault(PRICE_KEYS[key], {})[quoted or plain] = prices
+    if not out:
+        raise RuntimeError("the booking script has no price table. Its layout may have changed.")
+    return out
 
 
 def parse_listing(html: str) -> list:
