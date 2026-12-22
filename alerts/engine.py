@@ -84,6 +84,14 @@ def is_vox(s) -> bool:
     return not str(s["id"]).startswith(("scene:", "elc:", "rns:"))
 
 
+def filter_key(w) -> str:
+    """Changes when the watch's choice of WHICH showings count changes."""
+    key = [sorted(w.get("cinemas") or []), sorted(w.get("experiences") or []), bool(w.get("includeSoldOut"))]
+    if w.get("timeRanges"):   # added only when used, so older watches keep the key they already have
+        key.append(sorted(w["timeRanges"]))
+    return json.dumps(key)
+
+
 def source_prefix(key) -> str:
     """The id prefix of the showings a source key stands for: a Scene branch ('cfc') or 'elc-sun-city'."""
     if key.startswith(("elc-", "rns-")):
@@ -462,6 +470,21 @@ class Engine:
         # Remember every screen type each cinema has shown. Some cinemas are only read every few minutes, and the
         # panel's screen-type list must not lose (say) Sun City's VIP on the runs that skip them.
         seen_exp = self.state.setdefault("expSeen", {})
+        # The same per movie, so the panel offers only the screen types this movie really has at those cinemas.
+        # {movie: {cinema: {type: last date seen}}}; an entry goes away once that date has passed.
+        movie_exp = self.state.setdefault("movieExp", {})
+        for lst in sessions.values():
+            for x in lst:
+                if x.get("exp") and x.get("cinema"):
+                    days = movie_exp.setdefault(x["slug"], {}).setdefault(x["cinema"], {})
+                    days[x["exp"]] = max(x["date"], days.get(x["exp"], ""))
+        for slug, by in list(movie_exp.items()):
+            for cinema, days in list(by.items()):
+                by[cinema] = {k: v for k, v in days.items() if v >= today}
+                if not by[cinema]:
+                    del by[cinema]
+            if not by:
+                del movie_exp[slug]
         for lst in sessions.values():
             for x in lst:
                 if x.get("exp") and x.get("cinema"):
@@ -688,8 +711,7 @@ class Engine:
             if not w.get("active", True):
                 continue
             st = seen.get(w["id"], {})
-            fkey = json.dumps([sorted(w.get("cinemas") or []), sorted(w.get("experiences") or []),
-                               bool(w.get("includeSoldOut"))])
+            fkey = filter_key(w)
             if "seen" not in st or st.get("filters") not in (None, fkey):
                 return True
             if w.get("introNonce") and w.get("introNonce") != st.get("introNonce"):
@@ -813,7 +835,7 @@ class Engine:
         intro = bool((first_look and w.get("intro")) or resend)
         if resend:
             st["introNonce"] = nonce
-        fkey = json.dumps([sorted(w.get("cinemas") or []), sorted(w.get("experiences") or []), bool(w.get("includeSoldOut"))])
+        fkey = filter_key(w)
         seeded = st.get("sceneSeeded")
         seeded = ["cfc"] if seeded is True else list(seeded or [])
         ready = [br for br in scene.BRANCHES if self.scene_ready(w["slug"], br)] + [f"elc-{k}" for k in sorted(self.elc_ok)] + [f"rns-{k}" for k in sorted(self.rns_ok)]
@@ -832,7 +854,7 @@ class Engine:
                 for sx in sessions:
                     if any(sx["id"].startswith(source_prefix(br)) for br in fresh_branches):
                         st["seen"][sx["id"]] = sx["date"]
-        # Changing the cinema, screen types or sold-out switch changes WHICH showings count. Everything that now
+        # Changing the cinema, screen types, time range or sold-out switch changes WHICH showings count. Everything that now
         # matches would look "new", so record it silently instead (the Send now button still lists it all).
         if st.get("filters") is None:
             st["filters"] = fkey
@@ -925,7 +947,8 @@ class Engine:
         for w in list(self.config.get("watches", [])):
             if not w.get("active", True):
                 continue
-            if w.get("dates") and not w.get("weekdays") and all(d < today for d in w["dates"]):
+            last_days = list(w.get("dates") or []) + [b for _, b in (w.get("dateRanges") or [])]
+            if last_days and not w.get("weekdays") and all(d < today for d in last_days):
                 continue
             self.process_watch(w)
         for wid in [k for k in st["watches"] if k not in configured]:
@@ -964,6 +987,9 @@ class Engine:
                 e["rnsCinemas"] = [renaissance.BRANCHES[k]["name"] for k in rns[slug]["branches"] if k in renaissance.BRANCHES]
             if slug not in on_vox and (known.get(slug) or {}).get("source", "vox") == "vox" and slug in known:
                 e["goneFrom"] = ["vox"]   # VOX used to list it and no longer does
+            have = (self.state.get("movieExp") or {}).get(slug)
+            if have:
+                e["expByCinema"] = {c: sorted(v) for c, v in sorted(have.items())}
             e.update(extra)
             return e
 

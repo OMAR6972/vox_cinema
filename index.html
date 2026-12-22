@@ -295,8 +295,11 @@ function posterHtml(slug, title) {
   return '<div class="poster">' + ph + (u ? '<img alt="" src="' + esc(u) + '" onerror="this.remove()">' : "") + '</div>';
 }
 function summary(w) {
-  var days = (w.dates && w.dates.length ? w.dates.map(pretty).join(", ") : "") + ((w.weekdays && w.weekdays.length) ? ((w.dates && w.dates.length ? ", " : "") + "every " + w.weekdays.map(function (d) { return WD[d]; }).join("/")) : "");
-  var bits = [days || "Any day", w.times && w.times.length ? "around " + w.times.map(pt).join("/") : "Any time"];
+  var days = (w.dates || []).map(pretty).concat((w.dateRanges || []).map(function (r) { return pretty(r[0]) + " to " + pretty(r[1]); }));
+  if (w.weekdays && w.weekdays.length) days.push("every " + w.weekdays.map(function (d) { return WD[d]; }).join("/"));
+  var time = (w.timeRanges || []).length ? w.timeRanges.map(function (r) { return pt(r[0]) + " to " + pt(r[1]); }).join(", ")
+    : w.times && w.times.length ? "around " + w.times.map(pt).join("/") : "Any time";
+  var bits = [days.join(", ") || "Any day", time];
   bits.push(w.cinemas && w.cinemas.length ? w.cinemas.join(", ").replace(/City Centre /g, "") : "Any cinema");
   if (w.experiences && w.experiences.length) bits.push(w.experiences.join(", "));
   return bits.join(" · ");
@@ -350,26 +353,31 @@ function openEditor(i, slug) {
   var w = isNew ? { id: "", slug: slug, title: (movie(slug) || {}).title || slug, recipients: S.cfg.people.filter(function (p) { return p.owner; }).map(function (p) { return p.id; }),
     cinemas: [srcOf(movie(slug)).indexOf("vox") >= 0 ? "City Centre Almaza" : ((otherNames(movie(slug) || {})[0]) || "Scene CFC")], dates: [], weekdays: [], times: [], flex: 30, experiences: [], includeSoldOut: false, active: true, intro: true }
     : JSON.parse(JSON.stringify(S.cfg.watches[i]));
+  w.dates = w.dates || []; w.times = w.times || []; w.dateRanges = w.dateRanges || []; w.timeRanges = w.timeRanges || [];
   S.ed = { i: i, w: w };
   var mv = movie(w.slug), cins = cinemasFor(mv, w);
-  var exps = S.exps.filter(function (c) { return !Object.keys(S.expBy).length || cins.some(function (n) { return (S.expBy[n] || []).indexOf(c) >= 0; }); }); w.experiences.forEach(function (c) { if (exps.indexOf(c) < 0) exps.push(c); });
   var sheet = $("sheet");
   sheet.innerHTML =
     '<div class="row between"><div class="row" style="flex-wrap:nowrap"><div style="width:54px;flex:none">' + posterHtml(w.slug, w.title) + '</div><div><h2>' + esc(w.title) + '</h2><p class="mute">' + (isNew ? "New watch" : "Editing this watch") + '</p></div></div><button class="ghost" data-close>Close</button></div>' + sourceNote(mv) +
 
     '<div class="step"><h3><span class="n">1</span>Which days?</h3><p class="eg">Example: tap <b>Fri</b> and <b>Sat</b> to only hear about weekend shows. Or add one date, like <b>Fri 6 Nov</b>. Leave empty to hear about <b>any day</b>.</p>' +
       '<div class="row" id="e_wd">' + WD.map(function (n, d) { return '<button type="button" class="chip" data-wd="' + d + '" aria-pressed="' + (w.weekdays.indexOf(d) >= 0) + '">' + n + '</button>'; }).join("") + '</div>' +
-      '<div class="row"><input type="date" id="e_date" style="max-width:200px"><button type="button" id="e_addDate">Add date</button></div><div class="row" id="e_dates"></div></div>' +
+      '<div class="row"><input type="date" id="e_date" style="max-width:200px"><button type="button" id="e_addDate">Add date</button></div><p class="mute">Or every day from one date to another:</p>' +
+      '<div class="row"><label class="mute">From <input type="date" id="e_dfrom" style="max-width:180px"></label><label class="mute">To <input type="date" id="e_dto" style="max-width:180px"></label><button type="button" id="e_addDates">Add range</button></div>' +
+      '<div class="row" id="e_dates"></div></div>' +
 
-    '<div class="step"><h3><span class="n">2</span>Around what time?</h3><p class="eg">Example: <b>8:00 PM</b> with <b>± 1 hour</b> means shows between 7 and 9 PM count as a match. You can add several times. Leave empty for <b>any time</b>.</p>' +
-      '<div class="row"><input type="time" id="e_time" style="max-width:160px"><button type="button" id="e_addTime">Add time</button>' +
-      '<select id="e_flex" style="max-width:180px">' + [15, 30, 60, 90, 120].map(function (n) { return '<option value="' + n + '"' + (n === (w.flex || 30) ? " selected" : "") + '>± ' + n + ' min</option>'; }).join("") + '</select></div><div class="row" id="e_times"></div></div>' +
+    '<div class="step"><h3><span class="n">2</span>What time?</h3><p class="eg">Leave empty for <b>any time</b>. <b>Around a time</b>: 8:00 PM ± 1 hour puts shows from 7 to 9 PM first, and still lists the other times. <b>Between two times</b>: you only get shows in that range, for example 6 PM to 11 PM.</p>' +
+      '<div class="row"><select id="e_tmode" style="max-width:240px"><option value="near">Around a time</option><option value="range"' + (w.timeRanges.length ? " selected" : "") + '>Only between two times</option></select></div>' +
+      '<div class="row" id="e_near"><input type="time" id="e_time" style="max-width:160px"><button type="button" id="e_addTime">Add time</button>' +
+      '<select id="e_flex" style="max-width:180px">' + [15, 30, 60, 90, 120].map(function (n) { return '<option value="' + n + '"' + (n === (w.flex || 30) ? " selected" : "") + '>± ' + n + ' min</option>'; }).join("") + '</select></div>' +
+      '<div class="row" id="e_range"><label class="mute">From <input type="time" id="e_tfrom" style="max-width:150px"></label><label class="mute">To <input type="time" id="e_tto" style="max-width:150px"></label><button type="button" id="e_addRange">Add range</button></div>' +
+      '<div class="row" id="e_times"></div></div>' +
 
     '<div class="step"><h3><span class="n">3</span>Which cinema?</h3><p class="eg">Pick the cinema first, for example <b>VOX</b> or <b>Renaissance</b>, then the branch. You can add several. Only cinemas that actually show this movie are listed. Add nothing for <b>any</b> of them.</p>' +
       '<div class="row"><select id="e_chain" style="max-width:220px"></select><select id="e_branch" style="max-width:260px" hidden></select></div><div class="row" id="e_cin"></div></div>' +
 
     '<div class="step"><h3><span class="n">4</span>Which screen type?</h3><p class="eg">Example: tap <b>IMAX</b> to hear only about IMAX shows. Tap nothing to hear about <b>every</b> type.</p><div class="row" id="e_exp">' +
-      (exps.map(function (c) { var where = cins.filter(function (n) { return (S.expBy[n] || []).indexOf(c) >= 0; }); return '<button type="button" class="chip" data-exp="' + esc(c) + '" aria-pressed="' + (w.experiences.indexOf(c) >= 0) + '">' + esc(c) + (where.length ? ' <small style="opacity:.65">· ' + esc(where.join(", ")) + '</small>' : '') + '</button>'; }).join("") || '<span class="mute">Screen types appear after the bot’s first check.</span>') + '</div></div>' +
+      '</div></div>' +
 
     '<div class="step"><h3><span class="n">5</span>Who gets the alerts?</h3><p class="eg">Example: tap your friend’s name and they get a message every time something matches this movie.</p><div class="row" id="e_rec">' +
       S.cfg.people.map(function (p) { return '<button type="button" class="who-chip" data-rec="' + esc(p.id) + '" aria-pressed="' + (w.recipients.indexOf(p.id) >= 0) + '"><span class="av">' + esc(p.name.charAt(0)) + '</span>' + esc(p.name) + '</button>'; }).join("") + '</div></div>' +
@@ -384,6 +392,26 @@ function openEditor(i, slug) {
   S.ed.cins = cins;
   paintChips();
   paintCinemas("");
+  paintExps();
+}
+/* Screen types: only those of the chosen cinemas, and first those this movie is really showing there. */
+function paintExps() {
+  var w = S.ed.w, mine = (movie(w.slug) || {}).expByCinema || {};
+  var cins = w.cinemas.length ? w.cinemas : S.ed.cins;
+  var now = {}, all = {};
+  cins.forEach(function (n) {
+    (mine[n] || S.expBy[n] || []).forEach(function (c) { (now[c] = now[c] || []).push(n); });
+    (S.expBy[n] || []).concat(mine[n] || []).forEach(function (c) { all[c] = 1; });
+  });
+  w.experiences.forEach(function (c) { now[c] = now[c] || []; });   /* something already ticked stays visible */
+  function chip(c, where) {
+    return '<button type="button" class="chip" data-exp="' + esc(c) + '" aria-pressed="' + (w.experiences.indexOf(c) >= 0) + '">' + esc(c) +
+      (cins.length > 1 && where && where.length ? ' <small style="opacity:.65">· ' + esc(where.join(", ")) + '</small>' : '') + '</button>';
+  }
+  var first = Object.keys(now).sort(), rest = Object.keys(all).filter(function (c) { return !now[c]; }).sort();
+  $("e_exp").innerHTML = first.map(function (c) { return chip(c, now[c]); }).join("") +
+    (rest.length ? '<p class="mute" style="flex-basis:100%">Not showing this movie there right now (tick one to hear when it does):</p>' + rest.map(function (c) { return chip(c); }).join("") : "") ||
+    '<span class="mute">Screen types appear after the bot’s first check.</span>';
 }
 function paintCinemas(chain) {
   var w = S.ed.w, cins = S.ed.cins, chains = [];
@@ -399,11 +427,24 @@ function paintCinemas(chain) {
     var full = branchName(c) === chainOf(c) ? chainOf(c) : chainOf(c) + " · " + branchName(c);
     return '<span class="chip x">' + esc(full) + ' <button type="button" data-rc="' + k + '" aria-label="remove">×</button></span>';
   }).join("") || '<span class="mute">Any cinema</span>';
+  if ($("e_exp").innerHTML) paintExps();
 }
 function paintChips() {
   var w = S.ed.w;
-  $("e_dates").innerHTML = w.dates.map(function (d, k) { return '<span class="chip x">' + esc(pretty(d)) + ' <button type="button" data-rd="' + k + '" aria-label="remove">×</button></span>'; }).join("");
-  $("e_times").innerHTML = w.times.map(function (t, k) { return '<span class="chip x">' + esc(pt(t)) + ' <button type="button" data-rt="' + k + '" aria-label="remove">×</button></span>'; }).join("");
+  function x(text, attr, k) { return '<span class="chip x">' + esc(text) + ' <button type="button" ' + attr + '="' + k + '" aria-label="remove">×</button></span>'; }
+  var range = $("e_tmode").value === "range";
+  $("e_near").hidden = range; $("e_range").hidden = !range;
+  $("e_dates").innerHTML = w.dates.map(function (d, k) { return x(pretty(d), "data-rd", k); }).join("") +
+    w.dateRanges.map(function (r, k) { return x(pretty(r[0]) + " to " + pretty(r[1]), "data-rdr", k); }).join("");
+  $("e_times").innerHTML = range ? w.timeRanges.map(function (r, k) { return x(pt(r[0]) + " to " + pt(r[1]), "data-rtr", k); }).join("")
+    : w.times.map(function (t, k) { return x(pt(t), "data-rt", k); }).join("");
+}
+function addRange(list, fromId, toId, ordered) {
+  var a = $(fromId).value, b = $(toId).value;
+  if (!a || !b) return;
+  if (ordered && b < a) { var t = a; a = b; b = t; }   /* dates typed backwards; a time range may cross midnight */
+  if (!list.some(function (r) { return r[0] === a && r[1] === b; })) list.push([a, b]);
+  $(fromId).value = ""; $(toId).value = "";
 }
 function toggleIn(arr, v) { var k = arr.indexOf(v); if (k >= 0) arr.splice(k, 1); else arr.push(v); }
 
@@ -411,6 +452,7 @@ $("veil").addEventListener("change", function (e) {
   if (!S.ed) return;
   var w = S.ed.w, v = e.target.value;
   function add(c) { if (w.cinemas.indexOf(c) < 0) w.cinemas.push(c); }
+  if (e.target.id === "e_tmode") paintChips();
   if (e.target.id === "e_chain") {
     var list = S.ed.cins.filter(function (c) { return chainOf(c) === v; });
     if (list.length === 1 && branchName(list[0]) === v) { add(list[0]); paintCinemas(""); }   /* a cinema with no branches */
@@ -435,11 +477,18 @@ $("veil").addEventListener("click", function (e) {
   else if ((v = b.getAttribute("data-rec")) != null) { toggleIn(w.recipients, v); b.setAttribute("aria-pressed", w.recipients.indexOf(v) >= 0); }
   else if ((v = b.getAttribute("data-rd")) != null) { w.dates.splice(+v, 1); paintChips(); }
   else if ((v = b.getAttribute("data-rt")) != null) { w.times.splice(+v, 1); paintChips(); }
+  else if ((v = b.getAttribute("data-rdr")) != null) { w.dateRanges.splice(+v, 1); paintChips(); }
+  else if ((v = b.getAttribute("data-rtr")) != null) { w.timeRanges.splice(+v, 1); paintChips(); }
+  else if (b.id === "e_addDates") { addRange(w.dateRanges, "e_dfrom", "e_dto", true); paintChips(); }
+  else if (b.id === "e_addRange") { addRange(w.timeRanges, "e_tfrom", "e_tto", false); paintChips(); }
   else if (b.id === "e_addDate") { var d = $("e_date").value; if (d && w.dates.indexOf(d) < 0) { w.dates.push(d); w.dates.sort(); $("e_date").value = ""; paintChips(); } }
   else if (b.id === "e_addTime") { var tm = $("e_time").value; if (tm && w.times.indexOf(tm) < 0) { w.times.push(tm); w.times.sort(); $("e_time").value = ""; paintChips(); } }
   else if (b.id === "e_del") { S.cfg.watches.splice(S.ed.i, 1); $("veil").hidden = true; S.ed = null; renderWatches(); dirty(); }
   else if (b.id === "e_ok") {
     if (!w.recipients.length) { $("e_msg").textContent = "Tap at least one person in step 5."; $("e_msg").className = "msg bad"; return; }
+    addRange(w.dateRanges, "e_dfrom", "e_dto", true);   /* filled in but "Add range" not pressed */
+    if ($("e_tmode").value === "range") { addRange(w.timeRanges, "e_tfrom", "e_tto", false); w.times = []; }
+    else w.timeRanges = [];
     w.flex = +$("e_flex").value; w.includeSoldOut = $("e_sold").checked;
     if ($("e_intro")) w.intro = $("e_intro").checked;
     if (S.ed.i == null) { w.id = w.slug + "-" + rid().slice(0, 4); S.cfg.watches.unshift(w); }

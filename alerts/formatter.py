@@ -55,10 +55,14 @@ def describe_watch(w) -> str:
     bits = []
     if w.get("dates"):
         bits.append(", ".join(pretty_date(d) for d in w["dates"]))
+    if w.get("dateRanges"):
+        bits.append(", ".join(f"{pretty_date(a)} to {pretty_date(b)}" for a, b in w["dateRanges"]))
     if w.get("weekdays"):
         bits.append("every " + " / ".join(WEEKDAY_NAMES[d] for d in w["weekdays"]))
     if w.get("times"):
         bits.append("around " + " / ".join(pretty_time(parse_hhmm(t)) for t in w["times"]))
+    if w.get("timeRanges"):
+        bits.append(", ".join(f"{pretty_time(parse_hhmm(a))} to {pretty_time(parse_hhmm(b))}" for a, b in w["timeRanges"]))
     bits.append(", ".join(w["cinemas"]) if w.get("cinemas") else "any cinema")
     if w.get("experiences"):
         bits.append(", ".join(w["experiences"]))
@@ -68,6 +72,7 @@ def describe_watch(w) -> str:
 def wanted_text(w) -> str:
     """'Fri 18 Dec' / 'Friday' - the days the person chose."""
     return " / ".join([pretty_date_long(d) for d in (w.get("dates") or [])]
+                      + [f"{pretty_date_long(a)} to {pretty_date_long(b)}" for a, b in (w.get("dateRanges") or [])]
                       + [WEEKDAY_NAMES[d] for d in (w.get("weekdays") or [])])
 
 

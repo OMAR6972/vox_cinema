@@ -12,13 +12,27 @@ from .vtime import parse_hhmm, weekday_of
 
 
 def has_day_pref(w) -> bool:
-    return len(w.get("dates") or []) + len(w.get("weekdays") or []) > 0
+    return len(w.get("dates") or []) + len(w.get("weekdays") or []) + len(w.get("dateRanges") or []) > 0
 
 
 def day_wanted(w, iso) -> bool:
     if not has_day_pref(w):
         return True
-    return iso in (w.get("dates") or []) or weekday_of(iso) in (w.get("weekdays") or [])
+    return (iso in (w.get("dates") or []) or weekday_of(iso) in (w.get("weekdays") or [])
+            or any(a <= iso <= b for a, b in (w.get("dateRanges") or [])))
+
+
+def time_allowed(w, mins) -> bool:
+    """"Only between two times": both ends count, and a range may run past midnight (22:00 to 01:00)."""
+    ranges = w.get("timeRanges") or []
+    if not ranges:
+        return True
+    m = mins % 1440
+    for a, b in ranges:
+        a, b = parse_hhmm(a) % 1440, parse_hhmm(b) % 1440
+        if (a <= m <= b) if a <= b else (m >= a or m <= b):
+            return True
+    return False
 
 
 def _prefs(w):
@@ -48,6 +62,8 @@ def sessions_for_watch(snapshot, w, today):
             if w.get("cinemas") and s["cinema"] not in w["cinemas"]:
                 continue
             if w.get("experiences") and not any(_same_exp(e, s["exp"]) for e in w["experiences"]):
+                continue
+            if not time_allowed(w, s["min"]):
                 continue
             if not s["available"] and not w.get("includeSoldOut"):
                 continue

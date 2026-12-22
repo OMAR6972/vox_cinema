@@ -852,3 +852,35 @@ def test_renaissance_down_does_not_stop_the_run():
     e = make(ECFG(), rns_fetch=boom)
     e.run()
     assert "blocked" in e.state["rns"]["error"] and not e.rns_ok
+
+
+def test_time_range_keeps_only_shows_inside_it_and_can_cross_midnight():
+    from alerts.matcher import sessions_for_watch, time_allowed
+    w = {"slug": "m", "timeRanges": [["18:00", "21:00"]]}
+    snap = {"sessions": {"2026-12-25": [sess(str(n), "2026-12-25", t * 60) for n, t in enumerate((17, 18, 21, 22))]}}
+    assert [s["min"] for s in sessions_for_watch(snap, w, "2026-12-01")] == [18 * 60, 21 * 60]
+    late = {"timeRanges": [["22:00", "01:00"]]}
+    assert [time_allowed(late, m) for m in (22 * 60, 24 * 60 + 30, 25 * 60, 25 * 60 + 15, 21 * 60)] == [True, True, True, False, False]
+
+
+def test_date_range_counts_both_ends_and_is_described():
+    from alerts.formatter import describe_watch, wanted_text
+    from alerts.matcher import day_wanted, has_day_pref
+    w = {"dateRanges": [["2026-12-24", "2026-12-26"]], "timeRanges": [["18:00", "23:00"]]}
+    assert has_day_pref(w)
+    assert [day_wanted(w, f"2026-12-{d}") for d in (23, 24, 26, 27)] == [False, True, True, False]
+    assert "Thu 24 Dec to Sat 26 Dec" in describe_watch(w) and "6:00 PM to 11:00 PM" in describe_watch(w)
+    assert wanted_text(w) == "Thursday 24 Dec to Saturday 26 Dec"
+
+
+def test_older_watches_keep_their_filter_key_when_time_ranges_were_added():
+    from alerts.engine import filter_key
+    assert filter_key({"cinemas": ["A"], "timeRanges": []}) == '[["A"], [], false]'
+    assert filter_key({"timeRanges": [["18:00", "23:00"]]}) != filter_key({})
+
+
+def test_panel_gets_each_movies_own_screen_types():
+    e = make(ECFG())
+    e.run()
+    mine = [m for m in e.movies_doc()["movies"] if m.get("expByCinema")]
+    assert mine and all(set(v) <= set(e.movies_doc()["expByCinema"][c]) for m in mine for c, v in m["expByCinema"].items())
