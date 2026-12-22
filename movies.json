@@ -18,7 +18,9 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -45,8 +47,16 @@
         "City Stars Cinema": [
           "Standard"
         ],
+        "Galaxy El Maadi Cinema": [
+          "Standard",
+          "VIP"
+        ],
         "Mall of Egypt": [
           "GOLD",
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
+          "MX4D",
           "Standard"
         ],
         "Renaissance Al Rehab": [
@@ -155,7 +165,9 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -184,9 +196,16 @@
         "City Stars Cinema": [
           "Standard"
         ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
         "Mall of Egypt": [
           "4DX",
           "GOLD",
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
+          "MX4D",
           "Standard"
         ],
         "Renaissance Al Rehab": [
@@ -246,7 +265,9 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -261,8 +282,14 @@
         "City Stars Cinema": [
           "Standard"
         ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
         "Mall of Egypt": [
           "GOLD",
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -289,7 +316,8 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -308,6 +336,9 @@
         ],
         "Mall of Egypt": [
           "Kids"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
         ],
         "Renaissance Madinaty": [
           "Standard"
@@ -333,7 +364,9 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -348,7 +381,13 @@
         "City Stars Cinema": [
           "Standard"
         ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
         "Mall of Egypt": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -382,7 +421,11 @@
       "poster": "posters/the-cat-in-the-hat.jpg",
       "sources": [
         "vox",
+        "elc",
         "rns"
+      ],
+      "elcCinemas": [
+        "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty"
@@ -390,6 +433,9 @@
       "expByCinema": {
         "Mall of Egypt": [
           "Kids"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
         ],
         "Renaissance Madinaty": [
           "Standard"
@@ -414,7 +460,8 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -431,6 +478,9 @@
           "Standard"
         ],
         "Mall of Egypt": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Renaissance Madinaty": [
@@ -457,7 +507,8 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -467,6 +518,9 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
           "Standard"
         ],
         "Mall of Egypt": [
@@ -601,10 +655,14 @@
         "elc"
       ],
       "elcCinemas": [
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Premiere Point 90 Cinema"
       ],
       "expByCinema": {
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ]
       },
@@ -721,7 +779,9 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -733,6 +793,12 @@
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Renaissance Banha": [
@@ -782,7 +848,9 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -794,6 +862,12 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Renaissance Dandy Mall": [
@@ -829,7 +903,9 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -841,6 +917,12 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Renaissance Dandy Mall": [
@@ -1163,13 +1245,17 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -1186,10 +1272,14 @@
         "elc"
       ],
       "elcCinemas": [
-        "City Stars Cinema"
+        "City Stars Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "expByCinema": {
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
           "Standard"
         ]
       }
@@ -1292,7 +1382,9 @@
     "City Centre Alexandria",
     "City Centre Almaza",
     "City Stars Cinema",
+    "Galaxy El Maadi Cinema",
     "Mall of Egypt",
+    "Premiere Point 90 Cinema",
     "Renaissance Al Rehab",
     "Renaissance Banha",
     "Renaissance Dandy Mall",
@@ -1340,11 +1432,19 @@
     "City Stars Cinema": [
       "Standard"
     ],
+    "Galaxy El Maadi Cinema": [
+      "Standard",
+      "VIP"
+    ],
     "Mall of Egypt": [
       "4DX",
       "GOLD",
       "Kids",
       "MAX",
+      "Standard"
+    ],
+    "Premiere Point 90 Cinema": [
+      "MX4D",
       "Standard"
     ],
     "Renaissance Al Rehab": [

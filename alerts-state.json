@@ -514,6 +514,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -646,6 +650,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -668,6 +676,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -725,7 +737,8 @@
         "elc:city-stars:2026-12-28:1095:standard:clayface": "2026-12-28",
         "elc:city-stars:2026-12-28:1215:standard:clayface": "2026-12-28",
         "elc:city-stars:2026-12-28:1335:standard:clayface": "2026-12-28",
-        "elc:city-stars:2026-12-28:1455:standard:clayface": "2026-12-28"
+        "elc:city-stars:2026-12-28:1455:standard:clayface": "2026-12-28",
+        "elc:point90:2026-12-23:1290:standard:clayface": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -734,6 +747,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -789,6 +806,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -981,6 +1002,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -1039,6 +1064,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -2251,7 +2280,166 @@
         "elc:city-stars:2026-12-29:1260:standard:avengers-doomsday": "2026-12-29",
         "elc:city-stars:2026-12-29:1320:standard:avengers-doomsday": "2026-12-29",
         "elc:city-stars:2026-12-29:1440:standard:avengers-doomsday": "2026-12-29",
-        "elc:city-stars:2026-12-29:1500:standard:avengers-doomsday": "2026-12-29"
+        "elc:city-stars:2026-12-29:1500:standard:avengers-doomsday": "2026-12-29",
+        "elc:point90:2026-12-23:630:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:660:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:660:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:690:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi-vip:2026-12-23:720:vip:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:780:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:825:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90-mx4d:2026-12-23:855:mx4d:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:870:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:885:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:930:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi-vip:2026-12-23:930:vip:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:990:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1020:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1080:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:1080:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1095:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1125:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi-vip:2026-12-23:1140:vip:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:1200:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1215:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90-mx4d:2026-12-23:1260:mx4d:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1275:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:1290:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1305:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1335:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi-vip:2026-12-23:1350:vip:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1410:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:1410:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
+        "elc:galaxy-maadi:2026-12-23:1500:standard:avengers-doomsday": "2026-12-23",
+        "elc:point90:2026-12-24:630:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:660:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90-mx4d:2026-12-24:660:mx4d:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi:2026-12-24:660:standard:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi-vip:2026-12-24:720:vip:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:825:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90-mx4d:2026-12-24:855:mx4d:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi:2026-12-24:870:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:885:standard:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi-vip:2026-12-24:930:vip:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:1020:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90-mx4d:2026-12-24:1080:mx4d:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi:2026-12-24:1080:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:1095:standard:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi-vip:2026-12-24:1140:vip:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:1215:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90-mx4d:2026-12-24:1260:mx4d:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi:2026-12-24:1290:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:1305:standard:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi-vip:2026-12-24:1350:vip:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:1410:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90-mx4d:2026-12-24:1470:mx4d:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi:2026-12-24:1500:standard:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-24:1515:standard:avengers-doomsday": "2026-12-24",
+        "elc:galaxy-maadi-vip:2026-12-24:1560:vip:avengers-doomsday": "2026-12-24",
+        "elc:point90:2026-12-25:630:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:660:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90-mx4d:2026-12-25:660:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi:2026-12-25:660:standard:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi-vip:2026-12-25:720:vip:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:825:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90-mx4d:2026-12-25:855:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi:2026-12-25:870:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:885:standard:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi-vip:2026-12-25:930:vip:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1020:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90-mx4d:2026-12-25:1080:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi:2026-12-25:1080:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1095:standard:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi-vip:2026-12-25:1140:vip:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1215:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90-mx4d:2026-12-25:1260:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi:2026-12-25:1290:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1305:standard:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi-vip:2026-12-25:1350:vip:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1410:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90-mx4d:2026-12-25:1470:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi:2026-12-25:1500:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1515:standard:avengers-doomsday": "2026-12-25",
+        "elc:galaxy-maadi-vip:2026-12-25:1560:vip:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-26:630:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:660:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90-mx4d:2026-12-26:660:mx4d:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi:2026-12-26:660:standard:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi-vip:2026-12-26:720:vip:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:825:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90-mx4d:2026-12-26:855:mx4d:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi:2026-12-26:870:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:885:standard:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi-vip:2026-12-26:930:vip:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:1020:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90-mx4d:2026-12-26:1080:mx4d:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi:2026-12-26:1080:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:1095:standard:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi-vip:2026-12-26:1140:vip:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:1215:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90-mx4d:2026-12-26:1260:mx4d:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi:2026-12-26:1290:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:1305:standard:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi-vip:2026-12-26:1350:vip:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:1410:standard:avengers-doomsday": "2026-12-26",
+        "elc:galaxy-maadi:2026-12-26:1500:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-26:1515:standard:avengers-doomsday": "2026-12-26",
+        "elc:point90:2026-12-27:630:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:660:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90-mx4d:2026-12-27:660:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi:2026-12-27:660:standard:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi-vip:2026-12-27:720:vip:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:825:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90-mx4d:2026-12-27:855:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi:2026-12-27:870:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:885:standard:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi-vip:2026-12-27:930:vip:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:1020:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90-mx4d:2026-12-27:1080:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi:2026-12-27:1080:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:1095:standard:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi-vip:2026-12-27:1140:vip:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:1215:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90-mx4d:2026-12-27:1260:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi:2026-12-27:1290:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:1305:standard:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi-vip:2026-12-27:1350:vip:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:1410:standard:avengers-doomsday": "2026-12-27",
+        "elc:galaxy-maadi:2026-12-27:1500:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-27:1515:standard:avengers-doomsday": "2026-12-27",
+        "elc:point90:2026-12-28:630:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:660:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90-mx4d:2026-12-28:660:mx4d:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi:2026-12-28:660:standard:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi-vip:2026-12-28:720:vip:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:825:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90-mx4d:2026-12-28:855:mx4d:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi:2026-12-28:870:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:885:standard:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi-vip:2026-12-28:930:vip:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:1020:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90-mx4d:2026-12-28:1080:mx4d:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi:2026-12-28:1080:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:1095:standard:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi-vip:2026-12-28:1140:vip:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:1215:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90-mx4d:2026-12-28:1260:mx4d:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi:2026-12-28:1290:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:1305:standard:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi-vip:2026-12-28:1350:vip:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:1410:standard:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi:2026-12-28:1500:standard:avengers-doomsday": "2026-12-28",
+        "elc:point90:2026-12-28:1515:standard:avengers-doomsday": "2026-12-28",
+        "elc:galaxy-maadi:2026-12-29:660:standard:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi-vip:2026-12-29:720:vip:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi:2026-12-29:870:standard:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi-vip:2026-12-29:930:vip:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi:2026-12-29:1080:standard:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi-vip:2026-12-29:1140:vip:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi:2026-12-29:1290:standard:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi-vip:2026-12-29:1350:vip:avengers-doomsday": "2026-12-29",
+        "elc:galaxy-maadi:2026-12-29:1500:standard:avengers-doomsday": "2026-12-29"
       },
       "sceneSeeded": [
         "cfc",
@@ -2260,6 +2448,10 @@
         "elc-americana-imax",
         "elc-americana-mx4d",
         "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
         "elc-sun-city",
         "elc-sun-city-vip",
         "rns-banha",
@@ -2703,7 +2895,8 @@
         "title": "The Hunger Games: Sunrise on the Reaping",
         "theaters": [
           "sun-city",
-          "americana"
+          "americana",
+          "point90"
         ]
       },
       "hexed": {
@@ -2711,7 +2904,8 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana"
+          "americana",
+          "point90"
         ]
       },
       "avengers-doomsday": {
@@ -2721,7 +2915,11 @@
           "sun-city-vip",
           "city-stars",
           "americana",
-          "americana-mx4d"
+          "americana-mx4d",
+          "point90",
+          "point90-mx4d",
+          "galaxy-maadi",
+          "galaxy-maadi-vip"
         ]
       },
       "lela-bazit-khalis-arabic": {
@@ -2729,7 +2927,9 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana"
+          "americana",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "dune-part-three": {
@@ -2740,7 +2940,10 @@
           "city-stars",
           "americana",
           "americana-imax",
-          "americana-mx4d"
+          "americana-mx4d",
+          "point90",
+          "point90-mx4d",
+          "galaxy-maadi"
         ]
       },
       "hadoota-arabic": {
@@ -2748,7 +2951,9 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana"
+          "americana",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "wala-kan-ala-el-bal-arabic": {
@@ -2756,7 +2961,8 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana"
+          "americana",
+          "galaxy-maadi"
         ]
       },
       "bury-the-devil": {
@@ -2799,7 +3005,9 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana"
+          "americana",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2807,7 +3015,9 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana"
+          "americana",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -2822,7 +3032,9 @@
         "theaters": [
           "sun-city",
           "sun-city-vip",
-          "americana"
+          "americana",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "al-deif-rakam-11": {
@@ -2830,19 +3042,28 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana"
+          "americana",
+          "point90"
         ]
       },
       "clayface": {
         "title": "Clayface",
         "theaters": [
-          "city-stars"
+          "city-stars",
+          "point90"
         ]
       },
       "matloub-aaeleyan": {
         "title": "Matloub Aaeleyan",
         "theaters": [
-          "city-stars"
+          "city-stars",
+          "galaxy-maadi"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "theaters": [
+          "point90"
         ]
       }
     },
@@ -2897,7 +3118,31 @@
       "americana|al-deif-rakam-11": false,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|dune-part-three": true,
-      "americana-mx4d|avengers-doomsday": true
+      "americana-mx4d|avengers-doomsday": true,
+      "point90|dune-part-three": true,
+      "point90|avengers-doomsday": true,
+      "point90|hexed": true,
+      "point90|lela-bazit-khalis-arabic": true,
+      "point90|the-cat-in-the-hat": true,
+      "point90|hadoota-arabic": true,
+      "point90|the-hunger-games-sunrise-on-the-reaping": false,
+      "point90|clayface": false,
+      "point90|jumanji-open-world": false,
+      "point90|the-angry-birds-movie-3": false,
+      "point90|king-hindi": false,
+      "point90|al-deif-rakam-11": false,
+      "point90-mx4d|dune-part-three": true,
+      "point90-mx4d|avengers-doomsday": true,
+      "galaxy-maadi|lela-bazit-khalis-arabic": true,
+      "galaxy-maadi|avengers-doomsday": true,
+      "galaxy-maadi|matloub-aaeleyan": true,
+      "galaxy-maadi|hadoota-arabic": true,
+      "galaxy-maadi|dune-part-three": true,
+      "galaxy-maadi|jumanji-open-world": true,
+      "galaxy-maadi|the-angry-birds-movie-3": true,
+      "galaxy-maadi|king-hindi": true,
+      "galaxy-maadi|wala-kan-ala-el-bal-arabic": true,
+      "galaxy-maadi-vip|avengers-doomsday": true
     },
     "online": {
       "sun-city": true,
@@ -2905,9 +3150,13 @@
       "sun-city-vip": true,
       "americana": true,
       "americana-imax": true,
-      "americana-mx4d": true
+      "americana-mx4d": true,
+      "point90": true,
+      "point90-mx4d": true,
+      "galaxy-maadi": true,
+      "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-22T22:30:24+00:00"
+    "lastRead": "2026-12-22T22:39:53+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2979,6 +3228,14 @@
     ],
     "Renaissance Zagazig": [
       "Standard"
+    ],
+    "Premiere Point 90 Cinema": [
+      "Standard",
+      "MX4D"
+    ],
+    "Galaxy El Maadi Cinema": [
+      "Standard",
+      "VIP"
     ]
   },
   "rns": {
@@ -3186,6 +3443,13 @@
       "Scene District 5": {
         "IMAX with Laser": "2026-12-29",
         "Premiere": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28",
+        "MX4D": "2026-12-23"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-29"
       }
     },
     "hadoota-arabic": {
@@ -3207,6 +3471,12 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-29"
       }
     },
     "lela-bazit-khalis-arabic": {
@@ -3227,6 +3497,12 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-23"
       }
     },
     "hexed": {
@@ -3251,6 +3527,9 @@
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
@@ -3267,6 +3546,9 @@
         "Standard": "2026-12-29"
       },
       "Americana Plaza Cinema": {
+        "Standard": "2026-12-29"
+      },
+      "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-29"
       }
     },
@@ -3334,6 +3616,14 @@
       "Scene District 5": {
         "Standard & Deluxe": "2026-12-29",
         "Premiere": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28",
+        "MX4D": "2026-12-28"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-29",
+        "VIP": "2026-12-29"
       }
     },
     "the-hunger-games-sunrise-on-the-reaping": {
@@ -3357,6 +3647,9 @@
       },
       "Renaissance San Stefano": {
         "Standard": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-23"
       }
     },
     "bury-the-devil": {
@@ -3423,10 +3716,16 @@
     "matloub-aaeleyan": {
       "City Stars Cinema": {
         "Standard": "2026-12-29"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-23"
       }
     },
     "clayface": {
       "City Stars Cinema": {
+        "Standard": "2026-12-23"
+      },
+      "Premiere Point 90 Cinema": {
         "Standard": "2026-12-23"
       }
     },
@@ -3436,6 +3735,9 @@
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
       }
     },
     "king-hindi": {
@@ -3456,6 +3758,12 @@
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-29"
       }
     },
     "the-angry-birds-movie-3": {
@@ -3473,6 +3781,12 @@
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-29"
       }
     },
     "a-mouse-hunt-for-christmas": {
@@ -3519,6 +3833,12 @@
       "Scene District 5": {
         "Standard & Deluxe": "2026-12-30",
         "Premiere": "2026-12-30"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-29"
       }
     },
     "al-deif-rakam-11": {
@@ -3530,6 +3850,9 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-28"
       }
     },
     "dept-q": {
