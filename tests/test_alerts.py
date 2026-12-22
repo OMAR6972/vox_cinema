@@ -693,7 +693,8 @@ def test_elcinema_panel_data_and_midnight_times():
     e.run()
     mv = {m["slug"]: m for m in e.movies_doc()["movies"]}
     assert mv["the-cat-in-the-hat"]["sources"] == ["elc"]
-    assert mv["the-cat-in-the-hat"]["elcCinemas"] == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema"]   # VIP is part of Sun City
+    assert mv["the-cat-in-the-hat"]["elcCinemas"] == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema",
+                                                  "Premiere Point 90 Cinema", "Galaxy El Maadi Cinema"]   # VIP is part of Sun City
     assert "Sun City Cinema" in e.movies_doc()["cinemas"] and "City Stars Cinema" in e.movies_doc()["cinemas"]
     times = {s["time"] for lst in e.snapshot["sessions"].values() for s in lst if s["id"].startswith("elc:")}
     assert "12:00 AM" in times and "1:00 AM" in times
@@ -701,7 +702,8 @@ def test_elcinema_panel_data_and_midnight_times():
 
 def test_sun_city_vip_is_part_of_sun_city_and_told_apart_by_screen_type():
     from alerts import elcinema as E
-    assert E.CINEMAS == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema"]
+    assert E.CINEMAS == ["Sun City Cinema", "City Stars Cinema", "Americana Plaza Cinema", "Premiere Point 90 Cinema",
+                         "Galaxy El Maadi Cinema"]
     mv = E.parse_day(html("elc_day.html"))[0]
     vip = E.sessions_for(mv, "2026-10-28", "sun-city-vip", "the-cat-in-the-hat")
     reg = E.sessions_for(mv, "2026-10-28", "sun-city", "the-cat-in-the-hat")
@@ -971,3 +973,17 @@ def test_an_invite_link_cannot_be_reused_by_another_chat():
     st = make(cfg, st, tg=tg).run()
     assert st["links"]["g"] == 555
     assert [t for c, t, *_ in tg.sent if str(c) == "999"] == [F.USED_INVITE_TEXT]
+
+
+def test_a_newly_added_cinema_does_not_announce_what_it_already_shows(monkeypatch):
+    from alerts import elcinema as E
+    every = dict(E.THEATERS)
+    el, tg = FakeElc(), FakeTG()
+    cfg = ECFG()                                     # no cinema limit, so a new cinema counts for this watch
+    monkeypatch.setattr(E, "THEATERS", {k: v for k, v in every.items() if k == "sun-city"})
+    st = make(cfg, tg=tg, elc=el).run()
+    n = len(tg.sent)
+    monkeypatch.setattr(E, "THEATERS", every)        # the other halls arrive in a later run
+    st = make(cfg, st, tg=tg, elc=el).run()
+    assert len(tg.sent) == n
+    assert any(i.startswith("elc:point90:") for i in st["watches"]["w1"]["seen"])
