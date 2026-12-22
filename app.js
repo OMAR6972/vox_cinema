@@ -9,7 +9,7 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
   changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
-  seeSeats:'See the seats in 3D', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
+  seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
   whichHall:"The cinema doesn't say which hall this is. Pick the one on your ticket", hall:'Hall', hallNo:'No seat layout for this hall yet', seatNote:'The seat layout is the real one. Screen size and distances are estimates. This does not show which seats are free',
   drag:'Drag the picture to look around', good:'Good view', ok:'Fair', bad:'Poor', screenHere:'Screen', tooClose:'Very close to the screen', toSide:'Well off to the side', farBack:'Far from the screen', close:'A bit close', bitFar:'A bit far', fine:'Comfortable distance and angle',
   forward:'One row forward', backward:'One row back', toLeft:'Seat to the left', toRight:'Seat to the right', remember:'Choose seat {s} again on the booking site', no3d:"This device can't draw 3D. The seat map and the numbers still work"};
@@ -21,7 +21,7 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
   changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
-  seeSeats:'شاهد الكراسي 3D', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
+  seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
   whichHall:'السينما لا تذكر رقم القاعة. اختر القاعة المكتوبة على تذكرتك', hall:'القاعة', hallNo:'لا يوجد رسم لكراسي هذه القاعة بعد', seatNote:'توزيع الكراسي حقيقي. مقاس الشاشة والمسافات تقديرية. ولا يوضح الرسم الكراسي المتاحة',
   drag:'اسحب الصورة لتنظر حولك', good:'رؤية ممتازة', ok:'مقبولة', bad:'ضعيفة', screenHere:'الشاشة', tooClose:'قريب جداً من الشاشة', toSide:'على الجانب', farBack:'بعيد عن الشاشة', close:'قريب قليلاً', bitFar:'بعيد قليلاً', fine:'مسافة وزاوية مريحة',
   forward:'صف للأمام', backward:'صف للخلف', toLeft:'الكرسي الذي على اليسار', toRight:'الكرسي الذي على اليمين', remember:'اختر كرسي {s} مرة أخرى في موقع الحجز', no3d:'هذا الجهاز لا يعرض 3D. رسم الكراسي والأرقام تعمل'};
@@ -50,7 +50,7 @@ const store = {
   set(k, v) { try { localStorage.setItem('showtimes.' + k, JSON.stringify(v)); } catch { /* private mode */ } }};
 
 const S = {lang: store.get('lang', (navigator.language || '').startsWith('ar') ? 'ar' : 'en'), theme: store.get('theme', 'Charcoal'),
-  accent: store.get('accent', 'Pink'), saved: store.get('saved', []), off: store.get('off', []), day: null, type: 'All', slot: 'anyTime', q: '', cinema: '', hall: ''};
+  accent: store.get('accent', 'Pink'), saved: store.get('saved', []), off: store.get('off', []), day: null, type: 'All', slot: 'anyTime', q: '', cinema: '', hall: '', people: false, ratings: false};
 let DATA = null, BY = {};
 const L = k => (S.lang === 'ar' ? AR : EN)[k];
 const locale = () => S.lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB';
@@ -144,7 +144,10 @@ function mountSeats(slug, day, cinema, screen, t) {
   (window.THREE ? Promise.resolve() : script('three.min.js')).then(() => {
     if (SEATS !== here || !canvas.isConnected) return;
     const css = getComputedStyle(document.documentElement);
-    here.view = window.Seats.view(canvas, h, {seat: '#6d2230', picked: css.getPropertyValue('--acc').trim()}, film(slug).poster && film(slug).poster.startsWith('posters/') ? film(slug).poster : '');
+    const colors = {seat: '#6d2230', picked: css.getPropertyValue('--acc').trim(), good: '#2f9e78', ok: '#c29a2e', bad: '#8c3b32'};
+    here.view = window.Seats.view(canvas, h, colors, film(slug).poster && film(slug).poster.startsWith('posters/') ? film(slug).poster : '', sit);
+    if (S.people) here.view.people(true);
+    if (S.ratings) here.view.ratings(true);
     if (here.seat !== h.best) here.view.sit(here.seat);
   }).catch(() => { document.getElementById('draghint').textContent = L('no3d'); canvas.hidden = true; });
 }
@@ -214,8 +217,9 @@ const VIEWS = {
     const arrows = [['forward', 0, -1, '↑'], ['toLeft', -1, 0, '←'], ['backward', 0, 1, '↓'], ['toRight', 1, 0, '→']];
     return `${back}<div class="col g4"><h1>${L('seats')}</h1><span class="mute">${[bdi(film(slug).title), bdi(s.c), bdi(halls[i].n), clock(s.t)].map(x => `<span style="display:inline-block">${x}</span>`).join(' · ')}</span></div>
       ${halls.length > 1 ? `<label class="col g8"><span class="mute">${L('whichHall')}</span><select class="pick" data-hall aria-label="${L('hall')}">${halls.map((h, n) => `<option value="${esc(h.n)}" ${n === i ? 'selected' : ''}>${esc(h.n)}</option>`).join('')}</select></label>` : ''}
-      <div class="seatview"><div class="col g12"><canvas id="hall3d" role="img" aria-label="${L('fromSeat')}"></canvas>
-        <div class="seg"><button data-view3d="seat" aria-pressed="true">${L('fromSeat')}</button><button data-view3d="hall" aria-pressed="false">${L('wholeHall')}</button></div>
+      <div class="seatview"><div class="col g12"><div class="stage" id="stage"><canvas id="hall3d" role="img" aria-label="${L('fromSeat')}"></canvas>
+          <div class="seg"><button data-view3d="seat" aria-pressed="true">${L('fromSeat')}</button><button data-view3d="hall" aria-pressed="false">${L('wholeHall')}</button></div>
+          <div class="tools"><button data-people aria-pressed="${S.people}">${L(S.people ? 'empty' : 'fill')}</button><button data-ratings aria-pressed="${S.ratings}">${L('ratings')}</button><button data-full aria-pressed="false">${L('full')}</button></div></div>
         <span class="mute" id="draghint">${L('drag')}</span></div>
       <div class="col g12"><div class="ticket seatinfo" id="seatinfo" aria-live="polite"></div>
         <div class="map" dir="ltr"><span class="mapscreen">${L('screenHere')}</span><div id="seatmap"></div></div>
@@ -301,6 +305,9 @@ document.addEventListener('click', e => {
   if (SEATS && d.seat) { sit(SEATS.h.seats[+d.seat]); return; }
   if (SEATS && d.step) { const [x, z] = d.step.split(',').map(Number); sit(window.Seats.step(SEATS.h, SEATS.seat, z, x)); return; }
   if (SEATS && 'best' in d) { sit(SEATS.h.best); return; }
+  if (SEATS && 'people' in d) { S.people = !S.people; SEATS.view?.people(S.people); b.setAttribute('aria-pressed', S.people); b.textContent = L(S.people ? 'empty' : 'fill'); return; }
+  if (SEATS && 'ratings' in d) { S.ratings = !S.ratings; SEATS.view?.ratings(S.ratings); b.setAttribute('aria-pressed', S.ratings); return; }
+  if (SEATS && 'full' in d) { const on = document.getElementById('stage').classList.toggle('full'); b.setAttribute('aria-pressed', on); b.textContent = L(on ? 'closeFull' : 'full'); return; }
   if (SEATS && d.view3d) { SEATS.view?.mode(d.view3d); b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); return; }
   if (d.day) {
     S.day = d.day;
@@ -326,6 +333,7 @@ document.addEventListener('click', e => {
   } else return;
   render();
 });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelector('#stage.full [data-full]')?.click(); });
 document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('results').innerHTML = results(); } });
 document.addEventListener('change', e => { if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } if (e.target.matches('[data-hall]')) { S.hall = e.target.value; render(); } });
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });

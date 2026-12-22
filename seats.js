@@ -88,8 +88,74 @@ window.Seats = (() => {
     return seat;
   }
 
+  // The same seats are taken every time a hall is filled, so the picture doesn't jump around.
+  const taken = i => ((i * 2654435761 + 12345) >>> 7) % 100 < 62;
+
   // ---- 3D ----
-  function view(canvas, h, colors, posterUrl) {
+  // Side and back walls: wooden slats with thin warm lights, and a light on the edge of every step.
+  function room(T, scene, h, width, back) {
+    const g = h.g, tall = Math.max(g.bottom + g.height + 1.5, (h.depths - 1) * g.rise + 3.6);
+    const flat = c => new T.MeshStandardMaterial({color: c, roughness: .8});
+    const light = new T.MeshBasicMaterial({color: '#e8a457'});
+    const unit = new T.BoxGeometry(1, 1, 1), m = new T.Matrix4(), tint = new T.Color();
+    const put = (group, geo, mat, w, ht, d, x, y, z) => { const b = new T.Mesh(geo, mat); b.scale.set(w, ht, d); b.position.set(x, y, z); group.add(b); return b; };
+    const sides = [-1, 1].map(side => {
+      const group = new T.Group(), x = side * (width / 2 + .1);
+      put(group, unit, flat('#0e0c0d'), .1, tall, back, x, tall / 2, back / 2);
+      const count = Math.floor(back / .28);
+      const slats = new T.InstancedMesh(unit, flat('#ffffff'), count);
+      for (let i = 0; i < count; i++) {
+        const deep = .05 + .05 * (1 + Math.sin(i * .35));
+        m.makeScale(deep, tall - .9, .16).setPosition(x - side * (.05 + deep / 2), (tall - .9) / 2, (i + .5) * back / count);
+        slats.setMatrixAt(i, m);
+        slats.setColorAt(i, tint.set('#4a2f1f').offsetHSL(0, 0, ((i * 37) % 7 - 3) * .006));
+      }
+      group.add(slats);
+      put(group, unit, light, .05, .05, back, x - side * .08, tall - .8, back / 2);
+      for (let z = 2.5; z < back - 1; z += 3.6) put(group, unit, light, .04, tall - 1.9, .04, x - side * .25, (tall - 1.9) / 2 + .3, z);
+      scene.add(group);
+      return group;
+    });
+    const rear = new T.Group();
+    put(rear, unit, flat('#1b1416'), width + .3, tall, .1, 0, tall / 2, back);
+    put(rear, unit, flat('#05060a'), Math.min(2.4, width / 4), .35, .05, 0, tall - 1, back - .08);   // projector window
+    scene.add(rear);
+    for (let d = 1; d < h.depths; d++) for (const side of [-1, 1]) put(scene, unit, light, .5, .02, .02, side * (width / 2 - .6), d * g.rise + .02, g.first + (d - .5) * g.row);
+    // the outside of a wall would hide the hall when looking in from there
+    return camera => {
+      sides[0].visible = camera.position.x > -width / 2;
+      sides[1].visible = camera.position.x < width / 2;
+      rear.visible = camera.position.z < back;
+    };
+  }
+
+  function crowd(T, h) {
+    const group = new T.Group();
+    const who = h.seats.map((s, i) => i).filter(taken);
+    const bodies = new T.InstancedMesh(new T.CylinderGeometry(.15, .2, .5, 8).translate(0, .72, .08), new T.MeshStandardMaterial({roughness: 1}), who.length);
+    const heads = new T.InstancedMesh(new T.SphereGeometry(.115, 10, 8).translate(0, 1.1, .06), new T.MeshStandardMaterial({roughness: 1}), who.length);
+    const tint = new T.Color(), at = new T.Matrix4(), shirts = ['#56627a', '#8a6d5e', '#5f7a6c', '#8d7089', '#6a729a', '#a0907c'], hair = ['#17120f', '#2a1d14', '#3b2a1c', '#111114'];
+    who.forEach((seat, n) => {
+      const s = h.seats[seat];
+      at.makeTranslation(s.x, s.y, s.z);
+      bodies.setMatrixAt(n, at); heads.setMatrixAt(n, at);
+      bodies.setColorAt(n, tint.set(shirts[seat % shirts.length])); heads.setColorAt(n, tint.set(hair[(seat * 7) % hair.length]));
+    });
+    group.add(bodies, heads);
+    group.visible = false;
+    // nobody sits in your seat
+    group.spare = mine => {
+      who.forEach((seat, n) => {
+        const s = h.seats[seat];
+        if (seat === mine) at.makeScale(0, 0, 0); else at.makeTranslation(s.x, s.y, s.z);
+        bodies.setMatrixAt(n, at); heads.setMatrixAt(n, at);
+      });
+      bodies.instanceMatrix.needsUpdate = heads.instanceMatrix.needsUpdate = true;
+    };
+    return group;
+  }
+
+  function view(canvas, h, colors, posterUrl, picked) {
     const T = window.THREE, g = h.g;
     const renderer = new T.WebGLRenderer({canvas, antialias: true});
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
@@ -124,6 +190,11 @@ window.Seats = (() => {
       face.map = tex; face.color.set('#ffffff'); face.needsUpdate = true; draw();
     });
 
+    const cut = room(T, scene, h, width, back);
+    const people = crowd(T, h);
+    scene.add(people);
+    let rated = false, zoom = 1;
+
     const parts = [new T.BoxGeometry(g.seat * .82, .14, .46).translate(0, .43, -.02), new T.BoxGeometry(g.seat * .82, .56, .12).translate(0, .66, .24)];
     const meshes = parts.map(p => { const m = new T.InstancedMesh(p, new T.MeshStandardMaterial({roughness: .75}), h.seats.length); scene.add(m); return m; });
     const at = new T.Matrix4(), tint = new T.Color();
@@ -133,7 +204,7 @@ window.Seats = (() => {
     const eye = new T.Vector3(), look = new T.Vector3(), now = new T.Vector3(), aim = new T.Vector3();
 
     function paint() {
-      h.seats.forEach((s, i) => meshes.forEach(m => m.setColorAt(i, tint.set(s === seat ? colors.picked : colors.seat))));
+      h.seats.forEach((s, i) => meshes.forEach(m => m.setColorAt(i, tint.set(s === seat ? colors.picked : rated ? colors[s.tone] : colors.seat))));
       meshes.forEach(m => { m.instanceColor.needsUpdate = true; });
     }
     function goal() {
@@ -143,7 +214,7 @@ window.Seats = (() => {
         const a = Math.atan2(dx, -dz) + yaw, b = Math.atan2(dy, Math.hypot(dx, dz)) + pitch;
         look.set(eye.x + Math.sin(a) * Math.cos(b) * 10, eye.y + Math.sin(b) * 10, eye.z - Math.cos(a) * Math.cos(b) * 10);
       } else {
-        const r = Math.max(width, back) * 1.15;
+        const r = Math.max(width, back) * 1.15 * zoom;
         look.set(0, 1, back * .45);
         eye.set(look.x + r * Math.sin(orbit.a) * Math.cos(orbit.b), look.y + r * Math.sin(orbit.b), look.z + r * Math.cos(orbit.a) * Math.cos(orbit.b));
       }
@@ -160,6 +231,10 @@ window.Seats = (() => {
       const mine = h.seats.indexOf(seat);
       meshes.forEach(m => { m.setMatrixAt(mine, mode === 'seat' ? at.makeScale(0, 0, 0) : at.makeTranslation(seat.x, seat.y, seat.z)); m.instanceMatrix.needsUpdate = true; });
       camera.position.copy(now); camera.lookAt(aim);
+      camera.zoom = mode === 'seat' ? 1 / Math.min(1, zoom) : 1;
+      camera.updateProjectionMatrix();
+      people.spare(mine);
+      cut(camera);
       renderer.render(scene, camera);
       if (from && k < 1) frame = requestAnimationFrame(draw); else from = null;
     }
@@ -181,10 +256,29 @@ window.Seats = (() => {
       camera.updateProjectionMatrix();
       draw();
     }
-    canvas.addEventListener('pointerdown', e => { drag = {x: e.clientX, y: e.clientY}; canvas.setPointerCapture(e.pointerId); });
-    canvas.addEventListener('pointerup', () => { drag = null; });
-    canvas.addEventListener('pointercancel', () => { drag = null; });
+    // one finger looks around, two zoom, and a tap without moving sits in the seat under it
+    const fingers = new Map(), ray = new T.Raycaster();
+    let pinch = 0, tap = null;
+    const apart = () => { const [a, b] = [...fingers.values()]; return Math.hypot(a.x - b.x, a.y - b.y); };
+    const scale = by => { zoom = Math.max(.35, Math.min(1.6, zoom * by)); from = null; draw(); };
+    function choose(e) {
+      const box = canvas.getBoundingClientRect();
+      ray.setFromCamera(new T.Vector2((e.clientX - box.left) / box.width * 2 - 1, -(e.clientY - box.top) / box.height * 2 + 1), camera);
+      const hit = ray.intersectObjects(meshes)[0];
+      if (hit && h.seats[hit.instanceId] !== seat) picked?.(h.seats[hit.instanceId]);
+    }
+    canvas.addEventListener('pointerdown', e => {
+      fingers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+      drag = {x: e.clientX, y: e.clientY}; tap = fingers.size === 1 ? {x: e.clientX, y: e.clientY} : null;
+      if (fingers.size === 2) pinch = apart();
+      canvas.setPointerCapture(e.pointerId);
+    });
+    canvas.addEventListener('pointerup', e => { if (tap && Math.hypot(e.clientX - tap.x, e.clientY - tap.y) < 8) choose(e); fingers.delete(e.pointerId); drag = tap = null; });
+    canvas.addEventListener('pointercancel', e => { fingers.delete(e.pointerId); drag = tap = null; });
+    canvas.addEventListener('wheel', e => { e.preventDefault(); scale(Math.exp(Math.max(-100, Math.min(100, e.deltaY)) * .0015)); }, {passive: false});
     canvas.addEventListener('pointermove', e => {
+      if (fingers.has(e.pointerId)) fingers.set(e.pointerId, {x: e.clientX, y: e.clientY});
+      if (fingers.size === 2) { const d = apart(); if (pinch && d) scale(pinch / d); pinch = d; return; }
       if (!drag) return;
       const dx = (e.clientX - drag.x) / 200, dy = (e.clientY - drag.y) / 200;
       drag = {x: e.clientX, y: e.clientY};
@@ -198,7 +292,9 @@ window.Seats = (() => {
 
     return {
       sit: s => move(() => { seat = s; yaw = pitch = 0; }),
-      mode: m => move(() => { mode = m; yaw = pitch = 0; }),
+      mode: m => move(() => { mode = m; yaw = pitch = 0; zoom = 1; }),
+      people: on => { people.visible = on; draw(); },
+      ratings: on => { rated = on; paint(); draw(); },
       stop: () => { cancelAnimationFrame(frame); watch.disconnect(); renderer.dispose(); renderer.forceContextLoss(); }
     };
   }
