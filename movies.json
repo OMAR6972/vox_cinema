@@ -53,7 +53,6 @@
           "Standard"
         ],
         "Renaissance Banha": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Dandy Mall": [
@@ -63,7 +62,6 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard",
           "VIP"
         ],
         "Renaissance San Stefano": [
@@ -534,9 +532,6 @@
         ],
         "Scene CFC": [
           "Standard"
-        ],
-        "Scene District 5": [
-          "Standard & Deluxe"
         ],
         "Sun City Cinema": [
           "Standard"
@@ -1248,7 +1243,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "حدوته",
+      "title": "ليله باظت خالص",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
