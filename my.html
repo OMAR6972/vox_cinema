@@ -140,15 +140,15 @@ function pretty(d) { var p = d.split("-"); return WD[new Date(+p[0], p[1] - 1, +
 function pt(t) { var p = t.split(":"), h = +p[0]; return ((h % 12) || 12) + ":" + p[1] + (h >= 12 ? " PM" : " AM"); }
 function isScene(c) { return /^Scene /.test(c); }
 function isRns(c) { return /^Renaissance /.test(c); }
-function isElc(c) { return /^(Sun City|City Stars|Americana Plaza) Cinema$/.test(c); }
+function isElc(c) { return /^(Sun City|City Stars|Americana Plaza|Premiere Point 90|Galaxy El Maadi) Cinema$/.test(c); }
 function chainOf(c) {
   if (/^Scene /.test(c)) return "Scene";
   if (/^Renaissance /.test(c)) return "Renaissance";
-  if (c === "Americana Plaza Cinema") return "Premiere";
+  if (/^(Americana Plaza|Premiere Point 90) Cinema$/.test(c)) return "Premiere";
   if (/^City Centre |^Mall of Egypt$/.test(c)) return "VOX";
   return c.replace(/ Cinema$/, "");
 }
-function branchName(c) { return c.replace(/^(Scene|Renaissance) /, "").replace(/^City Centre /, "").replace(/ Cinema$/, ""); }
+function branchName(c) { return c.replace(/^(Scene|Renaissance|Premiere) /, "").replace(/^City Centre /, "").replace(/ Cinema$/, ""); }
 function srcOf(m) { return m && m.sources && m.sources.length ? m.sources : ["vox"]; }
 function cinemasFor(m, w) {
   var src = srcOf(m), out = [];

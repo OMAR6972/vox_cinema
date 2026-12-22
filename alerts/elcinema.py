@@ -1,4 +1,4 @@
-"""Reads cinema pages on elcinema.com (Sun City, City Stars, Americana Plaza) and turns them into plain data.
+"""Reads cinema pages on elcinema.com (Sun City, City Stars, Premiere, Galaxy) and turns them into plain data.
 
 elcinema is organised per cinema: one page per cinema shows every movie with its showtimes for ONE day, and a
 date dropdown loads the other days through a small POST. A movie row may carry an orange "Buy tickets" button
@@ -31,6 +31,10 @@ THEATERS = {
     "americana": {"id": 3101133, "name": "Americana Plaza Cinema"},
     "americana-imax": {"id": 3101134, "name": "Americana Plaza Cinema", "exp": "IMAX", "label": "Americana Plaza Cinema (IMAX)"},
     "americana-mx4d": {"id": 3101260, "name": "Americana Plaza Cinema", "exp": "MX4D", "label": "Americana Plaza Cinema (MX4D)"},
+    "point90": {"id": 3101219, "name": "Premiere Point 90 Cinema"},
+    "point90-mx4d": {"id": 3101261, "name": "Premiere Point 90 Cinema", "exp": "MX4D", "label": "Premiere Point 90 Cinema (MX4D)"},
+    "galaxy-maadi": {"id": 3101080, "name": "Galaxy El Maadi Cinema"},
+    "galaxy-maadi-vip": {"id": 3101411, "name": "Galaxy El Maadi Cinema", "exp": "VIP", "label": "Galaxy El Maadi Cinema (VIP)"},
 }
 CINEMAS = list(dict.fromkeys(t["name"] for t in THEATERS.values()))
 
