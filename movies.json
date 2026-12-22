@@ -363,7 +363,11 @@
       "status": "soon",
       "poster": "posters/jumanji-open-world.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013552_1792992941546.jpg"
@@ -374,7 +378,11 @@
       "status": "soon",
       "poster": "posters/king-hindi.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
@@ -385,7 +393,11 @@
       "status": "soon",
       "poster": "posters/the-angry-birds-movie-3.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013882_1795009604028.jpg"
@@ -586,6 +598,18 @@
       ]
     },
     {
+      "slug": "a-mouse-hunt-for-christmas",
+      "title": "A Mouse Hunt for Christmas",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ]
+    },
+    {
       "slug": "above-the-below",
       "title": "Above the Below",
       "status": "now",
@@ -600,6 +624,30 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg"
+    },
+    {
+      "slug": "al-deif-rakam-11",
+      "title": "Al Deif Rakam 11",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ]
+    },
+    {
+      "slug": "dept-q",
+      "title": "Dept. Q",
+      "status": "now",
+      "poster": null,
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema"
+      ]
     },
     {
       "slug": "matloub-aaeleyan",
