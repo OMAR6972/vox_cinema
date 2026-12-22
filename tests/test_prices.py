@@ -76,3 +76,31 @@ def test_concert_screenings_neither_set_nor_get_a_price():
     assert calls == ["https://x/booking/film"]
     prices.add_to(shows, cache)
     assert "p" not in concert and shows[1]["p"] == [150]
+
+
+def test_a_hall_that_sells_only_premium_does_not_hide_the_regular_price():
+    halls = {"https://x/booking/1": [230], "https://x/booking/2": [200, 230]}
+    shows = [{**row(date="2026-10-29", url=u), "t": t} for t, u in zip((660, 720), halls)]
+    calls, cache = [], {}
+    prices.refresh(cache, shows, NOW, TODAY, {"rns": lambda url: calls.append(url) or halls[url]})
+    assert cache["Renaissance Banha|Standard"]["p"] == [200, 230]
+
+
+def test_at_most_three_shows_are_opened_spread_over_the_day():
+    shows = [{**row(date="2026-10-29", url=f"https://x/booking/{t}"), "t": t} for t in range(600, 1500, 100)]
+    calls = []
+    prices.refresh({}, shows, NOW, TODAY, {"rns": lambda url: calls.append(url) or [150]})
+    assert [u.rsplit("/", 1)[1] for u in calls] == ["600", "1000", "1400"]
+
+
+def test_one_show_failing_does_not_lose_the_others():
+    shows = [{**row(date="2026-10-29", url=f"https://x/booking/{t}"), "t": t} for t in (600, 900)]
+
+    def read(url):
+        if url.endswith("600"):
+            raise RuntimeError("down")
+        return [150]
+
+    cache = {}
+    prices.refresh(cache, shows, NOW, TODAY, {"rns": read})
+    assert cache["Renaissance Banha|Standard"] == {"p": [150], "at": NOW.isoformat(timespec="seconds")}
