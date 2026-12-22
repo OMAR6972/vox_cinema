@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import logging
 import re
+from collections import Counter
 from datetime import datetime, timedelta
 
 from bs4 import BeautifulSoup
@@ -15,6 +16,8 @@ log = logging.getLogger("vox_prices")
 KEEP = timedelta(days=14)      # how long a price is trusted before the seat screen is read again
 RETRY = timedelta(days=1)      # a cinema that could not be read is left alone until tomorrow
 PER_RUN = 8                    # at most this many seat screens in one run
+# concerts and the like are priced on their own, so they neither set a price nor get one
+EVENT = re.compile(r"live-viewing|live-in-|world-tour|concert")
 RNS_START = "https://rnscinemas.com/en/start_booking/"
 
 
@@ -59,13 +62,14 @@ def due(entry: dict | None, now: datetime) -> bool:
 def refresh(cache: dict, shows: list, now: datetime, today: str, readers: dict) -> bool:
     """Reads the seat screens that are due (never-read first). `readers` maps a chain to read(url) -> prices.
     Returns True when the cache changed."""
+    usable = [r for r in shows if r["h"] in readers and r["a"] and "/booking/" in r["u"] and r["d"] >= today
+              and not EVENT.search(r["m"])]
+    busy = Counter((key_of(r), r["m"]) for r in usable)
     wanted = {}
-    for r in shows:
-        # tomorrow or later when possible: a show about to start may no longer open its seat screen
-        if r["h"] in readers and r["a"] and "/booking/" in r["u"] and r["d"] >= today:
-            best = wanted.get(key_of(r))
-            if best is None or (best["d"] == today and r["d"] > today):
-                wanted[key_of(r)] = r
+    # the film with the most shows is the ordinary-priced one; tomorrow or later, as a show about to start
+    # may no longer open its seat screen
+    for r in sorted(usable, key=lambda r: (-busy[key_of(r), r["m"]], r["d"] == today, r["d"], r["t"])):
+        wanted.setdefault(key_of(r), r)
     queue = sorted((k for k in wanted if due(cache.get(k), now)), key=lambda k: (k in cache, cache.get(k, {}).get("at", ""), k))
     for key in queue[:PER_RUN]:
         row = wanted[key]
@@ -83,5 +87,5 @@ def refresh(cache: dict, shows: list, now: datetime, today: str, readers: dict) 
 def add_to(shows: list, cache: dict) -> None:
     for r in shows:
         p = cache.get(key_of(r), {}).get("p")
-        if p and r["h"] in ("vox", "rns"):
+        if p and r["h"] in ("vox", "rns") and not EVENT.search(r["m"]):
             r["p"] = p

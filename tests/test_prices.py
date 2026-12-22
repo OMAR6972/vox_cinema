@@ -64,3 +64,15 @@ def test_only_a_few_seat_screens_are_opened_in_one_run():
     shows = [row(cinema=f"Renaissance {i}") for i in range(20)]
     prices.refresh({}, shows, NOW, TODAY, {"rns": lambda url: calls.append(url) or [1]})
     assert len(calls) == prices.PER_RUN
+
+
+def test_concert_screenings_neither_set_nor_get_a_price():
+    concert = {**row(url="https://x/booking/concert"), "m": "bts-world-tour-live-viewing"}
+    shows = [concert, row(date="2026-10-29", url="https://x/booking/film"),
+             {**row(url="https://x/booking/rare"), "m": "rare-film"},
+             row(date="2026-10-30", url="https://x/booking/film2")]
+    calls, cache = [], {}
+    prices.refresh(cache, shows, NOW, TODAY, {"rns": lambda url: calls.append(url) or [150]})
+    assert calls == ["https://x/booking/film"]
+    prices.add_to(shows, cache)
+    assert "p" not in concert and shows[1]["p"] == [150]
