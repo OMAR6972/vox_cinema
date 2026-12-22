@@ -369,6 +369,17 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013552_1792992941546.jpg"
     },
     {
+      "slug": "king-hindi",
+      "title": "King",
+      "status": "soon",
+      "poster": "posters/king-hindi.jpg",
+      "sources": [
+        "vox"
+      ],
+      "release": "24 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
+    },
+    {
       "slug": "the-angry-birds-movie-3",
       "title": "The Angry Birds Movie 3",
       "status": "soon",

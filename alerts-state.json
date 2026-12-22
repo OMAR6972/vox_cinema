@@ -388,6 +388,11 @@
       "release": "24 December 2026"
     },
     {
+      "slug": "king-hindi",
+      "title": "King",
+      "release": "24 December 2026"
+    },
+    {
       "slug": "the-angry-birds-movie-3",
       "title": "The Angry Birds Movie 3",
       "release": "24 December 2026"
@@ -1532,7 +1537,8 @@
         "elc:city-stars:2026-12-28:1260:standard:avengers-doomsday": "2026-12-28",
         "elc:city-stars:2026-12-28:1320:standard:avengers-doomsday": "2026-12-28",
         "elc:city-stars:2026-12-28:1440:standard:avengers-doomsday": "2026-12-28",
-        "elc:city-stars:2026-12-28:1500:standard:avengers-doomsday": "2026-12-28"
+        "elc:city-stars:2026-12-28:1500:standard:avengers-doomsday": "2026-12-28",
+        "0047-276962": "2026-12-22"
       },
       "sceneSeeded": [
         "cfc",
@@ -1564,6 +1570,11 @@
       {
         "slug": "al-deif-11-arabic",
         "title": "Al Deif 11",
+        "release": "24 December 2026"
+      },
+      {
+        "slug": "king-hindi",
+        "title": "King",
         "release": "24 December 2026"
       }
     ]
@@ -1697,7 +1708,8 @@
     "visitation": "https://assets.voxcinemas.com/posters/P_HO00013971_1797498183729.jpg",
     "double-oh-7-arabic": "/assets/images/placeholder-poster.webp",
     "the-angry-birds-movie-3-arabic": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg",
-    "al-deif-11-arabic": "/assets/images/placeholder-poster.webp"
+    "al-deif-11-arabic": "/assets/images/placeholder-poster.webp",
+    "king-hindi": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
   },
   "nowShowing": [
     {
@@ -2070,7 +2082,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-22T06:00:19+00:00"
+    "lastRead": "2026-12-22T06:10:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2111,5 +2123,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T06:00:19+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-22T06:10:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
