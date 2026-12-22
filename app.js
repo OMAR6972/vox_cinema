@@ -8,7 +8,7 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   share:'Send to friends', copied:'Copied. Paste it in your chat', search:'Film or cinema', anyTime:'Any time', soonStart:'Next 2 hours', tonight:'From 6 PM', late:'After midnight',
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
-  changed:'Times last changed', allCinemas:'All cinemas', details:'Details', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed'};
+  changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed'};
 const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض الآن', soon:'قريباً', book:'احجز', home:'الرئيسية', find:'بحث', cinemas:'السينمات', you:'حسابي',
   all:'الكل', times:'المواعيد', back:'رجوع', inmin:'بعد {n} دقيقة', inhr:'بعد {h} ساعة و{n} دقيقة', save:'احفظ', saved:'محفوظ', savedFilms:'أفلام محفوظة', noSaved:'لا توجد أفلام محفوظة',
   none:'لا توجد مواعيد في هذا اليوم في سينماتك', noNext:'لا توجد عروض أخرى اليوم في سينماتك', cinema:'السينما', screen:'القاعة', day:'اليوم', time:'الوقت',
@@ -16,7 +16,7 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   share:'أرسل لأصحابك', copied:'تم النسخ. الصقه في المحادثة', search:'فيلم أو سينما', anyTime:'أي وقت', soonStart:'خلال ساعتين', tonight:'من 6 مساءً', late:'بعد منتصف الليل',
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
-  changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً'};
+  changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً'};
 
 const THEMES = {
   Charcoal:{bg:'#141416',card:'#1E1E21',line:'rgba(255,255,255,.09)',text:'#F2F2F3',sec:'#C4C4C9',mute:'#909097'},
@@ -68,6 +68,12 @@ function poster(m, cls = '') {
   const src = m.poster && (m.poster.startsWith('posters/') || safeUrl(m.poster)) ? m.poster : '';
   return src ? `<img class="poster ${cls}" src="${esc(src)}" alt="" loading="lazy">` : `<span class="poster blank ${cls}">${cls ? '' : bdi(m.title)}</span>`;
 }
+const priceText = list => {
+  const all = list.flatMap(s => s.p || []);
+  if (!all.length) return '';
+  const lo = Math.min(...all), hi = Math.max(...all);
+  return `<bdi>${lo === hi ? lo : lo + '–' + hi} ${L('egp')}</bdi>`;
+};
 const showLink = s => '#show/' + [s.m, s.d, s.c, s.e, s.t].map(encodeURIComponent).join('/');
 const perf = '<div class="perf"><i></i><i></i><b></b></div>';
 const header = (title, sub = '') => `<header class="row"><div class="grow"><h1>${title}</h1>${sub ? `<span class="mute">${sub}</span>` : ''}</div><img src="logo.png" alt="" width="36" height="36" style="border-radius:8px"></header>`;
@@ -86,7 +92,7 @@ function byCinema(shows) {
   const out = {};
   for (const s of shows) ((out[s.c] ||= {})[s.e] ||= []).push(s);
   return Object.entries(out).map(([c, screens]) => `<section class="cinema col g8"><span class="name">${bdi(c)}</span>${Object.entries(screens).map(([e, list]) =>
-    `<div class="screen"><div>${bdi(e)}</div><div class="times">${list.map(s => `<a class="${s.a ? '' : 'off'}" href="${esc(showLink(s))}">${clock(s.t)}</a>`).join('')}</div></div>`).join('')}</section>`).join('');
+    `<div class="screen"><div>${bdi(e)}${priceText(list) ? `<span class="mute" style="display:block;white-space:nowrap">${priceText(list)}</span>` : ''}</div><div class="times">${list.map(s => `<a class="${s.a ? '' : 'off'}" href="${esc(showLink(s))}">${clock(s.t)}</a>`).join('')}</div></div>`).join('')}</section>`).join('');
 }
 
 const VIEWS = {
@@ -136,7 +142,7 @@ const VIEWS = {
     const note = !s.a ? L('soldOut') : s.n ? L('noOnline') : s.h === 'elc' ? L('elcNote') : '';
     const canBook = s.a && !s.n && s.h !== 'elc';
     return `${back}<div class="narrow col g12"><div class="ticket"><div class="row" style="padding:16px 16px 8px;align-items:flex-end;gap:16px"><span style="width:80px;flex:none">${poster(m)}</span><div class="col g4 grow"><span class="name">${bdi(m.title)}</span><span style="font-size:48px;font-weight:500;line-height:1.1">${clock(s.t)}</span><span class="mute">${date(s.d, {weekday:'long', day:'numeric', month:'long'})}</span></div></div>${perf}
-      <div style="padding:8px 16px 16px;display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;font-size:14px"><span class="mute">${L('cinema')}</span><span>${bdi(s.c)}</span><span class="mute">${L('screen')}</span><span>${bdi(s.e)}</span></div></div>
+      <div style="padding:8px 16px 16px;display:grid;grid-template-columns:80px minmax(0,1fr);gap:12px;font-size:14px"><span class="mute">${L('cinema')}</span><span>${bdi(s.c)}</span><span class="mute">${L('screen')}</span><span>${bdi(s.e)}</span>${s.p ? `<span class="mute">${L('price')}</span><span>${priceText([s])}</span>` : ''}</div></div>
       ${note ? `<span class="mute">${note}</span>` : ''}
       ${url ? `<a class="btn ${canBook ? 'primary' : 'quiet'}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${L(canBook ? 'bookSite' : 'openSite')}</a>` : ''}
       <button class="btn quiet" data-send="${esc(showLink(s))}">${icon('share', 'dir')}${L('share')}</button></div>`;

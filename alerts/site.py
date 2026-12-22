@@ -37,6 +37,8 @@ def rows(sessions: dict, today: str) -> list:
                  "a": int(bool(s.get("available"))), "u": url if url.startswith("https://") else ""}
             if s.get("nobook") or s.get("noOnline"):
                 r["n"] = 1          # the cinema has no online booking for this one
+            if s.get("price"):
+                r["p"] = [s["price"]]
             out.append(r)
     return sorted(out, key=lambda r: (r["d"], r["c"], r["m"], r["e"], r["t"]))
 
@@ -49,6 +51,18 @@ def carry_over(new: list, old: list, failed, today: str) -> list:
     return sorted(new + kept, key=key)
 
 
+def add_scene_prices(shows: list, prices: dict, old: list) -> None:
+    """Scene prices depend on branch and screen type. Without a fresh table, the last known ones stay."""
+    keys = {b["name"]: k for k, b in scene.BRANCHES.items()}
+    last = {(r["c"], r["e"]): r["p"] for r in old if r["h"] == "scene" and r.get("p")}
+    for r in shows:
+        if r["h"] != "scene":
+            continue
+        p = prices.get(keys.get(r["c"]), {}).get(r["e"]) if prices else last.get((r["c"], r["e"]))
+        if p:
+            r["p"] = p
+
+
 def make_engine(state: dict, **readers) -> Engine:
     state = copy.deepcopy(state)
     wanted = set((state.get("scene") or {}).get("listing") or {})
@@ -57,7 +71,7 @@ def make_engine(state: dict, **readers) -> Engine:
     return Engine(config, state, None, **readers)
 
 
-def build(eng: Engine, old: dict) -> dict:
+def build(eng: Engine, old: dict, scene_prices: dict | None = None) -> dict:
     eng.crawl()
     today = today_cairo(eng.now)
     elc_bad = {t["name"] for k, t in elcinema.THEATERS.items() if k not in eng.elc_ok}
@@ -78,6 +92,7 @@ def build(eng: Engine, old: dict) -> dict:
         return False    # VOX is all or nothing: a failed read stops the whole run
 
     shows = carry_over(rows(eng.snapshot["sessions"], today), old.get("shows") or [], failed, today)
+    add_scene_prices(shows, scene_prices or {}, old.get("shows") or [])
     movies = []
     for m in eng.movies_doc()["movies"]:
         path = eng.poster_path(m["slug"])
@@ -100,7 +115,12 @@ def main() -> int:
                       elc=elcinema.Client(),
                       rns_fetch=lambda url: fetch_page(url, VOX_HEADERS))
     old = read_json(ROOT / OUT, {})
-    doc = build(eng, old)
+    try:
+        prices = scene.parse_prices(fetch_page(scene.PRICES_URL, VOX_HEADERS))
+    except Exception as e:  # noqa: BLE001 - prices are extra; the times must still be written
+        log.warning("Scene prices skipped: %s", e)
+        prices = {}
+    doc = build(eng, old, prices)
     for chain in ("vox", "scene", "elc", "rns"):
         log.info("%s: %d times", chain, sum(r["h"] == chain for r in doc["shows"]))
     if any(doc[k] != old.get(k) for k in doc):

@@ -1,7 +1,9 @@
 """The website's showtime file."""
 from datetime import datetime, timezone
 
-from alerts import site
+import pytest
+
+from alerts import elcinema, scene, site
 from test_alerts import FakeScene, FakeVox, sess
 
 NOW = datetime(2026, 10, 28, 10, 0, tzinfo=timezone.utc)
@@ -69,3 +71,46 @@ def test_a_cinema_that_is_down_is_named_even_with_no_old_times(tmp_path):
     scene.down = {"all"}
     doc, _ = build(tmp_path, scene)
     assert {"Scene CFC", "Scene District 5"} <= set(doc["missed"])
+
+
+BOOKING_JS = """
+  const PRICES = {
+    cfc: {
+      Standard: [{ id: 'regular', en: 'Regular seat', price: 200 }],
+      '4DX': [{ id: '4dx', en: '4DX motion seat', price: 300 }],
+    },
+    d5: {
+      'IMAX with Laser': [
+        { id: 'imax-deluxe', price: 240 },
+        { id: 'imax-standard', price: 210 },
+      ],
+    },
+  };
+"""
+
+
+def test_scene_price_table_is_read_per_branch_and_screen():
+    assert scene.parse_prices(BOOKING_JS) == {"cfc": {"Standard": [200], "4DX": [300]},
+                                              "district5": {"IMAX with Laser": [210, 240]}}
+
+
+def test_a_missing_price_table_is_reported():
+    with pytest.raises(RuntimeError):
+        scene.parse_prices("const SNACKS = [];")
+
+
+def test_scene_prices_go_on_matching_rows_and_survive_a_failed_read():
+    shows = [row("dune", "Scene CFC", chain="scene"), row("dune", "VOX City Centre Almaza")]
+    site.add_scene_prices(shows, {"cfc": {"Standard": [200]}}, [])
+    assert shows[0]["p"] == [200] and "p" not in shows[1]
+    again = [row("dune", "Scene CFC", chain="scene")]
+    site.add_scene_prices(again, {}, shows)
+    assert again[0]["p"] == [200]
+
+
+def test_elcinema_prices_reach_the_website_rows():
+    from test_alerts import html
+    movie = elcinema.parse_day(html("elc_day.html"))[0]
+    s = elcinema.sessions_for(movie, TODAY, "sun-city", "cat")
+    assert s[0]["price"] == 100
+    assert site.rows({TODAY: s}, TODAY)[0]["p"] == [100]

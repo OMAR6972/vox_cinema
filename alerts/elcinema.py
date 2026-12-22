@@ -78,7 +78,7 @@ def parse_day(html: str) -> list:
             continue
         seen.add(m[1])
         buy = row.select_one('a[href*="/booking/"]')
-        times = []
+        times, prices = [], {}
         for slide in row.select("div.swiper-slide"):
             head = slide.select_one("h6 strong, h6")
             exp = head.get_text(" ", strip=True) if head else "Standard"
@@ -86,9 +86,14 @@ def parse_day(html: str) -> list:
                 mins = parse_time(cell.get_text(" ", strip=True))
                 if mins is not None:
                     times.append((exp or "Standard", mins))
+                    tag = cell.find_parent("tr").select_one(".price")
+                    price = re.match(r"^\s*(\d+)\s*EGP", tag.get_text(" ", strip=True)) if tag else None
+                    if price:
+                        prices[(exp or "Standard", mins)] = int(price[1])
         href = buy.get("href", "") if buy else ""
         out.append({"title": link.get_text(" ", strip=True), "work": m[1],
-                    "button": (BASE + href if href.startswith("/") else href) or None, "times": times})
+                    "button": (BASE + href if href.startswith("/") else href) or None, "times": times,
+                    "prices": prices})
     return out
 
 
@@ -99,8 +104,9 @@ def norm(text: str) -> str:
 def sessions_for(movie: dict, iso: str, key: str, slug: str, online: bool = True) -> list:
     th = THEATERS[key]
     out, ids = [], set()
-    for exp, mins in movie["times"]:
-        exp = th.get("exp") or exp
+    for raw, mins in movie["times"]:
+        price = movie.get("prices", {}).get((raw, mins))
+        exp = th.get("exp") or raw
         sid = f"elc:{key}:{iso}:{mins}:{norm(exp)}:{slug}"
         if sid in ids:
             continue
@@ -114,6 +120,8 @@ def sessions_for(movie: dict, iso: str, key: str, slug: str, online: bool = True
             "noOnline": not online,                 # the cinema does not sell tickets online on elcinema at all
             "url": theater_url(th["id"]),          # elcinema refuses its booking pages from Egypt; the cinema page opens
         })
+        if price:
+            out[-1]["price"] = price
     return out
 
 
