@@ -2868,7 +2868,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T19:10:22+00:00"
+    "lastRead": "2026-12-22T19:20:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2941,24 +2941,11 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T19:10:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
+  "sceneError": "2026-12-22T19:20:24+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed.",
   "rns": {
     "listing": {
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -2983,22 +2970,21 @@
           "zagazig"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3015,6 +3001,20 @@
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "jumanji-open-world": {
@@ -3061,7 +3061,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T19:10:22+00:00"
+    "lastRead": "2026-12-22T19:20:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
