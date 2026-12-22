@@ -41,7 +41,7 @@ def main() -> int:
     try:
         if os.environ.get("VOX_TEST"):
             for p in eng.people:
-                eng.deliver(p, "✅ <b>VOX Alerts test</b>\nIf you can read this, alerts reach you.")
+                eng.deliver(p, "✅ <b>Omar Cinema Alerts test</b>\nIf you can read this, alerts reach you.")
             return 0
         eng.run()
     finally:

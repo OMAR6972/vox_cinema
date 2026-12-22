@@ -378,8 +378,8 @@ def render_roundup(rd, person, tracked, today, through, links=False):
 
     if not blocks:
         return []
-    top = (f"☀️ {b('VOX DAILY ROUNDUP')} · {esc(pretty_date(today))}\n\n"
-           + _why("this is your daily summary of what's new on VOX. Sections with nothing new are left out."))
+    top = (f"☀️ {b('DAILY CINEMA ROUNDUP')} · {esc(pretty_date(today))}\n\n"
+           + _why("this is your daily summary of what's new at the cinemas. Sections with nothing new are left out."))
     blocks[0]["html"] = top + "\n\n" + blocks[0]["html"]
     if not links:
         last = blocks[-1]
@@ -416,7 +416,7 @@ def track_done_text(title):
 
 def welcome_text(name):
     return (f"✅ Hi {esc(name)}, you're connected!\n\n"
-            "I watch VOX and Scene Cinemas and message you here the moment the movies you track get showtimes. "
+            "I watch the cinemas and message you here the moment the movies you track get showtimes. "
             "When something new comes out, you also get a roundup.\n\n"
             "🎬 /movies - see every movie on now and coming soon, and pick what to track\n"
             "👀 /status - what I'm tracking for you\n"
@@ -425,7 +425,7 @@ def welcome_text(name):
 
 
 def announce_text(name):
-    return (f"👋 Hey {esc(name)}! Something new in VOX Alerts:\n\n"
+    return (f"👋 Hey {esc(name)}! Something new in Omar Cinema Alerts:\n\n"
             "⚙️ Tap My movies below to choose, for each movie, your own cinemas (now also Renaissance and Americana "
             "Plaza), screen types, days or a date range, and times or a time range.\n\n"
             "⏳ " + esc(WAIT_NOTE))

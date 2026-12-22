@@ -8,6 +8,9 @@ import requests
 from .textsplit import split_message
 
 
+BOT_NAME = "Omar Cinema Alerts"
+
+
 class Telegram:
     def __init__(self, token: str, session=None):
         self.token = token
@@ -25,7 +28,13 @@ class Telegram:
         return j["result"]
 
     def start(self):
-        self.username = self.api("getMe")["username"]
+        me = self.api("getMe")
+        self.username = me["username"]
+        if me.get("first_name") != BOT_NAME:   # only when it differs: Telegram limits how often a name can change
+            try:
+                self.api("setMyName", {"name": BOT_NAME})
+            except RuntimeError:
+                pass
         try:
             self.api("setMyCommands", {"commands": [
                 {"command": "movies", "description": "Movies on now and coming soon: track or stop"},

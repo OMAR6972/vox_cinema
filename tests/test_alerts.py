@@ -241,7 +241,7 @@ def test_roundup_sections_buttons_and_track_button():
     eng.run()
     mine = [(t, b) for c, t, b in tg.sent if str(c) == "111"]
     allt = "\n".join(t for t, _ in mine)
-    assert "VOX DAILY ROUNDUP" in allt and "Why you got this" in allt
+    assert "DAILY CINEMA ROUNDUP" in allt and "Why you got this" in allt
     assert "NEW WEEK" in allt and "NEW MOVIES" in allt and "Odyssey" in allt and "you track it" in allt
     btns = [x for _, b in mine if b for row in b for x in row]
     assert any(x.get("callback_data") == "track:odyssey" for x in btns)
@@ -493,11 +493,11 @@ def test_movies_command_lists_vox_and_scene_with_track_and_stop_and_announce_onc
     tg.sent.clear()
     eng.config["settings"]["announce"] = "movies-v1"
     st = Engine(eng.config, eng.state, tg, vox, owner_chat_id="111", now=NOW, sleep=lambda s: None).run()
-    notes = [c for c, t, _ in tg.sent if "Something new in VOX Alerts" in t]
+    notes = [c for c, t, _ in tg.sent if "Something new in Omar Cinema Alerts" in t]
     assert sorted(map(str, notes)) == ["111", "222"]
     tg.sent.clear()
     Engine(eng.config, st, tg, vox, owner_chat_id="111", now=NOW, sleep=lambda s: None).run()
-    assert not any("Something new in VOX Alerts" in t for _, t, _ in tg.sent)
+    assert not any("Something new in Omar Cinema Alerts" in t for _, t, _ in tg.sent)
 
 
 def test_render_movies_marks_tracked_and_offers_stop():

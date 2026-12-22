@@ -21,7 +21,7 @@ from .vtime import add_days, now_cairo_hhmm, today_cairo
 log = logging.getLogger("vox_alerts")
 ROOT = Path(__file__).resolve().parent.parent
 
-HELP = ("🎬 <b>VOX Alerts</b>\nI watch VOX Cinemas Egypt and Scene Cinemas (CFC and District 5) and message you the "
+HELP = ("🎬 <b>Omar Cinema Alerts</b>\nI watch VOX, Scene, Renaissance and Americana Plaza cinemas and message you the "
         "moment the movies you track get showtimes, plus a roundup whenever something new comes out.\n\n"
         "/movies - every movie showing now and coming soon, with Track / Stop buttons\n"
         "/status - what I'm tracking for you\n"
