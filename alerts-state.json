@@ -3,6 +3,7 @@
   "dates": [
     "2026-12-22",
     "2026-12-23",
+    "2026-12-24",
     "2026-12-29"
   ],
   "knownMovies": {
@@ -1563,7 +1564,9 @@
     "pa8d94c": 930425762
   },
   "roundup": {
-    "dates": [],
+    "dates": [
+      "2026-12-24"
+    ],
     "weekMovies": [],
     "newMovies": [],
     "coming": [
@@ -2082,7 +2085,7 @@
       "city-stars": false,
       "sun-city-vip": true
     },
-    "lastRead": "2026-12-22T12:00:21+00:00"
+    "lastRead": "2026-12-22T12:10:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2123,5 +2126,5 @@
       "Standard"
     ]
   },
-  "sceneError": "2026-12-22T12:00:21+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
+  "sceneError": "2026-12-22T12:10:22+00:00 - cfc: its home page lists no movies. The page layout may have changed.; district5: its home page lists no movies. The page layout may have changed."
 }
