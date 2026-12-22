@@ -2907,7 +2907,7 @@
       "americana-imax": true,
       "americana-mx4d": true
     },
-    "lastRead": "2026-12-22T22:20:20+00:00"
+    "lastRead": "2026-12-22T22:30:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3029,10 +3029,11 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy"
         ]
       },
       "ebenezer": {
@@ -3049,11 +3050,10 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
-          "madinaty",
-          "dandy"
+          "madinaty"
         ]
       },
       "jumanji-open-world": {
@@ -3065,6 +3065,14 @@
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3080,12 +3088,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3096,12 +3102,6 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -3110,7 +3110,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T22:20:20+00:00"
+    "lastRead": "2026-12-22T22:30:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3151,7 +3151,7 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29",
-        "IMAX": "2026-12-28",
+        "IMAX": "2026-12-29",
         "MX4D": "2026-12-23"
       },
       "Renaissance Madinaty": {
