@@ -290,6 +290,9 @@
         "Mall of Egypt": [
           "Kids"
         ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
         "Renaissance San Stefano": [
           "Standard"
         ],
@@ -368,6 +371,9 @@
       "expByCinema": {
         "Mall of Egypt": [
           "Kids"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
         ]
       },
       "remote": "https://assets.voxcinemas.com/posters/P_HO00012362_1793613218305.jpg"
@@ -740,6 +746,8 @@
         "Americana Plaza Cinema"
       ],
       "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Dandy Mall",
         "Renaissance San Stefano"
       ],
       "expByCinema": {
@@ -747,6 +755,12 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
           "Standard"
         ],
         "Renaissance San Stefano": [
@@ -776,6 +790,7 @@
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
+        "Renaissance Dandy Mall",
         "Renaissance San Stefano"
       ],
       "expByCinema": {
@@ -783,6 +798,9 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
           "Standard"
         ],
         "Renaissance San Stefano": [
@@ -1033,22 +1051,30 @@
       "slug": "a-mouse-hunt-for-christmas",
       "title": "A Mouse Hunt for Christmas",
       "status": "now",
-      "poster": null,
+      "poster": "posters/a-mouse-hunt-for-christmas.jpg",
       "sources": [
-        "elc"
+        "elc",
+        "rns"
       ],
       "elcCinemas": [
         "Sun City Cinema",
         "Americana Plaza Cinema"
       ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
+      ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
           "Standard"
         ],
         "Sun City Cinema": [
           "Standard"
         ]
-      }
+      },
+      "remote": "https://rnscinemas.com/image/6b279787a50923712e020c53"
     },
     {
       "slug": "above-the-below",
