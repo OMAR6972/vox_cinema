@@ -320,8 +320,7 @@
         "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance San Stefano"
+        "Renaissance Madinaty"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -567,8 +566,7 @@
         "Americana Plaza Cinema"
       ],
       "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance San Stefano"
+        "Renaissance Madinaty"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -1334,7 +1332,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "حدوته",
+      "title": "ليله باظت خالص",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
