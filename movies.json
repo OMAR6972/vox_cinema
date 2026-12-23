@@ -115,7 +115,6 @@
           "Standard"
         ],
         "Renaissance Banha": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Dandy Mall": [
@@ -125,11 +124,9 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard",
           "VIP"
         ],
         "Renaissance San Stefano": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Semouha": [
@@ -237,14 +234,12 @@
       "expByCinema": {
         "Americana Plaza Cinema": [
           "IMAX",
-          "MX4D",
           "Standard"
         ],
         "City Centre Alexandria": [
           "Standard"
         ],
         "City Centre Almaza": [
-          "4DX",
           "GOLD",
           "IMAX"
         ],
@@ -255,12 +250,10 @@
           "Standard"
         ],
         "Mall of Egypt": [
-          "4DX",
           "GOLD",
           "Standard"
         ],
         "Premiere Point 90 Cinema": [
-          "MX4D",
           "Standard"
         ],
         "Renaissance Al Rehab": [
@@ -288,7 +281,6 @@
           "Standard"
         ],
         "Scene CFC": [
-          "4DX",
           "Premiere",
           "Standard"
         ],
@@ -369,20 +361,14 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema",
         "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty"
       ],
       "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
         "City Centre Almaza": [
-          "Kids",
           "Standard"
         ],
         "City Stars Cinema": [
@@ -395,12 +381,6 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard"
-        ],
-        "Renaissance San Stefano": [
-          "Standard"
-        ],
-        "Sun City Cinema": [
           "Standard"
         ]
       },
@@ -561,23 +541,16 @@
         "Sun City Cinema",
         "City Stars Cinema",
         "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
+        "Premiere Point 90 Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Centre Alexandria": [
           "Standard"
         ],
         "City Centre Almaza": [
           "Standard"
         ],
         "City Stars Cinema": [
-          "Standard"
-        ],
-        "Galaxy El Maadi Cinema": [
           "Standard"
         ],
         "Mall of Egypt": [
@@ -728,28 +701,14 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema"
+        "Sun City Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
         "Renaissance San Stefano"
       ],
       "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Centre Alexandria": [
-          "Standard"
-        ],
-        "City Centre Almaza": [
-          "Standard"
-        ],
         "Mall of Egypt": [
-          "Standard"
-        ],
-        "Premiere Point 90 Cinema": [
           "Standard"
         ],
         "Renaissance Madinaty": [
@@ -832,7 +791,6 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
-        "City Stars Cinema",
         "Americana Plaza Cinema"
       ],
       "rnsCinemas": [
@@ -842,13 +800,7 @@
         "Americana Plaza Cinema": [
           "Standard"
         ],
-        "City Stars Cinema": [
-          "Standard"
-        ],
         "Renaissance Madinaty": [
-          "Standard"
-        ],
-        "Renaissance San Stefano": [
           "Standard"
         ],
         "Scene CFC": [
@@ -877,9 +829,6 @@
         "Renaissance Madinaty"
       ],
       "expByCinema": {
-        "Mall of Egypt": [
-          "Kids"
-        ],
         "Premiere Point 90 Cinema": [
           "Standard"
         ],
@@ -948,21 +897,8 @@
       "status": "now",
       "poster": "posters/clayface.jpg",
       "sources": [
-        "vox",
-        "elc"
+        "vox"
       ],
-      "elcCinemas": [
-        "City Stars Cinema",
-        "Premiere Point 90 Cinema"
-      ],
-      "expByCinema": {
-        "City Stars Cinema": [
-          "Standard"
-        ],
-        "Premiere Point 90 Cinema": [
-          "Standard"
-        ]
-      },
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013587_1792992609492.jpg"
     },
     {
@@ -1182,20 +1118,12 @@
         "Scene CFC"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema"
+        "Sun City Cinema"
       ],
       "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance Dandy Mall"
+        "Renaissance Madinaty"
       ],
       "expByCinema": {
-        "City Stars Cinema": [
-          "Standard"
-        ],
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ],
         "Renaissance Madinaty": [
           "Standard"
         ],
@@ -1218,22 +1146,12 @@
         "Scene CFC"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "Americana Plaza Cinema"
+        "Sun City Cinema"
       ],
       "goneFrom": [
         "vox"
       ],
       "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ],
-        "Renaissance Semouha": [
-          "Standard"
-        ],
         "Sun City Cinema": [
           "Standard"
         ]
@@ -1280,27 +1198,6 @@
       ]
     },
     {
-      "slug": "above-the-below",
-      "title": "Above the Below",
-      "status": "now",
-      "poster": "posters/above-the-below.jpg",
-      "sources": [
-        "elc"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema"
-      ],
-      "goneFrom": [
-        "vox"
-      ],
-      "expByCinema": {
-        "Sun City Cinema": [
-          "Standard"
-        ]
-      },
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013871_1796813479868.jpg"
-    },
-    {
       "slug": "al-deif-rakam-11",
       "title": "Al Deif Rakam 11",
       "status": "now",
@@ -1338,14 +1235,10 @@
         "elc"
       ],
       "elcCinemas": [
-        "City Stars Cinema",
-        "Galaxy El Maadi Cinema"
+        "City Stars Cinema"
       ],
       "expByCinema": {
         "City Stars Cinema": [
-          "Standard"
-        ],
-        "Galaxy El Maadi Cinema": [
           "Standard"
         ]
       }
