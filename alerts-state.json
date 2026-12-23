@@ -2555,7 +2555,8 @@
         "elc:point90:2026-12-29:1215:standard:avengers-doomsday": "2026-12-29",
         "elc:point90:2026-12-29:1305:standard:avengers-doomsday": "2026-12-29",
         "elc:point90:2026-12-29:1410:standard:avengers-doomsday": "2026-12-29",
-        "elc:point90:2026-12-29:1515:standard:avengers-doomsday": "2026-12-29"
+        "elc:point90:2026-12-29:1515:standard:avengers-doomsday": "2026-12-29",
+        "0028-568445": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -3294,7 +3295,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T09:10:19+00:00"
+    "lastRead": "2026-12-23T09:20:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3424,6 +3425,12 @@
           "san-stefano"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -3431,21 +3438,15 @@
           "dandy"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3483,18 +3484,18 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
         ]
       },
       "grin": {
@@ -3505,7 +3506,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T09:00:22+00:00"
+    "lastRead": "2026-12-23T09:20:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
