@@ -3537,102 +3537,13 @@
     "pa8d94c": 930425762
   },
   "roundup": {
-    "dates": [
-      "2026-12-25",
-      "2026-12-26",
-      "2026-12-27",
-      "2026-12-28",
-      "2026-12-30"
-    ],
-    "weekMovies": [
-      {
-        "slug": "avengers-doomsday-infinity-vision",
-        "title": "Avengers: Doomsday (Infinity Vision)"
-      },
-      {
-        "slug": "dune-part-three",
-        "title": "Dune: Part Three"
-      },
-      {
-        "slug": "hadoota-arabic",
-        "title": "Hadoota"
-      },
-      {
-        "slug": "hexed",
-        "title": "Hexed"
-      },
-      {
-        "slug": "jumanji-open-world",
-        "title": "Jumanji: Open World"
-      },
-      {
-        "slug": "lela-bazit-khalis-arabic",
-        "title": "Lela Bazit Khalis"
-      },
-      {
-        "slug": "matloub-3a2eleyain-arabic",
-        "title": "Matloub 3a2eleyain"
-      },
-      {
-        "slug": "wala-kan-ala-el-bal-arabic",
-        "title": "Wala Kan Ala El-Bal"
-      }
-    ],
-    "newMovies": [
-      {
-        "slug": "guest-no-11",
-        "title": "Guest 11",
-        "firstDate": null,
-        "experiences": [],
-        "source": "Scene District 5"
-      },
-      {
-        "slug": "jumanji-open-world",
-        "title": "Jumanji: Open World",
-        "firstDate": "2026-12-24",
-        "experiences": [
-          "Standard",
-          "GOLD",
-          "4DX"
-        ]
-      },
-      {
-        "slug": "the-angry-birds-movie-3",
-        "title": "The Angry Birds Movie 3",
-        "firstDate": "2026-12-25",
-        "experiences": [
-          "Kids"
-        ]
-      },
-      {
-        "slug": "the-angry-birds-movie-3-arabic",
-        "title": "The Angry Birds Movie 3",
-        "firstDate": "2026-12-25",
-        "experiences": [
-          "Standard"
-        ]
-      }
-    ],
-    "coming": [
-      {
-        "slug": "a-mouse-hunt-for-christmas",
-        "title": "A Mouse Hunt For Christmas",
-        "release": "24 December 2026"
-      },
-      {
-        "slug": "artificial-preview-screening",
-        "title": "Artificial: Preview Screening",
-        "release": "25 December 2027"
-      },
-      {
-        "slug": "artificial",
-        "title": "Artificial",
-        "release": "07 January 2027"
-      }
-    ]
+    "dates": [],
+    "weekMovies": [],
+    "newMovies": [],
+    "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-22"
+    "lastSentDate": "2026-12-23"
   },
   "offset": 601724010,
   "failures": 0,
@@ -4311,7 +4222,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T15:50:20+00:00"
+    "lastRead": "2026-12-23T16:00:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4434,11 +4345,10 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
-          "madinaty",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -4448,20 +4358,21 @@
           "dandy"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -4477,6 +4388,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4488,14 +4407,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4519,7 +4430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T15:40:23+00:00"
+    "lastRead": "2026-12-23T16:00:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
