@@ -432,6 +432,11 @@
       "release": "07 January 2027"
     },
     {
+      "slug": "artificial",
+      "title": "Artificial",
+      "release": "07 January 2027"
+    },
+    {
       "slug": "children-of-blood-and-bone",
       "title": "Children of Blood and Bone",
       "release": "14 January 2027"
@@ -3387,6 +3392,11 @@
         "slug": "artificial-preview-screening",
         "title": "Artificial: Preview Screening",
         "release": "25 December 2027"
+      },
+      {
+        "slug": "artificial",
+        "title": "Artificial",
+        "release": "07 January 2027"
       }
     ]
   },
@@ -3515,7 +3525,7 @@
     "bury-the-devil": "https://assets.voxcinemas.com/posters/P_HO00013945_1796797630719.jpg",
     "river": "https://assets.voxcinemas.com/posters/P_HO00013832_1797310426196.jpg",
     "sonic-the-hedgehog-4": "https://assets.voxcinemas.com/posters/P_HO00013956_1797404656988.jpg",
-    "artificial": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg",
+    "artificial": "/assets/images/placeholder-poster.webp",
     "visitation": "https://assets.voxcinemas.com/posters/P_HO00013971_1797498183729.jpg",
     "double-oh-7-arabic": "/assets/images/placeholder-poster.webp",
     "the-angry-birds-movie-3-arabic": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg",
@@ -4070,7 +4080,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T12:40:19+00:00"
+    "lastRead": "2026-12-23T12:50:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4200,10 +4210,11 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy"
         ]
       },
       "the-cat-in-the-hat": {
@@ -4212,11 +4223,10 @@
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
-          "madinaty",
-          "dandy"
+          "madinaty"
         ]
       },
       "ebenezer": {
@@ -4236,6 +4246,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4247,14 +4265,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -4279,7 +4289,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T12:40:19+00:00"
+    "lastRead": "2026-12-23T12:50:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
