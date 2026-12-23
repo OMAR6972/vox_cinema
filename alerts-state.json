@@ -2401,7 +2401,18 @@
         "scene:district5:2026-12-30:1290:premiere:avengers-doomsday": "2026-12-30",
         "scene:district5:2026-12-30:1380:standard-deluxe:avengers-doomsday": "2026-12-30",
         "scene:district5:2026-12-30:1440:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1455:premiere:avengers-doomsday": "2026-12-30"
+        "scene:district5:2026-12-30:1455:premiere:avengers-doomsday": "2026-12-30",
+        "elc:sun-city:2026-12-30:585:standard:avengers-doomsday": "2026-12-30",
+        "elc:sun-city-vip:2026-12-30:585:vip:avengers-doomsday": "2026-12-30",
+        "elc:sun-city:2026-12-30:765:standard:avengers-doomsday": "2026-12-30",
+        "elc:sun-city-vip:2026-12-30:780:vip:avengers-doomsday": "2026-12-30",
+        "elc:sun-city:2026-12-30:945:standard:avengers-doomsday": "2026-12-30",
+        "elc:sun-city-vip:2026-12-30:945:vip:avengers-doomsday": "2026-12-30",
+        "elc:sun-city:2026-12-30:1125:standard:avengers-doomsday": "2026-12-30",
+        "elc:sun-city-vip:2026-12-30:1125:vip:avengers-doomsday": "2026-12-30",
+        "elc:sun-city:2026-12-30:1185:standard:avengers-doomsday": "2026-12-30",
+        "elc:sun-city:2026-12-30:1305:standard:avengers-doomsday": "2026-12-30",
+        "elc:sun-city-vip:2026-12-30:1305:vip:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3555,92 +3566,6 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "avengers-doomsday": {
-        "title": "Avengers: Doomsday",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars",
-          "americana",
-          "americana-mx4d",
-          "point90",
-          "point90-mx4d",
-          "galaxy-maadi",
-          "galaxy-maadi-vip"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "galaxy-maadi"
-        ]
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "americana"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars",
-          "americana",
-          "americana-imax",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "grin": {
-        "title": "Grin",
-        "theaters": [
-          "sun-city"
-        ]
-      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
         "theaters": [
@@ -3661,11 +3586,46 @@
           "galaxy-maadi"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "avengers-doomsday": {
+        "title": "Avengers: Doomsday",
         "theaters": [
           "sun-city",
-          "americana"
+          "sun-city-vip",
+          "city-stars",
+          "americana",
+          "americana-mx4d",
+          "point90",
+          "point90-mx4d",
+          "galaxy-maadi",
+          "galaxy-maadi-vip"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars",
+          "americana",
+          "americana-imax",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "jumanji-open-world": {
@@ -3678,6 +3638,51 @@
           "galaxy-maadi"
         ]
       },
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "americana"
+        ]
+      },
+      "crypto-arabic": {
+        "title": "Crypto",
+        "theaters": [
+          "sun-city",
+          "city-stars"
+        ]
+      },
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "galaxy-maadi"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "theaters": [
+          "sun-city",
+          "americana"
+        ]
+      },
+      "grin": {
+        "title": "Grin",
+        "theaters": [
+          "sun-city"
+        ]
+      },
       "al-deif-rakam-11": {
         "title": "Al Deif Rakam 11",
         "theaters": [
@@ -3685,6 +3690,12 @@
           "city-stars",
           "americana",
           "point90"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "theaters": [
+          "sun-city"
         ]
       },
       "matloub-aaeleyan": {
@@ -3708,24 +3719,24 @@
       }
     },
     "buttons": {
-      "sun-city|avengers-doomsday": true,
-      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
-      "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|crypto-arabic": false,
-      "sun-city|ebenezer": false,
-      "sun-city|dune-part-three": true,
-      "sun-city|lela-bazit-khalis-arabic": true,
-      "sun-city|bury-the-devil": false,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|grin": false,
       "sun-city|the-angry-birds-movie-3-arabic": false,
       "sun-city|king-hindi": true,
-      "sun-city|a-mouse-hunt-for-christmas": false,
+      "sun-city|avengers-doomsday": true,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|bury-the-devil": false,
+      "sun-city|dune-part-three": false,
       "sun-city|jumanji-open-world": true,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|ebenezer": false,
+      "sun-city|crypto-arabic": false,
+      "sun-city|wala-kan-ala-el-bal-arabic": false,
+      "sun-city|a-mouse-hunt-for-christmas": false,
+      "sun-city|grin": false,
       "sun-city|al-deif-rakam-11": false,
+      "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city-vip|avengers-doomsday": true,
-      "sun-city-vip|dune-part-three": true,
       "sun-city-vip|jumanji-open-world": true,
+      "sun-city-vip|dune-part-three": true,
       "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|avengers-doomsday": false,
       "city-stars|dune-part-three": false,
@@ -3782,7 +3793,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T23:20:22+00:00"
+    "lastRead": "2026-12-23T23:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3889,8 +3900,8 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3902,8 +3913,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -3936,6 +3947,26 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -3949,28 +3980,8 @@
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3988,7 +3999,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T23:20:22+00:00"
+    "lastRead": "2026-12-23T23:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4019,8 +4030,8 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2026-12-29",
-        "VIP": "2026-12-29"
+        "Standard": "2026-12-30",
+        "VIP": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4080,7 +4091,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4103,7 +4114,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4140,7 +4151,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4173,8 +4184,8 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2026-12-29",
-        "VIP": "2026-12-29"
+        "Standard": "2026-12-30",
+        "VIP": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4228,7 +4239,7 @@
     },
     "the-hunger-games-sunrise-on-the-reaping": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-30"
@@ -4242,7 +4253,7 @@
     },
     "bury-the-devil": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -4250,7 +4261,7 @@
     },
     "ebenezer": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29"
@@ -4264,7 +4275,7 @@
     },
     "crypto-arabic": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4272,7 +4283,7 @@
     },
     "grin": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "matloub-aaeleyan": {
@@ -4290,7 +4301,7 @@
     },
     "king-hindi": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4349,7 +4360,7 @@
     },
     "a-mouse-hunt-for-christmas": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29"
@@ -4363,8 +4374,8 @@
     },
     "jumanji-open-world": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29",
-        "VIP": "2026-12-29"
+        "Standard": "2026-12-30",
+        "VIP": "2026-12-30"
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29"
@@ -4418,7 +4429,7 @@
     },
     "al-deif-rakam-11": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -4501,7 +4512,7 @@
     },
     "the-angry-birds-movie-3-arabic": {
       "Sun City Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
