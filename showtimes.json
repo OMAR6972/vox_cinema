@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T00:23:06+00:00",
+  "updated": "2026-12-23T01:26:22+00:00",
   "movies": [
     {
       "slug": "avengers-doomsday",
@@ -7010,7 +7010,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1edc5d99290000db006f8a",
+      "u": "https://rnscinemas.com/en/booking/6b1edbc299290000db006f2f",
       "p": [
         110
       ]
@@ -7023,7 +7023,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1edbc299290000db006f2f",
+      "u": "https://rnscinemas.com/en/booking/6b1edc5d99290000db006f8a",
       "p": [
         110
       ]
@@ -11309,7 +11309,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 705,
-      "a": 0,
+      "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-276979",
       "p": [
         350
@@ -11361,7 +11361,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 1155,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-276981",
       "p": [
         350
@@ -11734,7 +11734,7 @@
       "h": "vox",
       "e": "Standard",
       "t": 1125,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-276796",
       "p": [
         200,
@@ -12639,7 +12639,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 615,
-      "a": 0,
+      "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-574343",
       "p": [
         280
@@ -12665,7 +12665,7 @@
       "h": "vox",
       "e": "MAX",
       "t": 720,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-568213",
       "p": [
         220,
@@ -12679,7 +12679,7 @@
       "h": "vox",
       "e": "MAX",
       "t": 945,
-      "a": 0,
+      "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-568214",
       "p": [
         220,
@@ -12735,7 +12735,7 @@
       "h": "vox",
       "e": "Standard",
       "t": 855,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-568434",
       "p": [
         200,
@@ -17683,7 +17683,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005334",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005412",
       "p": [
         80
       ]
@@ -17696,20 +17696,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005412",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-24",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005335",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005334",
       "p": [
         80
       ]
@@ -17733,9 +17720,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005336",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005335",
       "p": [
         80
       ]
@@ -17759,9 +17746,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005337",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005336",
       "p": [
         80
       ]
@@ -17785,9 +17772,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005339",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005337",
       "p": [
         80
       ]
@@ -17811,9 +17798,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005338",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005339",
       "p": [
         80
       ]
@@ -17827,6 +17814,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005416",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-24",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005338",
       "p": [
         80
       ]
@@ -19187,7 +19187,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004913",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00d1155000093004942",
       "p": [
         150,
         180,
@@ -19203,7 +19203,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00d1155000093004942",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004913",
       "p": [
         150,
         180,
@@ -19235,7 +19235,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004914",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004943",
       "p": [
         150,
         180,
@@ -19251,7 +19251,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004943",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004914",
       "p": [
         150,
         180,
@@ -19283,7 +19283,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004915",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004944",
       "p": [
         150,
         180,
@@ -19299,7 +19299,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004944",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004915",
       "p": [
         150,
         180,
@@ -19347,7 +19347,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004916",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004945",
       "p": [
         150,
         180,
@@ -19363,7 +19363,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004945",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004916",
       "p": [
         150,
         180,
@@ -19395,7 +19395,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004917",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004946",
       "p": [
         150,
         180,
@@ -19411,7 +19411,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004946",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004917",
       "p": [
         150,
         180,
@@ -19443,7 +19443,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004918",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004947",
       "p": [
         150,
         180,
@@ -19459,7 +19459,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004947",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004918",
       "p": [
         150,
         180,
@@ -21249,6 +21249,45 @@
       "d": "2026-12-24",
       "c": "Scene CFC",
       "h": "scene",
+      "e": "4DX",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=1%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fce",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=4%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fcf",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1290,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=9%3A30+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd0",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
       "e": "Premiere",
       "t": 630,
       "a": 1,
@@ -21385,6 +21424,136 @@
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=12%3A00+AM&format=ScreenX&hall=ScreenX&event=6b259a766b389ff387143784",
       "p": [
         250
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=11%3A00+AM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173011",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 720,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=12%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fe9",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 840,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=2%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173012",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=3%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fea",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=5%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173013",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1080,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=6%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172feb",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=8%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173014",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1260,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fec",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1380,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173015",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-24&time=12%3A00+AM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fe8",
+      "p": [
+        200
       ]
     },
     {
@@ -21596,6 +21765,279 @@
       ]
     },
     {
+      "m": "guest-no-11",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1170,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-24&time=7%3A30+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f7b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-24&time=10%3A00+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f7a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-24&time=12%3A30+AM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f7c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 930,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=3%3A30+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717306a",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1065,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=5%3A45+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717306c",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=8%3A00+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173068",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=10%3A15+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173069",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=12%3A30+AM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717306b",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717303d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=1%3A15+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173041",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=4%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717303e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=7%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717303f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=10%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173040",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-24&time=12%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173042",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f4b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-24&time=1%3A00+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f4c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-24&time=3%3A15+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f4d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-24&time=5%3A30+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f4e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-24&time=10%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fb4",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-24&time=7%3A00+PM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fb5",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-24&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fb6",
+      "p": [
+        300
+      ]
+    },
+    {
       "m": "jumanji-open-world",
       "d": "2026-12-24",
       "c": "Scene CFC",
@@ -21765,6 +22207,97 @@
       ]
     },
     {
+      "m": "king-hindi",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-24&time=8%3A00+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f3c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-24&time=11%3A45+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f3d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ecf",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-24&time=1%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ed0",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-24&time=8%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ed1",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-24&time=10%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ed3",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-24&time=12%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ed5",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3",
       "d": "2026-12-24",
       "c": "Scene CFC",
@@ -21825,6 +22358,175 @@
       "t": 900,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-24&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e6f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f0b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-24&time=1%3A00+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f0c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-24&time=3%3A15+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f0d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-24&time=5%3A30+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f0e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f90",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 825,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-24&time=1%3A45+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f94",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1035,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-24&time=5%3A15+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f92",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1230,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-24&time=8%3A30+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f93",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e87",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-24&time=1%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e88",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-24&time=3%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12d46b389ff387172ebc",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-24&time=5%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12d46b389ff387172ebd",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-24&time=7%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12df6b389ff387172ec2",
       "p": [
         200
       ]
@@ -24075,7 +24777,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 1125,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-282114",
       "p": [
         350
@@ -24227,7 +24929,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 690,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281818",
       "p": [
         280
@@ -24240,7 +24942,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 1110,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281819",
       "p": [
         280
@@ -24253,7 +24955,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 1335,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281820",
       "p": [
         280
@@ -28868,7 +29570,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005418",
       "p": [
         80
       ]
@@ -28881,20 +29583,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005418",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533a",
       "p": [
         80
       ]
@@ -28918,9 +29607,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533b",
       "p": [
         80
       ]
@@ -28944,9 +29633,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533c",
       "p": [
         80
       ]
@@ -28970,9 +29659,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533f",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533d",
       "p": [
         80
       ]
@@ -28996,9 +29685,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533e",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533f",
       "p": [
         80
       ]
@@ -29012,6 +29701,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541c",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-25",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533e",
       "p": [
         80
       ]
@@ -30372,7 +31074,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004919",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004948",
       "p": [
         150,
         180,
@@ -30388,7 +31090,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004948",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004919",
       "p": [
         150,
         180,
@@ -30420,7 +31122,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004949",
       "p": [
         150,
         180,
@@ -30436,7 +31138,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004949",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491a",
       "p": [
         150,
         180,
@@ -30468,7 +31170,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494a",
       "p": [
         150,
         180,
@@ -30484,7 +31186,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494a",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491b",
       "p": [
         150,
         180,
@@ -30532,7 +31234,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494b",
       "p": [
         150,
         180,
@@ -30548,7 +31250,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494b",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491c",
       "p": [
         150,
         180,
@@ -30580,7 +31282,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494c",
       "p": [
         150,
         180,
@@ -30596,7 +31298,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494c",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491d",
       "p": [
         150,
         180,
@@ -30628,7 +31330,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491e",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494d",
       "p": [
         150,
         180,
@@ -30644,7 +31346,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494d",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491e",
       "p": [
         150,
         180,
@@ -31880,7 +32582,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5af",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a616",
       "p": [
         110
       ]
@@ -31893,7 +32595,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a616",
+      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5af",
       "p": [
         110
       ]
@@ -32036,7 +32738,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5b1",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a618",
       "p": [
         110
       ]
@@ -32049,7 +32751,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a618",
+      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5b1",
       "p": [
         110
       ]
@@ -32434,6 +33136,45 @@
       "d": "2026-12-25",
       "c": "Scene CFC",
       "h": "scene",
+      "e": "4DX",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=1%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd1",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=4%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd2",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1290,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=9%3A30+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd3",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
       "e": "Premiere",
       "t": 630,
       "a": 1,
@@ -32570,6 +33311,136 @@
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=12%3A00+AM&format=ScreenX&hall=ScreenX&event=6b259a766b389ff387143789",
       "p": [
         250
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=11%3A00+AM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173016",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 720,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=12%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fee",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 840,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=2%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173017",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=3%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fef",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=5%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173018",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1080,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=6%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff0",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=8%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173019",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1260,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff1",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1380,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717301a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=12%3A00+AM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fed",
+      "p": [
+        200
       ]
     },
     {
@@ -32781,6 +33652,279 @@
       ]
     },
     {
+      "m": "guest-no-11",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1170,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-25&time=7%3A30+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f7e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-25&time=10%3A00+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f7d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-25&time=12%3A30+AM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f7f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 930,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=3%3A30+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717306f",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1065,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=5%3A45+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173071",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=8%3A00+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717306d",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=10%3A15+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717306e",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=12%3A30+AM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173070",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173043",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=1%3A15+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173047",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=4%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173044",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=7%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173045",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=10%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173046",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=12%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173048",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f4f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-25&time=1%3A00+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f50",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-25&time=3%3A15+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f51",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-25&time=5%3A30+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f52",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=10%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fb7",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=7%3A00+PM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fb8",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fb9",
+      "p": [
+        300
+      ]
+    },
+    {
       "m": "jumanji-open-world",
       "d": "2026-12-25",
       "c": "Scene CFC",
@@ -32950,6 +34094,97 @@
       ]
     },
     {
+      "m": "king-hindi",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-25&time=8%3A00+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f3e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-25&time=11%3A45+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f3f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ed6",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-25&time=1%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ed7",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-25&time=8%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ed8",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-25&time=10%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172eda",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-25&time=12%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172edc",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3",
       "d": "2026-12-25",
       "c": "Scene CFC",
@@ -33010,6 +34245,175 @@
       "t": 900,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-25&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e71",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f0f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-25&time=1%3A00+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f10",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-25&time=3%3A15+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f11",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-25&time=5%3A30+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f12",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f95",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 825,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-25&time=1%3A45+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f99",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1035,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-25&time=5%3A15+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f97",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1230,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-25&time=8%3A30+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f98",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e8e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-25&time=1%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e8f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-25&time=3%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12d46b389ff387172ebe",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-25&time=5%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12d56b389ff387172ebf",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-25&time=7%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12df6b389ff387172ec3",
       "p": [
         200
       ]
@@ -42965,6 +44369,45 @@
       "d": "2026-12-26",
       "c": "Scene CFC",
       "h": "scene",
+      "e": "4DX",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=1%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd4",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=4%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd5",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1290,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=9%3A30+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd6",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
       "e": "Premiere",
       "t": 630,
       "a": 1,
@@ -43101,6 +44544,136 @@
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=12%3A00+AM&format=ScreenX&hall=ScreenX&event=6b259a766b389ff38714378e",
       "p": [
         250
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=11%3A00+AM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717301b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 720,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=12%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff3",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 840,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=2%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717301c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=3%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff4",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=5%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717301d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1080,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=6%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff5",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=8%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717301e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1260,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff6",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1380,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717301f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-26&time=12%3A00+AM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff2",
+      "p": [
+        200
       ]
     },
     {
@@ -43312,6 +44885,279 @@
       ]
     },
     {
+      "m": "guest-no-11",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1170,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-26&time=7%3A30+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f81",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-26&time=10%3A00+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f80",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-26&time=12%3A30+AM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f82",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 930,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=3%3A30+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173074",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1065,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=5%3A45+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173076",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=8%3A00+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173072",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=10%3A15+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173073",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=12%3A30+AM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173075",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173049",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=1%3A15+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717304d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=4%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717304a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=7%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717304b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=10%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717304c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-26&time=12%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717304e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f53",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-26&time=1%3A00+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f54",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-26&time=3%3A15+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f55",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-26&time=5%3A30+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f56",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-26&time=10%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fba",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-26&time=7%3A00+PM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fbb",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-26&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fbc",
+      "p": [
+        300
+      ]
+    },
+    {
       "m": "jumanji-open-world",
       "d": "2026-12-26",
       "c": "Scene CFC",
@@ -43481,6 +45327,97 @@
       ]
     },
     {
+      "m": "king-hindi",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-26&time=8%3A00+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f40",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-26&time=11%3A45+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f41",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172edd",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-26&time=1%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ede",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-26&time=8%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172edf",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-26&time=10%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee1",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-26&time=12%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee3",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3",
       "d": "2026-12-26",
       "c": "Scene CFC",
@@ -43541,6 +45478,175 @@
       "t": 900,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-26&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e73",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f13",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-26&time=1%3A00+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f14",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-26&time=3%3A15+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f15",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-26&time=5%3A30+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f16",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f9a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 825,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-26&time=1%3A45+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f9e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1035,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-26&time=5%3A15+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f9c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1230,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-26&time=8%3A30+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f9d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e95",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-26&time=1%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e96",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-26&time=3%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12d56b389ff387172ec0",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-26&time=5%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12d56b389ff387172ec1",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-26&time=7%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12df6b389ff387172ec4",
       "p": [
         200
       ]
@@ -51182,7 +53288,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004926",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004954",
       "p": [
         150,
         180,
@@ -51198,7 +53304,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004954",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004926",
       "p": [
         150,
         180,
@@ -51230,7 +53336,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004927",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004955",
       "p": [
         150,
         180,
@@ -51246,7 +53352,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004955",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004927",
       "p": [
         150,
         180,
@@ -51278,7 +53384,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004928",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004956",
       "p": [
         150,
         180,
@@ -51294,7 +53400,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004956",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004928",
       "p": [
         150,
         180,
@@ -51342,7 +53448,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004929",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004957",
       "p": [
         150,
         180,
@@ -51358,7 +53464,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004957",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004929",
       "p": [
         150,
         180,
@@ -51390,7 +53496,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004958",
       "p": [
         150,
         180,
@@ -51406,7 +53512,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004958",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492a",
       "p": [
         150,
         180,
@@ -51438,7 +53544,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004959",
       "p": [
         150,
         180,
@@ -51454,7 +53560,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004959",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492b",
       "p": [
         150,
         180,
@@ -53132,6 +55238,45 @@
       "d": "2026-12-27",
       "c": "Scene CFC",
       "h": "scene",
+      "e": "4DX",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=1%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd7",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=4%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd8",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1290,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=9%3A30+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fd9",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
       "e": "Premiere",
       "t": 630,
       "a": 1,
@@ -53268,6 +55413,136 @@
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=12%3A00+AM&format=ScreenX&hall=ScreenX&event=6b259a766b389ff387143793",
       "p": [
         250
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=11%3A00+AM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173020",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 720,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=12%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff8",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 840,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=2%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173021",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=3%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff9",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=5%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173022",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1080,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=6%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ffa",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=8%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173023",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1260,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ffb",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1380,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173024",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-27&time=12%3A00+AM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff7",
+      "p": [
+        200
       ]
     },
     {
@@ -53596,6 +55871,279 @@
       ]
     },
     {
+      "m": "guest-no-11",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1170,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-27&time=7%3A30+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f84",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-27&time=10%3A00+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f83",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-27&time=12%3A30+AM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f85",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 930,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=3%3A30+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173079",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1065,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=5%3A45+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717307b",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=8%3A00+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173077",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=10%3A15+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173078",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=12%3A30+AM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717307a",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff38717304f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=1%3A15+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173053",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=4%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173050",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=7%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173051",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=10%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a66b389ff387173052",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-27&time=12%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff387173054",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f57",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-27&time=1%3A00+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f58",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-27&time=3%3A15+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f59",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-27&time=5%3A30+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f5a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-27&time=10%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fbd",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-27&time=7%3A00+PM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fbe",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-27&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fbf",
+      "p": [
+        300
+      ]
+    },
+    {
       "m": "jumanji-open-world",
       "d": "2026-12-27",
       "c": "Scene CFC",
@@ -53765,6 +56313,123 @@
       ]
     },
     {
+      "m": "king-hindi",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-27&time=8%3A00+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f42",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-27&time=11%3A45+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f43",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee4",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-27&time=1%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee5",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-27&time=3%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee7",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-27&time=5%3A30+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee9",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-27&time=8%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee6",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-27&time=10%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ee8",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-27&time=12%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172eea",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3",
       "d": "2026-12-27",
       "c": "Scene CFC",
@@ -53825,6 +56490,175 @@
       "t": 900,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-27&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e75",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f17",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-27&time=1%3A00+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f18",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-27&time=3%3A15+PM&format=Standard&hall=Screen+9&event=6b2b134b6b389ff387172f19",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-27&time=5%3A30+PM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f1a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172f9f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 825,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-27&time=1%3A45+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa3",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1035,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-27&time=5%3A15+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa1",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1230,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-27&time=8%3A30+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa2",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-27&time=12%3A00+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa0",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e9c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-27&time=1%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e9d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-27&time=3%3A15+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172e9f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-27&time=5%3A30+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea1",
       "p": [
         200
       ]
@@ -62876,7 +65710,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5c4",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a62b",
       "p": [
         110
       ]
@@ -62889,7 +65723,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a62b",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5c4",
       "p": [
         110
       ]
@@ -63032,7 +65866,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5c6",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a62d",
       "p": [
         110
       ]
@@ -63045,7 +65879,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a62d",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5c6",
       "p": [
         110
       ]
@@ -63416,6 +66250,45 @@
       "d": "2026-12-28",
       "c": "Scene CFC",
       "h": "scene",
+      "e": "4DX",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=1%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fda",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=4%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fdb",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1290,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=9%3A30+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fdc",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
       "e": "Premiere",
       "t": 630,
       "a": 1,
@@ -63552,6 +66425,136 @@
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=12%3A00+AM&format=ScreenX&hall=ScreenX&event=6b259a766b389ff387143798",
       "p": [
         250
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=11%3A00+AM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173025",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 720,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=12%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ffd",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 840,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=2%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173026",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=3%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ffe",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=5%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173027",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1080,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=6%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172fff",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=8%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173028",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1260,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173000",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1380,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173029",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-28&time=12%3A00+AM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ffc",
+      "p": [
+        200
       ]
     },
     {
@@ -63880,6 +66883,279 @@
       ]
     },
     {
+      "m": "guest-no-11",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1170,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-28&time=7%3A30+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f87",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-28&time=10%3A00+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f86",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-28&time=12%3A30+AM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f88",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 930,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=3%3A30+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717307e",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1065,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=5%3A45+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173080",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=8%3A00+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717307c",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=10%3A15+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717307d",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=12%3A30+AM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717307f",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff387173055",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=1%3A15+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff387173059",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=4%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff387173056",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=7%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff387173057",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=10%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff387173058",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-28&time=12%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff38717305a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f5b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-28&time=1%3A00+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f5c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-28&time=3%3A15+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f5d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-28&time=5%3A30+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f5e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-28&time=10%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc0",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-28&time=7%3A00+PM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc1",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-28&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc2",
+      "p": [
+        300
+      ]
+    },
+    {
       "m": "jumanji-open-world",
       "d": "2026-12-28",
       "c": "Scene CFC",
@@ -64049,6 +67325,123 @@
       ]
     },
     {
+      "m": "king-hindi",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-28&time=8%3A00+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f44",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-28&time=11%3A45+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f45",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172eeb",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-28&time=1%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172eec",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-28&time=3%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172eee",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-28&time=5%3A30+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef0",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-28&time=8%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172eed",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-28&time=10%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172eef",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-28&time=12%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef1",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3",
       "d": "2026-12-28",
       "c": "Scene CFC",
@@ -64109,6 +67502,214 @@
       "t": 900,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-28&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e77",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f1b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-28&time=1%3A00+PM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f1c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-28&time=3%3A15+PM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f1d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-28&time=5%3A30+PM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f1e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa4",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 825,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-28&time=1%3A45+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa8",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1035,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-28&time=5%3A15+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa6",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1230,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-28&time=8%3A30+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa7",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-28&time=12%3A00+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa5",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea3",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-28&time=1%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea4",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-28&time=3%3A15+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea6",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-28&time=5%3A30+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea8",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-28&time=8%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea5",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-28&time=10%3A15+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea7",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-28&time=12%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ea9",
       "p": [
         200
       ]
@@ -69767,7 +73368,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
       "p": [
         80
       ]
@@ -69780,20 +73381,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
       "p": [
         80
       ]
@@ -69817,9 +73405,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
       "p": [
         80
       ]
@@ -69843,9 +73431,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
       "p": [
         80
       ]
@@ -69869,9 +73457,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
       "p": [
         80
       ]
@@ -69895,9 +73483,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
       "p": [
         80
       ]
@@ -69911,6 +73499,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005434",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-29",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
       "p": [
         80
       ]
@@ -73141,6 +76742,45 @@
       "d": "2026-12-29",
       "c": "Scene CFC",
       "h": "scene",
+      "e": "4DX",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=1%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fdd",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=4%3A00+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fde",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1290,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=9%3A30+PM&format=4DX&hall=4DX&event=6b2b14566b389ff387172fdf",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
       "e": "Premiere",
       "t": 630,
       "a": 1,
@@ -73277,6 +76917,136 @@
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=12%3A00+AM&format=ScreenX&hall=ScreenX&event=6b259a766b389ff38714379d",
       "p": [
         250
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=11%3A00+AM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717302a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 720,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=12%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173002",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 840,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=2%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717302b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=3%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173003",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=5%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717302c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1080,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=6%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173004",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=8%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717302d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1260,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173005",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1380,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717302e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-29&time=12%3A00+AM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173001",
+      "p": [
+        200
       ]
     },
     {
@@ -73605,6 +77375,279 @@
       ]
     },
     {
+      "m": "guest-no-11",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1170,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-29&time=7%3A30+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f8a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-29&time=10%3A00+PM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f89",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "guest-no-11",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+10&event=6b2b140c6b389ff387172f8b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 930,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=3%3A30+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173083",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1065,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=5%3A45+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173085",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=8%3A00+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173081",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=10%3A15+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173082",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Premiere",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=12%3A30+AM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173084",
+      "p": [
+        400
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff38717305b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=1%3A15+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff38717305f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=4%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff38717305c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=7%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff38717305d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=10%3A00+PM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff38717305e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+16&event=6b2b14a76b389ff387173060",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f5f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-29&time=1%3A00+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f60",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-29&time=3%3A15+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f61",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hexed",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hexed.html?day=2026-12-29&time=5%3A30+PM&format=Standard&hall=Screen+10&event=6b2b13c66b389ff387172f62",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-29&time=10%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc3",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-29&time=7%3A00+PM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc4",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-29&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc5",
+      "p": [
+        300
+      ]
+    },
+    {
       "m": "jumanji-open-world",
       "d": "2026-12-29",
       "c": "Scene CFC",
@@ -73774,6 +77817,123 @@
       ]
     },
     {
+      "m": "king-hindi",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-29&time=8%3A00+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f46",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html?day=2026-12-29&time=11%3A45+PM&format=Standard&hall=Screen+9&event=6b2b135e6b389ff387172f47",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef2",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-29&time=1%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef3",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-29&time=3%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef5",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-29&time=5%3A30+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef7",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-29&time=8%3A00+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef4",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-29&time=10%3A15+PM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef6",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "matloub-aelyan",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+7&event=6b2b13106b389ff387172ef8",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3",
       "d": "2026-12-29",
       "c": "Scene CFC",
@@ -73834,6 +77994,214 @@
       "t": 900,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-29&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e79",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f1f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-29&time=1%3A00+PM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f20",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-29&time=3%3A15+PM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f21",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-cat-in-the-hat-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html?day=2026-12-29&time=5%3A30+PM&format=Standard&hall=Screen+9&event=6b2b134c6b389ff387172f22",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fa9",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 825,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-29&time=1%3A45+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fad",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1035,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-29&time=5%3A15+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fab",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1230,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-29&time=8%3A30+PM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172fac",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-hunger-games-sunrise-on-the-reaping.html?day=2026-12-29&time=12%3A00+AM&format=Standard&hall=Screen+11&event=6b2b14266b389ff387172faa",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172eaa",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=1%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172eab",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=3%3A15+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172ead",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=5%3A30+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172eaf",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=8%3A00+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172eac",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=10%3A15+PM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172eae",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "wala-kan-ala-albal",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172eb0",
       "p": [
         200
       ]
@@ -74832,6 +79200,201 @@
       "p": [
         200,
         230
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 585,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "dune-part-three",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "dune-part-three",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "dune-part-three",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "dune-part-three",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "dune-part-three",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-29",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "p": [
+        220
       ]
     },
     {
@@ -75868,7 +80431,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
       "p": [
         80
       ]
@@ -75881,7 +80444,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
       "p": [
         80
       ]
@@ -75907,7 +80470,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
       "p": [
         80
       ]
@@ -75920,7 +80483,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
       "p": [
         80
       ]
@@ -75946,7 +80509,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
       "p": [
         80
       ]
@@ -75959,7 +80522,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
       "p": [
         80
       ]
@@ -75985,7 +80548,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
       "p": [
         80
       ]
@@ -75998,7 +80561,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
       "p": [
         80
       ]
@@ -76024,7 +80587,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
       "p": [
         80
       ]
@@ -76037,7 +80600,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
       "p": [
         80
       ]
@@ -76063,7 +80626,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
       "p": [
         80
       ]
@@ -76076,7 +80639,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
       "p": [
         80
       ]
@@ -77140,7 +81703,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980df1155000093003396",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004966",
       "p": [
         150,
         180,
@@ -77156,7 +81719,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004966",
+      "u": "https://rnscinemas.com/en/booking/6b2980df1155000093003396",
       "p": [
         150,
         180,
@@ -77204,7 +81767,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003397",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004967",
       "p": [
         150,
         180,
@@ -77220,7 +81783,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004967",
+      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003397",
       "p": [
         150,
         180,
@@ -77268,7 +81831,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003398",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004968",
       "p": [
         150,
         180,
@@ -77284,7 +81847,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004968",
+      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003398",
       "p": [
         150,
         180,
@@ -77348,7 +81911,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003399",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004969",
       "p": [
         150,
         180,
@@ -77364,7 +81927,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004969",
+      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003399",
       "p": [
         150,
         180,
@@ -77412,7 +81975,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496a",
       "p": [
         150,
         180,
@@ -77428,7 +81991,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496a",
+      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339a",
       "p": [
         150,
         180,
@@ -77476,7 +82039,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496b",
       "p": [
         150,
         180,
@@ -77492,7 +82055,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496b",
+      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339b",
       "p": [
         150,
         180,
@@ -78542,7 +83105,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d2",
+      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a639",
       "p": [
         110
       ]
@@ -78555,7 +83118,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a639",
+      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d2",
       "p": [
         110
       ]
@@ -78698,7 +83261,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d4",
+      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a63b",
       "p": [
         110
       ]
@@ -78711,7 +83274,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a63b",
+      "u": "https://rnscinemas.com/en/booking/6b28203399290000db00a5d4",
       "p": [
         110
       ]
@@ -79089,6 +83652,45 @@
       "p": [
         90,
         120
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-30&time=10%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc6",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-30&time=7%3A00+PM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc7",
+      "p": [
+        300
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "4DX",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-30&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fc8",
+      "p": [
+        300
       ]
     },
     {
