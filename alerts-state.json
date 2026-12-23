@@ -758,7 +758,23 @@
         "0047-281861": "2026-12-28",
         "0047-281862": "2026-12-28",
         "0047-282103": "2026-12-28",
-        "0047-281863": "2026-12-28"
+        "0047-281863": "2026-12-28",
+        "0047-282104": "2026-12-29",
+        "0047-281864": "2026-12-29",
+        "0047-282173": "2026-12-29",
+        "0047-281865": "2026-12-29",
+        "0047-281866": "2026-12-29",
+        "0047-282106": "2026-12-29",
+        "0047-281867": "2026-12-29",
+        "0047-281868": "2026-12-29",
+        "0047-281869": "2026-12-30",
+        "0047-281870": "2026-12-30",
+        "0047-282109": "2026-12-30",
+        "0047-282174": "2026-12-30",
+        "0047-281871": "2026-12-30",
+        "0047-281872": "2026-12-30",
+        "0047-282111": "2026-12-30",
+        "0047-281873": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3416,7 +3432,11 @@
         "0047-282097": "2026-12-27",
         "0047-282099": "2026-12-27",
         "0047-282100": "2026-12-28",
-        "0047-282102": "2026-12-28"
+        "0047-282102": "2026-12-28",
+        "0047-282105": "2026-12-29",
+        "0047-282107": "2026-12-29",
+        "0047-282108": "2026-12-30",
+        "0047-282110": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -4291,7 +4311,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T15:10:22+00:00"
+    "lastRead": "2026-12-23T15:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4388,6 +4408,19 @@
           "zagazig"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -4401,17 +4434,11 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -4427,21 +4454,14 @@
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -4457,14 +4477,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4476,6 +4488,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4499,7 +4519,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T15:00:23+00:00"
+    "lastRead": "2026-12-23T15:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4523,7 +4543,7 @@
       },
       "City Centre Almaza": {
         "IMAX": "2026-12-30",
-        "GOLD": "2026-12-28",
+        "GOLD": "2026-12-30",
         "4DX": "2026-12-23"
       },
       "Mall of Egypt": {
@@ -4589,7 +4609,7 @@
         "Standard": "2026-12-23"
       },
       "City Centre Almaza": {
-        "Standard": "2026-12-28"
+        "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
         "GOLD": "2026-12-23",
@@ -4616,7 +4636,7 @@
         "Standard": "2026-12-23"
       },
       "City Centre Almaza": {
-        "Standard": "2026-12-28"
+        "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-23"
@@ -4640,7 +4660,7 @@
     "hexed": {
       "City Centre Almaza": {
         "Kids": "2026-12-23",
-        "Standard": "2026-12-28"
+        "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
         "Kids": "2026-12-23"
@@ -4666,7 +4686,7 @@
     },
     "wala-kan-ala-el-bal-arabic": {
       "City Centre Almaza": {
-        "Standard": "2026-12-28"
+        "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-23"
@@ -4686,7 +4706,7 @@
     },
     "matloub-3a2eleyain-arabic": {
       "City Centre Almaza": {
-        "Standard": "2026-12-28"
+        "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-23"
@@ -4921,7 +4941,7 @@
         "Standard": "2026-12-29"
       },
       "City Centre Almaza": {
-        "Kids": "2026-12-28"
+        "Kids": "2026-12-30"
       }
     },
     "a-mouse-hunt-for-christmas": {
@@ -4977,9 +4997,9 @@
         "Standard": "2026-12-29"
       },
       "City Centre Almaza": {
-        "GOLD": "2026-12-28",
-        "4DX": "2026-12-28",
-        "Standard": "2026-12-28"
+        "GOLD": "2026-12-30",
+        "4DX": "2026-12-30",
+        "Standard": "2026-12-30"
       }
     },
     "al-deif-rakam-11": {
@@ -5088,7 +5108,7 @@
         "Standard": "2026-12-30"
       },
       "City Centre Almaza": {
-        "Standard": "2026-12-28"
+        "Standard": "2026-12-30"
       }
     }
   }
