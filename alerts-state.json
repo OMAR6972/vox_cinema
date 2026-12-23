@@ -3294,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T07:10:19+00:00"
+    "lastRead": "2026-12-23T07:20:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3424,6 +3424,13 @@
           "san-stefano"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -3435,13 +3442,6 @@
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty",
-          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -3505,7 +3505,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T07:00:22+00:00"
+    "lastRead": "2026-12-23T07:20:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
