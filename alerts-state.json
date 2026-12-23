@@ -4474,7 +4474,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T18:10:23+00:00"
+    "lastRead": "2026-12-23T18:20:29+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4571,19 +4571,6 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ليله باظت خالص",
         "branches": [
@@ -4597,10 +4584,17 @@
           "zagazig"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "bury-the-devil": {
@@ -4616,17 +4610,23 @@
           "madinaty"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "jumanji-open-world": {
@@ -4661,18 +4661,18 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
         ]
       },
       "grin": {
@@ -4682,7 +4682,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T18:00:41+00:00"
+    "lastRead": "2026-12-23T18:20:29+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
