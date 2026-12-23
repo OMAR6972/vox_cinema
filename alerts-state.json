@@ -4222,7 +4222,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T16:20:21+00:00"
+    "lastRead": "2026-12-23T16:30:41+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4345,8 +4345,8 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -4358,15 +4358,8 @@
           "dandy"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -4375,6 +4368,13 @@
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "jumanji-open-world": {
@@ -4409,18 +4409,18 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
         ]
       },
       "grin": {
@@ -4430,7 +4430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T16:20:21+00:00"
+    "lastRead": "2026-12-23T16:30:41+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
