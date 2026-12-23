@@ -540,167 +540,6 @@
         "me"
       ]
     },
-    "dune-part-three": {
-      "booked": [],
-      "seen": {
-        "0047-276766": "2026-12-23",
-        "0047-276767": "2026-12-23",
-        "0047-276768": "2026-12-23",
-        "0047-276769": "2026-12-23",
-        "0032-169658": "2026-12-23",
-        "0032-169659": "2026-12-23",
-        "0032-169660": "2026-12-23",
-        "0032-169661": "2026-12-23",
-        "scene:cfc:2026-12-23:720:standard:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:900:standard:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:1080:standard:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:1260:standard:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:1440:standard:dune-part-three": "2026-12-23",
-        "0047-281581": "2026-12-23",
-        "0047-281582": "2026-12-23",
-        "0047-281583": "2026-12-23",
-        "0047-281584": "2026-12-23",
-        "scene:cfc:2026-12-23:630:premiere:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:795:premiere:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:960:premiere:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:1125:premiere:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:1290:premiere:dune-part-three": "2026-12-23",
-        "scene:cfc:2026-12-23:1455:premiere:dune-part-three": "2026-12-23",
-        "elc:sun-city:2026-12-23:615:standard:dune-part-three": "2026-12-23",
-        "elc:city-stars:2026-12-23:615:standard:dune-part-three": "2026-12-23",
-        "elc:sun-city:2026-12-23:780:standard:dune-part-three": "2026-12-23",
-        "elc:city-stars:2026-12-23:795:standard:dune-part-three": "2026-12-23",
-        "elc:sun-city:2026-12-23:945:standard:dune-part-three": "2026-12-23",
-        "elc:city-stars:2026-12-23:960:standard:dune-part-three": "2026-12-23",
-        "elc:sun-city:2026-12-23:1125:standard:dune-part-three": "2026-12-23",
-        "elc:city-stars:2026-12-23:1140:standard:dune-part-three": "2026-12-23",
-        "elc:sun-city:2026-12-23:1305:standard:dune-part-three": "2026-12-23",
-        "elc:city-stars:2026-12-23:1320:standard:dune-part-three": "2026-12-23",
-        "elc:city-stars:2026-12-23:1500:standard:dune-part-three": "2026-12-23",
-        "elc:sun-city:2026-12-24:615:standard:dune-part-three": "2026-12-24",
-        "elc:sun-city:2026-12-24:780:standard:dune-part-three": "2026-12-24",
-        "elc:sun-city:2026-12-24:945:standard:dune-part-three": "2026-12-24",
-        "elc:sun-city:2026-12-24:1125:standard:dune-part-three": "2026-12-24",
-        "elc:sun-city:2026-12-24:1305:standard:dune-part-three": "2026-12-24",
-        "elc:sun-city:2026-12-25:615:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-25:780:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-25:945:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-25:1125:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-25:1305:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-26:615:standard:dune-part-three": "2026-12-26",
-        "elc:sun-city:2026-12-26:780:standard:dune-part-three": "2026-12-26",
-        "elc:sun-city:2026-12-26:945:standard:dune-part-three": "2026-12-26",
-        "elc:sun-city:2026-12-26:1125:standard:dune-part-three": "2026-12-26",
-        "elc:sun-city:2026-12-26:1305:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-24:615:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-24:795:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-24:960:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-24:1140:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-24:1320:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-24:1500:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-25:615:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-25:795:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-25:960:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-25:1140:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-25:1320:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-25:1500:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-26:615:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-26:795:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-26:960:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-26:1140:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-26:1320:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-26:1500:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-27:615:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:795:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:960:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:1140:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:1320:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:1500:standard:dune-part-three": "2026-12-27",
-        "elc:sun-city:2026-12-27:615:standard:dune-part-three": "2026-12-27",
-        "elc:sun-city:2026-12-27:780:standard:dune-part-three": "2026-12-27",
-        "elc:sun-city:2026-12-27:945:standard:dune-part-three": "2026-12-27",
-        "elc:sun-city:2026-12-27:1125:standard:dune-part-three": "2026-12-27",
-        "elc:sun-city:2026-12-27:1305:standard:dune-part-three": "2026-12-27",
-        "elc:sun-city:2026-12-28:615:standard:dune-part-three": "2026-12-28",
-        "elc:sun-city:2026-12-28:780:standard:dune-part-three": "2026-12-28",
-        "elc:sun-city:2026-12-28:945:standard:dune-part-three": "2026-12-28",
-        "elc:sun-city:2026-12-28:1125:standard:dune-part-three": "2026-12-28",
-        "elc:sun-city:2026-12-28:1305:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:615:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:795:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:960:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:1140:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:1320:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:1500:standard:dune-part-three": "2026-12-28",
-        "0047-282084": "2026-12-24",
-        "0047-281680": "2026-12-24",
-        "0047-281681": "2026-12-24",
-        "0047-282086": "2026-12-24",
-        "0047-281682": "2026-12-24",
-        "elc:sun-city:2026-12-24:1455:standard:dune-part-three": "2026-12-24",
-        "elc:sun-city:2026-12-25:1455:standard:dune-part-three": "2026-12-25",
-        "elc:sun-city:2026-12-28:1455:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-24:600:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-24:780:standard:dune-part-three": "2026-12-24",
-        "elc:city-stars:2026-12-25:600:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-25:780:standard:dune-part-three": "2026-12-25",
-        "elc:city-stars:2026-12-26:600:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-26:780:standard:dune-part-three": "2026-12-26",
-        "elc:city-stars:2026-12-27:600:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-27:780:standard:dune-part-three": "2026-12-27",
-        "elc:city-stars:2026-12-28:600:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28",
-        "0047-281683": "2026-12-24",
-        "0047-281684": "2026-12-25",
-        "0047-281685": "2026-12-25",
-        "0047-281686": "2026-12-25",
-        "0047-281687": "2026-12-25",
-        "0047-281688": "2026-12-26",
-        "0047-281689": "2026-12-26",
-        "0047-281690": "2026-12-26",
-        "0047-281691": "2026-12-26",
-        "0047-281692": "2026-12-27",
-        "0047-281693": "2026-12-27",
-        "0047-281694": "2026-12-27",
-        "0047-281695": "2026-12-27",
-        "0047-281696": "2026-12-28",
-        "0047-281697": "2026-12-28",
-        "0047-281698": "2026-12-28",
-        "0047-281699": "2026-12-28",
-        "0047-281700": "2026-12-29",
-        "0047-281701": "2026-12-29",
-        "0047-281702": "2026-12-29",
-        "0047-281703": "2026-12-29",
-        "0047-281704": "2026-12-30",
-        "0047-281705": "2026-12-30",
-        "0047-281706": "2026-12-30",
-        "0047-281707": "2026-12-30"
-      },
-      "everHadSessions": true,
-      "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\"], [\"IMAX\"], false]",
-      "sceneSeeded": [
-        "cfc",
-        "district5",
-        "elc-americana",
-        "elc-americana-imax",
-        "elc-americana-mx4d",
-        "elc-city-stars",
-        "elc-galaxy-maadi",
-        "elc-galaxy-maadi-vip",
-        "elc-point90",
-        "elc-point90-mx4d",
-        "elc-sun-city",
-        "elc-sun-city-vip",
-        "rns-banha",
-        "rns-dandy",
-        "rns-downtown",
-        "rns-madinaty",
-        "rns-rehab",
-        "rns-san-stefano",
-        "rns-semouha",
-        "rns-zagazig"
-      ]
-    },
     "jumanji-open-world-94a1": {
       "booked": [],
       "seen": {
@@ -855,68 +694,6 @@
         "rns-zagazig"
       ],
       "filters": "[[], [], false]",
-      "everHadSessions": true
-    },
-    "ebenezer-me": {
-      "booked": [],
-      "seen": {
-        "elc:sun-city:2026-12-23:615:standard:ebenezer": "2026-12-23",
-        "elc:sun-city:2026-12-23:780:standard:ebenezer": "2026-12-23",
-        "elc:sun-city:2026-12-23:945:standard:ebenezer": "2026-12-23",
-        "elc:sun-city:2026-12-23:1125:standard:ebenezer": "2026-12-23",
-        "elc:sun-city:2026-12-23:1305:standard:ebenezer": "2026-12-23",
-        "elc:sun-city:2026-12-24:615:standard:ebenezer": "2026-12-24",
-        "elc:sun-city:2026-12-24:780:standard:ebenezer": "2026-12-24",
-        "elc:sun-city:2026-12-24:945:standard:ebenezer": "2026-12-24",
-        "elc:sun-city:2026-12-24:1125:standard:ebenezer": "2026-12-24",
-        "elc:sun-city:2026-12-24:1305:standard:ebenezer": "2026-12-24",
-        "elc:sun-city:2026-12-25:615:standard:ebenezer": "2026-12-25",
-        "elc:sun-city:2026-12-25:780:standard:ebenezer": "2026-12-25",
-        "elc:sun-city:2026-12-25:945:standard:ebenezer": "2026-12-25",
-        "elc:sun-city:2026-12-25:1125:standard:ebenezer": "2026-12-25",
-        "elc:sun-city:2026-12-25:1305:standard:ebenezer": "2026-12-25",
-        "elc:sun-city:2026-12-26:615:standard:ebenezer": "2026-12-26",
-        "elc:sun-city:2026-12-26:780:standard:ebenezer": "2026-12-26",
-        "elc:sun-city:2026-12-26:945:standard:ebenezer": "2026-12-26",
-        "elc:sun-city:2026-12-26:1125:standard:ebenezer": "2026-12-26",
-        "elc:sun-city:2026-12-26:1305:standard:ebenezer": "2026-12-26",
-        "elc:sun-city:2026-12-27:615:standard:ebenezer": "2026-12-27",
-        "elc:sun-city:2026-12-27:780:standard:ebenezer": "2026-12-27",
-        "elc:sun-city:2026-12-27:945:standard:ebenezer": "2026-12-27",
-        "elc:sun-city:2026-12-27:1125:standard:ebenezer": "2026-12-27",
-        "elc:sun-city:2026-12-27:1305:standard:ebenezer": "2026-12-27",
-        "elc:sun-city:2026-12-28:615:standard:ebenezer": "2026-12-28",
-        "elc:sun-city:2026-12-28:780:standard:ebenezer": "2026-12-28",
-        "elc:sun-city:2026-12-28:945:standard:ebenezer": "2026-12-28",
-        "elc:sun-city:2026-12-28:1125:standard:ebenezer": "2026-12-28",
-        "elc:sun-city:2026-12-28:1305:standard:ebenezer": "2026-12-28",
-        "elc:sun-city:2026-12-29:615:standard:ebenezer": "2026-12-29",
-        "elc:sun-city:2026-12-29:945:standard:ebenezer": "2026-12-29",
-        "elc:sun-city:2026-12-29:1305:standard:ebenezer": "2026-12-29"
-      },
-      "sceneSeeded": [
-        "cfc",
-        "district5",
-        "elc-americana",
-        "elc-americana-imax",
-        "elc-americana-mx4d",
-        "elc-city-stars",
-        "elc-galaxy-maadi",
-        "elc-galaxy-maadi-vip",
-        "elc-point90",
-        "elc-point90-mx4d",
-        "elc-sun-city",
-        "elc-sun-city-vip",
-        "rns-banha",
-        "rns-dandy",
-        "rns-downtown",
-        "rns-madinaty",
-        "rns-rehab",
-        "rns-san-stefano",
-        "rns-semouha",
-        "rns-zagazig"
-      ],
-      "filters": "[[\"City Centre Almaza\", \"Sun City Cinema\"], [], false]",
       "everHadSessions": true
     },
     "dune-part-three-p2cab8": {
@@ -3014,7 +2791,9 @@
         "rns:banha:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
         "rns:madinaty:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
         "rns:madinaty:2026-12-23:1470:standard:avengers-doomsday": "2026-12-23",
-        "rns:madinaty:2026-12-23:1515:standard:avengers-doomsday": "2026-12-23"
+        "rns:madinaty:2026-12-23:1515:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1455:standard:avengers-doomsday": "2026-12-23",
+        "rns:san-stefano:2026-12-23:1500:standard:avengers-doomsday": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -3882,7 +3661,7 @@
   "summary": {
     "lastSentDate": "2026-12-23"
   },
-  "offset": 601724010,
+  "offset": 601724011,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -4568,7 +4347,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T21:40:22+00:00"
+    "lastRead": "2026-12-23T21:48:01+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4665,8 +4444,27 @@
           "zagazig"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "leila-bazet-khales": {
         "title": "ليله باظت خالص",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -4685,25 +4483,6 @@
           "dandy"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World - 2D",
         "branches": [
@@ -4712,6 +4491,14 @@
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -4727,28 +4514,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -4760,6 +4525,20 @@
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -4775,7 +4554,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T21:30:33+00:00"
+    "lastRead": "2026-12-23T21:48:01+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -5005,7 +4784,8 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-23"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
