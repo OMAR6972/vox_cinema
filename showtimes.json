@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:59:13+00:00",
+  "updated": "2026-12-23T00:23:06+00:00",
   "movies": [
     {
       "slug": "avengers-doomsday",
@@ -367,7 +367,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ليله باظت خالص",
+      "title": "حدوته",
       "status": "now",
       "release": null,
       "poster": "posters/leila-bazet-khales.jpg"
@@ -4468,7 +4468,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b204d1a8914000043004cad",
+      "u": "https://rnscinemas.com/en/booking/6b26e61fc26f0000c0003cc8",
       "p": [
         80
       ]
@@ -4481,20 +4481,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e61fc26f0000c0003cc8",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-23",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b204d1a8914000043004cae",
+      "u": "https://rnscinemas.com/en/booking/6b204d1a8914000043004cad",
       "p": [
         80
       ]
@@ -4518,9 +4505,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b204d1a8914000043004caf",
+      "u": "https://rnscinemas.com/en/booking/6b204d1a8914000043004cae",
       "p": [
         80
       ]
@@ -4544,9 +4531,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b269d40c26f0000c0003812",
+      "u": "https://rnscinemas.com/en/booking/6b204d1a8914000043004caf",
       "p": [
         80
       ]
@@ -4570,9 +4557,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b269de6c26f0000c0003821",
+      "u": "https://rnscinemas.com/en/booking/6b269d40c26f0000c0003812",
       "p": [
         80
       ]
@@ -4596,9 +4583,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b269de6c26f0000c000381f",
+      "u": "https://rnscinemas.com/en/booking/6b269de6c26f0000c0003821",
       "p": [
         80
       ]
@@ -4612,6 +4599,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b26e61fc26f0000c0003cd0",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-23",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b269de6c26f0000c000381f",
       "p": [
         80
       ]
@@ -5645,22 +5645,6 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097bf",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-23",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b1dad1a934f00009f009790",
       "p": [
         150,
@@ -5677,7 +5661,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59c",
+      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097bf",
       "p": [
         150,
         180,
@@ -5707,9 +5691,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 780,
+      "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c0",
+      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59c",
       "p": [
         150,
         180,
@@ -5741,7 +5725,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59e",
+      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c0",
       "p": [
         150,
         180,
@@ -5771,9 +5755,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c1",
+      "u": "https://rnscinemas.com/en/booking/6b25ad5a434200007b00f59e",
       "p": [
         150,
         180,
@@ -5790,6 +5774,22 @@
       "t": 960,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b1dad1a934f00009f009792",
+      "p": [
+        150,
+        180,
+        220,
+        275
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-23",
+      "c": "Renaissance Madinaty",
+      "h": "rns",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c1",
       "p": [
         150,
         180,
@@ -5837,7 +5837,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c2",
+      "u": "https://rnscinemas.com/en/booking/6b1dad1a934f00009f009793",
       "p": [
         150,
         180,
@@ -5853,23 +5853,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1dad1a934f00009f009793",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-23",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c3",
+      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c2",
       "p": [
         150,
         180,
@@ -5899,9 +5883,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1500,
+      "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c4",
+      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c3",
       "p": [
         150,
         180,
@@ -5918,6 +5902,22 @@
       "t": 1500,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b1dad1a934f00009f009795",
+      "p": [
+        150,
+        180,
+        220,
+        275
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-23",
+      "c": "Renaissance Madinaty",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1500,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b1dad49934f00009f0097c4",
       "p": [
         150,
         180,
@@ -11309,7 +11309,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 705,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-276979",
       "p": [
         350
@@ -11484,7 +11484,7 @@
       "h": "vox",
       "e": "Standard",
       "t": 930,
-      "a": 0,
+      "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-277009",
       "p": [
         200,
@@ -11692,7 +11692,7 @@
       "h": "vox",
       "e": "MAX",
       "t": 1320,
-      "a": 0,
+      "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-276982",
       "p": [
         220,
@@ -12639,7 +12639,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 615,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-574343",
       "p": [
         280
@@ -17683,7 +17683,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005412",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005334",
       "p": [
         80
       ]
@@ -17696,20 +17696,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02979330000ad005334",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-24",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005413",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005412",
       "p": [
         80
       ]
@@ -17733,9 +17720,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005414",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005413",
       "p": [
         80
       ]
@@ -17759,9 +17746,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005415",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005414",
       "p": [
         80
       ]
@@ -17785,9 +17772,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005417",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005415",
       "p": [
         80
       ]
@@ -17811,9 +17798,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005416",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005417",
       "p": [
         80
       ]
@@ -17827,6 +17814,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005338",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-24",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005416",
       "p": [
         80
       ]
@@ -19187,7 +19187,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00d1155000093004942",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004913",
       "p": [
         150,
         180,
@@ -19203,7 +19203,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004913",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00d1155000093004942",
       "p": [
         150,
         180,
@@ -19235,7 +19235,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004943",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004914",
       "p": [
         150,
         180,
@@ -19251,7 +19251,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe11155000093004914",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004943",
       "p": [
         150,
         180,
@@ -19283,7 +19283,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004944",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004915",
       "p": [
         150,
         180,
@@ -19299,7 +19299,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004915",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004944",
       "p": [
         150,
         180,
@@ -19347,7 +19347,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004945",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004916",
       "p": [
         150,
         180,
@@ -19363,7 +19363,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004916",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004945",
       "p": [
         150,
         180,
@@ -19395,7 +19395,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004946",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004917",
       "p": [
         150,
         180,
@@ -19411,7 +19411,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004917",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004946",
       "p": [
         150,
         180,
@@ -19443,7 +19443,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004947",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004918",
       "p": [
         150,
         180,
@@ -19459,7 +19459,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe21155000093004918",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00e1155000093004947",
       "p": [
         150,
         180,
@@ -20695,7 +20695,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bd99290000db00a60f",
+      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5a8",
       "p": [
         110
       ]
@@ -20708,7 +20708,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5a8",
+      "u": "https://rnscinemas.com/en/booking/6b2820bd99290000db00a60f",
       "p": [
         110
       ]
@@ -20851,7 +20851,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bd99290000db00a611",
+      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5aa",
       "p": [
         110
       ]
@@ -20864,7 +20864,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5aa",
+      "u": "https://rnscinemas.com/en/booking/6b2820bd99290000db00a611",
       "p": [
         110
       ]
@@ -21388,6 +21388,19 @@
       ]
     },
     {
+      "m": "bury-the-devil",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html?day=2026-12-24&time=10%3A00+PM&format=Standard&hall=Screen+5&event=6b2b128c6b389ff387172e7f",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "dune-part-three",
       "d": "2026-12-24",
       "c": "Scene CFC",
@@ -21526,6 +21539,58 @@
       "t": 1440,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-24&time=12%3A00+AM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff3871438ed",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e29",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-24&time=1%3A15+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e2d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172df5",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-24&time=1%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172df6",
       "p": [
         200
       ]
@@ -21695,6 +21760,71 @@
       "t": 1470,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-24&time=12%3A30+AM&format=Standard&hall=Screen+8&event=6b259af36b389ff38714385b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-24&time=10%3A30+AM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e58",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-24&time=5%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e5a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-24&time=7%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e59",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-24&time=1%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e6e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-24",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-24&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e6f",
       "p": [
         200
       ]
@@ -24123,7 +24253,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 1335,
-      "a": 0,
+      "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281820",
       "p": [
         280
@@ -28738,7 +28868,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005418",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533a",
       "p": [
         80
       ]
@@ -28751,20 +28881,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533a",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005419",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005418",
       "p": [
         80
       ]
@@ -28788,9 +28905,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005419",
       "p": [
         80
       ]
@@ -28814,9 +28931,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541a",
       "p": [
         80
       ]
@@ -28840,9 +28957,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541b",
       "p": [
         80
       ]
@@ -28866,9 +28983,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541d",
       "p": [
         80
       ]
@@ -28882,6 +28999,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533e",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-25",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541c",
       "p": [
         80
       ]
@@ -32443,6 +32573,19 @@
       ]
     },
     {
+      "m": "bury-the-devil",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html?day=2026-12-25&time=10%3A00+PM&format=Standard&hall=Screen+5&event=6b2b128c6b389ff387172e80",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "dune-part-three",
       "d": "2026-12-25",
       "c": "Scene CFC",
@@ -32581,6 +32724,58 @@
       "t": 1440,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-25&time=12%3A00+AM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff3871438f2",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e2f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-25&time=1%3A15+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e33",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172dfc",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-25&time=1%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172dfd",
       "p": [
         200
       ]
@@ -32750,6 +32945,71 @@
       "t": 1470,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A30+AM&format=Standard&hall=Screen+8&event=6b259af36b389ff387143861",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-25&time=10%3A30+AM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e5b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-25&time=5%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e5d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-25&time=7%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e5c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-25&time=1%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e70",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-25&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e71",
       "p": [
         200
       ]
@@ -42165,7 +42425,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b6",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61d",
       "p": [
         110
       ]
@@ -42178,7 +42438,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61d",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b6",
       "p": [
         110
       ]
@@ -42321,7 +42581,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b8",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61f",
       "p": [
         110
       ]
@@ -42334,7 +42594,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61f",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b8",
       "p": [
         110
       ]
@@ -42844,6 +43104,19 @@
       ]
     },
     {
+      "m": "bury-the-devil",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html?day=2026-12-26&time=10%3A00+PM&format=Standard&hall=Screen+5&event=6b2b128c6b389ff387172e81",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "dune-part-three",
       "d": "2026-12-26",
       "c": "Scene CFC",
@@ -42982,6 +43255,58 @@
       "t": 1440,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-26&time=12%3A00+AM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff3871438f7",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e35",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-26&time=1%3A15+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e39",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e03",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-26&time=1%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e04",
       "p": [
         200
       ]
@@ -43151,6 +43476,71 @@
       "t": 1470,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-26&time=12%3A30+AM&format=Standard&hall=Screen+8&event=6b259af36b389ff387143867",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-26&time=10%3A30+AM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e5e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-26&time=5%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e60",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-26&time=7%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e5f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-26&time=1%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e72",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-26",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-26&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e73",
       "p": [
         200
       ]
@@ -49368,7 +49758,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005424",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005346",
       "p": [
         80
       ]
@@ -49381,20 +49771,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005346",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-27",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005425",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005424",
       "p": [
         80
       ]
@@ -49418,9 +49795,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005426",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005425",
       "p": [
         80
       ]
@@ -49444,9 +49821,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005427",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005426",
       "p": [
         80
       ]
@@ -49470,9 +49847,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005429",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005427",
       "p": [
         80
       ]
@@ -49496,9 +49873,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005428",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005429",
       "p": [
         80
       ]
@@ -49512,6 +49889,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00534a",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-27",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005428",
       "p": [
         80
       ]
@@ -50792,7 +51182,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004954",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004926",
       "p": [
         150,
         180,
@@ -50808,7 +51198,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004926",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004954",
       "p": [
         150,
         180,
@@ -50840,7 +51230,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004955",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004927",
       "p": [
         150,
         180,
@@ -50856,7 +51246,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004927",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004955",
       "p": [
         150,
         180,
@@ -50888,7 +51278,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004956",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004928",
       "p": [
         150,
         180,
@@ -50904,7 +51294,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004928",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004956",
       "p": [
         150,
         180,
@@ -50952,7 +51342,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004957",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004929",
       "p": [
         150,
         180,
@@ -50968,7 +51358,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004929",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004957",
       "p": [
         150,
         180,
@@ -51000,7 +51390,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004958",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492a",
       "p": [
         150,
         180,
@@ -51016,7 +51406,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004958",
       "p": [
         150,
         180,
@@ -51048,7 +51438,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004959",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492b",
       "p": [
         150,
         180,
@@ -51064,7 +51454,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004959",
       "p": [
         150,
         180,
@@ -52881,6 +53271,19 @@
       ]
     },
     {
+      "m": "bury-the-devil",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html?day=2026-12-27&time=10%3A00+PM&format=Standard&hall=Screen+5&event=6b2b128c6b389ff387172e82",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "dune-part-three",
       "d": "2026-12-27",
       "c": "Scene CFC",
@@ -53019,6 +53422,175 @@
       "t": 1440,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-27&time=12%3A00+AM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff3871438fc",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e3b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-27&time=1%3A15+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e3f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-27&time=4%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e3c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-27&time=7%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e3d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-27&time=10%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e3e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-27&time=12%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e40",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e0a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-27&time=1%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e0b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-27&time=3%3A15+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e0d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-27&time=5%3A30+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e0f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-27&time=8%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e0c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-27&time=10%3A15+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e0e",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-27&time=12%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e10",
       "p": [
         200
       ]
@@ -53188,6 +53760,71 @@
       "t": 1470,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-27&time=12%3A30+AM&format=Standard&hall=Screen+8&event=6b259af36b389ff38714386d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-27&time=10%3A30+AM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e61",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-27&time=5%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e63",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-27&time=7%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e62",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-27&time=1%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e74",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-27",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-27&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e75",
       "p": [
         200
       ]
@@ -62918,6 +63555,19 @@
       ]
     },
     {
+      "m": "bury-the-devil",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html?day=2026-12-28&time=10%3A00+PM&format=Standard&hall=Screen+5&event=6b2b128c6b389ff387172e83",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "dune-part-three",
       "d": "2026-12-28",
       "c": "Scene CFC",
@@ -63056,6 +63706,175 @@
       "t": 1440,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-28&time=12%3A00+AM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff387143901",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e41",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-28&time=1%3A15+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e45",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-28&time=4%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e42",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-28&time=7%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e43",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-28&time=10%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e44",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-28&time=12%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e46",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e11",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-28&time=1%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e12",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-28&time=3%3A15+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e14",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-28&time=5%3A30+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e16",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-28&time=8%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e13",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-28&time=10%3A15+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e15",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-28&time=12%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e17",
       "p": [
         200
       ]
@@ -63225,6 +64044,71 @@
       "t": 1470,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-28&time=12%3A30+AM&format=Standard&hall=Screen+8&event=6b259af36b389ff387143873",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-28&time=10%3A30+AM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e64",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-28&time=5%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e66",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-28&time=7%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e65",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-28&time=1%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e76",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-28",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-28&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e77",
       "p": [
         200
       ]
@@ -68883,7 +69767,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
       "p": [
         80
       ]
@@ -68896,20 +69780,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005431",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
       "p": [
         80
       ]
@@ -68933,9 +69804,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005432",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005431",
       "p": [
         80
       ]
@@ -68959,9 +69830,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005433",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005432",
       "p": [
         80
       ]
@@ -68985,9 +69856,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005435",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005433",
       "p": [
         80
       ]
@@ -69011,9 +69882,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005434",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005435",
       "p": [
         80
       ]
@@ -69027,6 +69898,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-29",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005434",
       "p": [
         80
       ]
@@ -70307,7 +71191,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004960",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004932",
       "p": [
         150,
         180,
@@ -70323,7 +71207,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004932",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004960",
       "p": [
         150,
         180,
@@ -70355,7 +71239,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004961",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004933",
       "p": [
         150,
         180,
@@ -70371,7 +71255,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004933",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004961",
       "p": [
         150,
         180,
@@ -70403,7 +71287,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004962",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004934",
       "p": [
         150,
         180,
@@ -70419,7 +71303,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004934",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004962",
       "p": [
         150,
         180,
@@ -70467,7 +71351,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004963",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004935",
       "p": [
         150,
         180,
@@ -70483,7 +71367,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004935",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004963",
       "p": [
         150,
         180,
@@ -70515,7 +71399,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004964",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004936",
       "p": [
         150,
         180,
@@ -70531,7 +71415,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004936",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004964",
       "p": [
         150,
         180,
@@ -70563,7 +71447,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004965",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004937",
       "p": [
         150,
         180,
@@ -70579,7 +71463,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004937",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004965",
       "p": [
         150,
         180,
@@ -72396,6 +73280,19 @@
       ]
     },
     {
+      "m": "bury-the-devil",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/bury-the-devil.html?day=2026-12-29&time=10%3A00+PM&format=Standard&hall=Screen+5&event=6b2b128c6b389ff387172e84",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "dune-part-three",
       "d": "2026-12-29",
       "c": "Scene CFC",
@@ -72534,6 +73431,175 @@
       "t": 1440,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-29&time=12%3A00+AM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff387143906",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e47",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 795,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-29&time=1%3A15+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e4b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-29&time=4%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e48",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-29&time=7%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e49",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-29&time=10%3A00+PM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e4a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "ebenezer",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/ebenezer.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+3&event=6b2b123d6b389ff387172e4c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e18",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-29&time=1%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e19",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 915,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-29&time=3%3A15+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e1b",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1050,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-29&time=5%3A30+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e1d",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1200,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-29&time=8%3A00+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e1a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-29&time=10%3A15+PM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e1c",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "focker-in-law",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1470,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/focker-in-law.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+2&event=6b2b11fd6b389ff387172e1e",
       "p": [
         200
       ]
@@ -72703,6 +73769,71 @@
       "t": 1470,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+8&event=6b259af36b389ff387143879",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-29&time=10%3A30+AM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e67",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-29&time=5%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e69",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html?day=2026-12-29&time=7%3A00+PM&format=Standard&hall=Screen+5&event=6b2b12696b389ff387172e68",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-29&time=1%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e78",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "the-angry-birds-movie-3-arabic",
+      "d": "2026-12-29",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html?day=2026-12-29&time=3%3A00+PM&format=Standard&hall=Screen+5&event=6b2b127a6b389ff387172e79",
       "p": [
         200
       ]
@@ -74737,7 +75868,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
       "p": [
         80
       ]
@@ -74750,7 +75881,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
       "p": [
         80
       ]
@@ -74776,7 +75907,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
       "p": [
         80
       ]
@@ -74789,7 +75920,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
       "p": [
         80
       ]
@@ -74815,7 +75946,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
       "p": [
         80
       ]
@@ -74828,7 +75959,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
       "p": [
         80
       ]
@@ -74854,7 +75985,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
       "p": [
         80
       ]
@@ -74867,7 +75998,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
       "p": [
         80
       ]
@@ -74893,7 +76024,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
       "p": [
         80
       ]
@@ -74906,7 +76037,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
       "p": [
         80
       ]
@@ -74932,7 +76063,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
       "p": [
         80
       ]
@@ -74945,7 +76076,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
       "p": [
         80
       ]
@@ -76009,7 +77140,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004966",
+      "u": "https://rnscinemas.com/en/booking/6b2980df1155000093003396",
       "p": [
         150,
         180,
@@ -76025,7 +77156,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980df1155000093003396",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004966",
       "p": [
         150,
         180,
@@ -76073,7 +77204,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004967",
+      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003397",
       "p": [
         150,
         180,
@@ -76089,7 +77220,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003397",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004967",
       "p": [
         150,
         180,
@@ -76137,7 +77268,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004968",
+      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003398",
       "p": [
         150,
         180,
@@ -76153,7 +77284,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003398",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004968",
       "p": [
         150,
         180,
@@ -76217,7 +77348,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004969",
+      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003399",
       "p": [
         150,
         180,
@@ -76233,7 +77364,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e01155000093003399",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004969",
       "p": [
         150,
         180,
@@ -76281,7 +77412,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496a",
+      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339a",
       "p": [
         150,
         180,
@@ -76297,7 +77428,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496a",
       "p": [
         150,
         180,
@@ -76345,7 +77476,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496b",
+      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339b",
       "p": [
         150,
         180,
@@ -76361,7 +77492,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae011115500009300496b",
       "p": [
         150,
         180,
