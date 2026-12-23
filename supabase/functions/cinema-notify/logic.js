@@ -34,7 +34,7 @@ function summary(slug, data, list, rule, kind) {
   const best = [...list].sort((a, b) => far(a) - far(b) || a.d.localeCompare(b.d) || near(rule, a.t) - near(rule, b.t) || a.t - b.t)[0];
   const first = best.d;
   return {slug, kind, title: data.movies.find(m => m.slug === slug)?.title || slug, count: list.length, first,
-    time: best.t, cinemas: [...new Set(list.map(s => s.c))]};
+    time: best.t, book: best.a && !best.n && best.h !== 'elc' && String(best.u).startsWith('https://') ? best.u : '', cinemas: [...new Set(list.map(s => s.c))]};
 }
 
 // seen: {slug: [keys], _intro: {slug: stamp}} from the last run. A film seen for the first time only sets the starting point.
