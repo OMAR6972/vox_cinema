@@ -155,14 +155,14 @@ window.Seats = (() => {
     return group;
   }
 
-  function view(canvas, h, colors, posterUrl, picked) {
+  function view(canvas, h, colors, posterUrl, picked, peek) {
     const T = window.THREE, g = h.g;
     const renderer = new T.WebGLRenderer({canvas, antialias: true});
     renderer.setPixelRatio(Math.min(devicePixelRatio || 1, 2));
     const scene = new T.Scene();
     scene.background = new T.Color('#08080a');
     const camera = new T.PerspectiveCamera(60, 4 / 3, .1, 200);
-    scene.add(new T.HemisphereLight('#aab2c8', '#17131a', 1.1));
+    scene.add(new T.HemisphereLight('#c3cbe0', '#2a222c', 1.9));
     const lamp = new T.DirectionalLight('#cfdcff', .8);
     lamp.position.set(0, g.bottom + g.height, 0);
     scene.add(lamp);
@@ -200,7 +200,12 @@ window.Seats = (() => {
     const at = new T.Matrix4(), tint = new T.Color();
     h.seats.forEach((s, i) => meshes.forEach(m => m.setMatrixAt(i, at.makeTranslation(s.x, s.y, s.z))));
 
-    let seat = h.best, mode = 'seat', yaw = 0, pitch = 0, orbit = {a: .5, b: .75}, from = null, frame = 0, drag = null;
+    // lines from the picked seat to the two ends of the screen, and a light over the seat
+    const lines = new T.Line(new T.BufferGeometry(), new T.LineBasicMaterial({color: '#e8a457', transparent: true, opacity: .85}));
+    const marker = new T.Mesh(new T.SphereGeometry(.22, 12, 10), new T.MeshBasicMaterial({color: '#ffffff'}));
+    scene.add(lines, marker);
+    const small = new T.PerspectiveCamera(60, 1.6, .1, 200);
+    let seat = h.best, mode = 'hall', yaw = 0, pitch = 0, orbit = {a: .38, b: .55}, from = null, frame = 0, drag = null;
     const eye = new T.Vector3(), look = new T.Vector3(), now = new T.Vector3(), aim = new T.Vector3();
 
     function paint() {
@@ -214,7 +219,8 @@ window.Seats = (() => {
         const a = Math.atan2(dx, -dz) + yaw, b = Math.atan2(dy, Math.hypot(dx, dz)) + pitch;
         look.set(eye.x + Math.sin(a) * Math.cos(b) * 10, eye.y + Math.sin(b) * 10, eye.z - Math.cos(a) * Math.cos(b) * 10);
       } else {
-        const r = Math.max(width, back) * 1.15 * zoom;
+        // a tall picture needs the camera further back to hold the hall's width
+        const r = Math.max(width, back, g.screen) * 1.02 * zoom / Math.max(.62, Math.min(1, camera.aspect));
         look.set(0, 1, back * .45);
         eye.set(look.x + r * Math.sin(orbit.a) * Math.cos(orbit.b), look.y + r * Math.sin(orbit.b), look.z + r * Math.cos(orbit.a) * Math.cos(orbit.b));
       }
@@ -229,13 +235,38 @@ window.Seats = (() => {
       if (from) { now.lerpVectors(from.eye, eye, ease); aim.lerpVectors(from.look, look, ease); } else { now.copy(eye); aim.copy(look); }
       // your own seat would fill the picture when you sit in it
       const mine = h.seats.indexOf(seat);
-      meshes.forEach(m => { m.setMatrixAt(mine, mode === 'seat' ? at.makeScale(0, 0, 0) : at.makeTranslation(seat.x, seat.y, seat.z)); m.instanceMatrix.needsUpdate = true; });
+      const own = hidden => meshes.forEach(m => { m.setMatrixAt(mine, hidden ? at.makeScale(0, 0, 0) : at.makeTranslation(seat.x, seat.y, seat.z)); m.instanceMatrix.needsUpdate = true; });
+      own(mode === 'seat');
+      const head = new T.Vector3(seat.x, seat.y + 1.15, seat.z), edge = side => new T.Vector3(side * g.screen / 2, g.bottom + g.height / 2, g.curve);
+      lines.geometry.setFromPoints([edge(-1), head, edge(1)]);
+      marker.position.set(seat.x, seat.y + 1.35, seat.z);
+      lines.visible = marker.visible = mode === 'hall';
       camera.position.copy(now); camera.lookAt(aim);
       camera.zoom = mode === 'seat' ? 1 / Math.min(1, zoom) : 1;
       camera.updateProjectionMatrix();
       people.spare(mine);
       cut(camera);
       renderer.render(scene, camera);
+      if (mode === 'hall' && peek?.offsetWidth) {
+        // the small window: the same hall, drawn again from the picked seat
+        const whole = canvas.getBoundingClientRect(), box = peek.getBoundingClientRect();
+        const x = box.left - whole.left, y = whole.bottom - box.bottom;
+        small.aspect = box.width / box.height;
+        small.fov = 58;
+        small.updateProjectionMatrix();
+        small.position.set(seat.x, seat.y + 1.15, seat.z);
+        small.lookAt(0, g.bottom + g.height / 2, 0);
+        lines.visible = marker.visible = false;
+        own(true);
+        cut(small);
+        renderer.setViewport(x, y, box.width, box.height);
+        renderer.setScissor(x, y, box.width, box.height);
+        renderer.setScissorTest(true);
+        renderer.render(scene, small);
+        renderer.setScissorTest(false);
+        renderer.setViewport(0, 0, canvas.clientWidth, canvas.clientHeight);
+        own(false);
+      }
       if (from && k < 1) frame = requestAnimationFrame(draw); else from = null;
     }
     function move(change) {

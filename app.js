@@ -5,7 +5,7 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   all:'All', times:'Times', back:'Back', inmin:'in {n} min', inhr:'in {h} h {n} min', save:'Save', saved:'Saved', savedFilms:'Saved films', noSaved:'Nothing saved yet',
   none:'No times for this day at your cinemas', noNext:'No more shows today at your cinemas', cinema:'Cinema', screen:'Screen', day:'Day', time:'Time',
   bookSite:"Book on the cinema's site", openSite:"Open the cinema's page", soldOut:'Not bookable right now', noOnline:'No online booking listed for this show',
-  share:'Send to friends', copied:'Copied. Paste it in your chat', search:'Film or cinema', anyTime:'Any time', soonStart:'Next 2 hours', tonight:'From 6 PM', late:'After midnight',
+  share:'Send to friends', pickHint:'Tick the times that work for you, then send them as one ticket', sendN:'Send {n} times', sendOne:'Send 1 time', pickFirst:'Tick a time first', moreTimes:'+{n} more times', send:'Send', savePic:'Save picture', copyLink:'Copy links', sendPic:'Send picture and links', sendPdf:'Send PDF, tap a time to book', savePdf:'Save PDF', tapBook:'Tap a time to book', makePic:'Making the ticket…', viewFrom:'View from {s}', enlarge:'Enlarge', seatMap:'Seat map', copied:'Copied. Paste it in your chat', search:'Film or cinema', anyTime:'Any time', soonStart:'Next 2 hours', tonight:'From 6 PM', late:'After midnight',
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', results:'Results', noResults:'Nothing matches',
   changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
@@ -17,7 +17,7 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   all:'الكل', times:'المواعيد', back:'رجوع', inmin:'بعد {n} دقيقة', inhr:'بعد {h} ساعة و{n} دقيقة', save:'احفظ', saved:'محفوظ', savedFilms:'أفلام محفوظة', noSaved:'لا توجد أفلام محفوظة',
   none:'لا توجد مواعيد في هذا اليوم في سينماتك', noNext:'لا توجد عروض أخرى اليوم في سينماتك', cinema:'السينما', screen:'القاعة', day:'اليوم', time:'الوقت',
   bookSite:'احجز من موقع السينما', openSite:'افتح صفحة السينما', soldOut:'الحجز غير متاح حالياً', noOnline:'لا يوجد حجز إلكتروني لهذا العرض',
-  share:'أرسل لأصحابك', copied:'تم النسخ. الصقه في المحادثة', search:'فيلم أو سينما', anyTime:'أي وقت', soonStart:'خلال ساعتين', tonight:'من 6 مساءً', late:'بعد منتصف الليل',
+  share:'أرسل لأصحابك', pickHint:'علّم على المواعيد المناسبة لك وأرسلها في تذكرة واحدة', sendN:'أرسل {n} مواعيد', sendOne:'أرسل موعداً واحداً', pickFirst:'علّم على ميعاد أولاً', moreTimes:'و{n} مواعيد أخرى', send:'إرسال', savePic:'احفظ الصورة', copyLink:'انسخ الروابط', sendPic:'أرسل الصورة والروابط', sendPdf:'أرسل PDF واضغط الموعد للحجز', savePdf:'احفظ PDF', tapBook:'اضغط على الميعاد للحجز', makePic:'جارٍ رسم التذكرة…', viewFrom:'المنظر من {s}', enlarge:'كبّر', seatMap:'خريطة الكراسي', copied:'تم النسخ. الصقه في المحادثة', search:'فيلم أو سينما', anyTime:'أي وقت', soonStart:'خلال ساعتين', tonight:'من 6 مساءً', late:'بعد منتصف الليل',
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', results:'النتائج', noResults:'لا توجد نتائج',
   changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
@@ -134,9 +134,10 @@ const hallsFor = s => HALLS ? window.Seats.candidates(HALLS, s) : [];
 function seatPanel() {
   const {h, seat} = SEATS;
   const rows = document.getElementById('seatinfo');
-  const item = (k, v) => `<span class="mute">${L(k)}</span><span><bdi>${Math.round(v)}°</bdi></span>`;
-  rows.innerHTML = `<div class="row"><span class="grow" style="font-size:28px;font-weight:600">${L('seat')} <bdi>${esc(seat.label)}</bdi></span><span class="tone ${seat.tone}">${L(seat.tone)}</span></div>
-    <span style="font-size:14px">${L(seat.issue || 'fine')}</span><div class="figures">${item('screenFills', seat.angle)}${item('offCentre', seat.side)}${item('lookUp', Math.max(0, seat.up))}</div>`;
+  const item = (k, v) => `<span>${L(k)} <bdi>${Math.round(v)}°</bdi></span>`;
+  rows.innerHTML = `<div class="row"><span class="grow seatname">${L('seat')} <bdi>${esc(seat.label)}</bdi></span><span class="tone ${seat.tone}">${L(seat.tone)}</span></div>
+    <span style="font-size:13px">${L(seat.issue || 'fine')}</span><div class="figures">${item('screenFills', seat.angle)}${item('offCentre', seat.side)}${item('lookUp', Math.max(0, seat.up))}</div>`;
+  document.getElementById('peekname').textContent = L('viewFrom').replace('{s}', seat.label);
   const map = document.getElementById('seatmap');
   map.querySelectorAll('[aria-pressed=true]').forEach(b => b.setAttribute('aria-pressed', 'false'));
   map.children[h.seats.indexOf(seat)]?.setAttribute('aria-pressed', 'true');
@@ -160,12 +161,12 @@ function mountSeats(slug, day, cinema, screen, t) {
   (window.THREE ? Promise.resolve() : script('three.min.js')).then(() => {
     if (SEATS !== here || !canvas.isConnected) return;
     const css = getComputedStyle(document.documentElement);
-    const colors = {seat: '#6d2230', picked: css.getPropertyValue('--acc').trim(), good: '#2f9e78', ok: '#c29a2e', bad: '#8c3b32'};
-    here.view = window.Seats.view(canvas, h, colors, film(slug).poster && film(slug).poster.startsWith('posters/') ? film(slug).poster : '', sit);
+    const colors = {seat: '#a3364c', picked: css.getPropertyValue('--acc').trim(), good: '#2f9e78', ok: '#c29a2e', bad: '#8c3b32'};
+    here.view = window.Seats.view(canvas, h, colors, film(slug).poster && film(slug).poster.startsWith('posters/') ? film(slug).poster : '', sit, document.getElementById('peek'));
     if (S.people) here.view.people(true);
     if (S.ratings) here.view.ratings(true);
     if (here.seat !== h.best) here.view.sit(here.seat);
-  }).catch(() => { document.getElementById('draghint').textContent = L('no3d'); canvas.hidden = true; });
+  }).catch(() => { const hint = document.getElementById('draghint'); hint.textContent = L('no3d'); hint.hidden = false; canvas.hidden = true; document.getElementById('peek').hidden = true; });
 }
 
 const VIEWS = {
@@ -206,10 +207,25 @@ const VIEWS = {
     const saved = S.saved.includes(slug);
     return `<a class="back" href="#home">${icon('back', 'dir')}${L('home')}</a>
       <div class="film"><aside class="col g12"><div class="row hero"><span class="art">${poster(m)}</span><div class="col g4 grow"><h1>${bdi(m.title)}</h1>${m.release && !mine.length ? `<span class="mute">${bdi(m.release)}</span>` : ''}</div></div>
-      <div class="col g12"><button class="btn quiet" data-save="${esc(slug)}" aria-pressed="${saved}">${icon('save', '', saved ? 'var(--acc)' : '')}${L(saved ? 'saved' : 'save')}</button>${saved && window.Account ? `<a class="btn quiet" href="#alerts/${encodeURIComponent(slug)}">${L('alerts')}${rules()[slug]?.paused ? ` · ${L('paused')}` : ''}</a>` : ''}${list.length ? `<button class="btn quiet" data-share="${esc(slug)}">${icon('share', 'dir')}${L('share')}</button>` : ''}</div></aside><div class="col g12">
+      <div class="col g12"><button class="btn quiet" data-save="${esc(slug)}" aria-pressed="${saved}">${icon('save', '', saved ? 'var(--acc)' : '')}${L(saved ? 'saved' : 'save')}</button>${saved && window.Account ? `<a class="btn quiet" href="#alerts/${encodeURIComponent(slug)}">${L('alerts')}${rules()[slug]?.paused ? ` · ${L('paused')}` : ''}</a>` : ''}${list.length ? `<a class="btn quiet" href="#pick/${encodeURIComponent(slug)}">${icon('share', 'dir')}${L('share')}</a>` : ''}</div></aside><div class="col g12">
       ${mine.length ? cinemaPick(mine) : ''}
       ${days.length ? `<div class="col g8">${dayStrip(days)}<div class="types">${types.map(t => `<button data-type="${esc(t)}" aria-pressed="${t === S.type}">${t === 'All' ? L('all') : bdi(t)}</button>`).join('')}</div></div>` : ''}
       <div class="col">${list.length ? byCinema(list) : `<span class="mute">${L(m.status === 'soon' ? 'soon' : 'none')}</span>`}</div></div></div>`;
+  },
+
+  pick(slug) {
+    if (S.picking !== slug) { S.picking = slug; S.picked = []; }
+    const mine = upcoming().filter(s => s.m === slug);
+    const days = pickDay([...new Set(mine.map(s => s.d))].sort());
+    const list = atCinema(mine.filter(s => s.d === S.day), mine).sort((a, b) => a.t - b.t);
+    const groups = {};
+    for (const s of list) ((groups[s.c] ||= {})[s.e] ||= []).push(s);
+    const n = S.picked.length;
+    return `<a class="back" href="#film/${encodeURIComponent(slug)}">${icon('back', 'dir')}${L('back')}</a>
+      <div class="narrow col g12"><div class="col g4"><h1>${L('share')}</h1><span class="name">${bdi(film(slug).title)}</span><span class="mute">${L('pickHint')}</span></div>
+      ${mine.length ? cinemaPick(mine) : ''}${days.length ? dayStrip(days) : ''}
+      ${Object.entries(groups).map(([c, screens]) => `<section class="col g8 group"><span class="name">${bdi(c)}</span>${Object.entries(screens).map(([e, l]) => `<span class="mute">${bdi(e)}</span><div class="chips">${l.map(s => chip(clock(s.t), S.picked.includes(showKey(s)), `data-pick="${esc(showKey(s))}"`)).join('')}</div>`).join('')}</section>`).join('') || `<span class="mute">${L('none')}</span>`}
+      <div class="sendbar"><button class="btn primary" data-sendpicked ${n ? '' : 'disabled'}>${icon('share', 'dir')}${n ? (n === 1 ? L('sendOne') : L('sendN').replace('{n}', n)) : L('pickFirst')}</button></div></div>`;
   },
 
   alerts(slug) {
@@ -255,7 +271,7 @@ const VIEWS = {
       ${note ? `<span class="mute">${note}</span>` : ''}
       ${url ? `<a class="btn ${canBook ? 'primary' : 'quiet'}" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${L(canBook ? 'bookSite' : 'openSite')}</a>` : ''}
       ${hallsFor(s).length ? `<a class="btn quiet" href="${esc(showLink(s).replace('#show/', '#seats/'))}">${L('seeSeats')}</a>` : ''}
-      <button class="btn quiet" data-send="${esc(showLink(s))}">${icon('share', 'dir')}${L('share')}</button></div>`;
+      <button class="btn quiet" data-sendone="${esc(showKey(s))}" data-of="${esc(slug)}">${icon('share', 'dir')}${L('share')}</button></div>`;
   },
 
   seats(slug, day, cinema, screen, t) {
@@ -266,19 +282,23 @@ const VIEWS = {
     if (!halls.length) return back + `<span class="mute">${L(s ? 'hallNo' : 'gone')}</span>`;
     const i = Math.max(0, halls.findIndex(h => h.n === S.hall));
     const url = safeUrl(s.u), canBook = s.a && !s.n && s.h !== 'elc';
-    const arrows = [['forward', 0, -1, '↑'], ['toLeft', -1, 0, '←'], ['backward', 0, 1, '↓'], ['toRight', 1, 0, '→']];
-    return `${back}<div class="col g4"><h1>${L('seats')}</h1><span class="mute">${[bdi(film(slug).title), bdi(s.c), bdi(halls[i].n), clock(s.t)].map(x => `<span style="display:inline-block">${x}</span>`).join(' · ')}</span></div>
-      ${halls.length > 1 ? `<label class="col g8"><span class="mute">${L('whichHall')}</span><select class="pick" data-hall aria-label="${L('hall')}">${halls.map((h, n) => `<option value="${esc(h.n)}" ${n === i ? 'selected' : ''}>${esc(h.n)}</option>`).join('')}</select></label>` : ''}
-      <div class="seatview"><div class="col g12"><div class="stage" id="stage"><canvas id="hall3d" role="img" aria-label="${L('fromSeat')}"></canvas>
-          <div class="seg"><button data-view3d="seat" aria-pressed="true">${L('fromSeat')}</button><button data-view3d="hall" aria-pressed="false">${L('wholeHall')}</button></div>
-          <div class="tools"><button data-people aria-pressed="${S.people}">${L(S.people ? 'empty' : 'fill')}</button><button data-ratings aria-pressed="${S.ratings}">${L('ratings')}</button><button data-full aria-pressed="false">${L('full')}</button></div></div>
-        <span class="mute" id="draghint">${L('drag')}</span></div>
-      <div class="col g12"><div class="ticket seatinfo" id="seatinfo" aria-live="polite"></div>
-        <div class="map" dir="ltr"><span class="mapscreen">${L('screenHere')}</span><div id="seatmap"></div></div>
-        <div class="legend">${['good', 'ok', 'bad'].map(k => `<span><i class="${k}"></i>${L(k)}</span>`).join('')}</div>
-        <div class="arrows" dir="ltr">${arrows.map(([k, x, z, sign]) => `<button class="btn quiet" data-step="${x},${z}" aria-label="${L(k)}">${sign}</button>`).join('')}<button class="btn quiet" data-best>${L('bestSeat')}</button></div>
-        ${url && canBook ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${L('bookSite')}</a><span class="mute" id="remember"></span>` : ''}
-        <span class="mute">${L('seatNote')}</span></div></div>`;
+    const arrows = [['forward', 0, -1, '↑', 'up'], ['toLeft', -1, 0, '←', 'left'], ['backward', 0, 1, '↓', 'down'], ['toRight', 1, 0, '→', 'right']];
+    return `<div class="hallhead"><a class="back" href="#show/${[slug, day, cinema, screen, t].map(encodeURIComponent).join('/')}" aria-label="${L('time')}">${icon('back', 'dir')}</a>
+        <div class="col grow"><h1>${L('seats')}</h1><span class="mute">${[bdi(film(slug).title), bdi(s.c), clock(s.t)].join(' · ')}</span></div>
+        ${halls.length > 1 ? `<select class="pick" data-hall aria-label="${esc(L('whichHall'))}">${halls.map((h, n) => `<option value="${esc(h.n)}" ${n === i ? 'selected' : ''}>${esc(h.n)}</option>`).join('')}</select>` : `<span class="mute">${bdi(halls[i].n)}</span>`}</div>
+      ${halls.length > 1 ? `<span class="mute">${L('whichHall')}</span>` : ''}
+      <div class="stage" id="stage"><canvas id="hall3d" role="img" aria-label="${L('wholeHall')}"></canvas>
+        <button class="peek" id="peek" data-view3d="seat"><span id="peekname"></span><span class="grown">${L('enlarge')}</span></button>
+        <div class="mini" id="mini"><div class="map" dir="ltr"><span class="mapscreen">${L('screenHere')}</span><div id="seatmap"></div></div>
+          <button class="open" data-bigmap aria-label="${L('seatMap')}"></button>
+          <div class="legend">${['good', 'ok', 'bad'].map(k => `<span><i class="${k}"></i>${L(k)}</span>`).join('')}</div></div>
+        <button class="rate" data-ratings aria-pressed="${S.ratings}">${L('ratings')}</button>
+        <span class="mute" id="draghint" hidden></span></div>
+      <div class="panel"><div class="seatinfo" id="seatinfo" aria-live="polite"></div>
+        ${url && canBook ? `<a class="btn primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${L('bookSite')}</a>` : ''}
+        <div class="pad"><div class="keys" dir="ltr">${arrows.map(([k, x, z, sign, at]) => `<button class="btn quiet ${at}" data-step="${x},${z}" aria-label="${L(k)}">${sign}</button>`).join('')}</div>
+          <div class="col g8 grow"><button class="btn quiet" id="modebtn" data-view3d="seat">${L('fromSeat')}</button><button class="btn quiet" data-best>${L('bestSeat')}</button><button class="btn quiet" data-people aria-pressed="${S.people}">${L(S.people ? 'empty' : 'fill')}</button></div></div>
+        <span class="note">${url && canBook ? '<span id="remember"></span>. ' : ''}${L('seatNote')}</span></div>`;
   },
 
   find() {
@@ -344,13 +364,58 @@ const gone = (label, data) => `<button ${data} aria-label="${esc(L('remove'))} $
 const weekdayName = n => date(`2026-03-0${n + 1}`, {weekday:'short'});   // 1 March 2026 was a Sunday
 const shortDate = d => date(d, {weekday:'short', day:'numeric', month:'short'});
 
-async function send(text, link, button) {
-  const url = new URL(link, location.href.split('#')[0]).href;
+// The ticket is drawn first and shared on a second tap: phones only open the share list straight from a tap.
+let TICKET = null;
+async function makeTicket(slug, keys) {
+  document.getElementById('ticket')?.remove();
+  const shows = DATA.shows.filter(s => s.m === slug && keys.includes(showKey(s))).sort((a, b) => a.d.localeCompare(b.d) || a.t - b.t);
+  if (!shows.length) return;
+  const sheet = document.createElement('div');
+  sheet.id = 'ticket';
+  sheet.setAttribute('role', 'dialog');
+  sheet.innerHTML = `<div class="box"><span class="mute" role="status">${L('makePic')}</span></div>`;
+  document.body.append(sheet);
+  const m = film(slug);
+  const url = location.href.split('#')[0];
   try {
-    if (navigator.share) { await navigator.share({text, url}); return; }
-    await navigator.clipboard.writeText(`${text}\n${url}`);
-    button.textContent = L('copied');
-  } catch { /* the person closed the share sheet, or the browser refused */ }
+    if (!window.TicketCard) await script('share.js');
+    // a time opens the cinema's booking page when there is one, and this site's page for the show when there isn't
+    const bookAt = s => s.a && !s.n && s.h !== 'elc' && safeUrl(s.u) ? s.u : new URL(showLink(s), url).href;
+    const info = {title: m.title, poster: m.poster?.startsWith('posters/') ? m.poster : '', rtl: S.lang === 'ar', brand: 'Omar Cinema Alerts',
+      address: location.host + location.pathname.replace(/app\.html$/, ''), more: L('moreTimes'),
+      rows: shows.map(s => ({time: clock(s.t), day: date(s.d, {weekday:'long', day:'numeric', month:'long'}), place: `${s.c} · ${s.e}`, url: bookAt(s),
+        price: s.p ? `${[...new Set([Math.min(...s.p), Math.max(...s.p)])].join('–')} ${L('egp')}` : ''}))};
+    const canvas = await window.TicketCard.draw(info);
+    const blob = await new Promise(ok => canvas.toBlob(ok, 'image/png'));
+    // the PDF holds every time, the picture only the first few
+    const doc = window.TicketCard.pdf(await window.TicketCard.draw({...info, hint: L('tapBook'), max: info.rows.length}));
+    if (!sheet.isConnected) return;
+    const lines = info.rows.map(r => `${r.time} · ${r.day} · ${r.place}\n${r.url}`).join('\n\n');
+    TICKET = {text: `${m.title}\n\n${lines}`, file: new File([blob], `${slug}.png`, {type: 'image/png'}), pdf: new File([doc], `${slug}.pdf`, {type: 'application/pdf'})};
+    const src = canvas.toDataURL('image/png'), can = f => !!navigator.canShare?.({files: [f]});
+    if (TICKET.pdfUrl) URL.revokeObjectURL(TICKET.pdfUrl);
+    TICKET.pdfUrl = URL.createObjectURL(doc);
+    sheet.innerHTML = `<div class="box"><img src="${src}" alt="${esc(m.title)}">
+      ${can(TICKET.file) ? `<button class="btn primary" data-shareticket="file">${icon('share', 'dir')}${L('sendPic')}</button>` : ''}
+      ${can(TICKET.pdf) ? `<button class="btn quiet" data-shareticket="pdf">${L('sendPdf')}</button>` : ''}
+      <div class="two"><a class="btn quiet" href="${src}" download="${esc(slug)}.png">${L('savePic')}</a><a class="btn quiet" href="${TICKET.pdfUrl}" download="${esc(slug)}.pdf">${L('savePdf')}</a>
+      <button class="btn quiet" data-copyticket>${L('copyLink')}</button><button class="btn quiet" data-closeticket>${L('closeFull')}</button></div></div>`;
+  } catch {
+    sheet.innerHTML = `<div class="box"><span class="mute">${L('error')}</span><button class="btn quiet" data-closeticket>${L('closeFull')}</button></div>`;
+  }
+}
+async function shareTicket(kind) {
+  // the PDF already holds the links; the picture goes with them written under it
+  try { await navigator.share(kind === 'pdf' ? {files: [TICKET.pdf]} : {files: [TICKET.file], text: TICKET.text}); }
+  catch { /* the person closed the share sheet */ }
+}
+
+function setMode(mode) {
+  SEATS.view?.mode(mode);
+  const stage = document.getElementById('stage'), button = document.getElementById('modebtn');
+  stage.classList.toggle('seated', mode === 'seat');
+  button.dataset.view3d = mode === 'seat' ? 'hall' : 'seat';
+  button.textContent = L(mode === 'seat' ? 'wholeHall' : 'fromSeat');
 }
 
 function theme() {
@@ -368,8 +433,9 @@ function render() {
   theme();
   const [view, ...args] = location.hash.slice(1).split('/').map(x => { try { return decodeURIComponent(x); } catch { return x; } });
   const name = Object.hasOwn(VIEWS, view) ? view : 'home';
-  const tab = ['film', 'show', 'seats', 'alerts'].includes(name) ? 'home' : name;
+  const tab = ['film', 'show', 'seats', 'alerts', 'pick'].includes(name) ? 'home' : name;
   if (name !== 'alerts') S.tmode = S.asked = null;
+  document.getElementById('ticket')?.remove();
   SEATS?.view?.stop();
   SEATS = null;
   document.getElementById('tabs').innerHTML = ['home', 'find', 'cinemas', 'you'].map(k => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ''}>${icon(k)}${L(k)}</a>`).join('');
@@ -420,13 +486,19 @@ document.addEventListener('click', e => {
   }
   if ('signout' in d) { window.Account.signOut().then(render); return; }
   // The seat view changes in place: drawing the page again would rebuild the 3D scene.
-  if (SEATS && d.seat) { sit(SEATS.h.seats[+d.seat]); return; }
+  if (SEATS && d.seat) { sit(SEATS.h.seats[+d.seat]); document.getElementById('mini').classList.remove('big'); return; }
+  if (SEATS && 'bigmap' in d) { document.getElementById('mini').classList.add('big'); return; }
   if (SEATS && d.step) { const [x, z] = d.step.split(',').map(Number); sit(window.Seats.step(SEATS.h, SEATS.seat, z, x)); return; }
   if (SEATS && 'best' in d) { sit(SEATS.h.best); return; }
   if (SEATS && 'people' in d) { S.people = !S.people; SEATS.view?.people(S.people); b.setAttribute('aria-pressed', S.people); b.textContent = L(S.people ? 'empty' : 'fill'); return; }
   if (SEATS && 'ratings' in d) { S.ratings = !S.ratings; SEATS.view?.ratings(S.ratings); b.setAttribute('aria-pressed', S.ratings); return; }
-  if (SEATS && 'full' in d) { const on = document.getElementById('stage').classList.toggle('full'); b.setAttribute('aria-pressed', on); b.textContent = L(on ? 'closeFull' : 'full'); return; }
-  if (SEATS && d.view3d) { SEATS.view?.mode(d.view3d); b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b)); return; }
+  if (SEATS && d.view3d) { setMode(d.view3d); return; }
+  if ('sendpicked' in d) { makeTicket(S.picking, S.picked); return; }
+  if (d.sendone) { makeTicket(d.of, [d.sendone]); return; }
+  if ('closeticket' in d) { document.getElementById('ticket').remove(); return; }
+  if (d.shareticket) { shareTicket(d.shareticket); return; }
+  if ('copyticket' in d) { navigator.clipboard?.writeText(TICKET.text).then(() => { b.textContent = L('copied'); }); return; }
+  if (d.pick) { S.picked = flip(S.picked, d.pick); const y = scrollY; render(); scrollTo(0, y); return; }
   if (d.day) {
     S.day = d.day;
     // a shared link can carry a day; drop it so the tapped day wins
@@ -437,20 +509,10 @@ document.addEventListener('click', e => {
   else if (d.lang) store.set('lang', S.lang = d.lang);
   else if (d.save) { store.set('saved', S.saved = S.saved.includes(d.save) ? S.saved.filter(x => x !== d.save) : [...S.saved, d.save]); if (S.saved.includes(d.save)) markSeen(d.save); }
   else if (d.star) store.set('off', S.off = S.off.includes(d.star) ? S.off.filter(x => x !== d.star) : [...S.off, d.star]);
-  else if (d.send) {
-    const [, slug, day, cinema, screen, t] = d.send.split('/').map(decodeURIComponent);
-    send(`${film(slug).title}\n${cinema} · ${screen}\n${date(day, {weekday:'long', day:'numeric', month:'long'})}, ${clock(+t)}`, d.send, b); return;
-  } else if (d.share) {
-    const mine = upcoming().filter(s => s.m === d.share);
-    const list = atCinema(mine, mine).filter(s => s.d === S.day && (S.type === 'All' || s.e === S.type));
-    const cinemas = {};
-    for (const s of list) (cinemas[`${s.c} · ${s.e}`] ||= []).push(clock(s.t));
-    send(`${film(d.share).title}\n${date(S.day, {weekday:'long', day:'numeric', month:'long'})}\n${Object.entries(cinemas).map(([k, v]) => `${k}: ${v.join(', ')}`).join('\n')}`,
-      `#film/${encodeURIComponent(d.share)}/${S.day}`, b); return;
-  } else return;
+  else return;
   render();
 });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelector('#stage.full [data-full]')?.click(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { document.getElementById('ticket')?.remove(); document.getElementById('mini')?.classList.remove('big'); } });
 document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('results').innerHTML = results(); } });
 document.addEventListener('change', e => { if (e.target.matches('[data-flex]')) setRule(e.target.closest('[data-film]').dataset.film, {flex: +e.target.value}); if (e.target.matches('[data-roundupat]') && e.target.value) store.set('roundup', {...store.get('roundup', {}), at: mins(e.target.value)}); if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } if (e.target.matches('[data-hall]')) { S.hall = e.target.value; render(); } });
 document.addEventListener('submit', async e => {
