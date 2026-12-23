@@ -2448,7 +2448,85 @@
         "elc:point90-mx4d:2026-12-29:660:mx4d:avengers-doomsday": "2026-12-29",
         "elc:point90-mx4d:2026-12-29:855:mx4d:avengers-doomsday": "2026-12-29",
         "elc:point90-mx4d:2026-12-29:1080:mx4d:avengers-doomsday": "2026-12-29",
-        "elc:point90-mx4d:2026-12-29:1260:mx4d:avengers-doomsday": "2026-12-29"
+        "elc:point90-mx4d:2026-12-29:1260:mx4d:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-24:660:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:720:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:780:4dx:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:840:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:900:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:960:4dx:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1020:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1080:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1200:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1260:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1290:4dx:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1380:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-24:1440:standard:avengers-doomsday": "2026-12-24",
+        "scene:cfc:2026-12-25:660:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:720:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:780:4dx:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:840:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:900:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:960:4dx:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1020:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1080:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1200:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1260:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1290:4dx:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1380:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:1440:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-26:660:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:720:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:780:4dx:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:840:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:900:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:960:4dx:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1020:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1080:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1200:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1260:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1290:4dx:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1380:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-26:1440:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-27:660:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:720:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:780:4dx:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:840:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:900:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:960:4dx:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1020:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1080:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1200:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1260:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1290:4dx:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1380:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-27:1440:standard:avengers-doomsday": "2026-12-27",
+        "scene:cfc:2026-12-28:660:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:720:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:780:4dx:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:840:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:900:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:960:4dx:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1020:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1080:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1200:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1260:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1290:4dx:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1380:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-28:1440:standard:avengers-doomsday": "2026-12-28",
+        "scene:cfc:2026-12-29:660:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:720:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:780:4dx:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:840:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:900:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:960:4dx:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:1020:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:1080:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:1200:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:1260:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:1290:4dx:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:1380:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-29:1440:standard:avengers-doomsday": "2026-12-29"
       },
       "sceneSeeded": [
         "cfc",
@@ -2772,6 +2850,7 @@
       "how-to-rob-a-bank",
       "i-play-rocky",
       "jumanji-open-world",
+      "king-hindi",
       "lela-bazit-khalis-arabic",
       "maserati-the-brothers",
       "matloub-aelyan",
@@ -2803,13 +2882,6 @@
           "district5": "avengers-doomsday-infinity-vision-sx-4dx"
         }
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "raws": {
-          "cfc": "dune-part-three",
-          "district5": "dune-part-three"
-        }
-      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "raws": {
@@ -2817,30 +2889,11 @@
           "district5": "jumanji-open-world"
         }
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "raws": {
-          "cfc": "focker-in-law",
-          "district5": "focker-in-law"
-        }
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "raws": {
-          "cfc": "ebenezer"
-        }
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "raws": {
-          "cfc": "the-angry-birds-movie-3",
-          "district5": "the-angry-birds-movie-3"
-        }
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3 (Arabic)",
-        "raws": {
-          "cfc": "the-angry-birds-movie-3-arabic"
+          "cfc": "dune-part-three",
+          "district5": "dune-part-three"
         }
       },
       "hadoota-arabic": {
@@ -2850,17 +2903,25 @@
           "district5": "hadoota-arabic"
         }
       },
-      "bury-the-devil": {
-        "title": "Bury The Devil",
-        "raws": {
-          "cfc": "bury-the-devil"
-        }
-      },
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
           "cfc": "matloub-aelyan",
           "district5": "matloub-aelyan"
+        }
+      },
+      "wala-kan-ala-albal": {
+        "title": "Wala Kan Ala Albal",
+        "raws": {
+          "cfc": "wala-kan-ala-albal",
+          "district5": "wala-kan-ala-albal"
+        }
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "raws": {
+          "cfc": "focker-in-law",
+          "district5": "focker-in-law"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2870,10 +2931,10 @@
           "district5": "the-hunger-games-sunrise-on-the-reaping"
         }
       },
-      "grin": {
-        "title": "Grin",
+      "ebenezer": {
+        "title": "Ebenezer",
         "raws": {
-          "cfc": "grin"
+          "cfc": "ebenezer"
         }
       },
       "hexed": {
@@ -2889,17 +2950,42 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
-      "wala-kan-ala-albal": {
-        "title": "Wala Kan Ala Albal",
-        "raws": {
-          "cfc": "wala-kan-ala-albal",
-          "district5": "wala-kan-ala-albal"
-        }
-      },
       "guest-no-11": {
         "title": "Guest 11",
         "raws": {
+          "cfc": "guest-no-11",
           "district5": "guest-no-11"
+        }
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "raws": {
+          "cfc": "the-angry-birds-movie-3",
+          "district5": "the-angry-birds-movie-3"
+        }
+      },
+      "king-hindi": {
+        "title": "King (Hindi)",
+        "raws": {
+          "cfc": "king-hindi"
+        }
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3 (Arabic)",
+        "raws": {
+          "cfc": "the-angry-birds-movie-3-arabic"
+        }
+      },
+      "bury-the-devil": {
+        "title": "Bury The Devil",
+        "raws": {
+          "cfc": "bury-the-devil"
+        }
+      },
+      "grin": {
+        "title": "Grin",
+        "raws": {
+          "cfc": "grin"
         }
       }
     }
@@ -3173,7 +3259,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T00:20:22+00:00"
+    "lastRead": "2026-12-23T00:30:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3626,9 +3712,9 @@
       },
       "Scene CFC": {
         "Premiere": "2026-12-29",
-        "Standard": "2026-12-23",
+        "Standard": "2026-12-29",
         "ScreenX": "2026-12-29",
-        "4DX": "2026-12-23"
+        "4DX": "2026-12-29"
       },
       "Scene District 5": {
         "Standard & Deluxe": "2026-12-29",
@@ -3845,7 +3931,8 @@
       },
       "Scene CFC": {
         "Standard": "2026-12-30",
-        "Premiere": "2026-12-30"
+        "Premiere": "2026-12-30",
+        "4DX": "2026-12-30"
       },
       "Scene District 5": {
         "Standard & Deluxe": "2026-12-30",

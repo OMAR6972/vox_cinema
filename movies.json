@@ -820,6 +820,7 @@
           "Standard"
         ],
         "Scene CFC": [
+          "4DX",
           "Premiere",
           "Standard"
         ],
@@ -842,8 +843,12 @@
       "poster": "posters/king-hindi.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc",
         "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -1160,6 +1165,7 @@
         "scene"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ]
     },
