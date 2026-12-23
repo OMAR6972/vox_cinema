@@ -2559,7 +2559,15 @@
         "elc:point90:2026-12-29:1305:standard:avengers-doomsday": "2026-12-29",
         "elc:point90:2026-12-29:1410:standard:avengers-doomsday": "2026-12-29",
         "elc:point90:2026-12-29:1515:standard:avengers-doomsday": "2026-12-29",
-        "0028-568445": "2026-12-23"
+        "0028-568445": "2026-12-23",
+        "scene:cfc:2026-12-24:615:premiere:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1500:vip:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-25:1500:vip:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-26:1500:vip:avengers-doomsday": "2026-12-26",
+        "rns:san-stefano:2026-12-27:1500:vip:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-28:1500:vip:avengers-doomsday": "2026-12-28",
+        "rns:san-stefano:2026-12-29:1500:vip:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-30:1500:vip:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3689,18 +3697,18 @@
           "district5": "matloub-aelyan"
         }
       },
-      "wala-kan-ala-albal": {
-        "title": "Wala Kan Ala Albal",
-        "raws": {
-          "cfc": "wala-kan-ala-albal",
-          "district5": "wala-kan-ala-albal"
-        }
-      },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
           "cfc": "focker-in-law",
           "district5": "focker-in-law"
+        }
+      },
+      "wala-kan-ala-albal": {
+        "title": "Wala Kan Ala Albal",
+        "raws": {
+          "cfc": "wala-kan-ala-albal",
+          "district5": "wala-kan-ala-albal"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -4038,7 +4046,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T10:20:23+00:00"
+    "lastRead": "2026-12-23T10:30:35+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4161,12 +4169,6 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4181,15 +4183,21 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -4249,7 +4257,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T10:20:23+00:00"
+    "lastRead": "2026-12-23T10:30:35+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
