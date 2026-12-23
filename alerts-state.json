@@ -551,6 +551,9 @@
         "rns-san-stefano",
         "rns-semouha",
         "rns-zagazig"
+      ],
+      "stopped": [
+        "me"
       ]
     },
     "dune-part-three": {
@@ -1121,7 +1124,8 @@
       "filters": "[[\"City Centre Almaza\"], [\"IMAX\"], false]",
       "everHadSessions": true,
       "stopped": [
-        "p261fa5"
+        "p261fa5",
+        "me"
       ]
     },
     "avengers-doomsday-infinity-vision-pb1c23": {
@@ -3590,7 +3594,7 @@
   "summary": {
     "lastSentDate": "2026-12-22"
   },
-  "offset": 601724008,
+  "offset": 601724010,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -4267,7 +4271,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T14:40:21+00:00"
+    "lastRead": "2026-12-23T14:48:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
