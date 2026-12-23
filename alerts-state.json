@@ -408,6 +408,11 @@
       "release": "24 December 2026"
     },
     {
+      "slug": "a-mouse-hunt-for-christmas",
+      "title": "A Mouse Hunt For Christmas",
+      "release": "24 December 2026"
+    },
+    {
       "slug": "al-deif-11-arabic",
       "title": "Al Deif 11",
       "release": "24 December 2026"
@@ -2601,7 +2606,13 @@
         "source": "Scene District 5"
       }
     ],
-    "coming": []
+    "coming": [
+      {
+        "slug": "a-mouse-hunt-for-christmas",
+        "title": "A Mouse Hunt For Christmas",
+        "release": "24 December 2026"
+      }
+    ]
   },
   "summary": {
     "lastSentDate": "2026-12-22"
@@ -2736,7 +2747,7 @@
     "king-hindi": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg",
     "leila-bazet-khales": "https://rnscinemas.com/image/6ad3d4bdd31ae8ce7e09e403",
     "the-guest-no-11": "https://rnscinemas.com/image/6b206bb7584ea3853d05fbf5",
-    "a-mouse-hunt-for-christmas": "https://rnscinemas.com/image/6b279787a50923712e020c53"
+    "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg"
   },
   "nowShowing": [
     {
@@ -3283,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T06:20:16+00:00"
+    "lastRead": "2026-12-23T06:30:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3381,7 +3392,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3413,17 +3424,17 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "hexed": {
@@ -3451,14 +3462,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3472,10 +3475,12 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -3486,6 +3491,12 @@
           "san-stefano"
         ]
       },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -3494,7 +3505,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T06:20:16+00:00"
+    "lastRead": "2026-12-23T06:30:26+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {

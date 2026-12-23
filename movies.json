@@ -960,6 +960,37 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg"
     },
     {
+      "slug": "a-mouse-hunt-for-christmas",
+      "title": "A Mouse Hunt For Christmas",
+      "status": "soon",
+      "poster": "posters/a-mouse-hunt-for-christmas.jpg",
+      "sources": [
+        "vox",
+        "elc",
+        "rns"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Sun City Cinema": [
+          "Standard"
+        ]
+      },
+      "release": "24 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg"
+    },
+    {
       "slug": "al-deif-11-arabic",
       "title": "Al Deif 11",
       "status": "soon",
@@ -1197,35 +1228,6 @@
       ]
     },
     {
-      "slug": "a-mouse-hunt-for-christmas",
-      "title": "A Mouse Hunt for Christmas",
-      "status": "now",
-      "poster": "posters/a-mouse-hunt-for-christmas.jpg",
-      "sources": [
-        "elc",
-        "rns"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "Americana Plaza Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ],
-        "Sun City Cinema": [
-          "Standard"
-        ]
-      },
-      "remote": "https://rnscinemas.com/image/6b279787a50923712e020c53"
-    },
-    {
       "slug": "above-the-below",
       "title": "Above the Below",
       "status": "now",
@@ -1344,7 +1346,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ليله باظت خالص",
+      "title": "حدوته",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
