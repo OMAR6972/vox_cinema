@@ -963,11 +963,12 @@
       "slug": "al-deif-11-arabic",
       "title": "Al Deif 11",
       "status": "soon",
-      "poster": "/assets/images/placeholder-poster.webp",
+      "poster": "posters/al-deif-11-arabic.jpg",
       "sources": [
         "vox"
       ],
-      "release": "24 December 2026"
+      "release": "24 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013977_1798000692947.jpg"
     },
     {
       "slug": "mamsous-arabic",
