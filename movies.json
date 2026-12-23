@@ -492,6 +492,101 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013664_1791446223943.jpg"
     },
     {
+      "slug": "the-angry-birds-movie-3",
+      "title": "The Angry Birds Movie 3",
+      "status": "now",
+      "poster": "posters/the-angry-birds-movie-3.jpg",
+      "sources": [
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Centre Almaza": [
+          "Kids"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ],
+        "Sun City Cinema": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013882_1795009604028.jpg"
+    },
+    {
+      "slug": "the-angry-birds-movie-3-arabic",
+      "title": "The Angry Birds Movie 3",
+      "status": "now",
+      "poster": "posters/the-angry-birds-movie-3-arabic.jpeg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc",
+        "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema",
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Centre Almaza": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ],
+        "Sun City Cinema": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg"
+    },
+    {
       "slug": "the-cat-in-the-hat",
       "title": "The Cat In The Hat",
       "status": "now",
@@ -892,74 +987,6 @@
       },
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
-    },
-    {
-      "slug": "the-angry-birds-movie-3",
-      "title": "The Angry Birds Movie 3",
-      "status": "soon",
-      "poster": "posters/the-angry-birds-movie-3.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc",
-        "rns"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema",
-        "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance Dandy Mall",
-        "Renaissance San Stefano"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Stars Cinema": [
-          "Standard"
-        ],
-        "Galaxy El Maadi Cinema": [
-          "Standard"
-        ],
-        "Premiere Point 90 Cinema": [
-          "Standard"
-        ],
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ],
-        "Renaissance San Stefano": [
-          "Standard"
-        ],
-        "Sun City Cinema": [
-          "Standard"
-        ]
-      },
-      "release": "24 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013882_1795009604028.jpg"
-    },
-    {
-      "slug": "the-angry-birds-movie-3-arabic",
-      "title": "The Angry Birds Movie 3",
-      "status": "soon",
-      "poster": "posters/the-angry-birds-movie-3-arabic.jpeg",
-      "sources": [
-        "vox",
-        "scene"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "release": "24 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg"
     },
     {
       "slug": "a-mouse-hunt-for-christmas",

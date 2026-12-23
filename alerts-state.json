@@ -393,6 +393,14 @@
     "jumanji-open-world": {
       "firstSeen": "2026-12-23T12:10:21+00:00",
       "title": "Jumanji: Open World"
+    },
+    "the-angry-birds-movie-3": {
+      "firstSeen": "2026-12-23T13:50:23+00:00",
+      "title": "The Angry Birds Movie 3"
+    },
+    "the-angry-birds-movie-3-arabic": {
+      "firstSeen": "2026-12-23T13:50:23+00:00",
+      "title": "The Angry Birds Movie 3"
     }
   },
   "comingSoon": [
@@ -3532,6 +3540,22 @@
           "GOLD",
           "4DX"
         ]
+      },
+      {
+        "slug": "the-angry-birds-movie-3",
+        "title": "The Angry Birds Movie 3",
+        "firstDate": "2026-12-25",
+        "experiences": [
+          "Kids"
+        ]
+      },
+      {
+        "slug": "the-angry-birds-movie-3-arabic",
+        "title": "The Angry Birds Movie 3",
+        "firstDate": "2026-12-25",
+        "experiences": [
+          "Standard"
+        ]
       }
     ],
     "coming": [
@@ -4076,7 +4100,7 @@
           "sun-city"
         ]
       },
-      "the-angry-birds-movie-3": {
+      "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
         "theaters": [
           "sun-city",
@@ -4156,7 +4180,7 @@
       "sun-city|hadoota-arabic": true,
       "sun-city|grin": false,
       "sun-city|above-the-below": false,
-      "sun-city|the-angry-birds-movie-3": false,
+      "sun-city|the-angry-birds-movie-3-arabic": false,
       "sun-city|king-hindi": true,
       "sun-city|a-mouse-hunt-for-christmas": false,
       "sun-city|jumanji-open-world": true,
@@ -4175,7 +4199,7 @@
       "city-stars|matloub-aaeleyan": false,
       "city-stars|hexed": false,
       "city-stars|bury-the-devil": false,
-      "city-stars|the-angry-birds-movie-3": false,
+      "city-stars|the-angry-birds-movie-3-arabic": false,
       "city-stars|king-hindi": false,
       "city-stars|al-deif-rakam-11": false,
       "americana|avengers-doomsday": true,
@@ -4189,7 +4213,7 @@
       "americana|grin": false,
       "americana|a-mouse-hunt-for-christmas": false,
       "americana|jumanji-open-world": true,
-      "americana|the-angry-birds-movie-3": true,
+      "americana|the-angry-birds-movie-3-arabic": true,
       "americana|king-hindi": true,
       "americana|al-deif-rakam-11": false,
       "americana-imax|dune-part-three": true,
@@ -4204,7 +4228,7 @@
       "point90|the-hunger-games-sunrise-on-the-reaping": false,
       "point90|clayface": false,
       "point90|jumanji-open-world": true,
-      "point90|the-angry-birds-movie-3": true,
+      "point90|the-angry-birds-movie-3-arabic": true,
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|dune-part-three": false,
@@ -4215,7 +4239,7 @@
       "galaxy-maadi|hadoota-arabic": true,
       "galaxy-maadi|dune-part-three": true,
       "galaxy-maadi|jumanji-open-world": true,
-      "galaxy-maadi|the-angry-birds-movie-3": true,
+      "galaxy-maadi|the-angry-birds-movie-3-arabic": true,
       "galaxy-maadi|king-hindi": true,
       "galaxy-maadi|wala-kan-ala-el-bal-arabic": true,
       "galaxy-maadi-vip|avengers-doomsday": true
@@ -4232,7 +4256,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T13:40:20+00:00"
+    "lastRead": "2026-12-23T13:50:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4355,6 +4379,12 @@
           "zagazig"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4368,23 +4398,17 @@
           "madinaty"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "jumanji-open-world": {
@@ -4398,6 +4422,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4409,14 +4441,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4441,7 +4465,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T13:40:20+00:00"
+    "lastRead": "2026-12-23T13:50:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4861,6 +4885,9 @@
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-29"
+      },
+      "City Centre Almaza": {
+        "Kids": "2026-12-25"
       }
     },
     "a-mouse-hunt-for-christmas": {
@@ -5002,6 +5029,32 @@
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
+      }
+    },
+    "the-angry-birds-movie-3-arabic": {
+      "Sun City Cinema": {
+        "Standard": "2026-12-29"
+      },
+      "City Stars Cinema": {
+        "Standard": "2026-12-29"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2026-12-29"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2026-12-29"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2026-12-29"
+      },
+      "Renaissance Dandy Mall": {
+        "Standard": "2026-12-30"
+      },
+      "Renaissance San Stefano": {
+        "Standard": "2026-12-30"
+      },
+      "City Centre Almaza": {
+        "Standard": "2026-12-25"
       }
     }
   }
