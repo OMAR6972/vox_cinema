@@ -3264,7 +3264,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T01:30:18+00:00"
+    "lastRead": "2026-12-23T01:40:29+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3394,8 +3394,21 @@
           "san-stefano"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3406,19 +3419,6 @@
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty",
-          "san-stefano"
         ]
       },
       "jumanji-open-world": {
@@ -3475,7 +3475,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T01:20:33+00:00"
+    "lastRead": "2026-12-23T01:40:29+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
