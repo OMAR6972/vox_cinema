@@ -6,8 +6,8 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   none:'No times for this day at your cinemas', noNext:'No more shows today at your cinemas', cinema:'Cinema', screen:'Screen', day:'Day', time:'Time',
   bookSite:"Book on the cinema's site", openSite:"Open the cinema's page", soldOut:'Not bookable right now', noOnline:'No online booking listed for this show',
   share:'Send to friends', copied:'Copied. Paste it in your chat', search:'Film or cinema', anyTime:'Any time', soonStart:'Next 2 hours', tonight:'From 6 PM', late:'After midnight',
-  starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
-  Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
+  starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', language:'Language',
+  Charcoal:'Charcoal', Black:'Black', Light:'Light', results:'Results', noResults:'Nothing matches',
   changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
   newFor:'New for your films', newTimes:'{n} new', account:'Account', whySignIn:'Sign in to keep your films and cinemas on every device', withGoogle:'Continue with Google', email:'Email', password:'Password', signIn:'Sign in', signUp:'Create account', signOut:'Sign out', signedAs:'Signed in as', checkMail:'Check your email, confirm the address, then sign in', badLogin:'That did not work. Check the email and password (6 characters or more)', working:'One moment…', notify:'Notifications', notifyOn:'Turn on notifications', notifyOff:'Turn off notifications', notifyWhy:'Get told when your saved films get new times, even when this page is closed', notifyBlocked:'Notifications are blocked for this site. Allow them in the browser settings', notifyIphone:'On iPhone: tap Share, then Add to Home Screen, and open the app from there', notifyNone:'This browser cannot show notifications', notifyFail:'That did not work. In Brave, turn on Google services for push messaging in the privacy settings', seeSeats:'See the seats in 3D', fill:'Fill the seats', alerts:'Alert options', alertsHint:'Choose what you hear about. Nothing chosen means everything', alertsOff:'Turn on notifications first', alertsIn:'Sign in first, so these can reach you', allStar:'None chosen: your starred cinemas', screens:'Screen types', allScreens:'None chosen: every screen type', days:'Days', allDays:'None chosen: any day', daysQuiet:'With days chosen, new times on other days stay quiet', oneDate:'Date', addDate:'Add date', from:'From', to:'To', addRange:'Add', timeAny:'Any time', timeAround:'Around a time', timeBetween:'Between two times', addTime:'Add time', within:'within {n} min', aroundNote:'Times near yours are shown first. Other times still count', betweenNote:'Only shows in this range', soldToo:'Include sold out times', nowToo:'Send what is out now', nowAsked:'Coming at the next check', pause:'Pause this film', paused:'Paused', resume:'Resume', clearAll:'Clear all choices', remove:'Remove', roundup:'Daily roundup', roundupWhy:'One message a day with the films that are new on the site', roundupOn:'Send it', roundupAt:'Around', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
   whichHall:"The cinema doesn't say which hall this is. Pick the one on your ticket", hall:'Hall', hallNo:'No seat layout for this hall yet', seatNote:'The seat layout is the real one. Screen size and distances are estimates. This does not show which seats are free',
@@ -18,8 +18,8 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   none:'لا توجد مواعيد في هذا اليوم في سينماتك', noNext:'لا توجد عروض أخرى اليوم في سينماتك', cinema:'السينما', screen:'القاعة', day:'اليوم', time:'الوقت',
   bookSite:'احجز من موقع السينما', openSite:'افتح صفحة السينما', soldOut:'الحجز غير متاح حالياً', noOnline:'لا يوجد حجز إلكتروني لهذا العرض',
   share:'أرسل لأصحابك', copied:'تم النسخ. الصقه في المحادثة', search:'فيلم أو سينما', anyTime:'أي وقت', soonStart:'خلال ساعتين', tonight:'من 6 مساءً', late:'بعد منتصف الليل',
-  starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
-  Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
+  starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', language:'اللغة',
+  Charcoal:'فحمي', Black:'أسود', Light:'فاتح', results:'النتائج', noResults:'لا توجد نتائج',
   changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
   newFor:'الجديد في أفلامك', newTimes:'{n} جديد', account:'الحساب', whySignIn:'سجّل الدخول لتبقى أفلامك وسينماتك على كل أجهزتك', withGoogle:'المتابعة بحساب جوجل', email:'البريد الإلكتروني', password:'كلمة السر', signIn:'تسجيل الدخول', signUp:'إنشاء حساب', signOut:'تسجيل الخروج', signedAs:'مسجّل الدخول باسم', checkMail:'افتح بريدك وأكّد العنوان ثم سجّل الدخول', badLogin:'لم ينجح ذلك. راجع البريد وكلمة السر (6 حروف على الأقل)', working:'لحظة…', notify:'الإشعارات', notifyOn:'تشغيل الإشعارات', notifyOff:'إيقاف الإشعارات', notifyWhy:'نخبرك عند ظهور مواعيد جديدة لأفلامك المحفوظة، حتى لو كانت الصفحة مغلقة', notifyBlocked:'الإشعارات محظورة لهذا الموقع. اسمح بها من إعدادات المتصفح', notifyIphone:'على آيفون: اضغط مشاركة ثم إضافة إلى الشاشة الرئيسية وافتح التطبيق من هناك', notifyNone:'هذا المتصفح لا يعرض الإشعارات', notifyFail:'لم ينجح ذلك. في Brave شغّل خدمات جوجل للرسائل الفورية من إعدادات الخصوصية', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', alerts:'خيارات التنبيه', alertsHint:'اختر ما تريد أن تسمع عنه. بدون اختيار يصلك كل شيء', alertsOff:'شغّل الإشعارات أولاً', alertsIn:'سجّل الدخول أولاً لتصلك التنبيهات', allStar:'بدون اختيار: السينمات المميزة بنجمة', screens:'أنواع الشاشات', allScreens:'بدون اختيار: كل الشاشات', days:'الأيام', allDays:'بدون اختيار: أي يوم', daysQuiet:'عند اختيار أيام لا ننبهك بمواعيد الأيام الأخرى', oneDate:'التاريخ', addDate:'أضف التاريخ', from:'من', to:'إلى', addRange:'أضف', timeAny:'أي وقت', timeAround:'حوالي ساعة معينة', timeBetween:'بين ساعتين', addTime:'أضف الساعة', within:'خلال {n} دقيقة', aroundNote:'المواعيد القريبة تظهر أولاً، وباقي المواعيد تصلك أيضاً', betweenNote:'العروض داخل هذه الفترة فقط', soldToo:'أضف المواعيد غير المتاحة', nowToo:'أرسل المعروض الآن', nowAsked:'يصلك عند الفحص القادم', pause:'أوقف هذا الفيلم مؤقتاً', paused:'متوقف', resume:'استئناف', clearAll:'امسح كل الاختيارات', remove:'حذف', roundup:'ملخص يومي', roundupWhy:'رسالة واحدة يومياً بالأفلام الجديدة على الموقع', roundupOn:'أرسله', roundupAt:'حوالي الساعة', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
   whichHall:'السينما لا تذكر رقم القاعة. اختر القاعة المكتوبة على تذكرتك', hall:'القاعة', hallNo:'لا يوجد رسم لكراسي هذه القاعة بعد', seatNote:'توزيع الكراسي حقيقي. مقاس الشاشة والمسافات تقديرية. ولا يوضح الرسم الكراسي المتاحة',
@@ -30,8 +30,7 @@ const THEMES = {
   Charcoal:{bg:'#141416',card:'#1E1E21',line:'rgba(255,255,255,.09)',text:'#F2F2F3',sec:'#C4C4C9',mute:'#909097'},
   Black:{bg:'#000000',card:'#121214',line:'rgba(255,255,255,.10)',text:'#F2F2F3',sec:'#C4C4C9',mute:'#8A8A92'},
   Light:{bg:'#F7F7F8',card:'#FFFFFF',line:'rgba(0,0,0,.10)',text:'#18181B',sec:'#3F3F46',mute:'#63636B'}};
-// [on dark, text on it, on light]
-const ACCENTS = {Pink:['#F61B55','#16060A','#C90F41'], Amber:['#F2B632','#1A1204','#8A5A00'], Teal:['#3CC4D6','#04181C','#0B6B78'], Green:['#57C77F','#05180C','#1C7A41']};
+const ACCENT = ['#F61B55', '#16060A', '#C90F41'];   // on dark, text on it, on light
 
 const ICONS = {
   home:'<path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h5v-6h4v6h5V9"/>', find:'<circle cx="11" cy="11" r="7"/><path d="m20 20-3.9-3.9"/>',
@@ -51,7 +50,7 @@ const store = {
     window.Account?.changed(k); }};
 
 const S = {lang: store.get('lang', (navigator.language || '').startsWith('ar') ? 'ar' : 'en'), theme: store.get('theme', 'Charcoal'),
-  accent: store.get('accent', 'Pink'), saved: store.get('saved', []), off: store.get('off', []), day: null, type: 'All', slot: 'anyTime', q: '', cinema: '', hall: '', people: false, ratings: false};
+  saved: store.get('saved', []), off: store.get('off', []), day: null, type: 'All', slot: 'anyTime', q: '', cinema: '', hall: '', people: false, ratings: false};
 let DATA = null, BY = {};
 const L = k => (S.lang === 'ar' ? AR : EN)[k];
 const locale = () => S.lang === 'ar' ? 'ar-EG-u-nu-latn' : 'en-GB';
@@ -314,7 +313,6 @@ const VIEWS = {
     const roundup = !state || state === 'none' ? '' : `<section class="col g12"><h2>${L('roundup')}</h2><span class="mute">${L('roundupWhy')}</span><button class="btn quiet" data-roundup aria-pressed="${!!ru.on}">${L('roundupOn')}</button>${ru.on ? `<label class="field">${L('roundupAt')}<input type="time" data-roundupat value="${String(Math.floor(at / 60) % 24).padStart(2, '0')}:${String(at % 60).padStart(2, '0')}"></label>` : ''}</section>`;
     return `${header(L('you'))}<div class="narrow col" style="gap:24px">${account}${notify}${roundup}
       <section class="col g12"><h2>${L('theme')}</h2><div class="swatches">${Object.entries(THEMES).map(([k, v]) => `<button data-theme="${k}" aria-pressed="${k === S.theme}"><span style="background:${v.bg}"></span>${L(k)}</button>`).join('')}</div></section>
-      <section class="col g12"><h2>${L('accent')}</h2><div class="row">${Object.entries(ACCENTS).map(([k, v]) => `<button class="dot" data-accent="${k}" aria-pressed="${k === S.accent}" aria-label="${L(k)}"><span style="background:${v[light ? 2 : 0]}"></span></button>`).join('')}</div></section>
       <section class="col g12"><h2>${L('language')}</h2><div class="seg"><button data-lang="en" aria-pressed="${S.lang === 'en'}" lang="en">English</button><button data-lang="ar" aria-pressed="${S.lang === 'ar'}" lang="ar">العربية</button></div></section>
       <section class="col"><h2>${L('savedFilms')}</h2>${S.saved.length ? S.saved.map(x => `<div class="line"><a class="grow" href="#film/${encodeURIComponent(x)}">${bdi(film(x).title)}</a>${window.Account ? `<a class="link" href="#alerts/${encodeURIComponent(x)}">${L('alerts')}</a>` : ''}</div>`).join('') : `<span class="mute" style="margin-top:8px">${L('noSaved')}</span>`}</section></div>`;
   }};
@@ -356,7 +354,7 @@ async function send(text, link, button) {
 }
 
 function theme() {
-  const t = THEMES[S.theme] || THEMES.Charcoal, a = ACCENTS[S.accent] || ACCENTS.Pink, light = S.theme === 'Light';
+  const t = THEMES[S.theme] || THEMES.Charcoal, a = ACCENT, light = S.theme === 'Light';
   const r = document.documentElement;
   for (const [k, v] of Object.entries(t)) r.style.setProperty('--' + k, v);
   r.style.setProperty('--acc', a[light ? 2 : 0]);
@@ -436,7 +434,6 @@ document.addEventListener('click', e => {
   } else if (d.type) S.type = d.type;
   else if (d.slot) S.slot = d.slot;
   else if (d.theme) store.set('theme', S.theme = d.theme);
-  else if (d.accent) store.set('accent', S.accent = d.accent);
   else if (d.lang) store.set('lang', S.lang = d.lang);
   else if (d.save) { store.set('saved', S.saved = S.saved.includes(d.save) ? S.saved.filter(x => x !== d.save) : [...S.saved, d.save]); if (S.saved.includes(d.save)) markSeen(d.save); }
   else if (d.star) store.set('off', S.off = S.off.includes(d.star) ? S.off.filter(x => x !== d.star) : [...S.off, d.star]);
@@ -471,7 +468,7 @@ document.addEventListener('submit', async e => {
 // What arrives from the account replaces the settings in memory.
 function reload() {
   Object.assign(S, {saved: store.get('saved', []), off: store.get('off', []), theme: store.get('theme', 'Charcoal'),
-    accent: store.get('accent', 'Pink'), lang: store.get('lang', S.lang)});
+    lang: store.get('lang', S.lang)});
   if (!SEATS && !document.activeElement?.matches('input')) render(); else theme();
 }
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
