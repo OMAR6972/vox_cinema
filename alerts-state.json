@@ -4041,7 +4041,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T11:40:18+00:00"
+    "lastRead": "2026-12-23T11:50:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4171,11 +4171,10 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
-          "madinaty",
-          "dandy"
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -4184,10 +4183,11 @@
           "madinaty"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy"
         ]
       },
       "ebenezer": {
@@ -4207,6 +4207,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4220,12 +4228,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -4236,12 +4242,6 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -4250,7 +4250,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T11:30:23+00:00"
+    "lastRead": "2026-12-23T11:50:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
