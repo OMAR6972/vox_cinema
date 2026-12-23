@@ -4041,7 +4041,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T11:50:20+00:00"
+    "lastRead": "2026-12-23T12:00:25+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4139,7 +4139,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -4177,17 +4177,17 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "ebenezer": {
@@ -4207,14 +4207,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4226,6 +4218,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4250,7 +4250,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T11:50:20+00:00"
+    "lastRead": "2026-12-23T12:00:25+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
