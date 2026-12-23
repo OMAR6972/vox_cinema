@@ -9,7 +9,7 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
   changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
-  newFor:'New for your films', newTimes:'{n} new', account:'Account', whySignIn:'Sign in to keep your films and cinemas on every device', withGoogle:'Continue with Google', email:'Email', password:'Password', signIn:'Sign in', signUp:'Create account', signOut:'Sign out', signedAs:'Signed in as', checkMail:'Check your email, confirm the address, then sign in', badLogin:'That did not work. Check the email and password (6 characters or more)', working:'One moment…', notify:'Notifications', notifyOn:'Turn on notifications', notifyOff:'Turn off notifications', notifyWhy:'Get told when your saved films get new times, even when this page is closed', notifyBlocked:'Notifications are blocked for this site. Allow them in the browser settings', notifyIphone:'On iPhone: tap Share, then Add to Home Screen, and open the app from there', notifyNone:'This browser cannot show notifications', notifyFail:'That did not work. In Brave, turn on Google services for push messaging in the privacy settings', seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
+  newFor:'New for your films', newTimes:'{n} new', account:'Account', whySignIn:'Sign in to keep your films and cinemas on every device', withGoogle:'Continue with Google', email:'Email', password:'Password', signIn:'Sign in', signUp:'Create account', signOut:'Sign out', signedAs:'Signed in as', checkMail:'Check your email, confirm the address, then sign in', badLogin:'That did not work. Check the email and password (6 characters or more)', working:'One moment…', notify:'Notifications', notifyOn:'Turn on notifications', notifyOff:'Turn off notifications', notifyWhy:'Get told when your saved films get new times, even when this page is closed', notifyBlocked:'Notifications are blocked for this site. Allow them in the browser settings', notifyIphone:'On iPhone: tap Share, then Add to Home Screen, and open the app from there', notifyNone:'This browser cannot show notifications', notifyFail:'That did not work. In Brave, turn on Google services for push messaging in the privacy settings', seeSeats:'See the seats in 3D', fill:'Fill the seats', alerts:'Alert options', alertsHint:'Choose what you hear about. Nothing chosen means everything', alertsOff:'Turn on notifications first', alertsIn:'Sign in first, so these can reach you', allStar:'None chosen: your starred cinemas', screens:'Screen types', allScreens:'None chosen: every screen type', days:'Days', allDays:'None chosen: any day', daysQuiet:'With days chosen, new times on other days stay quiet', oneDate:'Date', addDate:'Add date', from:'From', to:'To', addRange:'Add', timeAny:'Any time', timeAround:'Around a time', timeBetween:'Between two times', addTime:'Add time', within:'within {n} min', aroundNote:'Times near yours are shown first. Other times still count', betweenNote:'Only shows in this range', soldToo:'Include sold out times', nowToo:'Send what is out now', nowAsked:'Coming at the next check', pause:'Pause this film', paused:'Paused', resume:'Resume', clearAll:'Clear all choices', remove:'Remove', roundup:'Daily roundup', roundupWhy:'One message a day with the films that are new on the site', roundupOn:'Send it', roundupAt:'Around', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
   whichHall:"The cinema doesn't say which hall this is. Pick the one on your ticket", hall:'Hall', hallNo:'No seat layout for this hall yet', seatNote:'The seat layout is the real one. Screen size and distances are estimates. This does not show which seats are free',
   drag:'Drag the picture to look around', good:'Good view', ok:'Fair', bad:'Poor', screenHere:'Screen', tooClose:'Very close to the screen', toSide:'Well off to the side', farBack:'Far from the screen', close:'A bit close', bitFar:'A bit far', fine:'Comfortable distance and angle',
   forward:'One row forward', backward:'One row back', toLeft:'Seat to the left', toRight:'Seat to the right', remember:'Choose seat {s} again on the booking site', no3d:"This device can't draw 3D. The seat map and the numbers still work"};
@@ -21,7 +21,7 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
   changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
-  newFor:'الجديد في أفلامك', newTimes:'{n} جديد', account:'الحساب', whySignIn:'سجّل الدخول لتبقى أفلامك وسينماتك على كل أجهزتك', withGoogle:'المتابعة بحساب جوجل', email:'البريد الإلكتروني', password:'كلمة السر', signIn:'تسجيل الدخول', signUp:'إنشاء حساب', signOut:'تسجيل الخروج', signedAs:'مسجّل الدخول باسم', checkMail:'افتح بريدك وأكّد العنوان ثم سجّل الدخول', badLogin:'لم ينجح ذلك. راجع البريد وكلمة السر (6 حروف على الأقل)', working:'لحظة…', notify:'الإشعارات', notifyOn:'تشغيل الإشعارات', notifyOff:'إيقاف الإشعارات', notifyWhy:'نخبرك عند ظهور مواعيد جديدة لأفلامك المحفوظة، حتى لو كانت الصفحة مغلقة', notifyBlocked:'الإشعارات محظورة لهذا الموقع. اسمح بها من إعدادات المتصفح', notifyIphone:'على آيفون: اضغط مشاركة ثم إضافة إلى الشاشة الرئيسية وافتح التطبيق من هناك', notifyNone:'هذا المتصفح لا يعرض الإشعارات', notifyFail:'لم ينجح ذلك. في Brave شغّل خدمات جوجل للرسائل الفورية من إعدادات الخصوصية', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
+  newFor:'الجديد في أفلامك', newTimes:'{n} جديد', account:'الحساب', whySignIn:'سجّل الدخول لتبقى أفلامك وسينماتك على كل أجهزتك', withGoogle:'المتابعة بحساب جوجل', email:'البريد الإلكتروني', password:'كلمة السر', signIn:'تسجيل الدخول', signUp:'إنشاء حساب', signOut:'تسجيل الخروج', signedAs:'مسجّل الدخول باسم', checkMail:'افتح بريدك وأكّد العنوان ثم سجّل الدخول', badLogin:'لم ينجح ذلك. راجع البريد وكلمة السر (6 حروف على الأقل)', working:'لحظة…', notify:'الإشعارات', notifyOn:'تشغيل الإشعارات', notifyOff:'إيقاف الإشعارات', notifyWhy:'نخبرك عند ظهور مواعيد جديدة لأفلامك المحفوظة، حتى لو كانت الصفحة مغلقة', notifyBlocked:'الإشعارات محظورة لهذا الموقع. اسمح بها من إعدادات المتصفح', notifyIphone:'على آيفون: اضغط مشاركة ثم إضافة إلى الشاشة الرئيسية وافتح التطبيق من هناك', notifyNone:'هذا المتصفح لا يعرض الإشعارات', notifyFail:'لم ينجح ذلك. في Brave شغّل خدمات جوجل للرسائل الفورية من إعدادات الخصوصية', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', alerts:'خيارات التنبيه', alertsHint:'اختر ما تريد أن تسمع عنه. بدون اختيار يصلك كل شيء', alertsOff:'شغّل الإشعارات أولاً', alertsIn:'سجّل الدخول أولاً لتصلك التنبيهات', allStar:'بدون اختيار: السينمات المميزة بنجمة', screens:'أنواع الشاشات', allScreens:'بدون اختيار: كل الشاشات', days:'الأيام', allDays:'بدون اختيار: أي يوم', daysQuiet:'عند اختيار أيام لا ننبهك بمواعيد الأيام الأخرى', oneDate:'التاريخ', addDate:'أضف التاريخ', from:'من', to:'إلى', addRange:'أضف', timeAny:'أي وقت', timeAround:'حوالي ساعة معينة', timeBetween:'بين ساعتين', addTime:'أضف الساعة', within:'خلال {n} دقيقة', aroundNote:'المواعيد القريبة تظهر أولاً، وباقي المواعيد تصلك أيضاً', betweenNote:'العروض داخل هذه الفترة فقط', soldToo:'أضف المواعيد غير المتاحة', nowToo:'أرسل المعروض الآن', nowAsked:'يصلك عند الفحص القادم', pause:'أوقف هذا الفيلم مؤقتاً', paused:'متوقف', resume:'استئناف', clearAll:'امسح كل الاختيارات', remove:'حذف', roundup:'ملخص يومي', roundupWhy:'رسالة واحدة يومياً بالأفلام الجديدة على الموقع', roundupOn:'أرسله', roundupAt:'حوالي الساعة', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
   whichHall:'السينما لا تذكر رقم القاعة. اختر القاعة المكتوبة على تذكرتك', hall:'القاعة', hallNo:'لا يوجد رسم لكراسي هذه القاعة بعد', seatNote:'توزيع الكراسي حقيقي. مقاس الشاشة والمسافات تقديرية. ولا يوضح الرسم الكراسي المتاحة',
   drag:'اسحب الصورة لتنظر حولك', good:'رؤية ممتازة', ok:'مقبولة', bad:'ضعيفة', screenHere:'الشاشة', tooClose:'قريب جداً من الشاشة', toSide:'على الجانب', farBack:'بعيد عن الشاشة', close:'قريب قليلاً', bitFar:'بعيد قليلاً', fine:'مسافة وزاوية مريحة',
   forward:'صف للأمام', backward:'صف للخلف', toLeft:'الكرسي الذي على اليسار', toRight:'الكرسي الذي على اليمين', remember:'اختر كرسي {s} مرة أخرى في موقع الحجز', no3d:'هذا الجهاز لا يعرض 3D. رسم الكراسي والأرقام تعمل'};
@@ -207,10 +207,41 @@ const VIEWS = {
     const saved = S.saved.includes(slug);
     return `<a class="back" href="#home">${icon('back', 'dir')}${L('home')}</a>
       <div class="film"><aside class="col g12"><div class="row hero"><span class="art">${poster(m)}</span><div class="col g4 grow"><h1>${bdi(m.title)}</h1>${m.release && !mine.length ? `<span class="mute">${bdi(m.release)}</span>` : ''}</div></div>
-      <div class="col g12"><button class="btn quiet" data-save="${esc(slug)}" aria-pressed="${saved}">${icon('save', '', saved ? 'var(--acc)' : '')}${L(saved ? 'saved' : 'save')}</button>${list.length ? `<button class="btn quiet" data-share="${esc(slug)}">${icon('share', 'dir')}${L('share')}</button>` : ''}</div></aside><div class="col g12">
+      <div class="col g12"><button class="btn quiet" data-save="${esc(slug)}" aria-pressed="${saved}">${icon('save', '', saved ? 'var(--acc)' : '')}${L(saved ? 'saved' : 'save')}</button>${saved && window.Account ? `<a class="btn quiet" href="#alerts/${encodeURIComponent(slug)}">${L('alerts')}${rules()[slug]?.paused ? ` · ${L('paused')}` : ''}</a>` : ''}${list.length ? `<button class="btn quiet" data-share="${esc(slug)}">${icon('share', 'dir')}${L('share')}</button>` : ''}</div></aside><div class="col g12">
       ${mine.length ? cinemaPick(mine) : ''}
       ${days.length ? `<div class="col g8">${dayStrip(days)}<div class="types">${types.map(t => `<button data-type="${esc(t)}" aria-pressed="${t === S.type}">${t === 'All' ? L('all') : bdi(t)}</button>`).join('')}</div></div>` : ''}
       <div class="col">${list.length ? byCinema(list) : `<span class="mute">${L(m.status === 'soon' ? 'soon' : 'none')}</span>`}</div></div></div>`;
+  },
+
+  alerts(slug) {
+    const m = film(slug), r = rules()[slug] || {}, all = DATA.shows;
+    const cinemas = [...new Set([...all.map(x => x.c), ...(r.cinemas || [])])].sort();
+    const ofFilm = all.filter(x => x.m === slug);
+    const screens = [...new Set([...(ofFilm.length ? ofFilm : all).map(x => x.e), ...(r.exps || [])])].sort();
+    const mode = S.tmode || (r.between?.length ? 'timeBetween' : r.around?.length ? 'timeAround' : 'timeAny');
+    const who = window.Account?.user(), ready = who && window.Account.push() === 'on';
+    const block = (title, note, body) => `<section class="col g8"><h2>${title}</h2>${note ? `<span class="mute">${note}</span>` : ''}${body}</section>`;
+    const field = (label, type, id) => `<label class="field grow">${label}<input id="${id}" type="${type}"></label>`;
+    const picked = list => list.length ? `<div class="chips">${list.join('')}</div>` : '';
+    return `<a class="back" href="#film/${encodeURIComponent(slug)}">${icon('back', 'dir')}${L('back')}</a>
+      <div class="narrow col" style="gap:24px" data-film="${esc(slug)}"><div class="col g4"><h1>${L('alerts')}</h1><span class="name">${bdi(m.title)}</span><span class="mute">${L('alertsHint')}</span></div>
+      ${ready ? '' : `<a class="btn primary" href="#you">${L(who ? 'alertsOff' : 'alertsIn')}</a>`}
+      ${block(L('cinemas'), L('allStar'), `<div class="chips">${cinemas.map(c => chip(bdi(c), !!r.cinemas?.includes(c), `data-acin="${esc(c)}"`)).join('')}</div>`)}
+      ${block(L('screens'), L('allScreens'), `<div class="chips">${screens.map(e => chip(bdi(e), !!r.exps?.includes(e), `data-aexp="${esc(e)}"`)).join('')}</div>`)}
+      ${block(L('days'), L('allDays') + '. ' + L('daysQuiet'), `<div class="chips">${WEEK.map(n => chip(weekdayName(n), !!r.weekdays?.includes(n), `data-awd="${n}"`)).join('')}</div>
+        <div class="row">${field(L('oneDate'), 'date', 'a_date')}<button class="btn quiet" data-adddate>${L('addDate')}</button></div>
+        <div class="row wrap">${field(L('from'), 'date', 'a_from')}${field(L('to'), 'date', 'a_to')}<button class="btn quiet" data-addrange>${L('addRange')}</button></div>
+        ${picked([...(r.dates || []).map((d, i) => gone(shortDate(d), `data-rdate="${i}"`)), ...(r.ranges || []).map(([a, b], i) => gone(`${shortDate(a)} – ${shortDate(b)}`, `data-rrange="${i}"`))])}`)}
+      ${block(L('time'), mode === 'timeAround' ? L('aroundNote') : mode === 'timeBetween' ? L('betweenNote') : '',
+        `<div class="chips">${['timeAny', 'timeAround', 'timeBetween'].map(k => chip(L(k), k === mode, `data-tmode="${k}"`)).join('')}</div>
+        ${mode === 'timeAround' ? `<div class="row wrap">${field('', 'time', 'a_time')}<select class="pick grow" data-flex aria-label="${esc(L('within').replace('{n}', ''))}">${FLEX.map(n => `<option value="${n}" ${n === (r.flex || 30) ? 'selected' : ''}>${L('within').replace('{n}', n)}</option>`).join('')}</select><button class="btn quiet" data-addtime>${L('addTime')}</button></div>
+          ${picked((r.around || []).map((t, i) => gone(clock(t), `data-rtime="${i}"`)))}` : ''}
+        ${mode === 'timeBetween' ? `<div class="row wrap">${field(L('from'), 'time', 'a_tfrom')}${field(L('to'), 'time', 'a_tto')}<button class="btn quiet" data-addbetween>${L('addRange')}</button></div>
+          ${picked((r.between || []).map(([a, b], i) => gone(`<bdi>${clock(a)} – ${clock(b)}</bdi>`, `data-rbetween="${i}"`)))}` : ''}`)}
+      <section class="col g8"><button class="btn quiet" data-asold aria-pressed="${!!r.sold}">${L('soldToo')}</button>
+        <button class="btn quiet" data-anow ${r.paused ? 'disabled' : ''}>${L('nowToo')}</button>${S.asked === slug ? `<span class="mute" role="status">${L('nowAsked')}</span>` : ''}
+        <button class="btn quiet" data-apause aria-pressed="${!!r.paused}">${L(r.paused ? 'resume' : 'pause')}</button>
+        ${Object.keys(r).length ? `<button class="btn quiet" data-aclear>${L('clearAll')}</button>` : ''}</section></div>`;
   },
 
   show(slug, day, cinema, screen, t) {
@@ -279,11 +310,13 @@ const VIEWS = {
     const state = who ? window.Account.push() : null, iphone = /iPhone|iPad|iPod/.test(navigator.userAgent);
     const notify = !state ? '' : `<section class="col g12"><h2>${L('notify')}</h2><span class="mute">${L(state === 'none' ? (iphone ? 'notifyIphone' : 'notifyNone') : state === 'blocked' ? 'notifyBlocked' : 'notifyWhy')}</span>${
       state === 'on' || state === 'off' ? `<button class="btn ${state === 'off' ? 'primary' : ''}" data-push="${state}">${L(state === 'on' ? 'notifyOff' : 'notifyOn')}</button><span class="mute" id="pushmsg" role="status"></span>` : ''}</section>`;
-    return `${header(L('you'))}<div class="narrow col" style="gap:24px">${account}${notify}
+    const ru = store.get('roundup', {}), at = ru.at ?? 1080;
+    const roundup = !state || state === 'none' ? '' : `<section class="col g12"><h2>${L('roundup')}</h2><span class="mute">${L('roundupWhy')}</span><button class="btn quiet" data-roundup aria-pressed="${!!ru.on}">${L('roundupOn')}</button>${ru.on ? `<label class="field">${L('roundupAt')}<input type="time" data-roundupat value="${String(Math.floor(at / 60) % 24).padStart(2, '0')}:${String(at % 60).padStart(2, '0')}"></label>` : ''}</section>`;
+    return `${header(L('you'))}<div class="narrow col" style="gap:24px">${account}${notify}${roundup}
       <section class="col g12"><h2>${L('theme')}</h2><div class="swatches">${Object.entries(THEMES).map(([k, v]) => `<button data-theme="${k}" aria-pressed="${k === S.theme}"><span style="background:${v.bg}"></span>${L(k)}</button>`).join('')}</div></section>
       <section class="col g12"><h2>${L('accent')}</h2><div class="row">${Object.entries(ACCENTS).map(([k, v]) => `<button class="dot" data-accent="${k}" aria-pressed="${k === S.accent}" aria-label="${L(k)}"><span style="background:${v[light ? 2 : 0]}"></span></button>`).join('')}</div></section>
       <section class="col g12"><h2>${L('language')}</h2><div class="seg"><button data-lang="en" aria-pressed="${S.lang === 'en'}" lang="en">English</button><button data-lang="ar" aria-pressed="${S.lang === 'ar'}" lang="ar">العربية</button></div></section>
-      <section class="col"><h2>${L('savedFilms')}</h2>${S.saved.length ? S.saved.map(x => `<a class="line" href="#film/${encodeURIComponent(x)}">${bdi(film(x).title)}</a>`).join('') : `<span class="mute" style="margin-top:8px">${L('noSaved')}</span>`}</section></div>`;
+      <section class="col"><h2>${L('savedFilms')}</h2>${S.saved.length ? S.saved.map(x => `<div class="line"><a class="grow" href="#film/${encodeURIComponent(x)}">${bdi(film(x).title)}</a>${window.Account ? `<a class="link" href="#alerts/${encodeURIComponent(x)}">${L('alerts')}</a>` : ''}</div>`).join('') : `<span class="mute" style="margin-top:8px">${L('noSaved')}</span>`}</section></div>`;
   }};
 
 function results() {
@@ -295,6 +328,23 @@ function results() {
   const rows = Object.entries(films).sort((a, b) => film(a[0]).title.localeCompare(film(b[0]).title));
   return rows.length ? rows.map(([slug, l]) => `<a class="line" href="#film/${encodeURIComponent(slug)}/${S.day}">${poster(film(slug), 'thumb')}<span class="col g4 grow"><span class="name">${bdi(film(slug).title)}</span><span class="mute">${[...new Set(l.map(s => s.t))].sort((a, b) => a - b).slice(0, 5).map(clock).join('  ')}</span></span></a>`).join('') : `<span class="mute">${L('noResults')}</span>`;
 }
+
+// Alert options: what the notifications for one saved film are about. The sender reads the same object.
+const WEEK = [0, 1, 2, 3, 4, 5, 6];
+const FLEX = [15, 30, 60, 90, 120];
+const mins = v => { const [h, m] = v.split(':').map(Number); return h * 60 + m; };
+const rules = () => store.get('rules', {});
+function setRule(slug, patch) {
+  const all = rules(), r = {...all[slug], ...patch};
+  for (const [k, v] of Object.entries(r)) if (v === false || v === undefined || (Array.isArray(v) && !v.length)) delete r[k];
+  Object.keys(r).length ? all[slug] = r : delete all[slug];
+  store.set('rules', all);
+}
+const flip = (list = [], v) => list.includes(v) ? list.filter(x => x !== v) : [...list, v];
+const chip = (label, on, data) => `<button ${data} aria-pressed="${on}">${label}</button>`;
+const gone = (label, data) => `<button ${data} aria-label="${esc(L('remove'))} ${label.replace(/<[^>]*>/g, '')}">${label}<span aria-hidden="true">×</span></button>`;
+const weekdayName = n => date(`2026-03-0${n + 1}`, {weekday:'short'});   // 1 March 2026 was a Sunday
+const shortDate = d => date(d, {weekday:'short', day:'numeric', month:'short'});
 
 async function send(text, link, button) {
   const url = new URL(link, location.href.split('#')[0]).href;
@@ -320,7 +370,8 @@ function render() {
   theme();
   const [view, ...args] = location.hash.slice(1).split('/').map(x => { try { return decodeURIComponent(x); } catch { return x; } });
   const name = Object.hasOwn(VIEWS, view) ? view : 'home';
-  const tab = ['film', 'show', 'seats'].includes(name) ? 'home' : name;
+  const tab = ['film', 'show', 'seats', 'alerts'].includes(name) ? 'home' : name;
+  if (name !== 'alerts') S.tmode = S.asked = null;
   SEATS?.view?.stop();
   SEATS = null;
   document.getElementById('tabs').innerHTML = ['home', 'find', 'cinemas', 'you'].map(k => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ''}>${icon(k)}${L(k)}</a>`).join('');
@@ -335,6 +386,32 @@ document.addEventListener('click', e => {
   if (!b || b.form) return;
   const d = b.dataset;
   if ('google' in d) { window.Account.google(); return; }
+  const slug = b.closest('[data-film]')?.dataset.film;
+  if (slug) {
+    const r = rules()[slug] || {}, val = id => document.getElementById(id)?.value;
+    const without = (k, i) => ({[k]: r[k].filter((_, n) => n !== +i)});
+    const add = (k, v) => ({[k]: [...new Map([...(r[k] || []), v].map(x => [JSON.stringify(x), x])).values()]});
+    let patch = null;
+    if (d.acin) patch = {cinemas: flip(r.cinemas, d.acin)};
+    else if (d.aexp) patch = {exps: flip(r.exps, d.aexp)};
+    else if (d.awd) patch = {weekdays: flip(r.weekdays, +d.awd)};
+    else if ('adddate' in d && val('a_date')) patch = add('dates', val('a_date'));
+    else if ('addrange' in d && val('a_from') && val('a_to')) patch = add('ranges', [val('a_from'), val('a_to')].sort());
+    else if (d.rdate) patch = without('dates', d.rdate);
+    else if (d.rrange) patch = without('ranges', d.rrange);
+    else if (d.tmode) { S.tmode = d.tmode; patch = {around: d.tmode === 'timeAround' ? r.around : [], between: d.tmode === 'timeBetween' ? r.between : []}; }
+    else if ('addtime' in d && val('a_time')) patch = {...add('around', mins(val('a_time'))), flex: r.flex || 30};
+    else if ('addbetween' in d && val('a_tfrom') && val('a_tto')) patch = add('between', [mins(val('a_tfrom')), mins(val('a_tto'))]);
+    else if (d.rtime) patch = without('around', d.rtime);
+    else if (d.rbetween) patch = without('between', d.rbetween);
+    else if ('asold' in d) patch = {sold: !r.sold};
+    else if ('anow' in d) { patch = {now: Date.now()}; S.asked = slug; }
+    else if ('apause' in d) patch = {paused: !r.paused};
+    else if ('aclear' in d) { patch = Object.fromEntries(Object.keys(r).map(k => [k, undefined])); S.tmode = S.asked = null; }
+    if (patch) { setRule(slug, patch); render(); }
+    return;
+  }
+  if ('roundup' in d) { const ru = store.get('roundup', {}); store.set('roundup', {...ru, on: !ru.on}); render(); return; }
   if (d.push) {
     b.disabled = true;
     window.Account[d.push === 'on' ? 'pushOff' : 'pushOn']().then(render, e => {
@@ -378,7 +455,7 @@ document.addEventListener('click', e => {
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelector('#stage.full [data-full]')?.click(); });
 document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('results').innerHTML = results(); } });
-document.addEventListener('change', e => { if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } if (e.target.matches('[data-hall]')) { S.hall = e.target.value; render(); } });
+document.addEventListener('change', e => { if (e.target.matches('[data-flex]')) setRule(e.target.closest('[data-film]').dataset.film, {flex: +e.target.value}); if (e.target.matches('[data-roundupat]') && e.target.value) store.set('roundup', {...store.get('roundup', {}), at: mins(e.target.value)}); if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } if (e.target.matches('[data-hall]')) { S.hall = e.target.value; render(); } });
 document.addEventListener('submit', async e => {
   if (e.target.id !== 'signin') return;
   e.preventDefault();
