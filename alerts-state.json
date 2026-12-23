@@ -3278,7 +3278,7 @@
         "rns-semouha",
         "rns-zagazig"
       ],
-      "filters": "[[], [], false]",
+      "filters": "[[\"City Centre Almaza\"], [], false]",
       "everHadSessions": true
     }
   },
@@ -3316,7 +3316,7 @@
   "summary": {
     "lastSentDate": "2026-12-22"
   },
-  "offset": 601724001,
+  "offset": 601724002,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -3993,7 +3993,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T09:31:23+00:00"
+    "lastRead": "2026-12-23T09:33:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4090,19 +4090,6 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -4116,10 +4103,17 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "bury-the-devil": {
@@ -4136,15 +4130,21 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -4161,6 +4161,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4172,14 +4180,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4204,7 +4204,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T09:31:23+00:00"
+    "lastRead": "2026-12-23T09:33:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {

@@ -288,7 +288,9 @@
       "recipients": [
         "pb1c23a"
       ],
-      "cinemas": [],
+      "cinemas": [
+        "City Centre Almaza"
+      ],
       "dates": [],
       "weekdays": [],
       "times": [],
@@ -296,7 +298,9 @@
       "experiences": [],
       "includeSoldOut": false,
       "active": true,
-      "intro": true
+      "intro": true,
+      "dateRanges": [],
+      "timeRanges": []
     }
   ]
 }
