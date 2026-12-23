@@ -2,7 +2,7 @@
 // Anyone may call POST: it only ever sends what is new, at most once, and not more than every 4 minutes.
 import {createClient} from "npm:@supabase/supabase-js@2";
 import webpush from "npm:web-push@3.6.7";
-import {cairoNow, message, plan} from "./logic.js";
+import {cairoNow, message, plan, roundup, roundupMessage} from "./logic.js";
 
 const DATA = "https://raw.githubusercontent.com/OMAR6972/vox_cinema/main/showtimes.json";
 const SITE = "https://omar6972.github.io";
@@ -48,11 +48,16 @@ async function run() {
   const data = await res.json(), now = cairoNow(), k = await keys();
   let sent = 0;
   for (const {user_id, data: state} of states) {
-    const {seen, news} = plan(data, state, before.find(b => b.user_id === user_id)?.seen || {}, now);
-    let delivered = !news.length;
-    for (const s of subs.filter(s => s.user_id === user_id).slice(0, 10)) {
-      for (const item of news.slice(0, 5)) {
-        try { if (await send(k, s, message(item, s.lang))) { delivered = true; sent++; } }
+    const old = before.find(b => b.user_id === user_id)?.seen || {};
+    const {seen, news} = plan(data, state, old, now), daily = roundup(data, state, old, now);
+    Object.assign(seen, daily.seen);
+    const mine = subs.filter(s => s.user_id === user_id).slice(0, 10);
+    const messages = [...news.slice(0, 12).map(item => (lang: string) => message(item, lang)),
+      ...(daily.films.length ? [(lang: string) => roundupMessage(daily.films, lang)] : [])];
+    let delivered = !messages.length;
+    for (const s of mine) {
+      for (const make of messages) {
+        try { if (await send(k, s, make(s.lang))) { delivered = true; sent++; } }
         catch (e) { console.warn("push", (e as Error).message); }
       }
     }
