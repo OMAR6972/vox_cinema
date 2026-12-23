@@ -1,6 +1,54 @@
 {
   "movies": [
     {
+      "slug": "a-mouse-hunt-for-christmas",
+      "title": "A Mouse Hunt For Christmas",
+      "status": "now",
+      "poster": "posters/a-mouse-hunt-for-christmas.jpg",
+      "sources": [
+        "vox",
+        "elc",
+        "rns"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Mall of Egypt": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Sun City Cinema": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg"
+    },
+    {
+      "slug": "al-deif-11-arabic",
+      "title": "Al Deif 11",
+      "status": "now",
+      "poster": "posters/al-deif-11-arabic.jpg",
+      "sources": [
+        "vox"
+      ],
+      "expByCinema": {
+        "Mall of Egypt": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013977_1798000692947.jpg"
+    },
+    {
       "slug": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "status": "now",
@@ -384,12 +432,20 @@
         "Americana Plaza Cinema": [
           "Standard"
         ],
+        "City Centre Alexandria": [
+          "Standard"
+        ],
         "City Centre Almaza": [
           "4DX",
           "GOLD",
           "Standard"
         ],
         "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Mall of Egypt": [
+          "4DX",
+          "GOLD",
           "Standard"
         ],
         "Premiere Point 90 Cinema": [
@@ -428,6 +484,63 @@
         ]
       },
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013552_1792992941546.jpg"
+    },
+    {
+      "slug": "king-hindi",
+      "title": "King",
+      "status": "now",
+      "poster": "posters/king-hindi.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc",
+        "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema",
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Mall of Egypt": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ],
+        "Sun City Cinema": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
     },
     {
       "slug": "lela-bazit-khalis-arabic",
@@ -517,6 +630,10 @@
         "Galaxy El Maadi Cinema": [
           "Standard"
         ],
+        "Mall of Egypt": [
+          "Kids",
+          "Standard"
+        ],
         "Premiere Point 90 Cinema": [
           "Standard"
         ],
@@ -570,6 +687,9 @@
         ],
         "Galaxy El Maadi Cinema": [
           "Standard"
+        ],
+        "Mall of Egypt": [
+          "Kids"
         ],
         "Premiere Point 90 Cinema": [
           "Standard"
@@ -932,103 +1052,6 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
-    },
-    {
-      "slug": "king-hindi",
-      "title": "King",
-      "status": "soon",
-      "poster": "posters/king-hindi.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc",
-        "rns"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema",
-        "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance Dandy Mall",
-        "Renaissance San Stefano"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Stars Cinema": [
-          "Standard"
-        ],
-        "Galaxy El Maadi Cinema": [
-          "Standard"
-        ],
-        "Premiere Point 90 Cinema": [
-          "Standard"
-        ],
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ],
-        "Renaissance San Stefano": [
-          "Standard"
-        ],
-        "Sun City Cinema": [
-          "Standard"
-        ]
-      },
-      "release": "24 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg"
-    },
-    {
-      "slug": "a-mouse-hunt-for-christmas",
-      "title": "A Mouse Hunt For Christmas",
-      "status": "soon",
-      "poster": "posters/a-mouse-hunt-for-christmas.jpg",
-      "sources": [
-        "vox",
-        "elc",
-        "rns"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "Americana Plaza Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ],
-        "Sun City Cinema": [
-          "Standard"
-        ]
-      },
-      "release": "24 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg"
-    },
-    {
-      "slug": "al-deif-11-arabic",
-      "title": "Al Deif 11",
-      "status": "soon",
-      "poster": "posters/al-deif-11-arabic.jpg",
-      "sources": [
-        "vox"
-      ],
-      "release": "24 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013977_1798000692947.jpg"
     },
     {
       "slug": "mamsous-arabic",
