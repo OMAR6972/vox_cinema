@@ -4267,7 +4267,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T14:25:42+00:00"
+    "lastRead": "2026-12-23T14:40:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4364,19 +4364,6 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -4390,11 +4377,17 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
-          "san-stefano"
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "bury-the-devil": {
@@ -4410,14 +4403,21 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "san-stefano"
         ]
       },
       "hexed": {
         "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -4475,7 +4475,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T14:20:20+00:00"
+    "lastRead": "2026-12-23T14:40:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
