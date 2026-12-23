@@ -4474,7 +4474,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T18:40:17+00:00"
+    "lastRead": "2026-12-23T18:50:40+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4610,8 +4610,8 @@
           "madinaty"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -4623,8 +4623,8 @@
           "dandy"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -4682,7 +4682,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T18:40:17+00:00"
+    "lastRead": "2026-12-23T18:50:40+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
