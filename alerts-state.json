@@ -4266,7 +4266,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T14:00:21+00:00"
+    "lastRead": "2026-12-23T14:10:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4389,12 +4389,6 @@
           "zagazig"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4408,17 +4402,23 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
           "san-stefano"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world": {
@@ -4430,14 +4430,6 @@
           "san-stefano",
           "semouha",
           "banha"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -4453,10 +4445,12 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -4467,15 +4461,20 @@
           "san-stefano"
         ]
       },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "grin": {
         "title": "Grin",
         "branches": [
-          "dandy",
           "semouha"
         ]
       }
     },
-    "lastRead": "2026-12-23T13:50:23+00:00"
+    "lastRead": "2026-12-23T14:10:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
