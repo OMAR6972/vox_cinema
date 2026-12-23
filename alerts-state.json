@@ -2504,7 +2504,7 @@
   "summary": {
     "lastSentDate": "2026-12-22"
   },
-  "offset": 601723994,
+  "offset": 601723995,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -2782,6 +2782,7 @@
       "sophia-arabic",
       "spider-man-brand-new-brand-new-day",
       "the-angry-birds-movie-3",
+      "the-angry-birds-movie-3-arabic",
       "the-cat-in-the-hat",
       "the-cat-in-the-hat-arabic",
       "the-hunger-games-sunrise-on-the-reaping",
@@ -2816,6 +2817,32 @@
           "district5": "jumanji-open-world"
         }
       },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "raws": {
+          "cfc": "focker-in-law",
+          "district5": "focker-in-law"
+        }
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "raws": {
+          "cfc": "ebenezer"
+        }
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "raws": {
+          "cfc": "the-angry-birds-movie-3",
+          "district5": "the-angry-birds-movie-3"
+        }
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3 (Arabic)",
+        "raws": {
+          "cfc": "the-angry-birds-movie-3-arabic"
+        }
+      },
       "hadoota-arabic": {
         "title": "Hadoota",
         "raws": {
@@ -2823,11 +2850,10 @@
           "district5": "hadoota-arabic"
         }
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "bury-the-devil": {
+        "title": "Bury The Devil",
         "raws": {
-          "cfc": "focker-in-law",
-          "district5": "focker-in-law"
+          "cfc": "bury-the-devil"
         }
       },
       "matloub-aelyan": {
@@ -2837,23 +2863,11 @@
           "district5": "matloub-aelyan"
         }
       },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "raws": {
-          "cfc": "ebenezer"
-        }
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "raws": {
           "cfc": "the-hunger-games-sunrise-on-the-reaping",
           "district5": "the-hunger-games-sunrise-on-the-reaping"
-        }
-      },
-      "bury-the-devil": {
-        "title": "Bury The Devil",
-        "raws": {
-          "cfc": "bury-the-devil"
         }
       },
       "grin": {
@@ -2880,12 +2894,6 @@
         "raws": {
           "cfc": "wala-kan-ala-albal",
           "district5": "wala-kan-ala-albal"
-        }
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "raws": {
-          "district5": "the-angry-birds-movie-3"
         }
       },
       "guest-no-11": {
@@ -3165,7 +3173,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T00:10:19+00:00"
+    "lastRead": "2026-12-23T00:20:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3263,7 +3271,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3295,15 +3303,21 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3316,12 +3330,6 @@
           "dandy"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "branches": [
@@ -3331,14 +3339,6 @@
           "san-stefano",
           "semouha",
           "banha"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3354,10 +3354,12 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -3368,6 +3370,12 @@
           "san-stefano"
         ]
       },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -3376,7 +3384,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T00:00:21+00:00"
+    "lastRead": "2026-12-23T00:20:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3692,7 +3700,7 @@
         "Standard": "2026-12-23"
       },
       "Scene CFC": {
-        "Standard": "2026-12-23"
+        "Standard": "2026-12-29"
       }
     },
     "crypto-arabic": {

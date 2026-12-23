@@ -898,6 +898,7 @@
         "rns"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ],
       "elcCinemas": [
@@ -944,7 +945,11 @@
       "status": "soon",
       "poster": "posters/the-angry-birds-movie-3-arabic.jpeg",
       "sources": [
-        "vox"
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "release": "24 December 2026",
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg"
@@ -1332,7 +1337,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ليله باظت خالص",
+      "title": "حدوته",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
