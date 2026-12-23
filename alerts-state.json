@@ -4070,7 +4070,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T12:10:21+00:00"
+    "lastRead": "2026-12-23T12:20:35+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4200,12 +4200,6 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4225,6 +4219,12 @@
           "madinaty"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "branches": [
@@ -4234,6 +4234,14 @@
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -4247,14 +4255,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4279,7 +4279,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T12:00:25+00:00"
+    "lastRead": "2026-12-23T12:20:35+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
