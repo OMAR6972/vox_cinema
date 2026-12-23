@@ -3283,7 +3283,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T05:30:22+00:00"
+    "lastRead": "2026-12-23T05:40:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3381,7 +3381,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3420,17 +3420,17 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "hexed": {
@@ -3494,7 +3494,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T05:20:23+00:00"
+    "lastRead": "2026-12-23T05:40:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
