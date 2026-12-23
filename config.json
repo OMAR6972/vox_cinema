@@ -280,6 +280,23 @@
       "includeSoldOut": false,
       "active": true,
       "intro": true
+    },
+    {
+      "id": "dune-part-three-pb1c23",
+      "slug": "dune-part-three",
+      "title": "Dune: Part Three",
+      "recipients": [
+        "pb1c23a"
+      ],
+      "cinemas": [],
+      "dates": [],
+      "weekdays": [],
+      "times": [],
+      "flex": 30,
+      "experiences": [],
+      "includeSoldOut": false,
+      "active": true,
+      "intro": true
     }
   ]
 }
