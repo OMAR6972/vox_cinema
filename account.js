@@ -3,7 +3,7 @@
 (() => {
 const URL_ = 'https://svulttkcjbkyfyyjmqgz.supabase.co', KEY = 'sb_publishable_sMNNmC0wNWNJZ2D0L68bXA_ptoUHRf6';
 const HERE = location.origin + location.pathname;
-const SYNCED = ['saved', 'off', 'seen', 'theme', 'accent', 'lang'];
+const SYNCED = ['saved', 'off', 'seen', 'theme', 'accent', 'lang', 'polls'];
 const read = (k, d) => { try { return JSON.parse(localStorage.getItem('showtimes.' + k)) ?? d; } catch { return d; } };
 const write = (k, v) => { try { v === undefined ? localStorage.removeItem('showtimes.' + k) : localStorage.setItem('showtimes.' + k, JSON.stringify(v)); } catch { /* private mode */ } };
 let timer = null, running = Promise.resolve();
@@ -65,7 +65,7 @@ const union = (a = [], b = []) => [...new Set([...a, ...b])];
 function merge(mine, theirs) {
   const seen = {...theirs.seen};
   for (const [k, v] of Object.entries(mine.seen || {})) seen[k] = union(seen[k], v);
-  return {...mine, ...theirs, saved: union(theirs.saved, mine.saved), off: union(theirs.off, mine.off), seen};
+  return {...mine, ...theirs, saved: union(theirs.saved, mine.saved), polls: union(theirs.polls, mine.polls), off: union(theirs.off, mine.off), seen};
 }
 const snapshot = () => Object.fromEntries(SYNCED.map(k => [k, read(k)]).filter(([, v]) => v !== null && v !== undefined));
 
@@ -98,6 +98,8 @@ window.Account = {
   // 'on', 'off', 'blocked' by the browser, or 'none' where the browser cannot (an iPhone tab, for one)
   push() { return !canPush() ? 'none' : Notification.permission === 'denied' ? 'blocked' : read('push') && Notification.permission === 'granted' ? 'on' : 'off'; },
   pushOn, pushOff,
+  // the voting functions work signed out too
+  async rpc(name, body) { return call('/rest/v1/rpc/' + name, {body, token: await token().catch(() => null)}); },
   changed(key) {
     if (!SYNCED.includes(key) || !read('session')) return;
     if (key === 'lang' && read('push')) device().then(async sub => sub && save(sub, await token())).catch(() => {});
@@ -124,7 +126,7 @@ window.Account = {
     const t = read('session')?.access;
     write('session');
     // once everything is in the account, take it off this device, so the next person does not get it
-    if (!read('dirty', false)) { for (const k of ['saved', 'off', 'seen', 'owner']) write(k); window.Account.onData?.(); }
+    if (!read('dirty', false)) { for (const k of ['saved', 'off', 'seen', 'polls', 'owner']) write(k); window.Account.onData?.(); }
     if (t) call('/auth/v1/logout?scope=local', {token: t, method: 'POST'}).catch(() => {});
   },
   async start() {

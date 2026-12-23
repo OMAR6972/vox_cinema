@@ -35,6 +35,16 @@ svg{flex:none;width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:
 .thumb{width:48px;flex:none}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
 .ticket{background:var(--card);border-radius:12px}
+.times button{height:44px;white-space:nowrap;text-align:center;font-size:15px;font-weight:500;border:1px solid var(--line);border-radius:8px;margin-bottom:4px}
+.times [aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.pickbar{position:fixed;left:0;right:0;margin:0 auto;max-width:520px;bottom:calc(64px + env(safe-area-inset-bottom));z-index:10;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+#app .pickbar .btn{padding:0 16px}
+#app[data-view=film]:has(.pickbar){padding-bottom:220px}
+.option{border:1px solid var(--line);border-radius:12px;padding:12px 16px;display:flex;flex-direction:column;gap:8px}
+.option.top{border-color:var(--acc)}
+.option .btn{min-height:44px;padding:0 16px}
+#app .option [aria-pressed=true]{background:var(--acc);color:var(--on);border-color:var(--acc)}
+.count{font-size:24px;font-weight:600}
 .perf{position:relative;height:16px}
 .perf i{position:absolute;top:0;width:16px;height:16px;border-radius:8px;background:var(--bg)}
 .perf i:first-child{left:-8px}.perf i:nth-child(2){right:-8px}

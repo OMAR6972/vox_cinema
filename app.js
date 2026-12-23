@@ -9,7 +9,7 @@ const EN = {today:'Today', next:'Next show', now:'Showing now', soon:'Coming soo
   starred:'Only starred cinemas are shown', star:'Star', unstar:'Remove star from', theme:'Theme', accent:'Accent colour', language:'Language',
   Charcoal:'Charcoal', Black:'Black', Light:'Light', Pink:'Pink', Amber:'Amber', Teal:'Teal', Green:'Green', results:'Results', noResults:'Nothing matches',
   changed:'Times last changed', allCinemas:'All cinemas', details:'Details', price:'Ticket', egp:'EGP', elcNote:"Online booking for this cinema doesn't open from Egypt. Book at the box office", missed:'Could not update', error:"The showtimes didn't load. Check your connection and reload the page.", loading:'Loading showtimes', gone:'This show is no longer listed',
-  newFor:'New for your films', newTimes:'{n} new', account:'Account', whySignIn:'Sign in to keep your films and cinemas on every device', withGoogle:'Continue with Google', email:'Email', password:'Password', signIn:'Sign in', signUp:'Create account', signOut:'Sign out', signedAs:'Signed in as', checkMail:'Check your email, confirm the address, then sign in', badLogin:'That did not work. Check the email and password (6 characters or more)', working:'One moment…', notify:'Notifications', notifyOn:'Turn on notifications', notifyOff:'Turn off notifications', notifyWhy:'Get told when your saved films get new times, even when this page is closed', notifyBlocked:'Notifications are blocked for this site. Allow them in the browser settings', notifyIphone:'On iPhone: tap Share, then Add to Home Screen, and open the app from there', notifyNone:'This browser cannot show notifications', notifyFail:'That did not work. In Brave, turn on Google services for push messaging in the privacy settings', seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
+  newFor:'New for your films', newTimes:'{n} new', account:'Account', whySignIn:'Sign in to keep your films and cinemas on every device', withGoogle:'Continue with Google', email:'Email', password:'Password', signIn:'Sign in', signUp:'Create account', signOut:'Sign out', signedAs:'Signed in as', checkMail:'Check your email, confirm the address, then sign in', badLogin:'That did not work. Check the email and password (6 characters or more)', working:'One moment…', notify:'Notifications', notifyOn:'Turn on notifications', notifyOff:'Turn off notifications', notifyWhy:'Get told when your saved films get new times, even when this page is closed', notifyBlocked:'Notifications are blocked for this site. Allow them in the browser settings', notifyIphone:'On iPhone: tap Share, then Add to Home Screen, and open the app from there', notifyNone:'This browser cannot show notifications', notifyFail:'That did not work. In Brave, turn on Google services for push messaging in the privacy settings', together:'Vote with friends', pickHint:'Tap the times you can go, then make the link', picked:'{n} of 8 picked', makeLink:'Make the link', cancel:'Cancel', signFirst:'Sign in to start a vote', goSign:'Go to sign in', voteTitle:'Which time?', yourName:'Your name', canGo:'I can go', sendVote:'Send my vote', voted:'Your vote is in', needName:'Write your name first', pollGone:'This vote was not found', pollFail:'That did not work. Check your connection and try again', past:'Passed', nobody:'No votes yet', sendFriends:'Send to friends', myVotes:'Your votes with friends', book:'Book', seeShow:'See', seeSeats:'See the seats in 3D', fill:'Fill the seats', empty:'Empty the seats', ratings:'Ratings', full:'Full screen', closeFull:'Close', seats:'Seats', fromSeat:'From your seat', wholeHall:'Whole hall', bestSeat:'Best seat', seat:'Seat', screenFills:'Screen width in your view', offCentre:'Off centre', lookUp:'Look up to the top',
   whichHall:"The cinema doesn't say which hall this is. Pick the one on your ticket", hall:'Hall', hallNo:'No seat layout for this hall yet', seatNote:'The seat layout is the real one. Screen size and distances are estimates. This does not show which seats are free',
   drag:'Drag the picture to look around', good:'Good view', ok:'Fair', bad:'Poor', screenHere:'Screen', tooClose:'Very close to the screen', toSide:'Well off to the side', farBack:'Far from the screen', close:'A bit close', bitFar:'A bit far', fine:'Comfortable distance and angle',
   forward:'One row forward', backward:'One row back', toLeft:'Seat to the left', toRight:'Seat to the right', remember:'Choose seat {s} again on the booking site', no3d:"This device can't draw 3D. The seat map and the numbers still work"};
@@ -21,7 +21,7 @@ const AR = {today:'اليوم', next:'العرض القادم', now:'يُعرض 
   starred:'تظهر السينمات المميزة بنجمة فقط', star:'إضافة نجمة إلى', unstar:'إزالة النجمة من', theme:'المظهر', accent:'اللون المميز', language:'اللغة',
   Charcoal:'فحمي', Black:'أسود', Light:'فاتح', Pink:'وردي', Amber:'كهرماني', Teal:'فيروزي', Green:'أخضر', results:'النتائج', noResults:'لا توجد نتائج',
   changed:'آخر تغيير للمواعيد', allCinemas:'كل السينمات', details:'التفاصيل', price:'التذكرة', egp:'جنيه', elcNote:'الحجز الإلكتروني لهذه السينما لا يفتح من مصر. احجز من شباك التذاكر', missed:'تعذر تحديث', error:'تعذر تحميل المواعيد. تأكد من الاتصال ثم أعد تحميل الصفحة.', loading:'جارٍ تحميل المواعيد', gone:'هذا العرض لم يعد موجوداً',
-  newFor:'الجديد في أفلامك', newTimes:'{n} جديد', account:'الحساب', whySignIn:'سجّل الدخول لتبقى أفلامك وسينماتك على كل أجهزتك', withGoogle:'المتابعة بحساب جوجل', email:'البريد الإلكتروني', password:'كلمة السر', signIn:'تسجيل الدخول', signUp:'إنشاء حساب', signOut:'تسجيل الخروج', signedAs:'مسجّل الدخول باسم', checkMail:'افتح بريدك وأكّد العنوان ثم سجّل الدخول', badLogin:'لم ينجح ذلك. راجع البريد وكلمة السر (6 حروف على الأقل)', working:'لحظة…', notify:'الإشعارات', notifyOn:'تشغيل الإشعارات', notifyOff:'إيقاف الإشعارات', notifyWhy:'نخبرك عند ظهور مواعيد جديدة لأفلامك المحفوظة، حتى لو كانت الصفحة مغلقة', notifyBlocked:'الإشعارات محظورة لهذا الموقع. اسمح بها من إعدادات المتصفح', notifyIphone:'على آيفون: اضغط مشاركة ثم إضافة إلى الشاشة الرئيسية وافتح التطبيق من هناك', notifyNone:'هذا المتصفح لا يعرض الإشعارات', notifyFail:'لم ينجح ذلك. في Brave شغّل خدمات جوجل للرسائل الفورية من إعدادات الخصوصية', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
+  newFor:'الجديد في أفلامك', newTimes:'{n} جديد', account:'الحساب', whySignIn:'سجّل الدخول لتبقى أفلامك وسينماتك على كل أجهزتك', withGoogle:'المتابعة بحساب جوجل', email:'البريد الإلكتروني', password:'كلمة السر', signIn:'تسجيل الدخول', signUp:'إنشاء حساب', signOut:'تسجيل الخروج', signedAs:'مسجّل الدخول باسم', checkMail:'افتح بريدك وأكّد العنوان ثم سجّل الدخول', badLogin:'لم ينجح ذلك. راجع البريد وكلمة السر (6 حروف على الأقل)', working:'لحظة…', notify:'الإشعارات', notifyOn:'تشغيل الإشعارات', notifyOff:'إيقاف الإشعارات', notifyWhy:'نخبرك عند ظهور مواعيد جديدة لأفلامك المحفوظة، حتى لو كانت الصفحة مغلقة', notifyBlocked:'الإشعارات محظورة لهذا الموقع. اسمح بها من إعدادات المتصفح', notifyIphone:'على آيفون: اضغط مشاركة ثم إضافة إلى الشاشة الرئيسية وافتح التطبيق من هناك', notifyNone:'هذا المتصفح لا يعرض الإشعارات', notifyFail:'لم ينجح ذلك. في Brave شغّل خدمات جوجل للرسائل الفورية من إعدادات الخصوصية', together:'صوّت مع أصحابك', pickHint:'اختر المواعيد التي تناسبك ثم أنشئ الرابط', picked:'اخترت {n} من 8', makeLink:'إنشاء الرابط', cancel:'إلغاء', signFirst:'سجّل الدخول لتبدأ التصويت', goSign:'اذهب لتسجيل الدخول', voteTitle:'أي ميعاد؟', yourName:'اسمك', canGo:'يناسبني', sendVote:'أرسل صوتي', voted:'وصل صوتك', needName:'اكتب اسمك أولاً', pollGone:'لم نجد هذا التصويت', pollFail:'لم ينجح ذلك. راجع الاتصال وحاول مرة أخرى', past:'انتهى', nobody:'لا أصوات بعد', sendFriends:'أرسل لأصحابك', myVotes:'تصويتاتك مع أصحابك', book:'احجز', seeShow:'عرض', seeSeats:'شاهد الكراسي 3D', fill:'حط ناس', empty:'شيل الناس', ratings:'التقييم', full:'ملء الشاشة', closeFull:'إغلاق', seats:'الكراسي', fromSeat:'من كرسيك', wholeHall:'القاعة كلها', bestSeat:'أفضل كرسي', seat:'كرسي', screenFills:'عرض الشاشة في نظرك', offCentre:'البعد عن المنتصف', lookUp:'رفع النظر لأعلى الشاشة',
   whichHall:'السينما لا تذكر رقم القاعة. اختر القاعة المكتوبة على تذكرتك', hall:'القاعة', hallNo:'لا يوجد رسم لكراسي هذه القاعة بعد', seatNote:'توزيع الكراسي حقيقي. مقاس الشاشة والمسافات تقديرية. ولا يوضح الرسم الكراسي المتاحة',
   drag:'اسحب الصورة لتنظر حولك', good:'رؤية ممتازة', ok:'مقبولة', bad:'ضعيفة', screenHere:'الشاشة', tooClose:'قريب جداً من الشاشة', toSide:'على الجانب', farBack:'بعيد عن الشاشة', close:'قريب قليلاً', bitFar:'بعيد قليلاً', fine:'مسافة وزاوية مريحة',
   forward:'صف للأمام', backward:'صف للخلف', toLeft:'الكرسي الذي على اليسار', toRight:'الكرسي الذي على اليمين', remember:'اختر كرسي {s} مرة أخرى في موقع الحجز', no3d:'هذا الجهاز لا يعرض 3D. رسم الكراسي والأرقام تعمل'};
@@ -101,7 +101,7 @@ function byCinema(shows) {
   const out = {};
   for (const s of shows) ((out[s.c] ||= {})[s.e] ||= []).push(s);
   return Object.entries(out).map(([c, screens]) => `<section class="cinema col g8"><span class="name">${bdi(c)}</span>${Object.entries(screens).map(([e, list]) =>
-    `<div class="screen"><div>${bdi(e)}${priceText(list) ? `<span class="mute" style="display:block;white-space:nowrap">${priceText(list)}</span>` : ''}</div><div class="times">${list.map(s => `<a class="${s.a ? '' : 'off'}" href="${esc(showLink(s))}">${clock(s.t)}</a>`).join('')}</div></div>`).join('')}</section>`).join('');
+    `<div class="screen"><div>${bdi(e)}${priceText(list) ? `<span class="mute" style="display:block;white-space:nowrap">${priceText(list)}</span>` : ''}</div><div class="times">${list.map(s => PICK ? `<button data-pick="${esc(showKey(s))}" aria-pressed="${PICK.keys.has(showKey(s))}">${clock(s.t)}</button>` : `<a class="${s.a ? '' : 'off'}" href="${esc(showLink(s))}">${clock(s.t)}</a>`).join('')}</div></div>`).join('')}</section>`).join('');
 }
 
 // What has appeared for saved films since they were last opened. It lives on this device only.
@@ -118,6 +118,23 @@ function fresh(slug) {
   if (!seen) { markSeen(slug); return []; }   // just saved: what is there now is not news
   const old = new Set(seen);
   return showsOf(slug).filter(s => !old.has(showKey(s)));
+}
+
+// Voting with friends: PICK holds the times being chosen, POLL the vote being looked at.
+let PICK = null, POLL = null;
+const randomId = () => [...crypto.getRandomValues(new Uint8Array(24))].map(b => b.toString(16).padStart(2, '0')).join('');
+function voter() { let v = store.get('voter'); if (!v) store.set('voter', v = randomId()); return v; }
+async function loadPoll(id) {
+  if (POLL?.id !== id) POLL = {id, name: store.get('name', ''), picks: null};
+  const poll = POLL;
+  try {
+    const data = await window.Account.rpc('cinema_poll_get', {p_id: id, p_voter: voter()});
+    poll.data = data; poll.error = data ? '' : 'pollGone';
+    const mine = data?.votes.find(v => v.mine);
+    if (mine && !poll.picks) { poll.picks = new Set(mine.picks); poll.name = mine.name; }
+    poll.picks ||= new Set();
+  } catch { poll.error = 'pollFail'; }
+  if (POLL === poll && location.hash === '#poll/' + id) render();
 }
 
 const findShow = (slug, day, cinema, screen, t) => DATA.shows.find(x => x.m === slug && x.d === day && x.c === cinema && x.e === screen && x.t === +t);
@@ -207,10 +224,33 @@ const VIEWS = {
     const saved = S.saved.includes(slug);
     return `<a class="back" href="#home">${icon('back', 'dir')}${L('home')}</a>
       <div class="film"><aside class="col g12"><div class="row hero"><span class="art">${poster(m)}</span><div class="col g4 grow"><h1>${bdi(m.title)}</h1>${m.release && !mine.length ? `<span class="mute">${bdi(m.release)}</span>` : ''}</div></div>
-      <div class="col g12"><button class="btn quiet" data-save="${esc(slug)}" aria-pressed="${saved}">${icon('save', '', saved ? 'var(--acc)' : '')}${L(saved ? 'saved' : 'save')}</button>${list.length ? `<button class="btn quiet" data-share="${esc(slug)}">${icon('share', 'dir')}${L('share')}</button>` : ''}</div></aside><div class="col g12">
+      <div class="col g12"><button class="btn quiet" data-save="${esc(slug)}" aria-pressed="${saved}">${icon('save', '', saved ? 'var(--acc)' : '')}${L(saved ? 'saved' : 'save')}</button>${list.length ? `<button class="btn quiet" data-share="${esc(slug)}">${icon('share', 'dir')}${L('share')}</button>` : ''}${mine.length && window.Account && !PICK ? `<button class="btn quiet" data-together="${esc(slug)}">${L('together')}</button>` : ''}</div></aside><div class="col g12">
       ${mine.length ? cinemaPick(mine) : ''}
       ${days.length ? `<div class="col g8">${dayStrip(days)}<div class="types">${types.map(t => `<button data-type="${esc(t)}" aria-pressed="${t === S.type}">${t === 'All' ? L('all') : bdi(t)}</button>`).join('')}</div></div>` : ''}
-      <div class="col">${list.length ? byCinema(list) : `<span class="mute">${L(m.status === 'soon' ? 'soon' : 'none')}</span>`}</div></div></div>`;
+      <div class="col">${list.length ? byCinema(list) : `<span class="mute">${L(m.status === 'soon' ? 'soon' : 'none')}</span>`}</div></div></div>
+      ${PICK ? `<div class="pickbar" role="region" aria-label="${L('together')}">${window.Account.user()
+        ? `<span class="mute" id="pickmsg" role="status">${PICK.keys.size ? L('picked').replace('{n}', PICK.keys.size) : L('pickHint')}</span><div class="row"><button class="btn quiet" data-cancel>${L('cancel')}</button><button class="btn primary grow" data-make ${PICK.keys.size ? '' : 'disabled'}>${L('makeLink')}</button></div>`
+        : `<span class="mute">${L('signFirst')}</span><div class="row"><button class="btn quiet" data-cancel>${L('cancel')}</button><a class="btn primary grow" href="#you">${L('goSign')}</a></div>`}</div>` : ''}`;
+  },
+
+  poll(id) {
+    if (POLL?.id !== id) { loadPoll(id); }
+    const p = POLL, back = `<a class="back" href="#home">${icon('back', 'dir')}${L('home')}</a>`;
+    if (p.error) return back + `<span class="mute">${L(p.error)}</span>`;
+    if (!p.data) return back + `<span class="mute">${L('loading')}</span>`;
+    const {film: slug, title, options, votes} = p.data, n = now();
+    const count = i => votes.filter(v => v.picks.includes(i)).length, top = Math.max(0, ...options.map((_, i) => count(i)));
+    return `${back}<div class="narrow col g12"><div class="row hero"><span class="art">${poster(film(slug))}</span><div class="col g4 grow"><h1>${bdi(title)}</h1><span class="mute">${L('voteTitle')}</span></div></div>
+      ${options.map((o, i) => {
+        const past = o.d < n.day || (o.d === n.day && o.t < n.min), s = findShow(slug, o.d, o.c, o.e, o.t), canBook = s && s.a && !s.n && s.h !== 'elc' && safeUrl(s.u);
+        const names = votes.filter(v => v.picks.includes(i)).map(v => bdi(v.name));
+        return `<div class="option${top && count(i) === top ? ' top' : ''}"><div class="row"><div class="col g4 grow"><span class="name">${clock(o.t)} · ${date(o.d, {weekday:'short', day:'numeric', month:'short'})}</span><span class="mute">${bdi(o.c)} · ${bdi(o.e)}${s?.p ? ' · ' + priceText([s]) : ''}</span></div><span class="count">${count(i)}</span></div>
+          <span class="mute">${names.length ? names.join(S.lang === 'ar' ? '، ' : ', ') : L('nobody')}</span>
+          <div class="row">${past ? `<span class="mute grow">${L('past')}</span>` : `<button class="btn quiet grow" data-vote="${i}" aria-pressed="${p.picks.has(i)}">${L('canGo')}</button>`}${
+            canBook ? `<a class="btn quiet" href="${esc(s.u)}" target="_blank" rel="noopener noreferrer">${L('book')}</a>` : s ? `<a class="btn quiet" href="${esc(showLink(s))}">${L('seeShow')}</a>` : ''}</div></div>`; }).join('')}
+      <label class="field"><input id="vname" maxlength="30" autocomplete="nickname" value="${esc(p.name)}" aria-label="${L('yourName')}" placeholder="${L('yourName')}"></label>
+      <button class="btn primary" data-sendvote>${L('sendVote')}</button><span class="mute" id="votemsg" role="status">${p.note ? L(p.note) : ''}</span>
+      <button class="btn quiet" data-sendpoll>${icon('share', 'dir')}${L('sendFriends')}</button></div>`;
   },
 
   show(slug, day, cinema, screen, t) {
@@ -283,6 +323,7 @@ const VIEWS = {
       <section class="col g12"><h2>${L('theme')}</h2><div class="swatches">${Object.entries(THEMES).map(([k, v]) => `<button data-theme="${k}" aria-pressed="${k === S.theme}"><span style="background:${v.bg}"></span>${L(k)}</button>`).join('')}</div></section>
       <section class="col g12"><h2>${L('accent')}</h2><div class="row">${Object.entries(ACCENTS).map(([k, v]) => `<button class="dot" data-accent="${k}" aria-pressed="${k === S.accent}" aria-label="${L(k)}"><span style="background:${v[light ? 2 : 0]}"></span></button>`).join('')}</div></section>
       <section class="col g12"><h2>${L('language')}</h2><div class="seg"><button data-lang="en" aria-pressed="${S.lang === 'en'}" lang="en">English</button><button data-lang="ar" aria-pressed="${S.lang === 'ar'}" lang="ar">العربية</button></div></section>
+      ${store.get('polls', []).length ? `<section class="col"><h2>${L('myVotes')}</h2>${store.get('polls', []).slice(-5).reverse().map(x => { const [id, slug] = x.split('|'); return `<a class="line" href="#poll/${esc(id)}">${bdi(film(slug).title)}</a>`; }).join('')}</section>` : ''}
       <section class="col"><h2>${L('savedFilms')}</h2>${S.saved.length ? S.saved.map(x => `<a class="line" href="#film/${encodeURIComponent(x)}">${bdi(film(x).title)}</a>`).join('') : `<span class="mute" style="margin-top:8px">${L('noSaved')}</span>`}</section></div>`;
   }};
 
@@ -320,7 +361,8 @@ function render() {
   theme();
   const [view, ...args] = location.hash.slice(1).split('/').map(x => { try { return decodeURIComponent(x); } catch { return x; } });
   const name = Object.hasOwn(VIEWS, view) ? view : 'home';
-  const tab = ['film', 'show', 'seats'].includes(name) ? 'home' : name;
+  const tab = ['film', 'show', 'seats', 'poll'].includes(name) ? 'home' : name;
+  if (name !== 'film' || (PICK && PICK.slug !== args[0])) PICK = null;
   SEATS?.view?.stop();
   SEATS = null;
   document.getElementById('tabs').innerHTML = ['home', 'find', 'cinemas', 'you'].map(k => `<a href="#${k}" ${k === tab ? 'aria-current="page"' : ''}>${icon(k)}${L(k)}</a>`).join('');
@@ -335,6 +377,30 @@ document.addEventListener('click', e => {
   if (!b || b.form) return;
   const d = b.dataset;
   if ('google' in d) { window.Account.google(); return; }
+  if (d.together) { PICK = {slug: d.together, keys: new Set()}; }
+  else if ('cancel' in d) { PICK = null; }
+  else if (d.pick) { if (!PICK.keys.delete(d.pick) && PICK.keys.size < 8) PICK.keys.add(d.pick); }
+  if (d.together || 'cancel' in d || d.pick) { render(); return; }
+  if ('make' in d) {
+    b.disabled = true;
+    const options = upcoming().filter(s => s.m === PICK.slug && PICK.keys.has(showKey(s))).sort((a, c) => a.d.localeCompare(c.d) || a.t - c.t).map(({d, c, e, t}) => ({d, c, e, t}));
+    const slug = PICK.slug;
+    window.Account.rpc('cinema_poll_create', {p_film: slug, p_title: film(slug).title, p_options: options}).then(id => {
+      store.set('polls', [...store.get('polls', []), `${id}|${slug}`].slice(-20));
+      location.hash = 'poll/' + id;
+    }, e => { console.warn('poll', e.message); b.disabled = false; const m = document.getElementById('pickmsg'); if (m) m.textContent = L('pollFail'); });
+    return;
+  }
+  if (d.vote !== undefined) { const i = +d.vote; if (!POLL.picks.delete(i)) POLL.picks.add(i); POLL.note = ''; render(); return; }
+  if ('sendpoll' in d) { send(`${POLL.data.title}\n${L('voteTitle')}`, '#poll/' + POLL.id, b); return; }
+  if ('sendvote' in d) {
+    const poll = POLL, name = poll.name.trim(), say = k => { poll.note = k; const m = document.getElementById('votemsg'); if (m) m.textContent = L(k); };
+    if (!name) { say('needName'); document.getElementById('vname').focus(); return; }
+    b.disabled = true; store.set('name', name);
+    window.Account.rpc('cinema_poll_vote', {p_id: poll.id, p_voter: voter(), p_name: name, p_picks: [...poll.picks]})
+      .then(() => { poll.note = 'voted'; return loadPoll(poll.id); }, () => { b.disabled = false; say('pollFail'); });
+    return;
+  }
   if (d.push) {
     b.disabled = true;
     window.Account[d.push === 'on' ? 'pushOff' : 'pushOn']().then(render, e => {
@@ -377,7 +443,7 @@ document.addEventListener('click', e => {
   render();
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape') document.querySelector('#stage.full [data-full]')?.click(); });
-document.addEventListener('input', e => { if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('results').innerHTML = results(); } });
+document.addEventListener('input', e => { if (e.target.id === 'vname') POLL.name = e.target.value; if (e.target.id === 'q') { S.q = e.target.value; document.getElementById('results').innerHTML = results(); } });
 document.addEventListener('change', e => { if (e.target.matches('[data-cinema]')) { S.cinema = e.target.value; render(); } if (e.target.matches('[data-hall]')) { S.hall = e.target.value; render(); } });
 document.addEventListener('submit', async e => {
   if (e.target.id !== 'signin') return;
@@ -397,6 +463,7 @@ function reload() {
     accent: store.get('accent', 'Pink'), lang: store.get('lang', S.lang)});
   if (!SEATS && !document.activeElement?.matches('input')) render(); else theme();
 }
+document.addEventListener('visibilitychange', () => { if (!document.hidden && POLL && location.hash === '#poll/' + POLL.id && !document.activeElement?.matches('input')) loadPoll(POLL.id); });
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
 if (window.Account) { window.Account.onData = reload; window.Account.start().then(render); }
