@@ -384,6 +384,10 @@
       "firstSeen": "2026-12-22T21:30:20+00:00",
       "title": "Guest 11",
       "source": "scene"
+    },
+    "jumanji-open-world": {
+      "firstSeen": "2026-12-23T12:10:21+00:00",
+      "title": "Jumanji: Open World"
     }
   },
   "comingSoon": [
@@ -639,7 +643,8 @@
         "elc:city-stars:2026-12-27:600:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-27:780:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-28:600:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28"
+        "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28",
+        "0047-281683": "2026-12-24"
       },
       "everHadSessions": true,
       "filters": "[[\"City Centre Alexandria\", \"City Centre Almaza\"], [\"IMAX\"], false]",
@@ -668,7 +673,15 @@
     },
     "jumanji-open-world-94a1": {
       "booked": [],
-      "seen": {},
+      "seen": {
+        "0047-281839": "2026-12-24",
+        "0047-281840": "2026-12-24",
+        "0047-282085": "2026-12-24",
+        "0047-282168": "2026-12-24",
+        "0047-281841": "2026-12-24",
+        "0047-281842": "2026-12-24",
+        "0047-281843": "2026-12-24"
+      },
       "sceneSeeded": [
         "cfc",
         "district5",
@@ -691,7 +704,8 @@
         "rns-semouha",
         "rns-zagazig"
       ],
-      "filters": "[[\"City Centre Almaza\"], [], false]"
+      "filters": "[[\"City Centre Almaza\"], [], false]",
+      "everHadSessions": true
     },
     "clayface-pbda93": {
       "booked": [],
@@ -996,7 +1010,8 @@
         "elc:city-stars:2026-12-27:600:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-27:780:standard:dune-part-three": "2026-12-27",
         "elc:city-stars:2026-12-28:600:standard:dune-part-three": "2026-12-28",
-        "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28"
+        "elc:city-stars:2026-12-28:780:standard:dune-part-three": "2026-12-28",
+        "0047-281683": "2026-12-24"
       },
       "sceneSeeded": [
         "cfc",
@@ -2563,7 +2578,9 @@
         "rns:san-stefano:2026-12-28:1500:vip:avengers-doomsday": "2026-12-28",
         "rns:san-stefano:2026-12-29:1500:vip:avengers-doomsday": "2026-12-29",
         "rns:san-stefano:2026-12-30:1500:vip:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-23:1290:standard:avengers-doomsday": "2026-12-23"
+        "scene:cfc:2026-12-23:1290:standard:avengers-doomsday": "2026-12-23",
+        "0047-281986": "2026-12-24",
+        "0047-281988": "2026-12-24"
       },
       "sceneSeeded": [
         "cfc",
@@ -3261,7 +3278,8 @@
         "rns:dandy:2026-12-30:1410:standard:dune-part-three": "2026-12-30",
         "rns:san-stefano:2026-12-30:1440:standard:dune-part-three": "2026-12-30",
         "rns:semouha:2026-12-30:1485:standard:dune-part-three": "2026-12-30",
-        "rns:madinaty:2026-12-30:1500:standard:dune-part-three": "2026-12-30"
+        "rns:madinaty:2026-12-30:1500:standard:dune-part-three": "2026-12-30",
+        "0047-281683": "2026-12-24"
       },
       "sceneSeeded": [
         "cfc",
@@ -3298,7 +3316,8 @@
         "0047-276769": "2026-12-23",
         "0047-281680": "2026-12-24",
         "0047-281681": "2026-12-24",
-        "0047-281682": "2026-12-24"
+        "0047-281682": "2026-12-24",
+        "0047-281683": "2026-12-24"
       },
       "everHadSessions": true,
       "sceneSeeded": [
@@ -3346,6 +3365,16 @@
         "firstDate": null,
         "experiences": [],
         "source": "Scene District 5"
+      },
+      {
+        "slug": "jumanji-open-world",
+        "title": "Jumanji: Open World",
+        "firstDate": "2026-12-24",
+        "experiences": [
+          "Standard",
+          "GOLD",
+          "4DX"
+        ]
       }
     ],
     "coming": [
@@ -4041,7 +4070,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T12:00:25+00:00"
+    "lastRead": "2026-12-23T12:10:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4723,6 +4752,11 @@
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-29"
+      },
+      "City Centre Almaza": {
+        "GOLD": "2026-12-24",
+        "4DX": "2026-12-24",
+        "Standard": "2026-12-24"
       }
     },
     "al-deif-rakam-11": {

@@ -352,6 +352,84 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013335_1795158985488.jpg"
     },
     {
+      "slug": "jumanji-open-world",
+      "title": "Jumanji: Open World",
+      "status": "now",
+      "poster": "posters/jumanji-open-world.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc",
+        "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Downtown",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano",
+        "Renaissance Semouha",
+        "Renaissance Banha"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Centre Almaza": [
+          "4DX",
+          "GOLD",
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
+        "Renaissance Banha": [
+          "VIP"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Downtown": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "VIP"
+        ],
+        "Renaissance San Stefano": [
+          "VIP"
+        ],
+        "Renaissance Semouha": [
+          "Standard"
+        ],
+        "Scene CFC": [
+          "4DX",
+          "Premiere",
+          "Standard"
+        ],
+        "Scene District 5": [
+          "Premiere",
+          "Standard & Deluxe"
+        ],
+        "Sun City Cinema": [
+          "Standard",
+          "VIP"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013552_1792992941546.jpg"
+    },
+    {
       "slug": "lela-bazit-khalis-arabic",
       "title": "Lela Bazit Khalis",
       "status": "now",
@@ -759,80 +837,6 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
-    },
-    {
-      "slug": "jumanji-open-world",
-      "title": "Jumanji: Open World",
-      "status": "soon",
-      "poster": "posters/jumanji-open-world.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc",
-        "rns"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance Downtown",
-        "Renaissance Dandy Mall",
-        "Renaissance San Stefano",
-        "Renaissance Semouha",
-        "Renaissance Banha"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "Galaxy El Maadi Cinema": [
-          "Standard"
-        ],
-        "Premiere Point 90 Cinema": [
-          "Standard"
-        ],
-        "Renaissance Banha": [
-          "VIP"
-        ],
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ],
-        "Renaissance Downtown": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "VIP"
-        ],
-        "Renaissance San Stefano": [
-          "VIP"
-        ],
-        "Renaissance Semouha": [
-          "Standard"
-        ],
-        "Scene CFC": [
-          "4DX",
-          "Premiere",
-          "Standard"
-        ],
-        "Scene District 5": [
-          "Premiere",
-          "Standard & Deluxe"
-        ],
-        "Sun City Cinema": [
-          "Standard",
-          "VIP"
-        ]
-      },
-      "release": "24 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013552_1792992941546.jpg"
     },
     {
       "slug": "king-hindi",
