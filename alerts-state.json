@@ -4557,7 +4557,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T20:40:18+00:00"
+    "lastRead": "2026-12-23T20:50:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4698,10 +4698,17 @@
         "branches": [
           "madinaty",
           "downtown",
-          "dandy",
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -4717,20 +4724,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -4740,16 +4737,18 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -4765,7 +4764,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T20:30:25+00:00"
+    "lastRead": "2026-12-23T20:50:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
