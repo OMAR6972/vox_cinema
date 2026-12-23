@@ -3165,7 +3165,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-22T23:50:20+00:00"
+    "lastRead": "2026-12-23T00:00:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3295,13 +3295,6 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "hexed": {
         "title": "Hexed",
         "branches": [
@@ -3309,10 +3302,11 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3320,6 +3314,12 @@
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world": {
@@ -3331,6 +3331,14 @@
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3346,12 +3354,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3362,12 +3368,6 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -3376,7 +3376,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-22T23:50:20+00:00"
+    "lastRead": "2026-12-23T00:00:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
