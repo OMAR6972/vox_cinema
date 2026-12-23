@@ -4232,7 +4232,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T13:30:24+00:00"
+    "lastRead": "2026-12-23T13:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4329,6 +4329,19 @@
           "zagazig"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -4340,25 +4353,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -4381,6 +4375,12 @@
           "san-stefano"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
@@ -4398,14 +4398,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4417,6 +4409,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4441,7 +4441,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T13:20:25+00:00"
+    "lastRead": "2026-12-23T13:40:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
