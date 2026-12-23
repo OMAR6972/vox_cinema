@@ -1026,7 +1026,10 @@
         "rns-zagazig"
       ],
       "filters": "[[\"City Centre Almaza\"], [\"IMAX\"], false]",
-      "everHadSessions": true
+      "everHadSessions": true,
+      "stopped": [
+        "p261fa5"
+      ]
     },
     "avengers-doomsday-infinity-vision-pb1c23": {
       "booked": [],
@@ -3316,7 +3319,7 @@
   "summary": {
     "lastSentDate": "2026-12-22"
   },
-  "offset": 601724003,
+  "offset": 601724004,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -4090,6 +4093,19 @@
           "zagazig"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -4103,26 +4119,6 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -4134,6 +4130,13 @@
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty",
+          "dandy"
         ]
       },
       "ebenezer": {
@@ -4204,7 +4207,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T09:33:22+00:00"
+    "lastRead": "2026-12-23T09:45:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
