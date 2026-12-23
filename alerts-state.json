@@ -2526,7 +2526,12 @@
         "scene:cfc:2026-12-29:1260:standard:avengers-doomsday": "2026-12-29",
         "scene:cfc:2026-12-29:1290:4dx:avengers-doomsday": "2026-12-29",
         "scene:cfc:2026-12-29:1380:standard:avengers-doomsday": "2026-12-29",
-        "scene:cfc:2026-12-29:1440:standard:avengers-doomsday": "2026-12-29"
+        "scene:cfc:2026-12-29:1440:standard:avengers-doomsday": "2026-12-29",
+        "elc:sun-city-vip:2026-12-29:585:vip:avengers-doomsday": "2026-12-29",
+        "elc:sun-city-vip:2026-12-29:780:vip:avengers-doomsday": "2026-12-29",
+        "elc:sun-city-vip:2026-12-29:945:vip:avengers-doomsday": "2026-12-29",
+        "elc:sun-city-vip:2026-12-29:1125:vip:avengers-doomsday": "2026-12-29",
+        "elc:sun-city-vip:2026-12-29:1305:vip:avengers-doomsday": "2026-12-29"
       },
       "sceneSeeded": [
         "cfc",
@@ -3259,7 +3264,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T01:10:18+00:00"
+    "lastRead": "2026-12-23T01:20:33+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3389,6 +3394,13 @@
           "san-stefano"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -3409,13 +3421,6 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "branches": [
@@ -3425,6 +3430,14 @@
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3440,12 +3453,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3456,12 +3467,6 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -3470,7 +3475,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T01:10:18+00:00"
+    "lastRead": "2026-12-23T01:20:33+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3504,7 +3509,7 @@
       },
       "Sun City Cinema": {
         "Standard": "2026-12-28",
-        "VIP": "2026-12-28"
+        "VIP": "2026-12-29"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -3677,7 +3682,7 @@
       },
       "Sun City Cinema": {
         "Standard": "2026-12-28",
-        "VIP": "2026-12-28"
+        "VIP": "2026-12-29"
       },
       "City Stars Cinema": {
         "Standard": "2026-12-29"
@@ -3906,7 +3911,7 @@
     "jumanji-open-world": {
       "Sun City Cinema": {
         "Standard": "2026-12-28",
-        "VIP": "2026-12-28"
+        "VIP": "2026-12-29"
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-29"
