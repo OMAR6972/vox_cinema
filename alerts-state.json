@@ -2665,7 +2665,8 @@
         "rns:san-stefano:2026-12-30:1500:vip:avengers-doomsday": "2026-12-30",
         "scene:cfc:2026-12-23:1290:standard:avengers-doomsday": "2026-12-23",
         "0047-281986": "2026-12-24",
-        "0047-281988": "2026-12-24"
+        "0047-281988": "2026-12-24",
+        "scene:district5:2026-12-23:1140:standard-deluxe:avengers-doomsday": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -4266,7 +4267,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T14:10:17+00:00"
+    "lastRead": "2026-12-23T14:20:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4389,6 +4390,13 @@
           "zagazig"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4402,21 +4410,14 @@
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -4474,7 +4475,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T14:10:17+00:00"
+    "lastRead": "2026-12-23T14:20:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
