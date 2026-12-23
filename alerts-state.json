@@ -1290,7 +1290,11 @@
         "0028-574455": "2026-12-30",
         "0028-574972": "2026-12-30",
         "0028-574512": "2026-12-30",
-        "0028-574456": "2026-12-30"
+        "0028-574456": "2026-12-30",
+        "0032-171827": "2026-12-29",
+        "0032-171828": "2026-12-29",
+        "0032-171829": "2026-12-29",
+        "0032-171830": "2026-12-29"
       },
       "sceneSeeded": [
         "cfc",
@@ -2929,7 +2933,30 @@
         "0028-574706": "2026-12-30",
         "0028-575000": "2026-12-30",
         "0028-574916": "2026-12-30",
-        "0028-574679": "2026-12-30"
+        "0028-574679": "2026-12-30",
+        "rns:madinaty:2026-12-23:1350:vip:avengers-doomsday": "2026-12-23",
+        "0032-171890": "2026-12-24",
+        "0032-171863": "2026-12-24",
+        "0032-171835": "2026-12-24",
+        "0032-171891": "2026-12-24",
+        "0032-171864": "2026-12-24",
+        "0032-171836": "2026-12-24",
+        "0032-171892": "2026-12-24",
+        "0032-171865": "2026-12-24",
+        "0032-171837": "2026-12-24",
+        "0032-171893": "2026-12-24",
+        "0032-171866": "2026-12-24",
+        "0032-171838": "2026-12-24",
+        "0032-171910": "2026-12-29",
+        "0032-171883": "2026-12-29",
+        "0032-172054": "2026-12-29",
+        "0032-171855": "2026-12-29",
+        "0032-171912": "2026-12-29",
+        "0032-171884": "2026-12-29",
+        "0032-171857": "2026-12-29",
+        "0032-171913": "2026-12-29",
+        "0032-171885": "2026-12-29",
+        "0032-171858": "2026-12-29"
       },
       "sceneSeeded": [
         "cfc",
@@ -4474,7 +4501,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T19:00:24+00:00"
+    "lastRead": "2026-12-23T19:10:31+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4572,7 +4599,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -4597,19 +4624,6 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -4627,6 +4641,19 @@
         "title": "Hexed",
         "branches": [
           "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "jumanji-open-world": {
@@ -4682,12 +4709,12 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T18:50:40+00:00"
+    "lastRead": "2026-12-23T19:10:31+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
       "City Centre Alexandria": {
-        "MAX": "2026-12-24"
+        "MAX": "2026-12-29"
       },
       "City Centre Almaza": {
         "MAX": "2026-12-24",
@@ -4702,7 +4729,7 @@
     },
     "dune-part-three": {
       "City Centre Alexandria": {
-        "Standard": "2026-12-24"
+        "Standard": "2026-12-29"
       },
       "City Centre Almaza": {
         "IMAX": "2026-12-30",
@@ -4769,7 +4796,7 @@
     },
     "hadoota-arabic": {
       "City Centre Alexandria": {
-        "Standard": "2026-12-24"
+        "Standard": "2026-12-29"
       },
       "City Centre Almaza": {
         "Standard": "2026-12-30"
@@ -4877,7 +4904,7 @@
     },
     "avengers-doomsday": {
       "City Centre Alexandria": {
-        "Standard": "2026-12-23"
+        "Standard": "2026-12-29"
       },
       "City Centre Almaza": {
         "GOLD": "2026-12-24",
@@ -5175,7 +5202,7 @@
         "Standard": "2026-12-30"
       },
       "City Centre Alexandria": {
-        "Standard": "2026-12-24"
+        "Standard": "2026-12-29"
       },
       "Mall of Egypt": {
         "GOLD": "2026-12-30",
