@@ -3011,7 +3011,10 @@
         "0032-172142": "2026-12-30",
         "0032-172144": "2026-12-30",
         "scene:cfc:2026-12-24:780:premiere:avengers-doomsday": "2026-12-24",
-        "rns:banha:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23"
+        "rns:banha:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1440:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1470:standard:avengers-doomsday": "2026-12-23",
+        "rns:madinaty:2026-12-23:1515:standard:avengers-doomsday": "2026-12-23"
       },
       "sceneSeeded": [
         "cfc",
@@ -4565,7 +4568,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T21:20:21+00:00"
+    "lastRead": "2026-12-23T21:30:33+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4662,27 +4665,8 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ليله باظت خالص",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -4701,6 +4685,25 @@
           "dandy"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World - 2D",
         "branches": [
@@ -4709,14 +4712,6 @@
           "san-stefano",
           "semouha",
           "banha"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -4732,14 +4727,24 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -4751,12 +4756,10 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "hexed": {
@@ -4772,7 +4775,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T21:20:21+00:00"
+    "lastRead": "2026-12-23T21:30:33+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4989,7 +4992,8 @@
         "MX4D": "2026-12-29"
       },
       "Renaissance Madinaty": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-23"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-30"
