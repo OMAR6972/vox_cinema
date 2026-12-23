@@ -417,36 +417,6 @@
   },
   "comingSoon": [
     {
-      "slug": "jumanji-open-world",
-      "title": "Jumanji: Open World",
-      "release": "24 December 2026"
-    },
-    {
-      "slug": "king-hindi",
-      "title": "King",
-      "release": "24 December 2026"
-    },
-    {
-      "slug": "the-angry-birds-movie-3",
-      "title": "The Angry Birds Movie 3",
-      "release": "24 December 2026"
-    },
-    {
-      "slug": "the-angry-birds-movie-3-arabic",
-      "title": "The Angry Birds Movie 3",
-      "release": "24 December 2026"
-    },
-    {
-      "slug": "a-mouse-hunt-for-christmas",
-      "title": "A Mouse Hunt For Christmas",
-      "release": "24 December 2026"
-    },
-    {
-      "slug": "al-deif-11-arabic",
-      "title": "Al Deif 11",
-      "release": "24 December 2026"
-    },
-    {
       "slug": "bts-world-tour-arirang-in-jakarta-live-viewing",
       "title": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
       "release": "29 December 2026"
@@ -3039,7 +3009,8 @@
         "0032-172137": "2026-12-30",
         "0032-172141": "2026-12-30",
         "0032-172142": "2026-12-30",
-        "0032-172144": "2026-12-30"
+        "0032-172144": "2026-12-30",
+        "scene:cfc:2026-12-24:780:premiere:avengers-doomsday": "2026-12-24"
       },
       "sceneSeeded": [
         "cfc",
@@ -4584,7 +4555,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T19:50:19+00:00"
+    "lastRead": "2026-12-23T20:00:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4694,8 +4665,53 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -4714,49 +4730,16 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -4767,18 +4750,6 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "hexed": {
         "title": "Hexed",
         "branches": [
@@ -4786,7 +4757,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T19:40:30+00:00"
+    "lastRead": "2026-12-23T20:00:26+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
