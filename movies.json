@@ -1206,8 +1206,7 @@
       "poster": "posters/grin.jpg",
       "sources": [
         "scene",
-        "elc",
-        "rns"
+        "elc"
       ],
       "sceneCinemas": [
         "Scene CFC"
@@ -1215,9 +1214,6 @@
       "elcCinemas": [
         "Sun City Cinema",
         "Americana Plaza Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Semouha"
       ],
       "goneFrom": [
         "vox"
