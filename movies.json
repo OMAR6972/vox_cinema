@@ -1101,17 +1101,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013689_1790927489815.jpg"
     },
     {
-      "slug": "artificial-preview-screening",
-      "title": "Artificial: Preview Screening",
-      "status": "soon",
-      "poster": "posters/artificial-preview-screening.jpg",
-      "sources": [
-        "vox"
-      ],
-      "release": "25 December 2027",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg"
-    },
-    {
       "slug": "bury-the-devil",
       "title": "Bury The Devil",
       "status": "now",

@@ -466,11 +466,6 @@
       "slug": "day-drinker",
       "title": "Day Drinker",
       "release": "01 April 2027"
-    },
-    {
-      "slug": "artificial-preview-screening",
-      "title": "Artificial: Preview Screening",
-      "release": "25 December 2027"
     }
   ],
   "watches": {
@@ -4046,7 +4041,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T10:40:33+00:00"
+    "lastRead": "2026-12-23T10:50:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4169,6 +4164,12 @@
           "zagazig"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4183,21 +4184,15 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -4235,18 +4230,18 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
         ]
       },
       "grin": {
@@ -4257,7 +4252,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T10:30:35+00:00"
+    "lastRead": "2026-12-23T10:50:26+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
