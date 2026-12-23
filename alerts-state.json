@@ -4222,7 +4222,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T17:20:21+00:00"
+    "lastRead": "2026-12-23T17:30:37+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4345,12 +4345,6 @@
           "zagazig"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4377,6 +4371,12 @@
           "madinaty"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "branches": [
@@ -4386,6 +4386,14 @@
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -4401,12 +4409,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -4417,12 +4423,6 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -4430,7 +4430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T17:20:21+00:00"
+    "lastRead": "2026-12-23T17:30:37+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
