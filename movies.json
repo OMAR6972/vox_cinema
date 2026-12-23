@@ -587,35 +587,6 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013963_1797433054625.jpeg"
     },
     {
-      "slug": "the-cat-in-the-hat",
-      "title": "The Cat In The Hat",
-      "status": "now",
-      "poster": "posters/the-cat-in-the-hat.jpg",
-      "sources": [
-        "vox",
-        "elc",
-        "rns"
-      ],
-      "elcCinemas": [
-        "Premiere Point 90 Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
-      ],
-      "expByCinema": {
-        "Mall of Egypt": [
-          "Kids"
-        ],
-        "Premiere Point 90 Cinema": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ]
-      },
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00012362_1793613218305.jpg"
-    },
-    {
       "slug": "the-hunger-games-sunrise-on-the-reaping",
       "title": "The Hunger Games: Sunrise on the Reaping",
       "status": "now",
@@ -762,6 +733,35 @@
         ]
       },
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013804_1793271879769.jpg"
+    },
+    {
+      "slug": "the-cat-in-the-hat",
+      "title": "The Cat In The Hat",
+      "status": "now",
+      "poster": "posters/the-cat-in-the-hat.jpg",
+      "sources": [
+        "vox",
+        "elc",
+        "rns"
+      ],
+      "elcCinemas": [
+        "Premiere Point 90 Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
+      ],
+      "expByCinema": {
+        "Mall of Egypt": [
+          "Kids"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00012362_1793613218305.jpg"
     },
     {
       "slug": "crypto-arabic",
