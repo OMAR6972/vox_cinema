@@ -4009,7 +4009,8 @@
     "leila-bazet-khales": "https://rnscinemas.com/image/6ad3d4bdd31ae8ce7e09e403",
     "the-guest-no-11": "https://rnscinemas.com/image/6b206bb7584ea3853d05fbf5",
     "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg",
-    "artificial-preview-screening": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg"
+    "artificial-preview-screening": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg",
+    "jumanji-open-world-3d": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5"
   },
   "nowShowing": [
     {
@@ -4247,6 +4248,13 @@
           "district5": "hexed"
         }
       },
+      "guest-no-11": {
+        "title": "Guest 11",
+        "raws": {
+          "cfc": "guest-no-11",
+          "district5": "guest-no-11"
+        }
+      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "raws": {
@@ -4276,12 +4284,6 @@
         "title": "Grin",
         "raws": {
           "cfc": "grin"
-        }
-      },
-      "guest-no-11": {
-        "title": "Guest 11",
-        "raws": {
-          "district5": "guest-no-11"
         }
       }
     }
@@ -4555,7 +4557,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T20:08:31+00:00"
+    "lastRead": "2026-12-23T20:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4672,6 +4674,12 @@
           "dandy"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -4685,12 +4693,6 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World - 2D",
         "branches": [
@@ -4700,14 +4702,6 @@
           "san-stefano",
           "semouha",
           "banha"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -4723,23 +4717,19 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
         ]
       },
       "king-hindi": {
@@ -4750,14 +4740,32 @@
           "san-stefano"
         ]
       },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
         "branches": [
           "madinaty"
         ]
+      },
+      "jumanji-open-world-3d": {
+        "title": "Jumanji: Open World- 3D",
+        "branches": [
+          "dandy"
+        ]
       }
     },
-    "lastRead": "2026-12-23T20:00:26+00:00"
+    "lastRead": "2026-12-23T20:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -5372,6 +5380,11 @@
     },
     "al-deif-11-arabic": {
       "Mall of Egypt": {
+        "Standard": "2026-12-30"
+      }
+    },
+    "jumanji-open-world-3d": {
+      "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
       }
     }

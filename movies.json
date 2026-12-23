@@ -1243,6 +1243,7 @@
         "scene"
       ],
       "sceneCinemas": [
+        "Scene CFC",
         "Scene District 5"
       ]
     },
@@ -1342,6 +1343,24 @@
           "Standard"
         ]
       }
+    },
+    {
+      "slug": "jumanji-open-world-3d",
+      "title": "Jumanji: Open World- 3D",
+      "status": "now",
+      "poster": "posters/jumanji-open-world-3d.jpg",
+      "sources": [
+        "rns"
+      ],
+      "rnsCinemas": [
+        "Renaissance Dandy Mall"
+      ],
+      "expByCinema": {
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ]
+      },
+      "remote": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5"
     },
     {
       "slug": "the-guest-no-11",
