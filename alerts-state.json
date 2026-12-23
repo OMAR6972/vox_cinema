@@ -4041,7 +4041,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T11:20:19+00:00"
+    "lastRead": "2026-12-23T11:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4138,8 +4138,8 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -4151,8 +4151,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -4171,12 +4171,6 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -4186,6 +4180,12 @@
       },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -4250,7 +4250,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T11:10:23+00:00"
+    "lastRead": "2026-12-23T11:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
