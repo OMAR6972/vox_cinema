@@ -2617,7 +2617,7 @@
   "summary": {
     "lastSentDate": "2026-12-22"
   },
-  "offset": 601723996,
+  "offset": 601723998,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -3294,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T08:50:18+00:00"
+    "lastRead": "2026-12-23T09:00:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3391,8 +3391,8 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3404,8 +3404,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3437,15 +3437,15 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty",
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty",
           "san-stefano"
@@ -3505,7 +3505,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T08:50:18+00:00"
+    "lastRead": "2026-12-23T09:00:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
