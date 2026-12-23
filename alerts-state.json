@@ -4222,7 +4222,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T16:10:21+00:00"
+    "lastRead": "2026-12-23T16:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4388,14 +4388,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4407,6 +4399,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4430,7 +4430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T16:00:22+00:00"
+    "lastRead": "2026-12-23T16:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
