@@ -4474,7 +4474,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T18:30:16+00:00"
+    "lastRead": "2026-12-23T18:40:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4597,17 +4597,11 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
+          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -4622,11 +4616,17 @@
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty",
-          "san-stefano"
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world": {
@@ -4640,14 +4640,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4659,6 +4651,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -4682,7 +4682,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T18:20:29+00:00"
+    "lastRead": "2026-12-23T18:40:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
