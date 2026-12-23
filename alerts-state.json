@@ -428,11 +428,6 @@
       "release": "07 January 2027"
     },
     {
-      "slug": "artificial",
-      "title": "Artificial",
-      "release": "07 January 2027"
-    },
-    {
       "slug": "children-of-blood-and-bone",
       "title": "Children of Blood and Bone",
       "release": "14 January 2027"
@@ -471,6 +466,11 @@
       "slug": "day-drinker",
       "title": "Day Drinker",
       "release": "01 April 2027"
+    },
+    {
+      "slug": "artificial-preview-screening",
+      "title": "Artificial: Preview Screening",
+      "release": "25 December 2027"
     }
   ],
   "watches": {
@@ -3283,6 +3283,42 @@
       ],
       "filters": "[[\"City Centre Almaza\"], [], false]",
       "everHadSessions": true
+    },
+    "dune-part-three-p261fa": {
+      "booked": [],
+      "filters": "[[\"City Centre Almaza\"], [\"IMAX\"], false]",
+      "seen": {
+        "0047-276766": "2026-12-23",
+        "0047-276767": "2026-12-23",
+        "0047-276768": "2026-12-23",
+        "0047-276769": "2026-12-23",
+        "0047-281680": "2026-12-24",
+        "0047-281681": "2026-12-24",
+        "0047-281682": "2026-12-24"
+      },
+      "everHadSessions": true,
+      "sceneSeeded": [
+        "cfc",
+        "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
+        "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
+        "elc-sun-city",
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
+      ]
     }
   },
   "links": {
@@ -3313,13 +3349,18 @@
         "slug": "a-mouse-hunt-for-christmas",
         "title": "A Mouse Hunt For Christmas",
         "release": "24 December 2026"
+      },
+      {
+        "slug": "artificial-preview-screening",
+        "title": "Artificial: Preview Screening",
+        "release": "25 December 2027"
       }
     ]
   },
   "summary": {
     "lastSentDate": "2026-12-22"
   },
-  "offset": 601724004,
+  "offset": 601724005,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -3449,7 +3490,8 @@
     "king-hindi": "https://assets.voxcinemas.com/posters/P_HO00013828_1793870568342.jpg",
     "leila-bazet-khales": "https://rnscinemas.com/image/6ad3d4bdd31ae8ce7e09e403",
     "the-guest-no-11": "https://rnscinemas.com/image/6b206bb7584ea3853d05fbf5",
-    "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg"
+    "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg",
+    "artificial-preview-screening": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg"
   },
   "nowShowing": [
     {
@@ -3996,7 +4038,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T09:40:19+00:00"
+    "lastRead": "2026-12-23T09:46:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4093,8 +4135,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -4106,8 +4148,8 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -4164,14 +4206,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4185,10 +4219,12 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -4199,6 +4235,12 @@
           "san-stefano"
         ]
       },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "grin": {
         "title": "Grin",
         "branches": [
@@ -4207,7 +4249,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T09:45:17+00:00"
+    "lastRead": "2026-12-23T09:46:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {

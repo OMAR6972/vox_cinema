@@ -119,6 +119,31 @@
   ],
   "watches": [
     {
+      "id": "dune-part-three-p261fa",
+      "slug": "dune-part-three",
+      "title": "Dune: Part Three",
+      "recipients": [
+        "p261fa5"
+      ],
+      "active": true,
+      "intro": false,
+      "cinemas": [
+        "City Centre Almaza"
+      ],
+      "experiences": [
+        "IMAX"
+      ],
+      "weekdays": [
+        5
+      ],
+      "dates": [],
+      "dateRanges": [],
+      "times": [],
+      "timeRanges": [],
+      "flex": 30,
+      "includeSoldOut": false
+    },
+    {
       "id": "jumanji-open-world-94a1",
       "slug": "jumanji-open-world",
       "title": "Jumanji: Open World",
