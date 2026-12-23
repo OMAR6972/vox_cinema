@@ -7,8 +7,12 @@
       "poster": "posters/a-mouse-hunt-for-christmas.jpg",
       "sources": [
         "vox",
+        "scene",
         "elc",
         "rns"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "elcCinemas": [
         "Sun City Cinema",
@@ -1409,7 +1413,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "حدوته",
+      "title": "كريبتو",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [

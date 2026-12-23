@@ -4125,6 +4125,7 @@
   "scene": {
     "baseline": true,
     "known": [
+      "a-mouse-hunt-for-christmas",
       "above-the-below",
       "avengers-doomsday",
       "belkis-turkish",
@@ -4284,6 +4285,12 @@
         "title": "Grin",
         "raws": {
           "cfc": "grin"
+        }
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt For Christmas",
+        "raws": {
+          "district5": "a-mouse-hunt-for-christmas"
         }
       }
     }
@@ -4557,7 +4564,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-23T20:50:20+00:00"
+    "lastRead": "2026-12-23T21:00:30+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4655,7 +4662,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "كريبتو",
         "branches": [
           "madinaty",
           "rehab",
@@ -4724,8 +4731,8 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -4737,8 +4744,8 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -4764,7 +4771,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T20:50:20+00:00"
+    "lastRead": "2026-12-23T21:00:30+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
