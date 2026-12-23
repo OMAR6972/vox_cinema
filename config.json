@@ -169,9 +169,7 @@
       "slug": "avengers-doomsday-infinity-vision",
       "title": "Avengers: Doomsday (Infinity Vision)",
       "recipients": [
-        "discord",
         "p261fa5",
-        "d43d67a",
         "p609ad3"
       ],
       "cinemas": [
@@ -184,29 +182,9 @@
       "experiences": [],
       "includeSoldOut": false,
       "active": true,
-      "intro": false
-    },
-    {
-      "id": "dune-part-three",
-      "slug": "dune-part-three",
-      "title": "Dune: Part Three",
-      "recipients": [
-        "p2a27be"
-      ],
-      "cinemas": [
-        "City Centre Almaza",
-        "City Centre Alexandria"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [
-        "IMAX"
-      ],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": false
+      "intro": false,
+      "dateRanges": [],
+      "timeRanges": []
     },
     {
       "id": "clayface-pbda93",
@@ -226,32 +204,10 @@
       "intro": true
     },
     {
-      "id": "ebenezer-me",
-      "slug": "ebenezer",
-      "title": "Ebenezer",
-      "recipients": [
-        "me",
-        "discord"
-      ],
-      "cinemas": [
-        "City Centre Almaza",
-        "Sun City Cinema"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": true
-    },
-    {
       "id": "dune-part-three-p2cab8",
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
       "recipients": [
-        "p2cab89",
         "p822ce4",
         "discord"
       ],
@@ -267,7 +223,9 @@
       ],
       "includeSoldOut": false,
       "active": true,
-      "intro": true
+      "intro": true,
+      "dateRanges": [],
+      "timeRanges": []
     },
     {
       "id": "avengers-doomsday-infinity-vision-pb1c23",
