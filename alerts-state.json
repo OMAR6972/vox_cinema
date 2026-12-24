@@ -4122,7 +4122,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T20:50:19+00:00"
+    "lastRead": "2026-12-24T21:00:28+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4229,33 +4229,6 @@
           "banha"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -4269,6 +4242,27 @@
           "zagazig"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -4276,8 +4270,14 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
@@ -4297,12 +4297,6 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
         "branches": [
@@ -4311,6 +4305,12 @@
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -4328,7 +4328,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T20:50:19+00:00"
+    "lastRead": "2026-12-24T21:00:28+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
