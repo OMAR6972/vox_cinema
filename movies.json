@@ -407,6 +407,7 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
+        "City Stars Cinema",
         "Americana Plaza Cinema",
         "Premiere Point 90 Cinema",
         "Galaxy El Maadi Cinema"
@@ -428,6 +429,9 @@
         "City Centre Almaza": [
           "4DX",
           "GOLD",
+          "Standard"
+        ],
+        "City Stars Cinema": [
           "Standard"
         ],
         "Galaxy El Maadi Cinema": [
@@ -1314,7 +1318,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ليله باظت خالص",
+      "title": "حدوته",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
