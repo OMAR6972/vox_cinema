@@ -2437,7 +2437,17 @@
         "elc:point90-mx4d:2026-12-30:660:mx4d:avengers-doomsday": "2026-12-30",
         "elc:point90-mx4d:2026-12-30:855:mx4d:avengers-doomsday": "2026-12-30",
         "elc:point90-mx4d:2026-12-30:1080:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:point90-mx4d:2026-12-30:1260:mx4d:avengers-doomsday": "2026-12-30"
+        "elc:point90-mx4d:2026-12-30:1260:mx4d:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:630:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:825:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:885:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:1020:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:1095:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:1215:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:1305:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:1410:standard:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-30:1515:standard:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3789,11 +3799,11 @@
       "point90|dune-part-three": true,
       "point90|avengers-doomsday": true,
       "point90|hexed": true,
-      "point90|lela-bazit-khalis-arabic": true,
+      "point90|the-angry-birds-movie-3-arabic": true,
       "point90|the-cat-in-the-hat": true,
       "point90|hadoota-arabic": true,
+      "point90|lela-bazit-khalis-arabic": true,
       "point90|jumanji-open-world": true,
-      "point90|the-angry-birds-movie-3-arabic": true,
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|avengers-doomsday": true,
@@ -3818,7 +3828,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T00:50:23+00:00"
+    "lastRead": "2026-12-24T01:10:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3925,16 +3935,8 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3959,6 +3961,14 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3980,8 +3990,20 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3993,20 +4015,8 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -4024,7 +4034,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T00:50:23+00:00"
+    "lastRead": "2026-12-24T01:10:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4063,7 +4073,7 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-30",
-        "IMAX": "2026-12-29"
+        "IMAX": "2026-12-30"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -4098,7 +4108,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30"
@@ -4125,7 +4135,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30"
@@ -4148,7 +4158,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "hexed": {
@@ -4165,7 +4175,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
@@ -4254,7 +4264,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29",
+        "Standard": "2026-12-30",
         "MX4D": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
@@ -4321,7 +4331,7 @@
         "Standard": "2026-12-29"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "king-hindi": {
@@ -4344,7 +4354,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30"
@@ -4433,7 +4443,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30"
@@ -4463,7 +4473,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "dept-q": {
@@ -4546,7 +4556,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30"
