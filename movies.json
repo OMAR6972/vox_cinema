@@ -47,6 +47,9 @@
         "vox"
       ],
       "expByCinema": {
+        "City Centre Almaza": [
+          "Standard"
+        ],
         "Mall of Egypt": [
           "Standard"
         ]
@@ -500,6 +503,9 @@
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Centre Almaza": [
           "Standard"
         ],
         "City Stars Cinema": [
