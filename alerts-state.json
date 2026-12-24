@@ -3837,7 +3837,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T02:10:16+00:00"
+    "lastRead": "2026-12-24T02:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3944,16 +3944,8 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3963,6 +3955,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3991,14 +3991,22 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -4010,8 +4018,8 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -4020,14 +4028,6 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "hexed": {
@@ -4043,7 +4043,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T02:00:19+00:00"
+    "lastRead": "2026-12-24T02:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
