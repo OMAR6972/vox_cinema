@@ -600,6 +600,9 @@
         "Americana Plaza Cinema": [
           "Standard"
         ],
+        "City Centre Alexandria": [
+          "Standard"
+        ],
         "City Centre Almaza": [
           "Kids"
         ],
@@ -1304,7 +1307,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ليله باظت خالص",
+      "title": "حدوته",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
