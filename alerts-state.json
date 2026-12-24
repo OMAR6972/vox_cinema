@@ -2693,7 +2693,8 @@
         "0047-281789": "2026-12-30",
         "rns:banha:2026-12-24:1095:vip:avengers-doomsday": "2026-12-24",
         "rns:banha:2026-12-25:1095:vip:avengers-doomsday": "2026-12-25",
-        "scene:cfc:2026-12-24:1425:standard:avengers-doomsday": "2026-12-24"
+        "scene:cfc:2026-12-24:1425:standard:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-24:1455:standard-deluxe:avengers-doomsday": "2026-12-24"
       },
       "sceneSeeded": [
         "cfc",
@@ -4118,7 +4119,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T18:30:21+00:00"
+    "lastRead": "2026-12-24T18:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
