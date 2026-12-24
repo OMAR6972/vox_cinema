@@ -3814,7 +3814,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T00:30:20+00:00"
+    "lastRead": "2026-12-24T00:40:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3968,14 +3968,14 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -4020,7 +4020,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T00:23:02+00:00"
+    "lastRead": "2026-12-24T00:40:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
