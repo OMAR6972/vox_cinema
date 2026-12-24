@@ -131,7 +131,6 @@
           "VIP"
         ],
         "Renaissance San Stefano": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Semouha": [
@@ -610,9 +609,6 @@
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Centre Alexandria": [
           "Standard"
         ],
         "City Centre Almaza": [
@@ -1294,7 +1290,6 @@
           "Standard"
         ],
         "Renaissance Banha": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Dandy Mall": [
