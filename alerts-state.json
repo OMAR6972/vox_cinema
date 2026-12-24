@@ -2417,7 +2417,23 @@
         "elc:galaxy-maadi:2026-12-30:870:standard:avengers-doomsday": "2026-12-30",
         "elc:galaxy-maadi:2026-12-30:1080:standard:avengers-doomsday": "2026-12-30",
         "elc:galaxy-maadi:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30"
+        "elc:galaxy-maadi:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:600:standard:avengers-doomsday": "2026-12-30",
+        "elc:americana:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:720:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
+        "elc:americana:2026-12-30:885:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:900:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:960:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:1080:standard:avengers-doomsday": "2026-12-30",
+        "elc:americana:2026-12-30:1095:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:1140:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:1260:standard:avengers-doomsday": "2026-12-30",
+        "elc:americana:2026-12-30:1305:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:1320:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30",
+        "elc:city-stars:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30",
+        "elc:americana:2026-12-30:1515:standard:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3742,28 +3758,28 @@
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|jumanji-open-world": true,
       "sun-city-vip|dune-part-three": true,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|avengers-doomsday": false,
       "city-stars|dune-part-three": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|avengers-doomsday": false,
       "city-stars|matloub-aaeleyan": false,
-      "city-stars|hexed": false,
       "city-stars|the-angry-birds-movie-3-arabic": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|hexed": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|crypto-arabic": false,
+      "city-stars|hadoota-arabic": false,
       "city-stars|king-hindi": false,
       "city-stars|al-deif-rakam-11": false,
-      "americana|avengers-doomsday": true,
-      "americana|wala-kan-ala-el-bal-arabic": true,
-      "americana|ebenezer": true,
-      "americana|dune-part-three": true,
-      "americana|hadoota-arabic": true,
       "americana|lela-bazit-khalis-arabic": true,
+      "americana|hadoota-arabic": true,
       "americana|a-mouse-hunt-for-christmas": false,
-      "americana|jumanji-open-world": true,
+      "americana|wala-kan-ala-el-bal-arabic": true,
       "americana|the-angry-birds-movie-3-arabic": true,
+      "americana|jumanji-open-world": true,
+      "americana|ebenezer": true,
+      "americana|avengers-doomsday": true,
       "americana|king-hindi": true,
       "americana|al-deif-rakam-11": false,
+      "americana|dune-part-three": true,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
@@ -3798,7 +3814,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T00:10:27+00:00"
+    "lastRead": "2026-12-24T00:20:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4039,10 +4055,10 @@
         "VIP": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29",
+        "Standard": "2026-12-30",
         "IMAX": "2026-12-29"
       },
       "Renaissance Madinaty": {
@@ -4099,10 +4115,10 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2026-12-29"
@@ -4122,10 +4138,10 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2026-12-29"
@@ -4139,7 +4155,7 @@
         "Kids": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -4159,10 +4175,10 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30"
@@ -4193,10 +4209,10 @@
         "VIP": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29",
+        "Standard": "2026-12-30",
         "MX4D": "2026-12-29"
       },
       "Renaissance Madinaty": {
@@ -4269,7 +4285,7 @@
         "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -4283,7 +4299,7 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "grin": {
@@ -4293,7 +4309,7 @@
     },
     "matloub-aaeleyan": {
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "the-cat-in-the-hat": {
@@ -4309,10 +4325,10 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
         "Standard": "2026-12-30"
@@ -4368,7 +4384,7 @@
         "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -4383,7 +4399,7 @@
         "VIP": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance Madinaty": {
         "VIP": "2026-12-30"
@@ -4437,10 +4453,10 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2026-12-29"
@@ -4520,10 +4536,10 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2026-12-29"
