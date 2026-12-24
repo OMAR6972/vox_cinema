@@ -2412,7 +2412,12 @@
         "elc:sun-city-vip:2026-12-30:1125:vip:avengers-doomsday": "2026-12-30",
         "elc:sun-city:2026-12-30:1185:standard:avengers-doomsday": "2026-12-30",
         "elc:sun-city:2026-12-30:1305:standard:avengers-doomsday": "2026-12-30",
-        "elc:sun-city-vip:2026-12-30:1305:vip:avengers-doomsday": "2026-12-30"
+        "elc:sun-city-vip:2026-12-30:1305:vip:avengers-doomsday": "2026-12-30",
+        "elc:galaxy-maadi:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
+        "elc:galaxy-maadi:2026-12-30:870:standard:avengers-doomsday": "2026-12-30",
+        "elc:galaxy-maadi:2026-12-30:1080:standard:avengers-doomsday": "2026-12-30",
+        "elc:galaxy-maadi:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30",
+        "elc:galaxy-maadi:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3772,12 +3777,12 @@
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|avengers-doomsday": true,
-      "galaxy-maadi|avengers-doomsday": true,
-      "galaxy-maadi|hadoota-arabic": true,
-      "galaxy-maadi|dune-part-three": true,
-      "galaxy-maadi|jumanji-open-world": true,
       "galaxy-maadi|the-angry-birds-movie-3-arabic": true,
+      "galaxy-maadi|jumanji-open-world": true,
+      "galaxy-maadi|hadoota-arabic": true,
+      "galaxy-maadi|avengers-doomsday": true,
       "galaxy-maadi|king-hindi": true,
+      "galaxy-maadi|dune-part-three": true,
       "galaxy-maadi|wala-kan-ala-el-bal-arabic": true,
       "galaxy-maadi-vip|avengers-doomsday": true
     },
@@ -3793,7 +3798,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T00:00:19+00:00"
+    "lastRead": "2026-12-24T00:10:27+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3947,22 +3952,8 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3972,6 +3963,12 @@
         "branches": [
           "madinaty",
           "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -3984,6 +3981,14 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -3999,7 +4004,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-23T23:50:28+00:00"
+    "lastRead": "2026-12-24T00:10:27+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4076,7 +4081,7 @@
         "Standard": "2026-12-29"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "hadoota-arabic": {
@@ -4103,7 +4108,7 @@
         "Standard": "2026-12-29"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "lela-bazit-khalis-arabic": {
@@ -4160,7 +4165,7 @@
         "Standard": "2026-12-29"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "matloub-3a2eleyain-arabic": {
@@ -4233,7 +4238,7 @@
         "MX4D": "2026-12-29"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-29",
+        "Standard": "2026-12-30",
         "VIP": "2026-12-29"
       }
     },
@@ -4322,7 +4327,7 @@
         "Standard": "2026-12-29"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-30"
@@ -4411,7 +4416,7 @@
         "Standard": "2026-12-29"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "City Centre Almaza": {
         "GOLD": "2026-12-30",
@@ -4524,7 +4529,7 @@
         "Standard": "2026-12-29"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
