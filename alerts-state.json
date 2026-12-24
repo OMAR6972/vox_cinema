@@ -4119,7 +4119,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T18:40:20+00:00"
+    "lastRead": "2026-12-24T18:50:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4246,12 +4246,17 @@
           "san-stefano"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "leila-bazet-khales": {
@@ -4267,21 +4272,22 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
         "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -4292,12 +4298,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4325,7 +4325,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T18:30:21+00:00"
+    "lastRead": "2026-12-24T18:50:16+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
