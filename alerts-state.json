@@ -3837,7 +3837,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T06:50:16+00:00"
+    "lastRead": "2026-12-24T07:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3944,8 +3944,21 @@
           "banha"
         ]
       },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3965,19 +3978,6 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3989,6 +3989,32 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4004,32 +4030,6 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "hexed": {
         "title": "Hexed",
         "branches": [
@@ -4043,7 +4043,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T06:50:16+00:00"
+    "lastRead": "2026-12-24T07:00:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4504,28 +4504,28 @@
     },
     "leila-bazet-khales": {
       "Renaissance Madinaty": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-02"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-29"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-02"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-02"
       },
       "Renaissance San Stefano": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-02"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-02"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-02"
       }
     },
     "the-guest-no-11": {
