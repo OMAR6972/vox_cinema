@@ -4067,7 +4067,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T12:10:20+00:00"
+    "lastRead": "2026-12-24T12:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4174,19 +4174,6 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "حدوته",
         "branches": [
@@ -4210,6 +4197,19 @@
       },
       "dune-part-three": {
         "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -4273,7 +4273,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T12:10:20+00:00"
+    "lastRead": "2026-12-24T12:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
