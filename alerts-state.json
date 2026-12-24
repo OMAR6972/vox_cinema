@@ -3838,7 +3838,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T09:20:22+00:00"
+    "lastRead": "2026-12-24T09:30:40+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3945,8 +3945,8 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3958,16 +3958,8 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3992,10 +3984,11 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -4011,6 +4004,13 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -4044,7 +4044,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T09:20:22+00:00"
+    "lastRead": "2026-12-24T09:30:40+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
