@@ -3385,6 +3385,72 @@
         "rns-semouha",
         "rns-zagazig"
       ]
+    },
+    "dune-part-three-p609ad": {
+      "booked": [],
+      "seen": {
+        "0047-282086": "2026-12-24",
+        "0047-281682": "2026-12-24",
+        "0047-281683": "2026-12-24",
+        "0047-281684": "2026-12-25",
+        "0047-281685": "2026-12-25",
+        "0047-281686": "2026-12-25",
+        "0047-281687": "2026-12-25",
+        "0047-282092": "2026-12-26",
+        "0047-281688": "2026-12-26",
+        "0047-281689": "2026-12-26",
+        "0047-282094": "2026-12-26",
+        "0047-281690": "2026-12-26",
+        "0047-281691": "2026-12-26",
+        "0047-281692": "2026-12-27",
+        "0047-282097": "2026-12-27",
+        "0047-281693": "2026-12-27",
+        "0047-281694": "2026-12-27",
+        "0047-282099": "2026-12-27",
+        "0047-281695": "2026-12-27",
+        "0047-282100": "2026-12-28",
+        "0047-281696": "2026-12-28",
+        "0047-281697": "2026-12-28",
+        "0047-282102": "2026-12-28",
+        "0047-281698": "2026-12-28",
+        "0047-281699": "2026-12-28",
+        "0047-281700": "2026-12-29",
+        "0047-282105": "2026-12-29",
+        "0047-281701": "2026-12-29",
+        "0047-281702": "2026-12-29",
+        "0047-282107": "2026-12-29",
+        "0047-281703": "2026-12-29",
+        "0047-282108": "2026-12-30",
+        "0047-281704": "2026-12-30",
+        "0047-281705": "2026-12-30",
+        "0047-282110": "2026-12-30",
+        "0047-281706": "2026-12-30",
+        "0047-281707": "2026-12-30"
+      },
+      "sceneSeeded": [
+        "cfc",
+        "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
+        "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
+        "elc-sun-city",
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
+      ],
+      "filters": "[[\"City Centre Almaza\"], [], false]",
+      "everHadSessions": true
     }
   },
   "links": {
@@ -3432,7 +3498,7 @@
   "summary": {
     "lastSentDate": "2026-12-23"
   },
-  "offset": 601724012,
+  "offset": 601724014,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -4076,7 +4142,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T15:10:28+00:00"
+    "lastRead": "2026-12-24T15:14:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4183,8 +4249,15 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -4204,8 +4277,8 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -4215,13 +4288,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -4237,18 +4303,18 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -4282,7 +4348,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T15:10:28+00:00"
+    "lastRead": "2026-12-24T15:14:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {

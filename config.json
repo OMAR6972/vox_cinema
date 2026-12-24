@@ -119,6 +119,27 @@
   ],
   "watches": [
     {
+      "id": "dune-part-three-p609ad",
+      "slug": "dune-part-three",
+      "title": "Dune: Part Three",
+      "recipients": [
+        "p609ad3"
+      ],
+      "active": true,
+      "intro": true,
+      "cinemas": [
+        "City Centre Almaza"
+      ],
+      "experiences": [],
+      "weekdays": [],
+      "dates": [],
+      "dateRanges": [],
+      "times": [],
+      "timeRanges": [],
+      "flex": 30,
+      "includeSoldOut": false
+    },
+    {
       "id": "dune-part-three-p261fa",
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
