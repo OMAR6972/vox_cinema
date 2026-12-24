@@ -3666,14 +3666,14 @@
       "americana|dune-part-three": true,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
-      "point90|dune-part-three": true,
       "point90|avengers-doomsday": true,
+      "point90|dune-part-three": true,
+      "point90|lela-bazit-khalis-arabic": true,
       "point90|hexed": true,
+      "point90|jumanji-open-world": true,
       "point90|the-angry-birds-movie-3-arabic": true,
       "point90|the-cat-in-the-hat": true,
       "point90|hadoota-arabic": true,
-      "point90|lela-bazit-khalis-arabic": true,
-      "point90|jumanji-open-world": true,
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|avengers-doomsday": true,
@@ -3698,7 +3698,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T22:10:16+00:00"
+    "lastRead": "2026-12-24T22:20:35+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3805,6 +3805,27 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3816,27 +3837,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3852,22 +3852,14 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3885,10 +3877,18 @@
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -3904,7 +3904,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T22:00:23+00:00"
+    "lastRead": "2026-12-24T22:20:35+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
