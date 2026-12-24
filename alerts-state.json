@@ -2694,7 +2694,10 @@
         "rns:banha:2026-12-24:1095:vip:avengers-doomsday": "2026-12-24",
         "rns:banha:2026-12-25:1095:vip:avengers-doomsday": "2026-12-25",
         "scene:cfc:2026-12-24:1425:standard:avengers-doomsday": "2026-12-24",
-        "scene:district5:2026-12-24:1455:standard-deluxe:avengers-doomsday": "2026-12-24"
+        "scene:district5:2026-12-24:1455:standard-deluxe:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1320:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1410:standard:avengers-doomsday": "2026-12-24",
+        "rns:san-stefano:2026-12-24:1500:standard:avengers-doomsday": "2026-12-24"
       },
       "sceneSeeded": [
         "cfc",
@@ -4119,7 +4122,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T19:40:22+00:00"
+    "lastRead": "2026-12-24T19:50:37+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4226,19 +4229,6 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "حدوته",
         "branches": [
@@ -4252,10 +4242,25 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -4265,12 +4270,10 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-angry-birds-movie-3-arabic": {
@@ -4294,6 +4297,12 @@
           "zagazig"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
@@ -4302,12 +4311,6 @@
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -4325,7 +4328,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T19:40:22+00:00"
+    "lastRead": "2026-12-24T19:50:37+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4533,7 +4536,8 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-24"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
