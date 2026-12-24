@@ -4142,7 +4142,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T15:40:17+00:00"
+    "lastRead": "2026-12-24T15:50:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4249,8 +4249,8 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -4270,8 +4270,8 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -4296,18 +4296,18 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -4323,14 +4323,14 @@
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -4348,7 +4348,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T15:30:20+00:00"
+    "lastRead": "2026-12-24T15:50:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
