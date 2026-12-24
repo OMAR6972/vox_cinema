@@ -4117,7 +4117,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T16:10:19+00:00"
+    "lastRead": "2026-12-24T16:20:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4224,16 +4224,8 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -4245,8 +4237,16 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -4323,7 +4323,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T16:00:26+00:00"
+    "lastRead": "2026-12-24T16:20:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
