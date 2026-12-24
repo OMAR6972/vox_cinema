@@ -4067,7 +4067,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T12:50:21+00:00"
+    "lastRead": "2026-12-24T13:00:25+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4174,34 +4174,8 @@
           "banha"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ليله باظت خالص",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -4221,6 +4195,32 @@
           "san-stefano"
         ]
       },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -4236,26 +4236,26 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -4273,7 +4273,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T12:40:22+00:00"
+    "lastRead": "2026-12-24T13:00:25+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
