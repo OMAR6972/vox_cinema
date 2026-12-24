@@ -3698,7 +3698,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T23:40:20+00:00"
+    "lastRead": "2026-12-24T23:50:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3805,21 +3805,8 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3839,8 +3826,8 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -3852,24 +3839,17 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "ebenezer": {
@@ -3891,6 +3871,26 @@
           "madinaty"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
         "branches": [
@@ -3904,7 +3904,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T23:40:20+00:00"
+    "lastRead": "2026-12-24T23:50:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
