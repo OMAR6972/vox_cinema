@@ -4069,7 +4069,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T13:50:18+00:00"
+    "lastRead": "2026-12-24T14:10:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4176,8 +4176,15 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -4189,8 +4196,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -4210,15 +4217,8 @@
           "san-stefano"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -4238,14 +4238,14 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -4275,7 +4275,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T13:50:18+00:00"
+    "lastRead": "2026-12-24T14:10:16+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4838,5 +4838,6 @@
         "Standard": "2026-12-30"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-24T14:10:16+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
