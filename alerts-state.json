@@ -3839,7 +3839,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T10:50:20+00:00"
+    "lastRead": "2026-12-24T11:00:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3946,14 +3946,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "حدوته",
         "branches": [
@@ -3993,6 +3985,22 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -4006,12 +4014,16 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -4020,20 +4032,8 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -4045,7 +4045,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T10:40:33+00:00"
+    "lastRead": "2026-12-24T11:00:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
