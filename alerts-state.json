@@ -3467,36 +3467,11 @@
   "roundup": {
     "dates": [],
     "weekMovies": [],
-    "newMovies": [
-      {
-        "slug": "king-hindi",
-        "title": "King",
-        "firstDate": "2026-12-24",
-        "experiences": [
-          "Standard"
-        ]
-      },
-      {
-        "slug": "a-mouse-hunt-for-christmas",
-        "title": "A Mouse Hunt For Christmas",
-        "firstDate": "2026-12-24",
-        "experiences": [
-          "Standard"
-        ]
-      },
-      {
-        "slug": "al-deif-11-arabic",
-        "title": "Al Deif 11",
-        "firstDate": "2026-12-24",
-        "experiences": [
-          "Standard"
-        ]
-      }
-    ],
+    "newMovies": [],
     "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-23"
+    "lastSentDate": "2026-12-24"
   },
   "offset": 601724014,
   "failures": 0,
@@ -4142,7 +4117,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T15:50:24+00:00"
+    "lastRead": "2026-12-24T16:00:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4249,6 +4224,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -4262,16 +4245,8 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -4296,18 +4271,18 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -4348,7 +4323,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T15:50:24+00:00"
+    "lastRead": "2026-12-24T16:00:26+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
