@@ -546,7 +546,9 @@
         "0047-281733": "2026-12-30",
         "0047-281761": "2026-12-30",
         "0047-281838": "2026-12-30",
-        "0047-281734": "2026-12-30"
+        "0047-281734": "2026-12-30",
+        "0047-281738": "2026-12-24",
+        "0047-282211": "2026-12-25"
       },
       "everHadSessions": true,
       "filters": "[[\"City Centre Almaza\"], [], false]",
@@ -1057,7 +1059,9 @@
         "0047-281733": "2026-12-30",
         "0047-281761": "2026-12-30",
         "0047-281838": "2026-12-30",
-        "0047-281734": "2026-12-30"
+        "0047-281734": "2026-12-30",
+        "0047-281738": "2026-12-24",
+        "0047-282211": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -2685,7 +2689,9 @@
         "0047-282139": "2026-12-30",
         "0047-281817": "2026-12-30",
         "0047-282167": "2026-12-30",
-        "0047-281789": "2026-12-30"
+        "0047-281789": "2026-12-30",
+        "rns:banha:2026-12-24:1095:vip:avengers-doomsday": "2026-12-24",
+        "rns:banha:2026-12-25:1095:vip:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -4069,7 +4075,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T15:00:25+00:00"
+    "lastRead": "2026-12-24T15:10:28+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4176,6 +4182,19 @@
           "banha"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
         "branches": [
@@ -4202,19 +4221,6 @@
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
         ]
       },
       "dune-part-three": {
@@ -4275,7 +4281,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-24T15:00:25+00:00"
+    "lastRead": "2026-12-24T15:10:28+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
