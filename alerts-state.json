@@ -2697,7 +2697,8 @@
         "scene:district5:2026-12-24:1455:standard-deluxe:avengers-doomsday": "2026-12-24",
         "rns:san-stefano:2026-12-24:1320:standard:avengers-doomsday": "2026-12-24",
         "rns:san-stefano:2026-12-24:1410:standard:avengers-doomsday": "2026-12-24",
-        "rns:san-stefano:2026-12-24:1500:standard:avengers-doomsday": "2026-12-24"
+        "rns:san-stefano:2026-12-24:1500:standard:avengers-doomsday": "2026-12-24",
+        "scene:district5:2026-12-25:1005:standard-deluxe:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -4122,7 +4123,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T21:20:35+00:00"
+    "lastRead": "2026-12-24T21:30:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
