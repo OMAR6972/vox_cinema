@@ -3677,11 +3677,11 @@
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|avengers-doomsday": true,
+      "galaxy-maadi|avengers-doomsday": false,
+      "galaxy-maadi|hadoota-arabic": false,
+      "galaxy-maadi|king-hindi": false,
       "galaxy-maadi|the-angry-birds-movie-3-arabic": false,
       "galaxy-maadi|jumanji-open-world": false,
-      "galaxy-maadi|hadoota-arabic": false,
-      "galaxy-maadi|avengers-doomsday": false,
-      "galaxy-maadi|king-hindi": false,
       "galaxy-maadi|dune-part-three": false,
       "galaxy-maadi|wala-kan-ala-el-bal-arabic": false,
       "galaxy-maadi-vip|avengers-doomsday": true
@@ -3698,7 +3698,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-24T22:20:35+00:00"
+    "lastRead": "2026-12-24T22:30:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
