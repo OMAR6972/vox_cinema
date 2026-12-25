@@ -2398,7 +2398,8 @@
         "scene:cfc:2026-12-26:615:premiere:avengers-doomsday": "2026-12-26",
         "scene:cfc:2026-12-25:1095:standard:avengers-doomsday": "2026-12-25",
         "scene:cfc:2026-12-26:780:premiere:avengers-doomsday": "2026-12-26",
-        "scene:cfc:2026-12-25:1425:standard:avengers-doomsday": "2026-12-25"
+        "scene:cfc:2026-12-25:1425:standard:avengers-doomsday": "2026-12-25",
+        "rns:downtown:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3722,7 +3723,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T19:10:17+00:00"
+    "lastRead": "2026-12-25T19:20:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3855,23 +3856,16 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -3883,11 +3877,18 @@
           "san-stefano"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3928,7 +3929,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T19:00:47+00:00"
+    "lastRead": "2026-12-25T19:20:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3973,7 +3974,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
@@ -4433,7 +4434,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
         "Standard": "2026-12-26"
@@ -4491,6 +4492,5 @@
         "Standard": "2026-12-30"
       }
     }
-  },
-  "sceneError": "2026-12-25T19:10:17+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
+  }
 }
