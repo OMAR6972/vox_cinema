@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:38:10+00:00",
+  "updated": "2026-12-25T21:39:56+00:00",
   "movies": [
     {
       "slug": "a-mouse-hunt-for-christmas",
@@ -3594,57 +3594,9 @@
       "c": "Renaissance Al Rehab",
       "h": "rns",
       "e": "Standard",
-      "t": 1245,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281a04312f0000ca0111ee",
-      "p": [
-        90,
-        120,
-        145,
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Al Rehab",
-      "h": "rns",
-      "e": "Standard",
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281a04312f0000ca0111eb",
-      "p": [
-        90,
-        120,
-        145,
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance Al Rehab",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1155,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281a5d312f0000ca011228",
-      "p": [
-        90,
-        120,
-        145,
-        160
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Al Rehab",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2d90bb312f0000ca011db8",
       "p": [
         90,
         120,
@@ -3674,93 +3626,9 @@
       "c": "Renaissance Banha",
       "h": "rns",
       "e": "VIP",
-      "t": 1170,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282ce425310000ae00862e",
-      "p": [
-        90,
-        175
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1260,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282bb225310000ae0085dd",
-      "p": [
-        90,
-        175
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1350,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282ce425310000ae00862f",
-      "p": [
-        90,
-        175
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b282bb225310000ae0085de",
-      "p": [
-        90,
-        175
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1260,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282bfa25310000ae0085f8",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282ac125310000ae0085a7",
-      "p": [
-        90,
-        175
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282ac125310000ae0085a9",
       "p": [
         90,
         175
@@ -3778,90 +3646,6 @@
       "p": [
         90,
         175
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282da225310000ae00868c",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282e1d25310000ae0086b4",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282d5a25310000ae008673",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282da225310000ae00868b",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1305,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282e1d25310000ae0086ba",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282d5a25310000ae008672",
-      "p": [
-        90,
-        120
       ]
     },
     {
@@ -3898,87 +3682,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae17e79330000ad0053f4",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ada6679330000ad0052bc",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae17e79330000ad0053f6",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ada6679330000ad0052ba",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1410,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0f579330000ad0053be",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "jumanji-open-world-3d",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2c2b0e79330000ad005a3b",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "jumanji-open-world-3d",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1275,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2c2b0d79330000ad005a3a",
       "p": [
         80
       ]
@@ -3992,84 +3698,6 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2c2b0d79330000ad005a39",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae09579330000ad00537b",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae09579330000ad00537c",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533d",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541b",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00533f",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad00541d",
       "p": [
         80
       ]
@@ -4101,45 +3729,6 @@
       ]
     },
     {
-      "m": "the-angry-birds-movie-3-arabic",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae11f79330000ad0053d8",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0b479330000ad005393",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-25",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0b479330000ad005395",
-      "p": [
-        80
-      ]
-    },
-    {
       "m": "the-guest-no-11",
       "d": "2026-12-25",
       "c": "Renaissance Dandy Mall",
@@ -4150,48 +3739,6 @@
       "u": "https://rnscinemas.com/en/booking/6b2ae0b479330000ad005394",
       "p": [
         80
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1200,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282863ef780000ee006e65",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28296aef780000ee006f26",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1410,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282863ef780000ee006e67",
-      "p": [
-        90,
-        120
       ]
     },
     {
@@ -4214,65 +3761,9 @@
       "c": "Renaissance Downtown",
       "h": "rns",
       "e": "Standard",
-      "t": 1170,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282900ef780000ee006ec7",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
       "t": 1455,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b282900ef780000ee006ec5",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1170,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2828daef780000ee006eaf",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1260,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28298aef780000ee006f3e",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2828daef780000ee006eae",
       "p": [
         90,
         120
@@ -4304,100 +3795,6 @@
       "p": [
         90,
         120
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-25",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282919ef780000ee006ee4",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1215,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae1bf1155000093004a6a",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1245,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae1151155000093004a14",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1275,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae2cf1155000093004ab9",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfb711550000930048ff",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1410,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae1c01155000093004a6b",
-      "p": [
-        150,
-        180,
-        220,
-        275
       ]
     },
     {
@@ -4470,121 +3867,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1305,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae17f1155000093004a3f",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
       "t": 1500,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae17f1155000093004a3c",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "ebenezer",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0a211550000930049ac",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b20689a934f00009f00b199",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1170,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29826e11550000930033f1",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2e7bcf11550000930093b7",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b20689b934f00009f00b19a",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1350,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/madinty/25-12-2026",
       "p": [
         150,
         180,
@@ -4630,105 +3915,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1200,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae22e1155000093004a9e",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae22f1155000093004a9f",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494b",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491c",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0dd11550000930049dd",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00e115500009300494c",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491d",
       "p": [
         150,
         180,
@@ -4785,14 +3974,14 @@
       ]
     },
     {
-      "m": "the-hunger-games-sunrise-on-the-reaping",
+      "m": "leila-bazet-khales",
       "d": "2026-12-25",
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1260,
+      "t": 1500,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae04e115500009300498b",
+      "u": "https://rnscinemas.com/en/booking/6b2ec979115500009300a8b5",
       "p": [
         150,
         180,
@@ -4821,100 +4010,10 @@
       "d": "2026-12-25",
       "c": "Renaissance San Stefano",
       "h": "rns",
-      "e": "VIP",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294879834b000029019029",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1230,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294910834b000029019079",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294a16834b0000290190cd",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294879834b00002901902a",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1410,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294910834b00002901907a",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
+      "e": "Standard",
       "t": 1500,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b294879834b00002901902b",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1260,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b295910834b00002901950f",
       "p": [
         165,
         180
@@ -4932,66 +4031,6 @@
       "p": [
         165,
         180
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b203438834b00002900ad94",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1155,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/25-12-2026",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b203438834b00002900ad95",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 1395,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2e9718834b000029020225",
-      "p": [
-        165,
-        180,
-        275
       ]
     },
     {
@@ -5025,112 +4064,14 @@
       ]
     },
     {
-      "m": "king-hindi",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1335,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2d1f33834b00002901d105",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
       "m": "leila-bazet-khales",
       "d": "2026-12-25",
       "c": "Renaissance San Stefano",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294c10834b000029019146",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2953ea834b000029019338",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1200,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b295636834b000029019411",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1260,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2c700201092d960e059155",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294c10834b000029019147",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1335,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b295636834b000029019412",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2e9718834b000029020229",
+      "u": "https://rnscinemas.com/en/booking/6b294c10834b000029019148",
       "p": [
         165,
         180
@@ -5144,7 +4085,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294c10834b000029019148",
+      "u": "https://rnscinemas.com/en/booking/6b295766834b00002901949a",
       "p": [
         165,
         180
@@ -5165,46 +4106,6 @@
       ]
     },
     {
-      "m": "the-angry-birds-movie-3-arabic",
-      "d": "2026-12-25",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1200,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29550b834b0000290193b2",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281f8b99290000db00a54a",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281f8b99290000db00a54b",
-      "p": [
-        110
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2026-12-25",
       "c": "Renaissance Semouha",
@@ -5213,32 +4114,6 @@
       "t": 1485,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281f8b99290000db00a54d",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28208699290000db00a5e5",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/semoha/25-12-2026",
       "p": [
         110
       ]
@@ -5262,100 +4137,9 @@
       "c": "Renaissance Semouha",
       "h": "rns",
       "e": "Standard",
-      "t": 1170,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281fc499290000db00a575",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1335,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2e88bd99290000db00baae",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
       "t": 1470,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281fc499290000db00a576",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bd99290000db00a612",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1170,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203199290000db00a5b0",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1305,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b3",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a613",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1470,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a618",
       "p": [
         110
       ]
@@ -5374,30 +4158,16 @@
       ]
     },
     {
-      "m": "the-guest-no-11",
+      "m": "leila-bazet-khales",
       "d": "2026-12-25",
       "c": "Renaissance Semouha",
       "h": "rns",
       "e": "Standard",
-      "t": 1305,
+      "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281fee99290000db00a593",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a618",
       "p": [
         110
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c3acec3e000074007f4c",
-      "p": [
-        90,
-        120
       ]
     },
     {
@@ -5409,90 +4179,6 @@
       "t": 1500,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b29c3acec3e000074007f4d",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c3b7ec3e000074007f64",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c251ec3e000074007eec",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c19dec3e000074007ec7",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c2ccec3e000074007f1d",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c251ec3e000074007eed",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-25",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c19dec3e000074007ec8",
       "p": [
         90,
         120
@@ -5925,7 +4611,7 @@
       "e": "Standard",
       "t": 1260,
       "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387172ff1",
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=9%3A00+PM&format=Standard&hall=Screen+6&event=6b2e8b1692b1b48f5b0da5f3",
       "p": [
         200
       ]
@@ -5939,6 +4625,19 @@
       "t": 1380,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717301a",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=11%3A45+PM&format=Standard&hall=Screen+11&event=6b2ea20292b1b48f5b0dcd7c",
       "p": [
         200
       ]
@@ -6015,8 +4714,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1290,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-25&time=9%3A30+PM&format=Premiere&hall=Screen+19&event=6b259b976b389ff387143976",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html",
       "p": [
         400
       ]
@@ -6028,8 +4727,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1455,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-25&time=12%3A15+AM&format=Premiere&hall=Screen+19&event=6b259b966b389ff387143975",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html",
       "p": [
         400
       ]
@@ -6288,8 +4987,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1335,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=10%3A15+PM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff38717306e",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html",
       "p": [
         400
       ]
@@ -6301,8 +5000,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1470,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=12%3A30+AM&format=Premiere&hall=Screen+20&event=6b2b14ce6b389ff387173070",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html",
       "p": [
         400
       ]
@@ -6379,8 +5078,8 @@
       "h": "scene",
       "e": "Standard",
       "t": 1275,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html?day=2026-12-25&time=9%3A15+PM&format=Standard&hall=Screen+2&event=6b2e8adc92b1b48f5b0da5a9",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html",
       "p": [
         200
       ]
@@ -6496,8 +5195,8 @@
       "h": "scene",
       "e": "4DX",
       "t": 1470,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A30+AM&format=4DX&hall=4DX&event=6b2b14446b389ff387172fb9",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html",
       "p": [
         300
       ]
@@ -6574,8 +5273,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1335,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=10%3A15+PM&format=Premiere&hall=Screen+17&event=6b259b056b389ff38714389f",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html",
       "p": [
         400
       ]
@@ -6587,8 +5286,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1470,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A30+AM&format=Premiere&hall=Screen+17&event=6b259b056b389ff3871438a1",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html",
       "p": [
         400
       ]
@@ -6652,8 +5351,8 @@
       "h": "scene",
       "e": "Standard",
       "t": 1140,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=7%3A00+PM&format=Standard&hall=Screen+8&event=6b259af36b389ff38714385e",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html",
       "p": [
         200
       ]
@@ -6665,8 +5364,21 @@
       "h": "scene",
       "e": "Standard",
       "t": 1275,
+      "a": 0,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1305,
       "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=9%3A15+PM&format=Standard&hall=Screen+3&event=6b2e851b92b1b48f5b0d9c8f",
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=9%3A45+PM&format=Standard&hall=Screen+1&event=6b2e9e0b92b1b48f5b0dc673",
       "p": [
         200
       ]
@@ -6680,6 +5392,32 @@
       "t": 1320,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=10%3A00+PM&format=Standard&hall=Screen+8&event=6b259af36b389ff38714385f",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1425,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=11%3A45+PM&format=Standard&hall=Screen+2&event=6b2eb11392b1b48f5b0de4fe",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-25",
+      "c": "Scene CFC",
+      "h": "scene",
+      "e": "Standard",
+      "t": 1455,
+      "a": 1,
+      "u": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A15+AM&format=Standard&hall=Screen+6&event=6b2ed24e92b1b48f5b0e0b67",
       "p": [
         200
       ]
@@ -7122,8 +5860,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1290,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=9%3A30+PM&format=Premiere&hall=Premiere+2&event=6b25c3691b4bbcc7380f4766",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html",
       "p": [
         400
       ]
@@ -7135,8 +5873,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1455,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=12%3A15+AM&format=Premiere&hall=Premiere+2&event=6b25c3691b4bbcc7380f4765",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html",
       "p": [
         400
       ]
@@ -7288,8 +6026,8 @@
       "h": "scene",
       "e": "Standard & Deluxe",
       "t": 1200,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=8%3A00+PM&format=Standard+%26+Deluxe&hall=Screen+5&event=6b2991981b4bbcc73810d8dd",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html",
       "p": [
         200,
         230
@@ -7302,8 +6040,8 @@
       "h": "scene",
       "e": "Standard & Deluxe",
       "t": 1230,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=8%3A30+PM&format=Standard+%26+Deluxe&hall=Screen+9&event=6b25bfb71b4bbcc7380f45fd",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html",
       "p": [
         200,
         230
@@ -7316,8 +6054,8 @@
       "h": "scene",
       "e": "Standard & Deluxe",
       "t": 1260,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=9%3A00+PM&format=Standard+%26+Deluxe&hall=Screen+8&event=6b2991611b4bbcc73810d883",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html",
       "p": [
         200,
         230
@@ -7330,8 +6068,8 @@
       "h": "scene",
       "e": "Standard & Deluxe",
       "t": 1380,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=11%3A00+PM&format=Standard+%26+Deluxe&hall=Screen+5&event=6b2991981b4bbcc73810d8de",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html",
       "p": [
         200,
         230
@@ -7345,7 +6083,7 @@
       "e": "Standard & Deluxe",
       "t": 1440,
       "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=12%3A00+AM&format=Standard+%26+Deluxe&hall=Screen+8&event=6b2991611b4bbcc73810d87f",
+      "u": "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-25&time=12%3A00+AM&format=Standard+%26+Deluxe&hall=Screen+4&event=6b2eb1881b4bbcc73812ec3b",
       "p": [
         200,
         230
@@ -7480,8 +6218,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1290,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/dune-part-three.html?day=2026-12-25&time=9%3A30+PM&format=Premiere&hall=Premiere+1&event=6b2990701b4bbcc73810d7b0",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/dune-part-three.html",
       "p": [
         400
       ]
@@ -7493,8 +6231,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1455,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/dune-part-three.html?day=2026-12-25&time=12%3A15+AM&format=Premiere&hall=Premiere+1&event=6b2990701b4bbcc73810d7af",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/dune-part-three.html",
       "p": [
         400
       ]
@@ -7600,8 +6338,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1200,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html?day=2026-12-25&time=8%3A00+PM&format=Premiere&hall=Premiere+4&event=6b2990cf1b4bbcc73810d808",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html",
       "p": [
         400
       ]
@@ -7613,8 +6351,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1335,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html?day=2026-12-25&time=10%3A15+PM&format=Premiere&hall=Premiere+4&event=6b2990cf1b4bbcc73810d80a",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html",
       "p": [
         400
       ]
@@ -7626,8 +6364,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1470,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html?day=2026-12-25&time=12%3A30+AM&format=Premiere&hall=Premiere+4&event=6b2990cf1b4bbcc73810d80c",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html",
       "p": [
         400
       ]
@@ -7695,8 +6433,8 @@
       "h": "scene",
       "e": "Standard & Deluxe",
       "t": 1140,
-      "a": 0,
-      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html",
+      "a": 1,
+      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html?day=2026-12-25&time=7%3A00+PM&format=Standard+%26+Deluxe&hall=Screen+6&event=6b2991771b4bbcc73810d8a7",
       "p": [
         200,
         230
@@ -7723,8 +6461,8 @@
       "h": "scene",
       "e": "Standard & Deluxe",
       "t": 1320,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html?day=2026-12-25&time=10%3A00+PM&format=Standard+%26+Deluxe&hall=Screen+6&event=6b2991771b4bbcc73810d8a8",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html",
       "p": [
         200,
         230
@@ -7738,7 +6476,7 @@
       "e": "Standard & Deluxe",
       "t": 1470,
       "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html?day=2026-12-25&time=12%3A30+AM&format=Standard+%26+Deluxe&hall=Screen+6&event=6b2991771b4bbcc73810d8aa",
+      "u": "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html?day=2026-12-25&time=12%3A30+AM&format=Standard+%26+Deluxe&hall=Screen+1&event=6b2eaf7f1b4bbcc73812eaa0",
       "p": [
         200,
         230
@@ -7871,8 +6609,8 @@
       "h": "scene",
       "e": "Premiere",
       "t": 1470,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A30+AM&format=Premiere&hall=Premiere+3&event=6b25bdf21b4bbcc7380f44fc",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html",
       "p": [
         400
       ]
@@ -7954,8 +6692,8 @@
       "h": "scene",
       "e": "Standard & Deluxe",
       "t": 1320,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html?day=2026-12-25&time=10%3A00+PM&format=Standard+%26+Deluxe&hall=Screen+3&event=6b25bdcd1b4bbcc7380f44bf",
+      "a": 0,
+      "u": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html",
       "p": [
         200,
         230
@@ -7969,7 +6707,7 @@
       "e": "Standard & Deluxe",
       "t": 1470,
       "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A30+AM&format=Standard+%26+Deluxe&hall=Screen+3&event=6b25bdcd1b4bbcc7380f44c1",
+      "u": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html?day=2026-12-25&time=12%3A30+AM&format=Standard+%26+Deluxe&hall=Screen+2&event=6b2eb1e81b4bbcc73812ec77",
       "p": [
         200,
         230
@@ -9257,124 +7995,6 @@
       ]
     },
     {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1110,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172041",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172042",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1305,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172047",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1340,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172048",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1365,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172049",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "MAX",
-      "t": 1170,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172043",
-      "p": [
-        180,
-        210
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "MAX",
-      "t": 1395,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172050",
-      "p": [
-        180,
-        210
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1185,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172044",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
       "m": "dune-part-three",
       "d": "2026-12-25",
       "c": "VOX City Centre Alexandria",
@@ -9383,36 +8003,6 @@
       "t": 1410,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0032-172051",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1095,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0032-172040",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1275,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172046",
       "p": [
         150,
         160,
@@ -9440,21 +8030,6 @@
       "c": "VOX City Centre Alexandria",
       "h": "vox",
       "e": "Standard",
-      "t": 1245,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172045",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
       "t": 1425,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0032-172052",
@@ -9462,268 +8037,6 @@
         150,
         160,
         190
-      ]
-    },
-    {
-      "m": "al-deif-11-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1200,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282223",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1125,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-282118",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1140,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-282146",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1155,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281796",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1170,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281768",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282179",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281797",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1395,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281769",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "4DX",
-      "t": 1110,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-281822",
-      "p": [
-        280
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "4DX",
-      "t": 1335,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281823",
-      "p": [
-        280
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "MAX",
-      "t": 1125,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-282210",
-      "p": [
-        220,
-        245
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "MAX",
-      "t": 1350,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282211",
-      "p": [
-        220,
-        245
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1095,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-282206",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282207",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "IMAX",
-      "t": 1170,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281686",
-      "p": [
-        230,
-        260
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "IMAX",
-      "t": 1380,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281687",
-      "p": [
-        230,
-        260
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1215,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-282057",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1245,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282022",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1395,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-282058",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -9735,75 +8048,6 @@
       "t": 1425,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282023",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1160,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281924",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1095,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0047-282090",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1215,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281847",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1395,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281848",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281925",
       "p": [
         200,
         230
@@ -9824,46 +8068,6 @@
       ]
     },
     {
-      "m": "matloub-3a2eleyain-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1115,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281958",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Kids",
-      "t": 1110,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281883",
-      "p": [
-        190
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Kids",
-      "t": 1260,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281884",
-      "p": [
-        190
-      ]
-    },
-    {
       "m": "the-angry-birds-movie-3",
       "d": "2026-12-25",
       "c": "VOX City Centre Almaza",
@@ -9877,143 +8081,6 @@
       ]
     },
     {
-      "m": "wala-kan-ala-el-bal-arabic",
-      "d": "2026-12-25",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1265,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281959",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "al-deif-11-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1095,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-575174",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1140,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-574979",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1320,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-575008",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1380,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-574980",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574686",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1170,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574895",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1185,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574659",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574687",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574896",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2026-12-25",
       "c": "VOX Mall of Egypt",
@@ -10022,129 +8089,6 @@
       "t": 1410,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-574660",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "4DX",
-      "t": 1110,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-574956",
-      "p": [
-        280
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "4DX",
-      "t": 1335,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-574957",
-      "p": [
-        280
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "MAX",
-      "t": 1170,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574435",
-      "p": [
-        220,
-        245
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "MAX",
-      "t": 1395,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574436",
-      "p": [
-        220,
-        245
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1140,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574491",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1365,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574492",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1185,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-575035",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1200,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574780",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1305,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574464",
       "p": [
         200,
         230
@@ -10169,107 +8113,13 @@
       "d": "2026-12-25",
       "c": "VOX Mall of Egypt",
       "h": "vox",
-      "e": "GOLD",
-      "t": 1170,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-575065",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 1350,
-      "a": 0,
-      "u": "https://egy.voxcinemas.com/booking/0028-575066",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1185,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574521",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1245,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574743",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1365,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574522",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
       "e": "Standard",
       "t": 1425,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-574744",
       "p": [
         200,
         230
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Kids",
-      "t": 1140,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574862",
-      "p": [
-        190
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Kids",
-      "t": 1320,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574863",
-      "p": [
-        190
       ]
     },
     {
@@ -10291,174 +8141,9 @@
       "c": "VOX Mall of Egypt",
       "h": "vox",
       "e": "Standard",
-      "t": 1170,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-575144",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574925",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-575145",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
       "t": 1410,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-574926",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574632",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "lela-bazit-khalis-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1215,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574556",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "lela-bazit-khalis-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574557",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "matloub-3a2eleyain-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1395,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574594",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Kids",
-      "t": 1095,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574821",
-      "p": [
-        190
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Kids",
-      "t": 1245,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574822",
-      "p": [
-        190
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Kids",
-      "t": 1395,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574823",
-      "p": [
-        190
-      ]
-    },
-    {
-      "m": "the-hunger-games-sunrise-on-the-reaping",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1110,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574631",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "wala-kan-ala-el-bal-arabic",
-      "d": "2026-12-25",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 1245,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574593",
       "p": [
         200,
         230
@@ -16166,7 +13851,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f115500009300494e",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491f",
       "p": [
         150,
         180,
@@ -16182,7 +13867,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe2115500009300491f",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f115500009300494e",
       "p": [
         150,
         180,
@@ -16214,7 +13899,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f115500009300494f",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004920",
       "p": [
         150,
         180,
@@ -16230,7 +13915,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004920",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f115500009300494f",
       "p": [
         150,
         180,
@@ -16262,7 +13947,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004950",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004922",
       "p": [
         150,
         180,
@@ -16278,7 +13963,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004922",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004950",
       "p": [
         150,
         180,
@@ -16326,7 +14011,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004951",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004923",
       "p": [
         150,
         180,
@@ -16342,7 +14027,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004923",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004951",
       "p": [
         150,
         180,
@@ -16374,7 +14059,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004952",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004924",
       "p": [
         150,
         180,
@@ -16390,7 +14075,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004924",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004952",
       "p": [
         150,
         180,
@@ -16422,7 +14107,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004953",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004925",
       "p": [
         150,
         180,
@@ -16438,7 +14123,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe31155000093004925",
+      "u": "https://rnscinemas.com/en/booking/6b2ae00f1155000093004953",
       "p": [
         150,
         180,
@@ -17067,6 +14752,20 @@
       ]
     },
     {
+      "m": "king-hindi",
+      "d": "2026-12-26",
+      "c": "Renaissance San Stefano",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ed799834b00002902158c",
+      "p": [
+        165,
+        180
+      ]
+    },
+    {
       "m": "leila-bazet-khales",
       "d": "2026-12-26",
       "c": "Renaissance San Stefano",
@@ -17646,7 +15345,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b6",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61d",
       "p": [
         110
       ]
@@ -17659,7 +15358,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61d",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b6",
       "p": [
         110
       ]
@@ -17802,7 +15501,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b8",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61f",
       "p": [
         110
       ]
@@ -17815,7 +15514,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a61f",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5b8",
       "p": [
         110
       ]
@@ -22179,7 +19878,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 1170,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-282150",
       "p": [
         350
@@ -22385,7 +20084,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 1110,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281825",
       "p": [
         280
@@ -22772,7 +20471,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 885,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-282093",
       "p": [
         350
@@ -22785,7 +20484,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 1305,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-282095",
       "p": [
         350
@@ -23179,7 +20878,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 1140,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-574983",
       "p": [
         350
@@ -23874,7 +21573,7 @@
       "h": "vox",
       "e": "GOLD",
       "t": 990,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0028-575094",
       "p": [
         350
@@ -28547,7 +26246,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005346",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005424",
       "p": [
         80
       ]
@@ -28560,20 +26259,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24c79330000ad005424",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-27",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005347",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005346",
       "p": [
         80
       ]
@@ -28597,9 +26283,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005348",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005347",
       "p": [
         80
       ]
@@ -28623,9 +26309,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005349",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005348",
       "p": [
         80
       ]
@@ -28649,9 +26335,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00534b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad005349",
       "p": [
         80
       ]
@@ -28675,9 +26361,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00534a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00534b",
       "p": [
         80
       ]
@@ -28691,6 +26377,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005428",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-27",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae02a79330000ad00534a",
       "p": [
         80
       ]
@@ -30850,8 +28549,8 @@
       "h": "rns",
       "e": "Standard",
       "t": 750,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/27-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d6834b0000290194fc",
       "p": [
         165,
         180
@@ -30864,8 +28563,22 @@
       "h": "rns",
       "e": "Standard",
       "t": 1110,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/27-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d6834b0000290194fd",
+      "p": [
+        165,
+        180
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-27",
+      "c": "Renaissance San Stefano",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ed799834b00002902158e",
       "p": [
         165,
         180
@@ -31032,20 +28745,6 @@
       "h": "rns",
       "e": "Standard",
       "t": 1335,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/27-12-2026",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-27",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1335,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b295637834b000029019418",
       "p": [
@@ -31062,20 +28761,6 @@
       "t": 1470,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b294c11834b000029019156",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-27",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1470,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/27-12-2026",
       "p": [
         165,
         180
@@ -42428,7 +40113,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00534c",
       "p": [
         80
       ]
@@ -42441,20 +40126,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00534c",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-28",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542a",
       "p": [
         80
       ]
@@ -42478,9 +40150,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542b",
       "p": [
         80
       ]
@@ -42504,9 +40176,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542c",
       "p": [
         80
       ]
@@ -42530,9 +40202,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542f",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542d",
       "p": [
         80
       ]
@@ -42556,9 +40228,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542e",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542f",
       "p": [
         80
       ]
@@ -42572,6 +40244,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005350",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-28",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad00542e",
       "p": [
         80
       ]
@@ -43852,7 +41537,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495a",
       "p": [
         150,
         180,
@@ -43868,7 +41553,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495a",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe3115500009300492c",
       "p": [
         150,
         180,
@@ -43900,7 +41585,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe4115500009300492d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495b",
       "p": [
         150,
         180,
@@ -43916,7 +41601,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495b",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe4115500009300492d",
       "p": [
         150,
         180,
@@ -43948,7 +41633,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe4115500009300492e",
+      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495c",
       "p": [
         150,
         180,
@@ -43964,7 +41649,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495c",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe4115500009300492e",
       "p": [
         150,
         180,
@@ -44012,7 +41697,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe4115500009300492f",
+      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495d",
       "p": [
         150,
         180,
@@ -44028,7 +41713,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495d",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe4115500009300492f",
       "p": [
         150,
         180,
@@ -44060,7 +41745,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004930",
+      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495e",
       "p": [
         150,
         180,
@@ -44076,7 +41761,7 @@
       "e": "Standard",
       "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495e",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004930",
       "p": [
         150,
         180,
@@ -44108,7 +41793,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004931",
+      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495f",
       "p": [
         150,
         180,
@@ -44124,7 +41809,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae010115500009300495f",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004931",
       "p": [
         150,
         180,
@@ -44731,8 +42416,8 @@
       "h": "rns",
       "e": "Standard",
       "t": 750,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/28-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d6834b0000290194fe",
       "p": [
         165,
         180
@@ -44745,8 +42430,22 @@
       "h": "rns",
       "e": "Standard",
       "t": 1110,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/28-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d6834b0000290194ff",
+      "p": [
+        165,
+        180
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-28",
+      "c": "Renaissance San Stefano",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ed799834b000029021590",
       "p": [
         165,
         180
@@ -44913,20 +42612,6 @@
       "h": "rns",
       "e": "Standard",
       "t": 1335,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/28-12-2026",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-28",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1335,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b295637834b00002901941b",
       "p": [
@@ -44943,20 +42628,6 @@
       "t": 1470,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b294c12834b00002901915d",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-28",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1470,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/28-12-2026",
       "p": [
         165,
         180
@@ -56484,7 +54155,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
       "p": [
         80
       ]
@@ -56497,20 +54168,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 780,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
       "p": [
         80
       ]
@@ -56534,9 +54192,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
       "p": [
         80
       ]
@@ -56560,9 +54218,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
       "p": [
         80
       ]
@@ -56586,9 +54244,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
       "p": [
         80
       ]
@@ -56612,9 +54270,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
       "p": [
         80
       ]
@@ -56628,6 +54286,19 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005434",
+      "p": [
+        80
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-29",
+      "c": "Renaissance Dandy Mall",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
       "p": [
         80
       ]
@@ -58787,8 +56458,8 @@
       "h": "rns",
       "e": "Standard",
       "t": 750,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/29-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d6834b000029019500",
       "p": [
         165,
         180
@@ -58801,8 +56472,22 @@
       "h": "rns",
       "e": "Standard",
       "t": 1110,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/29-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d6834b000029019501",
+      "p": [
+        165,
+        180
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-29",
+      "c": "Renaissance San Stefano",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ed799834b000029021592",
       "p": [
         165,
         180
@@ -58969,20 +56654,6 @@
       "h": "rns",
       "e": "Standard",
       "t": 1335,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/29-12-2026",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1335,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b295638834b00002901941e",
       "p": [
@@ -58999,20 +56670,6 @@
       "t": 1470,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b294c13834b000029019164",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1470,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/29-12-2026",
       "p": [
         165,
         180
@@ -59318,7 +56975,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a632",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5cb",
       "p": [
         110
       ]
@@ -59331,7 +56988,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5cb",
+      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a632",
       "p": [
         110
       ]
@@ -59474,7 +57131,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a634",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5cd",
       "p": [
         110
       ]
@@ -59487,7 +57144,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5cd",
+      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a634",
       "p": [
         110
       ]
@@ -70304,7 +67961,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
       "p": [
         80
       ]
@@ -70317,7 +67974,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
       "p": [
         80
       ]
@@ -70343,7 +68000,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
       "p": [
         80
       ]
@@ -70356,7 +68013,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
       "p": [
         80
       ]
@@ -70382,7 +68039,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
       "p": [
         80
       ]
@@ -70395,7 +68052,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
       "p": [
         80
       ]
@@ -70421,7 +68078,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
       "p": [
         80
       ]
@@ -70434,7 +68091,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
       "p": [
         80
       ]
@@ -70460,7 +68117,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
       "p": [
         80
       ]
@@ -70473,7 +68130,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
       "p": [
         80
       ]
@@ -70499,7 +68156,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
       "p": [
         80
       ]
@@ -70512,7 +68169,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
       "p": [
         80
       ]
@@ -70722,9 +68379,121 @@
       "c": "Renaissance Downtown",
       "h": "rns",
       "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebf9eef780000ee00a3ac",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
       "t": 1410,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2829cdef780000ee006f6b",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "dune-part-three",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 600,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ec117ef780000ee00a3cf",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "dune-part-three",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 900,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ec117ef780000ee00a3d1",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 600,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebd5eef780000ee00a368",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 870,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebd5fef780000ee00a36e",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1170,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebd5fef780000ee00a370",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1320,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebd5eef780000ee00a36a",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "jumanji-open-world",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1455,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebd5fef780000ee00a36c",
       "p": [
         90,
         120
@@ -70792,6 +68561,20 @@
       "c": "Renaissance Downtown",
       "h": "rns",
       "e": "Standard",
+      "t": 780,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebeedef780000ee00a394",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
       "t": 870,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b26dfaaef780000ee00614e",
@@ -70837,6 +68620,20 @@
       "t": 1080,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2829acef780000ee006f60",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1110,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebeedef780000ee00a392",
       "p": [
         90,
         120
@@ -70907,6 +68704,48 @@
       "t": 1455,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b26dfaaef780000ee00614d",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1455,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebeedef780000ee00a390",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "the-guest-no-11",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 735,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebe68ef780000ee00a37f",
+      "p": [
+        90,
+        120
+      ]
+    },
+    {
+      "m": "the-guest-no-11",
+      "d": "2026-12-30",
+      "c": "Renaissance Downtown",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1020,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ebe68ef780000ee00a37d",
       "p": [
         90,
         120
@@ -71576,6 +69415,22 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004938",
+      "p": [
+        150,
+        180,
+        220,
+        275
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-30",
+      "c": "Renaissance Madinaty",
+      "h": "rns",
+      "e": "Standard",
+      "t": 630,
+      "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae0111155000093004966",
       "p": [
         150,
@@ -71608,7 +69463,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004938",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0de11550000930049ea",
       "p": [
         150,
         180,
@@ -71622,9 +69477,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0de11550000930049ea",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004939",
       "p": [
         150,
         180,
@@ -71672,7 +69527,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe51155000093004939",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0f01155000093004a01",
       "p": [
         150,
         180,
@@ -71686,9 +69541,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 780,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0f01155000093004a01",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493a",
       "p": [
         150,
         180,
@@ -71736,22 +69591,6 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493a",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-30",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 960,
-      "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae0df11550000930049eb",
       "p": [
         150,
@@ -71769,6 +69608,22 @@
       "t": 1110,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae0f01155000093004a03",
+      "p": [
+        150,
+        180,
+        220,
+        275
+      ]
+    },
+    {
+      "m": "leila-bazet-khales",
+      "d": "2026-12-30",
+      "c": "Renaissance Madinaty",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1140,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493b",
       "p": [
         150,
         180,
@@ -71814,9 +69669,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0df11550000930049ec",
       "p": [
         150,
         180,
@@ -71830,9 +69685,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1320,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0df11550000930049ec",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493c",
       "p": [
         150,
         180,
@@ -71878,9 +69733,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1320,
+      "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae0f01155000093004a02",
       "p": [
         150,
         180,
@@ -71894,9 +69749,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 1440,
+      "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0f01155000093004a02",
+      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493d",
       "p": [
         150,
         180,
@@ -71929,22 +69784,6 @@
       "t": 1470,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2980e0115500009300339b",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-30",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1470,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe5115500009300493d",
       "p": [
         150,
         180,
@@ -72503,8 +70342,8 @@
       "h": "rns",
       "e": "Standard",
       "t": 750,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/30-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d6834b000029019502",
       "p": [
         165,
         180
@@ -72517,8 +70356,22 @@
       "h": "rns",
       "e": "Standard",
       "t": 1110,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/30-12-2026",
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2958d7834b000029019503",
+      "p": [
+        165,
+        180
+      ]
+    },
+    {
+      "m": "king-hindi",
+      "d": "2026-12-30",
+      "c": "Renaissance San Stefano",
+      "h": "rns",
+      "e": "Standard",
+      "t": 1335,
+      "a": 1,
+      "u": "https://rnscinemas.com/en/booking/6b2ed799834b000029021594",
       "p": [
         165,
         180
@@ -72671,20 +70524,6 @@
       "h": "rns",
       "e": "Standard",
       "t": 1335,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/30-12-2026",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-30",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1335,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b295638834b000029019421",
       "p": [
@@ -72701,20 +70540,6 @@
       "t": 1470,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b26e973834b00002901663f",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-30",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1470,
-      "a": 0,
-      "u": "https://rnscinemas.com/en/cinemas/san_stephano/30-12-2026",
       "p": [
         165,
         180
@@ -73806,35 +71631,9 @@
       "c": "Scene CFC",
       "h": "scene",
       "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=11%3A00+AM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff38717302f",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-30",
-      "c": "Scene CFC",
-      "h": "scene",
-      "e": "Standard",
       "t": 720,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=12%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173007",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-30",
-      "c": "Scene CFC",
-      "h": "scene",
-      "e": "Standard",
-      "t": 840,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=2%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173030",
       "p": [
         200
       ]
@@ -73858,19 +71657,6 @@
       "c": "Scene CFC",
       "h": "scene",
       "e": "Standard",
-      "t": 1020,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=5%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173031",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-30",
-      "c": "Scene CFC",
-      "h": "scene",
-      "e": "Standard",
       "t": 1080,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=6%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff387173009",
@@ -73884,35 +71670,9 @@
       "c": "Scene CFC",
       "h": "scene",
       "e": "Standard",
-      "t": 1200,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=8%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173032",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-30",
-      "c": "Scene CFC",
-      "h": "scene",
-      "e": "Standard",
       "t": 1260,
       "a": 1,
       "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=9%3A00+PM&format=Standard&hall=Screen+13&event=6b2b146d6b389ff38717300a",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-30",
-      "c": "Scene CFC",
-      "h": "scene",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html?day=2026-12-30&time=11%3A00+PM&format=Standard&hall=Screen+14&event=6b2b148f6b389ff387173033",
       "p": [
         200
       ]
@@ -74029,7 +71789,7 @@
       "e": "Standard",
       "t": 720,
       "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=12%3A00+PM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff38714390c",
+      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=12%3A00+PM&format=Standard&hall=Screen+14&event=6b2ebd9092b1b48f5b0df4ee",
       "p": [
         200
       ]
@@ -74042,7 +71802,7 @@
       "e": "Standard",
       "t": 900,
       "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=3%3A00+PM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff38714390d",
+      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=3%3A00+PM&format=Standard&hall=Screen+14&event=6b2ebd9092b1b48f5b0df4ef",
       "p": [
         200
       ]
@@ -74055,7 +71815,7 @@
       "e": "Standard",
       "t": 1080,
       "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=6%3A00+PM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff38714390e",
+      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=6%3A00+PM&format=Standard&hall=Screen+14&event=6b2ebd9092b1b48f5b0df4f0",
       "p": [
         200
       ]
@@ -74068,7 +71828,7 @@
       "e": "Standard",
       "t": 1260,
       "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=9%3A00+PM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff38714390f",
+      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=9%3A00+PM&format=Standard&hall=Screen+14&event=6b2ebd9092b1b48f5b0df4f1",
       "p": [
         200
       ]
@@ -74081,7 +71841,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=12%3A00+AM&format=Standard&hall=Screen+15&event=6b259b4b6b389ff38714390b",
+      "u": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html?day=2026-12-30&time=12%3A00+AM&format=Standard&hall=Screen+14&event=6b2ebd9092b1b48f5b0df4ed",
       "p": [
         200
       ]
