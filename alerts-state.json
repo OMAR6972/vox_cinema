@@ -2397,7 +2397,8 @@
         "scene:cfc:2026-12-25:780:premiere:avengers-doomsday": "2026-12-25",
         "scene:cfc:2026-12-26:615:premiere:avengers-doomsday": "2026-12-26",
         "scene:cfc:2026-12-25:1095:standard:avengers-doomsday": "2026-12-25",
-        "scene:cfc:2026-12-26:780:premiere:avengers-doomsday": "2026-12-26"
+        "scene:cfc:2026-12-26:780:premiere:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-25:1425:standard:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -3721,7 +3722,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T17:00:28+00:00"
+    "lastRead": "2026-12-25T17:10:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
