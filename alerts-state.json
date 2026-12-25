@@ -3707,7 +3707,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T04:20:19+00:00"
+    "lastRead": "2026-12-25T04:30:25+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3814,8 +3814,8 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -3827,8 +3827,8 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3861,20 +3861,6 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -3900,6 +3886,20 @@
           "madinaty"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
         "branches": [
@@ -3913,7 +3913,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T04:20:19+00:00"
+    "lastRead": "2026-12-25T04:30:25+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
