@@ -3721,7 +3721,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T15:40:20+00:00"
+    "lastRead": "2026-12-25T15:50:40+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3854,6 +3854,12 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3865,6 +3871,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3880,20 +3894,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3927,7 +3927,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T15:30:22+00:00"
+    "lastRead": "2026-12-25T15:50:40+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
