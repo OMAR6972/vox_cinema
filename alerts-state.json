@@ -3453,18 +3453,18 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "raws": {
-          "cfc": "the-angry-birds-movie-3",
-          "district5": "the-angry-birds-movie-3"
-        }
-      },
       "guest-no-11": {
         "title": "Guest 11",
         "raws": {
           "cfc": "guest-no-11",
           "district5": "guest-no-11"
+        }
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "raws": {
+          "cfc": "the-angry-birds-movie-3",
+          "district5": "the-angry-birds-movie-3"
         }
       },
       "king-hindi": {
@@ -3720,7 +3720,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T15:00:22+00:00"
+    "lastRead": "2026-12-25T15:10:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3827,8 +3827,16 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3860,20 +3868,10 @@
           "san-stefano"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3889,10 +3887,12 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -3926,7 +3926,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T14:50:23+00:00"
+    "lastRead": "2026-12-25T15:10:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
