@@ -3713,7 +3713,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T05:20:18+00:00"
+    "lastRead": "2026-12-25T05:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3820,16 +3820,8 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3854,6 +3846,14 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3867,14 +3867,28 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3886,24 +3900,10 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "hexed": {
@@ -3919,7 +3919,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T05:20:18+00:00"
+    "lastRead": "2026-12-25T05:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
