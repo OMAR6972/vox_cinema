@@ -3718,7 +3718,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T10:20:23+00:00"
+    "lastRead": "2026-12-25T10:30:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3826,7 +3826,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3872,18 +3872,18 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3924,7 +3924,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T10:10:27+00:00"
+    "lastRead": "2026-12-25T10:30:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
