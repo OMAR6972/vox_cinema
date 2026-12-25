@@ -2399,7 +2399,10 @@
         "scene:cfc:2026-12-25:1095:standard:avengers-doomsday": "2026-12-25",
         "scene:cfc:2026-12-26:780:premiere:avengers-doomsday": "2026-12-26",
         "scene:cfc:2026-12-25:1425:standard:avengers-doomsday": "2026-12-25",
-        "rns:downtown:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30"
+        "rns:downtown:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30",
+        "rns:san-stefano:2026-12-25:1320:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1410:standard:avengers-doomsday": "2026-12-25",
+        "rns:san-stefano:2026-12-25:1500:standard:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -3723,7 +3726,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T19:40:18+00:00"
+    "lastRead": "2026-12-25T19:50:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3807,6 +3810,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3820,31 +3833,8 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3864,6 +3854,12 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -3871,18 +3867,17 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "the-guest-no-11": {
@@ -3898,10 +3893,12 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -3912,6 +3909,12 @@
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3929,7 +3932,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T19:30:33+00:00"
+    "lastRead": "2026-12-25T19:50:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4137,7 +4140,8 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-25"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
