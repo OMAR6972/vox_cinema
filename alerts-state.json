@@ -2383,7 +2383,13 @@
         "elc:americana:2026-12-25:1275:standard:avengers-doomsday": "2026-12-25",
         "elc:americana:2026-12-25:1290:standard:avengers-doomsday": "2026-12-25",
         "elc:americana:2026-12-25:1485:standard:avengers-doomsday": "2026-12-25",
-        "elc:americana:2026-12-25:1500:standard:avengers-doomsday": "2026-12-25"
+        "elc:americana:2026-12-25:1500:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana-mx4d:2026-12-25:1050:mx4d:avengers-doomsday": "2026-12-25",
+        "elc:americana-mx4d:2026-12-26:1050:mx4d:avengers-doomsday": "2026-12-26",
+        "elc:americana-mx4d:2026-12-27:1050:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:americana-mx4d:2026-12-28:1050:mx4d:avengers-doomsday": "2026-12-28",
+        "elc:americana-mx4d:2026-12-29:1050:mx4d:avengers-doomsday": "2026-12-29",
+        "elc:americana-mx4d:2026-12-30:1050:mx4d:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3707,7 +3713,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T04:40:19+00:00"
+    "lastRead": "2026-12-25T04:50:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3814,8 +3820,8 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3827,8 +3833,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -3861,31 +3867,6 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3896,6 +3877,31 @@
       },
       "bury-the-devil": {
         "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3913,7 +3919,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T04:30:25+00:00"
+    "lastRead": "2026-12-25T04:50:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
