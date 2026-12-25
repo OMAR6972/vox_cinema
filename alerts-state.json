@@ -2953,18 +2953,18 @@
           "district5": "jumanji-open-world"
         }
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "raws": {
-          "cfc": "hadoota-arabic",
-          "district5": "hadoota-arabic"
-        }
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "raws": {
           "cfc": "dune-part-three",
           "district5": "dune-part-three"
+        }
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "raws": {
+          "cfc": "hadoota-arabic",
+          "district5": "hadoota-arabic"
         }
       },
       "a-mouse-hunt-for-christmas": {
@@ -3287,7 +3287,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T22:00:19+00:00"
+    "lastRead": "2026-12-25T22:10:37+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3447,6 +3447,12 @@
           "madinaty"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3463,12 +3469,6 @@
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3493,7 +3493,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T22:00:19+00:00"
+    "lastRead": "2026-12-25T22:10:37+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
