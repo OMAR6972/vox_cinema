@@ -2389,7 +2389,11 @@
         "elc:americana-mx4d:2026-12-27:1050:mx4d:avengers-doomsday": "2026-12-27",
         "elc:americana-mx4d:2026-12-28:1050:mx4d:avengers-doomsday": "2026-12-28",
         "elc:americana-mx4d:2026-12-29:1050:mx4d:avengers-doomsday": "2026-12-29",
-        "elc:americana-mx4d:2026-12-30:1050:mx4d:avengers-doomsday": "2026-12-30"
+        "elc:americana-mx4d:2026-12-30:1050:mx4d:avengers-doomsday": "2026-12-30",
+        "elc:point90:2026-12-25:930:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1110:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1290:standard:avengers-doomsday": "2026-12-25",
+        "elc:point90:2026-12-25:1470:standard:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -3681,14 +3685,14 @@
       "americana|ebenezer": true,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
-      "point90|avengers-doomsday": true,
       "point90|dune-part-three": true,
-      "point90|lela-bazit-khalis-arabic": true,
-      "point90|hexed": true,
-      "point90|jumanji-open-world": true,
-      "point90|the-angry-birds-movie-3-arabic": true,
+      "point90|avengers-doomsday": true,
       "point90|the-cat-in-the-hat": true,
+      "point90|jumanji-open-world": true,
+      "point90|hexed": true,
       "point90|hadoota-arabic": true,
+      "point90|lela-bazit-khalis-arabic": true,
+      "point90|the-angry-birds-movie-3-arabic": true,
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|avengers-doomsday": true,
@@ -3713,7 +3717,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T06:50:19+00:00"
+    "lastRead": "2026-12-25T07:00:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3873,17 +3877,17 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
           "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3919,7 +3923,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T06:50:19+00:00"
+    "lastRead": "2026-12-25T07:00:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4386,28 +4390,28 @@
     },
     "leila-bazet-khales": {
       "Renaissance Madinaty": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-29"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance San Stefano": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "the-guest-no-11": {
