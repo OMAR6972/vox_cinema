@@ -2393,7 +2393,8 @@
         "elc:point90:2026-12-25:930:standard:avengers-doomsday": "2026-12-25",
         "elc:point90:2026-12-25:1110:standard:avengers-doomsday": "2026-12-25",
         "elc:point90:2026-12-25:1290:standard:avengers-doomsday": "2026-12-25",
-        "elc:point90:2026-12-25:1470:standard:avengers-doomsday": "2026-12-25"
+        "elc:point90:2026-12-25:1470:standard:avengers-doomsday": "2026-12-25",
+        "scene:cfc:2026-12-25:780:premiere:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -3717,7 +3718,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T08:30:19+00:00"
+    "lastRead": "2026-12-25T08:40:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3837,19 +3838,6 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
         "branches": [
@@ -3871,10 +3859,24 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -3885,17 +3887,16 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3904,8 +3905,8 @@
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3923,7 +3924,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T08:20:26+00:00"
+    "lastRead": "2026-12-25T08:40:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
