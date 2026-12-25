@@ -3722,7 +3722,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T18:00:25+00:00"
+    "lastRead": "2026-12-25T18:10:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4491,5 +4491,6 @@
         "Standard": "2026-12-30"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-25T18:10:21+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
