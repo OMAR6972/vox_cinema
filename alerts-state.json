@@ -2374,7 +2374,16 @@
         "0047-282167": "2026-12-30",
         "0047-281789": "2026-12-30",
         "rns:banha:2026-12-25:1095:vip:avengers-doomsday": "2026-12-25",
-        "scene:district5:2026-12-25:1005:standard-deluxe:avengers-doomsday": "2026-12-25"
+        "scene:district5:2026-12-25:1005:standard-deluxe:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:675:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:855:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:870:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1065:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1080:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1275:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1290:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1485:standard:avengers-doomsday": "2026-12-25",
+        "elc:americana:2026-12-25:1500:standard:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -3653,17 +3662,17 @@
       "city-stars|crypto-arabic": false,
       "city-stars|king-hindi": false,
       "city-stars|al-deif-rakam-11": false,
-      "americana|jumanji-open-world": true,
-      "americana|hadoota-arabic": true,
       "americana|wala-kan-ala-el-bal-arabic": true,
       "americana|a-mouse-hunt-for-christmas": false,
+      "americana|jumanji-open-world": true,
+      "americana|hadoota-arabic": true,
       "americana|lela-bazit-khalis-arabic": true,
-      "americana|ebenezer": true,
-      "americana|avengers-doomsday": true,
       "americana|the-angry-birds-movie-3-arabic": true,
+      "americana|avengers-doomsday": true,
       "americana|king-hindi": true,
       "americana|al-deif-rakam-11": false,
       "americana|dune-part-three": true,
+      "americana|ebenezer": true,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|avengers-doomsday": true,
@@ -3698,7 +3707,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T03:10:32+00:00"
+    "lastRead": "2026-12-25T03:20:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
