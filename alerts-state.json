@@ -2395,7 +2395,8 @@
         "elc:point90:2026-12-25:1290:standard:avengers-doomsday": "2026-12-25",
         "elc:point90:2026-12-25:1470:standard:avengers-doomsday": "2026-12-25",
         "scene:cfc:2026-12-25:780:premiere:avengers-doomsday": "2026-12-25",
-        "scene:cfc:2026-12-26:615:premiere:avengers-doomsday": "2026-12-26"
+        "scene:cfc:2026-12-26:615:premiere:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-25:1095:standard:avengers-doomsday": "2026-12-25"
       },
       "sceneSeeded": [
         "cfc",
@@ -3719,7 +3720,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T12:10:21+00:00"
+    "lastRead": "2026-12-25T12:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3826,29 +3827,8 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3873,10 +3853,24 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -3888,10 +3882,11 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3900,14 +3895,20 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3925,7 +3926,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T12:00:36+00:00"
+    "lastRead": "2026-12-25T12:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
