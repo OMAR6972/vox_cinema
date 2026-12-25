@@ -3726,7 +3726,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T20:40:18+00:00"
+    "lastRead": "2026-12-25T20:50:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3846,14 +3846,6 @@
           "banha"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -3880,8 +3872,8 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3901,20 +3893,28 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3932,7 +3932,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T20:30:23+00:00"
+    "lastRead": "2026-12-25T20:50:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
