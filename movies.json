@@ -131,7 +131,6 @@
           "VIP"
         ],
         "Renaissance San Stefano": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Semouha": [
@@ -1294,7 +1293,6 @@
           "Standard"
         ],
         "Renaissance Banha": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Dandy Mall": [
@@ -1320,7 +1318,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "حدوته",
+      "title": "ليله باظت خالص",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
