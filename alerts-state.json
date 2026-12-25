@@ -3717,7 +3717,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T07:50:29+00:00"
+    "lastRead": "2026-12-25T08:00:27+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4282,6 +4282,9 @@
       },
       "Mall of Egypt": {
         "Kids": "2026-12-30",
+        "Standard": "2026-12-30"
+      },
+      "City Centre Alexandria": {
         "Standard": "2026-12-30"
       }
     },
