@@ -3469,6 +3469,16 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "king-hindi": {
+        "title": "King",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
@@ -3483,28 +3493,8 @@
           "galaxy-maadi-vip"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
         "theaters": [
           "sun-city",
           "city-stars",
@@ -3520,24 +3510,13 @@
           "city-stars"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
-          "americana"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "americana"
+          "city-stars",
+          "americana",
+          "point90"
         ]
       },
       "dune-part-three": {
@@ -3563,6 +3542,36 @@
           "galaxy-maadi"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "americana"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "theaters": [
+          "sun-city",
+          "americana"
+        ]
+      },
       "wala-kan-ala-el-bal-arabic": {
         "title": "Wala Kan Ala El-Bal",
         "theaters": [
@@ -3570,15 +3579,6 @@
           "city-stars",
           "americana",
           "galaxy-maadi"
-        ]
-      },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90"
         ]
       },
       "al-deif-rakam-11": {
@@ -3623,18 +3623,18 @@
       }
     },
     "buttons": {
-      "sun-city|avengers-doomsday": true,
       "sun-city|king-hindi": true,
+      "sun-city|avengers-doomsday": true,
       "sun-city|the-angry-birds-movie-3-arabic": false,
-      "sun-city|hadoota-arabic": true,
       "sun-city|crypto-arabic": false,
-      "sun-city|bury-the-devil": false,
-      "sun-city|a-mouse-hunt-for-christmas": false,
-      "sun-city|ebenezer": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|dune-part-three": false,
       "sun-city|jumanji-open-world": true,
+      "sun-city|bury-the-devil": false,
+      "sun-city|ebenezer": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|a-mouse-hunt-for-christmas": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|al-deif-rakam-11": false,
       "sun-city|grin": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
@@ -3698,7 +3698,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T02:30:17+00:00"
+    "lastRead": "2026-12-25T02:40:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3805,16 +3805,8 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3839,6 +3831,14 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3852,20 +3852,16 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3877,18 +3873,22 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "hexed": {
@@ -3904,7 +3904,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T02:20:37+00:00"
+    "lastRead": "2026-12-25T02:40:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
