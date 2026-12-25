@@ -3726,7 +3726,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-25T20:50:17+00:00"
+    "lastRead": "2026-12-25T21:00:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3846,19 +3846,6 @@
           "banha"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3872,12 +3859,25 @@
           "zagazig"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3932,7 +3932,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-25T20:50:17+00:00"
+    "lastRead": "2026-12-25T21:00:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
