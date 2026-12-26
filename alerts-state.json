@@ -3293,7 +3293,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T04:20:23+00:00"
+    "lastRead": "2026-12-26T04:30:40+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3400,21 +3400,8 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3434,6 +3421,19 @@
           "san-stefano"
         ]
       },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3447,8 +3447,27 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3461,27 +3480,8 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3499,7 +3499,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T04:10:35+00:00"
+    "lastRead": "2026-12-26T04:30:40+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
