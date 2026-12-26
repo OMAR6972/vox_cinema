@@ -3294,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T13:10:19+00:00"
+    "lastRead": "2026-12-26T13:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3401,6 +3401,19 @@
           "banha"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3414,21 +3427,16 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3455,22 +3463,14 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3500,7 +3500,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T13:00:27+00:00"
+    "lastRead": "2026-12-26T13:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
