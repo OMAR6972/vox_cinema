@@ -3294,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T15:00:20+00:00"
+    "lastRead": "2026-12-26T15:10:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3409,8 +3409,8 @@
           "san-stefano"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3422,8 +3422,8 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3456,12 +3456,6 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3473,6 +3467,12 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -3500,7 +3500,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T15:00:20+00:00"
+    "lastRead": "2026-12-26T15:10:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
