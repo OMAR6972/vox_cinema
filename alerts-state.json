@@ -2817,17 +2817,17 @@
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": true,
       "sun-city-vip|jumanji-open-world": true,
-      "city-stars|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
-      "city-stars|the-angry-birds-movie-3-arabic": false,
-      "city-stars|hexed": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|jumanji-open-world": false,
-      "city-stars|crypto-arabic": false,
+      "city-stars|dune-part-three": false,
       "city-stars|king-hindi": false,
+      "city-stars|hadoota-arabic": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|the-angry-birds-movie-3-arabic": false,
       "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|hexed": false,
       "city-stars|matloub-aaeleyan": false,
+      "city-stars|crypto-arabic": false,
+      "city-stars|jumanji-open-world": false,
       "city-stars|al-deif-rakam-11": false,
       "americana|wala-kan-ala-el-bal-arabic": true,
       "americana|avengers-doomsday": true,
@@ -2874,7 +2874,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T22:30:20+00:00"
+    "lastRead": "2026-12-26T22:40:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3034,12 +3034,6 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3054,8 +3048,8 @@
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3065,6 +3059,12 @@
         "branches": [
           "madinaty",
           "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
         ]
       },
       "hexed": {
@@ -3080,7 +3080,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T22:20:22+00:00"
+    "lastRead": "2026-12-26T22:40:26+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3642,5 +3642,6 @@
         "Standard": "2026-12-30"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-26T22:40:26+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
