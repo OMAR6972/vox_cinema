@@ -3293,7 +3293,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T08:50:18+00:00"
+    "lastRead": "2026-12-26T09:00:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3400,8 +3400,16 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3413,8 +3421,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -3439,20 +3447,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3468,8 +3462,8 @@
           "san-stefano"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3492,6 +3486,12 @@
           "madinaty"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3499,7 +3499,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T08:40:34+00:00"
+    "lastRead": "2026-12-26T09:00:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
