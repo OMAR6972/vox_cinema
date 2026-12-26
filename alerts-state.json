@@ -2064,7 +2064,13 @@
         "elc:americana-mx4d:2026-12-30:1050:mx4d:avengers-doomsday": "2026-12-30",
         "scene:cfc:2026-12-26:615:premiere:avengers-doomsday": "2026-12-26",
         "scene:cfc:2026-12-26:780:premiere:avengers-doomsday": "2026-12-26",
-        "rns:downtown:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30"
+        "rns:downtown:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30",
+        "elc:americana:2026-12-26:675:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:855:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:1065:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:1080:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:1275:standard:avengers-doomsday": "2026-12-26",
+        "elc:americana:2026-12-26:1485:standard:avengers-doomsday": "2026-12-26"
       },
       "sceneSeeded": [
         "cfc",
@@ -3243,16 +3249,16 @@
       "city-stars|matloub-aaeleyan": false,
       "city-stars|al-deif-rakam-11": false,
       "americana|wala-kan-ala-el-bal-arabic": true,
-      "americana|a-mouse-hunt-for-christmas": false,
+      "americana|avengers-doomsday": true,
+      "americana|the-angry-birds-movie-3-arabic": true,
       "americana|jumanji-open-world": true,
+      "americana|a-mouse-hunt-for-christmas": false,
       "americana|hadoota-arabic": true,
       "americana|lela-bazit-khalis-arabic": true,
-      "americana|the-angry-birds-movie-3-arabic": true,
-      "americana|avengers-doomsday": true,
       "americana|king-hindi": true,
+      "americana|ebenezer": true,
       "americana|al-deif-rakam-11": false,
       "americana|dune-part-three": true,
-      "americana|ebenezer": true,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|avengers-doomsday": true,
@@ -3287,7 +3293,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T02:00:27+00:00"
+    "lastRead": "2026-12-26T02:10:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
