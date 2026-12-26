@@ -3294,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T13:30:19+00:00"
+    "lastRead": "2026-12-26T13:40:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3401,17 +3401,12 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3427,12 +3422,17 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "dune-part-three": {
@@ -3448,6 +3448,13 @@
           "zagazig"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3456,21 +3463,14 @@
           "san-stefano"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3500,7 +3500,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T13:30:19+00:00"
+    "lastRead": "2026-12-26T13:40:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
