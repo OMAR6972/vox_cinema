@@ -3232,15 +3232,15 @@
       "sun-city-vip|jumanji-open-world": true,
       "city-stars|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
-      "city-stars|jumanji-open-world": false,
-      "city-stars|hadoota-arabic": false,
       "city-stars|the-angry-birds-movie-3-arabic": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
       "city-stars|hexed": false,
-      "city-stars|matloub-aaeleyan": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|jumanji-open-world": false,
       "city-stars|crypto-arabic": false,
       "city-stars|king-hindi": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|matloub-aaeleyan": false,
       "city-stars|al-deif-rakam-11": false,
       "americana|wala-kan-ala-el-bal-arabic": true,
       "americana|a-mouse-hunt-for-christmas": false,
@@ -3266,10 +3266,10 @@
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|avengers-doomsday": true,
-      "galaxy-maadi|avengers-doomsday": true,
+      "galaxy-maadi|the-angry-birds-movie-3-arabic": true,
       "galaxy-maadi|hadoota-arabic": true,
       "galaxy-maadi|king-hindi": true,
-      "galaxy-maadi|the-angry-birds-movie-3-arabic": true,
+      "galaxy-maadi|avengers-doomsday": true,
       "galaxy-maadi|jumanji-open-world": true,
       "galaxy-maadi|dune-part-three": true,
       "galaxy-maadi|wala-kan-ala-el-bal-arabic": true,
@@ -3287,7 +3287,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T01:00:41+00:00"
+    "lastRead": "2026-12-26T01:10:32+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
