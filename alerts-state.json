@@ -2070,7 +2070,8 @@
         "elc:americana:2026-12-26:1065:standard:avengers-doomsday": "2026-12-26",
         "elc:americana:2026-12-26:1080:standard:avengers-doomsday": "2026-12-26",
         "elc:americana:2026-12-26:1275:standard:avengers-doomsday": "2026-12-26",
-        "elc:americana:2026-12-26:1485:standard:avengers-doomsday": "2026-12-26"
+        "elc:americana:2026-12-26:1485:standard:avengers-doomsday": "2026-12-26",
+        "scene:cfc:2026-12-27:780:premiere:avengers-doomsday": "2026-12-27"
       },
       "sceneSeeded": [
         "cfc",
@@ -2959,18 +2960,18 @@
           "district5": "jumanji-open-world"
         }
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "raws": {
-          "cfc": "dune-part-three",
-          "district5": "dune-part-three"
-        }
-      },
       "hadoota-arabic": {
         "title": "Hadoota",
         "raws": {
           "cfc": "hadoota-arabic",
           "district5": "hadoota-arabic"
+        }
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "raws": {
+          "cfc": "dune-part-three",
+          "district5": "dune-part-three"
         }
       },
       "matloub-aelyan": {
@@ -3293,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T09:40:18+00:00"
+    "lastRead": "2026-12-26T09:50:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3468,14 +3469,14 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3499,7 +3500,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T09:30:20+00:00"
+    "lastRead": "2026-12-26T09:50:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
