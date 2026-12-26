@@ -2645,6 +2645,26 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
@@ -2659,26 +2679,6 @@
           "galaxy-maadi-vip"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
       "wala-kan-ala-el-bal-arabic": {
         "title": "Wala Kan Ala El-Bal",
         "theaters": [
@@ -2686,6 +2686,13 @@
           "city-stars",
           "americana",
           "galaxy-maadi"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "theaters": [
+          "sun-city",
+          "americana"
         ]
       },
       "dune-part-three": {
@@ -2698,43 +2705,6 @@
           "americana-imax",
           "point90",
           "galaxy-maadi"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "americana"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "theaters": [
-          "sun-city",
-          "americana"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
         ]
       },
       "lela-bazit-khalis-arabic": {
@@ -2757,10 +2727,34 @@
           "galaxy-maadi"
         ]
       },
-      "grin": {
-        "title": "Grin",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "theaters": [
           "sun-city"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "theaters": [
+          "sun-city",
+          "americana"
+        ]
+      },
+      "hadoota-arabic": {
+        "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "crypto-arabic": {
+        "title": "Crypto",
+        "theaters": [
+          "sun-city",
+          "city-stars"
         ]
       },
       "al-deif-rakam-11": {
@@ -2770,6 +2764,12 @@
           "city-stars",
           "americana",
           "point90"
+        ]
+      },
+      "grin": {
+        "title": "Grin",
+        "theaters": [
+          "sun-city"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2799,20 +2799,20 @@
       }
     },
     "buttons": {
-      "sun-city|avengers-doomsday": true,
-      "sun-city|king-hindi": true,
       "sun-city|the-angry-birds-movie-3-arabic": false,
+      "sun-city|king-hindi": true,
+      "sun-city|avengers-doomsday": true,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|dune-part-three": false,
       "sun-city|ebenezer": false,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|a-mouse-hunt-for-christmas": false,
-      "sun-city|bury-the-devil": false,
-      "sun-city|crypto-arabic": false,
+      "sun-city|dune-part-three": false,
       "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|jumanji-open-world": true,
-      "sun-city|grin": false,
+      "sun-city|bury-the-devil": false,
+      "sun-city|a-mouse-hunt-for-christmas": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|crypto-arabic": false,
       "sun-city|al-deif-rakam-11": false,
+      "sun-city|grin": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|dune-part-three": true,
@@ -2874,7 +2874,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T22:40:26+00:00"
+    "lastRead": "2026-12-26T22:50:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3642,6 +3642,5 @@
         "Standard": "2026-12-30"
       }
     }
-  },
-  "sceneError": "2026-12-26T22:40:26+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
+  }
 }
