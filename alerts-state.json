@@ -3294,7 +3294,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T10:50:19+00:00"
+    "lastRead": "2026-12-26T11:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3401,21 +3401,8 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3435,8 +3422,8 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3448,10 +3435,24 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -3462,11 +3463,22 @@
           "san-stefano"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "san-stefano"
+          "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3475,20 +3487,8 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -3500,7 +3500,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T10:50:19+00:00"
+    "lastRead": "2026-12-26T11:00:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
