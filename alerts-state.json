@@ -3295,7 +3295,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T20:46:06+00:00"
+    "lastRead": "2026-12-26T21:00:44+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3402,8 +3402,8 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3413,36 +3413,10 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
         ]
       },
       "leila-bazet-khales": {
-        "title": "مطلوب عائليا",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3460,6 +3434,32 @@
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-angry-birds-movie-3-arabic": {
@@ -3501,7 +3501,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T20:50:20+00:00"
+    "lastRead": "2026-12-26T21:00:44+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
