@@ -2071,7 +2071,8 @@
         "elc:americana:2026-12-26:1080:standard:avengers-doomsday": "2026-12-26",
         "elc:americana:2026-12-26:1275:standard:avengers-doomsday": "2026-12-26",
         "elc:americana:2026-12-26:1485:standard:avengers-doomsday": "2026-12-26",
-        "scene:cfc:2026-12-27:780:premiere:avengers-doomsday": "2026-12-27"
+        "scene:cfc:2026-12-27:780:premiere:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-26:1410:standard:avengers-doomsday": "2026-12-26"
       },
       "sceneSeeded": [
         "cfc",
@@ -3294,7 +3295,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-26T19:50:22+00:00"
+    "lastRead": "2026-12-26T20:00:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3401,8 +3402,28 @@
           "banha"
         ]
       },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "مطلوب عائليا",
         "branches": [
           "madinaty",
           "rehab",
@@ -3427,19 +3448,6 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3456,17 +3464,10 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3475,14 +3476,14 @@
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3500,7 +3501,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-26T19:40:39+00:00"
+    "lastRead": "2026-12-26T20:00:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3708,7 +3709,8 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-26"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
