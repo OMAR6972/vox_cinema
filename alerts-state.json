@@ -1768,7 +1768,19 @@
         "elc:americana-mx4d:2027-01-02:855:mx4d:avengers-doomsday": "2027-01-02",
         "elc:americana-mx4d:2027-01-02:1050:mx4d:avengers-doomsday": "2027-01-02",
         "elc:americana-mx4d:2027-01-02:1260:mx4d:avengers-doomsday": "2027-01-02",
-        "elc:americana-mx4d:2027-01-02:1470:mx4d:avengers-doomsday": "2027-01-02"
+        "elc:americana-mx4d:2027-01-02:1470:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi-vip:2026-12-31:720:vip:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi-vip:2026-12-31:930:vip:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi-vip:2026-12-31:1140:vip:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi-vip:2026-12-31:1350:vip:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi-vip:2027-01-01:720:vip:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi-vip:2027-01-01:930:vip:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi-vip:2027-01-01:1140:vip:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi-vip:2027-01-01:1350:vip:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi-vip:2027-01-02:720:vip:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi-vip:2027-01-02:930:vip:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi-vip:2027-01-02:1140:vip:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi-vip:2027-01-02:1350:vip:avengers-doomsday": "2027-01-02"
       },
       "sceneSeeded": [
         "cfc",
@@ -2889,7 +2901,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T01:40:22+00:00"
+    "lastRead": "2026-12-27T01:50:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3330,7 +3342,7 @@
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30",
-        "VIP": "2026-12-30"
+        "VIP": "2027-01-02"
       }
     },
     "the-hunger-games-sunrise-on-the-reaping": {
@@ -3657,5 +3669,6 @@
         "Standard": "2026-12-30"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-27T01:50:18+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
