@@ -1988,7 +1988,47 @@
         "rns:banha:2027-01-05:990:vip:avengers-doomsday": "2027-01-05",
         "rns:banha:2027-01-05:1170:vip:avengers-doomsday": "2027-01-05",
         "rns:banha:2027-01-05:1350:vip:avengers-doomsday": "2027-01-05",
-        "rns:banha:2027-01-05:1440:vip:avengers-doomsday": "2027-01-05"
+        "rns:banha:2027-01-05:1440:vip:avengers-doomsday": "2027-01-05",
+        "rns:downtown:2026-12-31:600:standard:avengers-doomsday": "2026-12-31",
+        "rns:zagazig:2026-12-31:720:standard:avengers-doomsday": "2026-12-31",
+        "rns:downtown:2026-12-31:765:standard:avengers-doomsday": "2026-12-31",
+        "rns:zagazig:2026-12-31:900:standard:avengers-doomsday": "2026-12-31",
+        "rns:downtown:2026-12-31:930:standard:avengers-doomsday": "2026-12-31",
+        "rns:downtown:2026-12-31:1110:standard:avengers-doomsday": "2026-12-31",
+        "rns:zagazig:2026-12-31:1260:standard:avengers-doomsday": "2026-12-31",
+        "rns:downtown:2026-12-31:1290:standard:avengers-doomsday": "2026-12-31",
+        "rns:zagazig:2026-12-31:1440:standard:avengers-doomsday": "2026-12-31",
+        "rns:downtown:2026-12-31:1455:standard:avengers-doomsday": "2026-12-31",
+        "rns:downtown:2027-01-01:600:standard:avengers-doomsday": "2027-01-01",
+        "rns:zagazig:2027-01-01:720:standard:avengers-doomsday": "2027-01-01",
+        "rns:downtown:2027-01-01:765:standard:avengers-doomsday": "2027-01-01",
+        "rns:zagazig:2027-01-01:900:standard:avengers-doomsday": "2027-01-01",
+        "rns:downtown:2027-01-01:930:standard:avengers-doomsday": "2027-01-01",
+        "rns:downtown:2027-01-01:1110:standard:avengers-doomsday": "2027-01-01",
+        "rns:zagazig:2027-01-01:1260:standard:avengers-doomsday": "2027-01-01",
+        "rns:downtown:2027-01-01:1290:standard:avengers-doomsday": "2027-01-01",
+        "rns:zagazig:2027-01-01:1440:standard:avengers-doomsday": "2027-01-01",
+        "rns:downtown:2027-01-01:1455:standard:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-02:720:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:900:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1080:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1260:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1440:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-03:720:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:900:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1080:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1260:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1440:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-04:720:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:900:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1080:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1260:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1440:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-05:720:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:900:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1080:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1260:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3109,7 +3149,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T18:50:16+00:00"
+    "lastRead": "2026-12-27T19:00:39+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3250,31 +3290,12 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3290,14 +3311,33 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3311,11 +3351,12 @@
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
+          "downtown",
           "dandy"
         ]
       }
     },
-    "lastRead": "2026-12-27T18:40:19+00:00"
+    "lastRead": "2026-12-27T19:00:39+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3360,7 +3401,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
@@ -3378,7 +3419,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Zagazig": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
@@ -3517,13 +3558,14 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
@@ -3532,7 +3574,7 @@
         "VIP": "2027-01-05"
       },
       "Renaissance Zagazig": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
@@ -3564,7 +3606,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "Standard": "2026-12-29"
+        "Standard": "2026-12-30"
       }
     },
     "bury-the-devil": {
@@ -3820,7 +3862,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance San Stefano": {
         "Standard": "2026-12-30"
@@ -3833,7 +3875,7 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Zagazig": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       }
     },
     "the-angry-birds-movie-3-arabic": {
@@ -3856,7 +3898,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "City Centre Almaza": {
         "Standard": "2026-12-30"
@@ -3876,6 +3918,9 @@
     "jumanji-open-world-3d": {
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
+      },
+      "Renaissance Downtown": {
+        "Standard": "2027-01-01"
       }
     }
   }
