@@ -3286,7 +3286,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T21:20:18+00:00"
+    "lastRead": "2026-12-27T21:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3370,6 +3370,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3383,18 +3393,8 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3404,14 +3404,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-angry-birds-movie-3-arabic": {
@@ -3448,8 +3440,8 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "مطلوب عائليا",
         "branches": [
           "madinaty",
           "rehab",
@@ -3461,10 +3453,12 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -3475,6 +3469,12 @@
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3499,7 +3499,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T21:20:18+00:00"
+    "lastRead": "2026-12-27T21:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
