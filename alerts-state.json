@@ -3043,7 +3043,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T13:00:14+00:00"
+    "lastRead": "2026-12-27T13:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3150,8 +3150,8 @@
           "banha"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3171,19 +3171,6 @@
           "san-stefano"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3197,11 +3184,17 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
-          "san-stefano"
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "king-hindi": {
@@ -3209,6 +3202,13 @@
         "branches": [
           "madinaty",
           "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
           "san-stefano"
         ]
       },
@@ -3249,7 +3249,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T12:50:19+00:00"
+    "lastRead": "2026-12-27T13:10:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
