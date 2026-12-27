@@ -2152,7 +2152,19 @@
         "rns:semouha:2027-01-05:960:standard:avengers-doomsday": "2027-01-05",
         "rns:semouha:2027-01-05:1140:standard:avengers-doomsday": "2027-01-05",
         "rns:semouha:2027-01-05:1320:standard:avengers-doomsday": "2027-01-05",
-        "rns:semouha:2027-01-05:1485:standard:avengers-doomsday": "2027-01-05"
+        "rns:semouha:2027-01-05:1485:standard:avengers-doomsday": "2027-01-05",
+        "rns:semouha:2026-12-31:615:standard:avengers-doomsday": "2026-12-31",
+        "rns:semouha:2026-12-31:780:standard:avengers-doomsday": "2026-12-31",
+        "rns:semouha:2026-12-31:960:standard:avengers-doomsday": "2026-12-31",
+        "rns:semouha:2026-12-31:1140:standard:avengers-doomsday": "2026-12-31",
+        "rns:semouha:2026-12-31:1320:standard:avengers-doomsday": "2026-12-31",
+        "rns:semouha:2026-12-31:1485:standard:avengers-doomsday": "2026-12-31",
+        "rns:semouha:2027-01-01:615:standard:avengers-doomsday": "2027-01-01",
+        "rns:semouha:2027-01-01:780:standard:avengers-doomsday": "2027-01-01",
+        "rns:semouha:2027-01-01:960:standard:avengers-doomsday": "2027-01-01",
+        "rns:semouha:2027-01-01:1140:standard:avengers-doomsday": "2027-01-01",
+        "rns:semouha:2027-01-01:1320:standard:avengers-doomsday": "2027-01-01",
+        "rns:semouha:2027-01-01:1485:standard:avengers-doomsday": "2027-01-01"
       },
       "sceneSeeded": [
         "cfc",
@@ -3274,7 +3286,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T20:10:20+00:00"
+    "lastRead": "2026-12-27T20:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3358,16 +3370,6 @@
   },
   "rns": {
     "listing": {
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3394,30 +3396,14 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
         "branches": [
           "madinaty",
-          "san-stefano"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
           "downtown",
-          "dandy",
           "san-stefano",
           "semouha",
-          "banha",
-          "zagazig"
+          "banha"
         ]
       },
       "king-hindi": {
@@ -3436,8 +3422,34 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3477,8 +3489,7 @@
         "title": "Jumanji: Open World- 3D",
         "branches": [
           "downtown",
-          "dandy",
-          "san-stefano"
+          "dandy"
         ]
       },
       "pendulum": {
@@ -3488,7 +3499,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T20:00:21+00:00"
+    "lastRead": "2026-12-27T20:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3883,7 +3894,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2026-12-30"
+        "VIP": "2027-01-05"
       },
       "Renaissance Semouha": {
         "Standard": "2027-01-05"
@@ -4063,5 +4074,6 @@
         "Standard": "2027-01-05"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-27T20:30:23+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
