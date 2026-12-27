@@ -1942,7 +1942,29 @@
         "rns:banha:2027-01-01:810:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:990:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1170:vip:avengers-doomsday": "2027-01-01",
-        "rns:banha:2027-01-01:1350:vip:avengers-doomsday": "2027-01-01"
+        "rns:banha:2027-01-01:1350:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2026-12-31:1440:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2027-01-01:1440:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-02:630:vip:avengers-doomsday": "2027-01-02",
+        "rns:banha:2027-01-02:840:vip:avengers-doomsday": "2027-01-02",
+        "rns:banha:2027-01-02:1020:vip:avengers-doomsday": "2027-01-02",
+        "rns:banha:2027-01-02:1200:vip:avengers-doomsday": "2027-01-02",
+        "rns:banha:2027-01-02:1380:vip:avengers-doomsday": "2027-01-02",
+        "rns:banha:2027-01-03:630:vip:avengers-doomsday": "2027-01-03",
+        "rns:banha:2027-01-03:840:vip:avengers-doomsday": "2027-01-03",
+        "rns:banha:2027-01-03:1020:vip:avengers-doomsday": "2027-01-03",
+        "rns:banha:2027-01-03:1200:vip:avengers-doomsday": "2027-01-03",
+        "rns:banha:2027-01-03:1380:vip:avengers-doomsday": "2027-01-03",
+        "rns:banha:2027-01-04:630:vip:avengers-doomsday": "2027-01-04",
+        "rns:banha:2027-01-04:840:vip:avengers-doomsday": "2027-01-04",
+        "rns:banha:2027-01-04:1020:vip:avengers-doomsday": "2027-01-04",
+        "rns:banha:2027-01-04:1200:vip:avengers-doomsday": "2027-01-04",
+        "rns:banha:2027-01-04:1380:vip:avengers-doomsday": "2027-01-04",
+        "rns:banha:2027-01-05:630:vip:avengers-doomsday": "2027-01-05",
+        "rns:banha:2027-01-05:840:vip:avengers-doomsday": "2027-01-05",
+        "rns:banha:2027-01-05:1020:vip:avengers-doomsday": "2027-01-05",
+        "rns:banha:2027-01-05:1200:vip:avengers-doomsday": "2027-01-05",
+        "rns:banha:2027-01-05:1380:vip:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3063,7 +3085,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T14:00:24+00:00"
+    "lastRead": "2026-12-27T14:10:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3170,32 +3192,6 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
         "branches": [
@@ -3204,16 +3200,8 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -3232,14 +3220,48 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
         "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3269,7 +3291,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T13:50:33+00:00"
+    "lastRead": "2026-12-27T14:10:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3326,7 +3348,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-30"
@@ -3483,7 +3505,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "VIP": "2027-01-01"
+        "VIP": "2027-01-05"
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
@@ -3669,7 +3691,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "VIP": "2027-01-01"
+        "VIP": "2027-01-05"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
@@ -3784,7 +3806,7 @@
       },
       "Renaissance Banha": {
         "VIP": "2026-12-30",
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
