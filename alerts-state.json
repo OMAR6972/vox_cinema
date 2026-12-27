@@ -2084,7 +2084,33 @@
         "rns:downtown:2027-01-05:1290:standard:avengers-doomsday": "2027-01-05",
         "rns:san-stefano:2027-01-05:1305:vip:avengers-doomsday": "2027-01-05",
         "rns:san-stefano:2027-01-05:1440:vip:avengers-doomsday": "2027-01-05",
-        "rns:downtown:2027-01-05:1455:standard:avengers-doomsday": "2027-01-05"
+        "rns:downtown:2027-01-05:1455:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2026-12-31:690:standard:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:870:standard:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:1050:standard:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:1230:standard:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:1410:standard:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2027-01-01:690:standard:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:870:standard:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:1050:standard:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:1230:standard:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:1410:standard:avengers-doomsday": "2027-01-01",
+        "rns:zagazig:2027-01-02:720:standard:avengers-doomsday": "2027-01-02",
+        "rns:zagazig:2027-01-02:900:standard:avengers-doomsday": "2027-01-02",
+        "rns:zagazig:2027-01-02:1260:standard:avengers-doomsday": "2027-01-02",
+        "rns:zagazig:2027-01-02:1440:standard:avengers-doomsday": "2027-01-02",
+        "rns:zagazig:2027-01-03:720:standard:avengers-doomsday": "2027-01-03",
+        "rns:zagazig:2027-01-03:900:standard:avengers-doomsday": "2027-01-03",
+        "rns:zagazig:2027-01-03:1260:standard:avengers-doomsday": "2027-01-03",
+        "rns:zagazig:2027-01-03:1440:standard:avengers-doomsday": "2027-01-03",
+        "rns:zagazig:2027-01-04:720:standard:avengers-doomsday": "2027-01-04",
+        "rns:zagazig:2027-01-04:900:standard:avengers-doomsday": "2027-01-04",
+        "rns:zagazig:2027-01-04:1260:standard:avengers-doomsday": "2027-01-04",
+        "rns:zagazig:2027-01-04:1440:standard:avengers-doomsday": "2027-01-04",
+        "rns:zagazig:2027-01-05:720:standard:avengers-doomsday": "2027-01-05",
+        "rns:zagazig:2027-01-05:900:standard:avengers-doomsday": "2027-01-05",
+        "rns:zagazig:2027-01-05:1260:standard:avengers-doomsday": "2027-01-05",
+        "rns:zagazig:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3206,7 +3232,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T19:30:17+00:00"
+    "lastRead": "2026-12-27T19:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3326,14 +3352,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3352,6 +3370,13 @@
         "branches": [
           "madinaty",
           "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
           "san-stefano"
         ]
       },
@@ -3374,17 +3399,18 @@
           "madinaty"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -3420,7 +3446,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T19:20:21+00:00"
+    "lastRead": "2026-12-27T19:40:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3471,7 +3497,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
@@ -3638,7 +3664,7 @@
         "VIP": "2027-01-05"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
@@ -3995,5 +4021,6 @@
         "Standard": "2027-01-05"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-27T19:40:20+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
