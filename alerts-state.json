@@ -3043,7 +3043,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T11:30:22+00:00"
+    "lastRead": "2026-12-27T11:40:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3150,6 +3150,32 @@
           "banha"
         ]
       },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3171,30 +3197,12 @@
           "san-stefano"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3204,28 +3212,14 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3242,6 +3236,12 @@
           "madinaty"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3249,7 +3249,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T11:20:23+00:00"
+    "lastRead": "2026-12-27T11:40:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
