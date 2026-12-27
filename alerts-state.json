@@ -1922,7 +1922,17 @@
         "elc:point90:2027-01-02:1410:standard:avengers-doomsday": "2027-01-02",
         "scene:cfc:2026-12-28:780:premiere:avengers-doomsday": "2026-12-28",
         "scene:cfc:2026-12-29:780:premiere:avengers-doomsday": "2026-12-29",
-        "scene:cfc:2026-12-30:780:premiere:avengers-doomsday": "2026-12-30"
+        "scene:cfc:2026-12-30:780:premiere:avengers-doomsday": "2026-12-30",
+        "rns:banha:2026-12-31:630:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:840:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:1020:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:1200:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:1380:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2027-01-01:630:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:840:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:1020:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:1200:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:1380:vip:avengers-doomsday": "2027-01-01"
       },
       "sceneSeeded": [
         "cfc",
@@ -3043,7 +3053,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T13:30:20+00:00"
+    "lastRead": "2026-12-27T13:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3159,7 +3169,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -3249,7 +3259,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T13:20:24+00:00"
+    "lastRead": "2026-12-27T13:40:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3463,7 +3473,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "VIP": "2026-12-30"
+        "VIP": "2027-01-01"
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
@@ -3649,7 +3659,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "VIP": "2026-12-30"
+        "VIP": "2027-01-01"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
@@ -3763,7 +3773,8 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2026-12-27"
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
