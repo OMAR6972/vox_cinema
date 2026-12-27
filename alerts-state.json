@@ -3109,7 +3109,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T14:50:20+00:00"
+    "lastRead": "2026-12-27T15:00:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3216,6 +3216,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3262,12 +3270,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3276,12 +3282,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3315,7 +3315,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T14:40:22+00:00"
+    "lastRead": "2026-12-27T15:00:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
