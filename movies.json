@@ -1263,7 +1263,8 @@
       ],
       "rnsCinemas": [
         "Renaissance Downtown",
-        "Renaissance Dandy Mall"
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano"
       ],
       "expByCinema": {
         "Renaissance Dandy Mall": [
@@ -1271,9 +1272,30 @@
         ],
         "Renaissance Downtown": [
           "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "VIP"
         ]
       },
       "remote": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5"
+    },
+    {
+      "slug": "pendulum",
+      "title": "Pendulum",
+      "status": "now",
+      "poster": "posters/pendulum.jpg",
+      "sources": [
+        "rns"
+      ],
+      "rnsCinemas": [
+        "Renaissance San Stefano"
+      ],
+      "expByCinema": {
+        "Renaissance San Stefano": [
+          "Standard"
+        ]
+      },
+      "remote": "https://rnscinemas.com/image/6b30cd164eaabf33eb0b3675"
     },
     {
       "slug": "the-guest-no-11",

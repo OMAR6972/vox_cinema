@@ -2028,7 +2028,63 @@
         "rns:san-stefano:2027-01-05:900:standard:avengers-doomsday": "2027-01-05",
         "rns:san-stefano:2027-01-05:1080:standard:avengers-doomsday": "2027-01-05",
         "rns:san-stefano:2027-01-05:1260:standard:avengers-doomsday": "2027-01-05",
-        "rns:san-stefano:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05"
+        "rns:san-stefano:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05",
+        "rns:downtown:2027-01-02:600:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:645:vip:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:720:vip:avengers-doomsday": "2027-01-02",
+        "rns:downtown:2027-01-02:765:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:900:vip:avengers-doomsday": "2027-01-02",
+        "rns:downtown:2027-01-02:930:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:975:vip:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1080:vip:avengers-doomsday": "2027-01-02",
+        "rns:downtown:2027-01-02:1110:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1260:vip:avengers-doomsday": "2027-01-02",
+        "rns:downtown:2027-01-02:1290:standard:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1305:vip:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1440:vip:avengers-doomsday": "2027-01-02",
+        "rns:downtown:2027-01-02:1455:standard:avengers-doomsday": "2027-01-02",
+        "rns:downtown:2027-01-03:600:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:645:vip:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:720:vip:avengers-doomsday": "2027-01-03",
+        "rns:downtown:2027-01-03:765:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:900:vip:avengers-doomsday": "2027-01-03",
+        "rns:downtown:2027-01-03:930:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:975:vip:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1080:vip:avengers-doomsday": "2027-01-03",
+        "rns:downtown:2027-01-03:1110:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1260:vip:avengers-doomsday": "2027-01-03",
+        "rns:downtown:2027-01-03:1290:standard:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1305:vip:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1440:vip:avengers-doomsday": "2027-01-03",
+        "rns:downtown:2027-01-03:1455:standard:avengers-doomsday": "2027-01-03",
+        "rns:downtown:2027-01-04:600:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:645:vip:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:720:vip:avengers-doomsday": "2027-01-04",
+        "rns:downtown:2027-01-04:765:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:900:vip:avengers-doomsday": "2027-01-04",
+        "rns:downtown:2027-01-04:930:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:975:vip:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1080:vip:avengers-doomsday": "2027-01-04",
+        "rns:downtown:2027-01-04:1110:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1260:vip:avengers-doomsday": "2027-01-04",
+        "rns:downtown:2027-01-04:1290:standard:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1305:vip:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1440:vip:avengers-doomsday": "2027-01-04",
+        "rns:downtown:2027-01-04:1455:standard:avengers-doomsday": "2027-01-04",
+        "rns:downtown:2027-01-05:600:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:645:vip:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:720:vip:avengers-doomsday": "2027-01-05",
+        "rns:downtown:2027-01-05:765:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:900:vip:avengers-doomsday": "2027-01-05",
+        "rns:downtown:2027-01-05:930:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:975:vip:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1080:vip:avengers-doomsday": "2027-01-05",
+        "rns:downtown:2027-01-05:1110:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1260:vip:avengers-doomsday": "2027-01-05",
+        "rns:downtown:2027-01-05:1290:standard:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1305:vip:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1440:vip:avengers-doomsday": "2027-01-05",
+        "rns:downtown:2027-01-05:1455:standard:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -2637,7 +2693,8 @@
     "the-guest-no-11": "https://rnscinemas.com/image/6b206bb7584ea3853d05fbf5",
     "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg",
     "artificial-preview-screening": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg",
-    "jumanji-open-world-3d": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5"
+    "jumanji-open-world-3d": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5",
+    "pendulum": "https://rnscinemas.com/image/6b30cd164eaabf33eb0b3675"
   },
   "nowShowing": [
     {
@@ -3149,7 +3206,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T19:10:18+00:00"
+    "lastRead": "2026-12-27T19:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3352,11 +3409,18 @@
         "title": "Jumanji: Open World- 3D",
         "branches": [
           "downtown",
-          "dandy"
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "san-stefano"
         ]
       }
     },
-    "lastRead": "2026-12-27T19:00:39+00:00"
+    "lastRead": "2026-12-27T19:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3401,7 +3465,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
@@ -3419,7 +3483,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
@@ -3558,13 +3622,13 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2026-12-30",
+        "VIP": "2027-01-05",
         "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
@@ -3668,7 +3732,7 @@
         "Standard": "2027-01-02"
       },
       "Renaissance San Stefano": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3862,10 +3926,10 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance San Stefano": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
         "Standard": "2026-12-30"
@@ -3875,7 +3939,7 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       }
     },
     "the-angry-birds-movie-3-arabic": {
@@ -3920,7 +3984,15 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
+      },
+      "Renaissance San Stefano": {
+        "VIP": "2027-01-05"
+      }
+    },
+    "pendulum": {
+      "Renaissance San Stefano": {
+        "Standard": "2027-01-05"
       }
     }
   }
