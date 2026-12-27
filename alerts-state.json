@@ -1932,7 +1932,17 @@
         "rns:banha:2027-01-01:840:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1020:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1200:vip:avengers-doomsday": "2027-01-01",
-        "rns:banha:2027-01-01:1380:vip:avengers-doomsday": "2027-01-01"
+        "rns:banha:2027-01-01:1380:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2026-12-31:615:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:810:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:990:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:1170:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2026-12-31:1350:vip:avengers-doomsday": "2026-12-31",
+        "rns:banha:2027-01-01:615:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:810:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:990:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:1170:vip:avengers-doomsday": "2027-01-01",
+        "rns:banha:2027-01-01:1350:vip:avengers-doomsday": "2027-01-01"
       },
       "sceneSeeded": [
         "cfc",
@@ -3053,7 +3063,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T13:40:20+00:00"
+    "lastRead": "2026-12-27T13:50:33+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3160,14 +3170,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ليله باظت خالص",
         "branches": [
@@ -3194,6 +3196,22 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3211,14 +3229,6 @@
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -3259,7 +3269,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T13:40:20+00:00"
+    "lastRead": "2026-12-27T13:50:33+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3316,7 +3326,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Banha": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-30"
@@ -3774,7 +3784,7 @@
       },
       "Renaissance Banha": {
         "VIP": "2026-12-30",
-        "Standard": "2026-12-27"
+        "Standard": "2027-01-01"
       },
       "Renaissance Zagazig": {
         "Standard": "2026-12-30"
