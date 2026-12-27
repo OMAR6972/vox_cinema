@@ -1753,7 +1753,22 @@
         "elc:americana-mx4d:2026-12-29:1050:mx4d:avengers-doomsday": "2026-12-29",
         "elc:americana-mx4d:2026-12-30:1050:mx4d:avengers-doomsday": "2026-12-30",
         "rns:downtown:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-27:780:premiere:avengers-doomsday": "2026-12-27"
+        "scene:cfc:2026-12-27:780:premiere:avengers-doomsday": "2026-12-27",
+        "elc:americana-mx4d:2026-12-31:660:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:americana-mx4d:2026-12-31:855:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:americana-mx4d:2026-12-31:1050:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:americana-mx4d:2026-12-31:1260:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:americana-mx4d:2026-12-31:1470:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:americana-mx4d:2027-01-01:660:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:americana-mx4d:2027-01-01:855:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:americana-mx4d:2027-01-01:1050:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:americana-mx4d:2027-01-01:1260:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:americana-mx4d:2027-01-01:1470:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:americana-mx4d:2027-01-02:660:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:americana-mx4d:2027-01-02:855:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:americana-mx4d:2027-01-02:1050:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:americana-mx4d:2027-01-02:1260:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:americana-mx4d:2027-01-02:1470:mx4d:avengers-doomsday": "2027-01-02"
       },
       "sceneSeeded": [
         "cfc",
@@ -2874,7 +2889,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T00:40:18+00:00"
+    "lastRead": "2026-12-27T00:50:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2981,8 +2996,16 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3007,14 +3030,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3028,16 +3043,8 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3061,10 +3068,18 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -3080,7 +3095,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T00:30:39+00:00"
+    "lastRead": "2026-12-27T00:50:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3273,7 +3288,7 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2026-12-30",
-        "MX4D": "2026-12-30"
+        "MX4D": "2027-01-02"
       },
       "Renaissance Madinaty": {
         "VIP": "2026-12-30"
