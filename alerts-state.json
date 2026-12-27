@@ -1859,7 +1859,22 @@
         "elc:sun-city-vip:2027-01-02:1125:vip:avengers-doomsday": "2027-01-02",
         "elc:sun-city:2027-01-02:1185:standard:avengers-doomsday": "2027-01-02",
         "elc:sun-city:2027-01-02:1305:standard:avengers-doomsday": "2027-01-02",
-        "elc:sun-city-vip:2027-01-02:1305:vip:avengers-doomsday": "2027-01-02"
+        "elc:sun-city-vip:2027-01-02:1305:vip:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi:2026-12-31:660:standard:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi:2026-12-31:870:standard:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi:2026-12-31:1080:standard:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi:2026-12-31:1290:standard:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi:2026-12-31:1500:standard:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi:2027-01-01:660:standard:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi:2027-01-01:870:standard:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi:2027-01-01:1080:standard:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi:2027-01-01:1290:standard:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi:2027-01-01:1500:standard:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi:2027-01-02:660:standard:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi:2027-01-02:870:standard:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi:2027-01-02:1080:standard:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi:2027-01-02:1290:standard:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi:2027-01-02:1500:standard:avengers-doomsday": "2027-01-02"
       },
       "sceneSeeded": [
         "cfc",
@@ -2961,8 +2976,8 @@
       "point90-mx4d|avengers-doomsday": true,
       "galaxy-maadi|the-angry-birds-movie-3-arabic": true,
       "galaxy-maadi|hadoota-arabic": true,
-      "galaxy-maadi|avengers-doomsday": true,
       "galaxy-maadi|king-hindi": true,
+      "galaxy-maadi|avengers-doomsday": true,
       "galaxy-maadi|jumanji-open-world": true,
       "galaxy-maadi|dune-part-three": true,
       "galaxy-maadi|wala-kan-ala-el-bal-arabic": true,
@@ -2980,7 +2995,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T03:30:23+00:00"
+    "lastRead": "2026-12-27T03:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3263,7 +3278,7 @@
         "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-02"
       }
     },
     "hadoota-arabic": {
@@ -3290,7 +3305,7 @@
         "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-02"
       }
     },
     "lela-bazit-khalis-arabic": {
@@ -3347,7 +3362,7 @@
         "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-02"
       }
     },
     "matloub-3a2eleyain-arabic": {
@@ -3420,7 +3435,7 @@
         "MX4D": "2027-01-02"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-30",
+        "Standard": "2027-01-02",
         "VIP": "2027-01-02"
       }
     },
@@ -3509,7 +3524,7 @@
         "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-02"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-30"
@@ -3604,7 +3619,7 @@
         "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-02"
       },
       "City Centre Almaza": {
         "GOLD": "2026-12-30",
@@ -3720,7 +3735,7 @@
         "Standard": "2026-12-30"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-02"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
