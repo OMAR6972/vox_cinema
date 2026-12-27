@@ -2110,7 +2110,49 @@
         "rns:zagazig:2027-01-05:720:standard:avengers-doomsday": "2027-01-05",
         "rns:zagazig:2027-01-05:900:standard:avengers-doomsday": "2027-01-05",
         "rns:zagazig:2027-01-05:1260:standard:avengers-doomsday": "2027-01-05",
-        "rns:zagazig:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05"
+        "rns:zagazig:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05",
+        "0047-281777": "2026-12-27",
+        "rns:san-stefano:2026-12-27:1410:standard:avengers-doomsday": "2026-12-27",
+        "rns:san-stefano:2026-12-31:645:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:690:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:870:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:975:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:1050:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:1230:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:1305:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-31:1410:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2027-01-01:645:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:690:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:870:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:975:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:1050:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:1230:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:1305:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-01:1410:vip:avengers-doomsday": "2027-01-01",
+        "rns:semouha:2027-01-02:615:standard:avengers-doomsday": "2027-01-02",
+        "rns:semouha:2027-01-02:780:standard:avengers-doomsday": "2027-01-02",
+        "rns:semouha:2027-01-02:960:standard:avengers-doomsday": "2027-01-02",
+        "rns:semouha:2027-01-02:1140:standard:avengers-doomsday": "2027-01-02",
+        "rns:semouha:2027-01-02:1320:standard:avengers-doomsday": "2027-01-02",
+        "rns:semouha:2027-01-02:1485:standard:avengers-doomsday": "2027-01-02",
+        "rns:semouha:2027-01-03:615:standard:avengers-doomsday": "2027-01-03",
+        "rns:semouha:2027-01-03:780:standard:avengers-doomsday": "2027-01-03",
+        "rns:semouha:2027-01-03:960:standard:avengers-doomsday": "2027-01-03",
+        "rns:semouha:2027-01-03:1140:standard:avengers-doomsday": "2027-01-03",
+        "rns:semouha:2027-01-03:1320:standard:avengers-doomsday": "2027-01-03",
+        "rns:semouha:2027-01-03:1485:standard:avengers-doomsday": "2027-01-03",
+        "rns:semouha:2027-01-04:615:standard:avengers-doomsday": "2027-01-04",
+        "rns:semouha:2027-01-04:780:standard:avengers-doomsday": "2027-01-04",
+        "rns:semouha:2027-01-04:960:standard:avengers-doomsday": "2027-01-04",
+        "rns:semouha:2027-01-04:1140:standard:avengers-doomsday": "2027-01-04",
+        "rns:semouha:2027-01-04:1320:standard:avengers-doomsday": "2027-01-04",
+        "rns:semouha:2027-01-04:1485:standard:avengers-doomsday": "2027-01-04",
+        "rns:semouha:2027-01-05:615:standard:avengers-doomsday": "2027-01-05",
+        "rns:semouha:2027-01-05:780:standard:avengers-doomsday": "2027-01-05",
+        "rns:semouha:2027-01-05:960:standard:avengers-doomsday": "2027-01-05",
+        "rns:semouha:2027-01-05:1140:standard:avengers-doomsday": "2027-01-05",
+        "rns:semouha:2027-01-05:1320:standard:avengers-doomsday": "2027-01-05",
+        "rns:semouha:2027-01-05:1485:standard:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3232,7 +3274,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T19:50:17+00:00"
+    "lastRead": "2026-12-27T20:00:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3352,6 +3394,19 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3373,10 +3428,11 @@
           "san-stefano"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -3393,22 +3449,8 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3419,8 +3461,8 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3446,7 +3488,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T19:40:20+00:00"
+    "lastRead": "2026-12-27T20:00:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3500,7 +3542,7 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Banha": {
         "Standard": "2027-01-05"
@@ -3658,7 +3700,7 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Banha": {
         "VIP": "2027-01-05"
@@ -3844,7 +3886,7 @@
         "VIP": "2026-12-30"
       },
       "Renaissance Semouha": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Banha": {
         "VIP": "2027-01-05"
@@ -3932,7 +3974,7 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Banha": {
         "Standard": "2027-01-05"
@@ -3958,7 +4000,7 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-05"
       },
       "Renaissance Banha": {
         "VIP": "2026-12-30",
