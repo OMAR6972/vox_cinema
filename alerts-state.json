@@ -3109,7 +3109,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T18:20:17+00:00"
+    "lastRead": "2026-12-27T18:26:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3193,6 +3193,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3204,16 +3214,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3236,6 +3236,14 @@
           "san-stefano"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3249,12 +3257,23 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3269,25 +3288,6 @@
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -3315,7 +3315,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T18:10:36+00:00"
+    "lastRead": "2026-12-27T18:26:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
