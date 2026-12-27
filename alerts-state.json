@@ -3109,7 +3109,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T16:00:22+00:00"
+    "lastRead": "2026-12-27T16:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3193,6 +3193,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3206,31 +3216,8 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3250,14 +3237,8 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3274,6 +3255,25 @@
         "branches": [
           "madinaty",
           "san-stefano"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3315,7 +3315,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T15:50:27+00:00"
+    "lastRead": "2026-12-27T16:10:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3878,5 +3878,6 @@
         "Standard": "2026-12-30"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-27T16:10:19+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
