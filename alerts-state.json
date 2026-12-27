@@ -1780,7 +1780,20 @@
         "elc:galaxy-maadi-vip:2027-01-02:720:vip:avengers-doomsday": "2027-01-02",
         "elc:galaxy-maadi-vip:2027-01-02:930:vip:avengers-doomsday": "2027-01-02",
         "elc:galaxy-maadi-vip:2027-01-02:1140:vip:avengers-doomsday": "2027-01-02",
-        "elc:galaxy-maadi-vip:2027-01-02:1350:vip:avengers-doomsday": "2027-01-02"
+        "elc:galaxy-maadi-vip:2027-01-02:1350:vip:avengers-doomsday": "2027-01-02",
+        "elc:point90-mx4d:2026-12-27:1470:mx4d:avengers-doomsday": "2026-12-27",
+        "elc:point90-mx4d:2026-12-31:660:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:point90-mx4d:2026-12-31:855:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:point90-mx4d:2026-12-31:1080:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:point90-mx4d:2026-12-31:1260:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:point90-mx4d:2027-01-01:660:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:point90-mx4d:2027-01-01:855:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:point90-mx4d:2027-01-01:1080:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:point90-mx4d:2027-01-01:1260:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:point90-mx4d:2027-01-02:660:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:point90-mx4d:2027-01-02:855:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:point90-mx4d:2027-01-02:1080:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:point90-mx4d:2027-01-02:1260:mx4d:avengers-doomsday": "2027-01-02"
       },
       "sceneSeeded": [
         "cfc",
@@ -2901,7 +2914,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-27T02:20:24+00:00"
+    "lastRead": "2026-12-27T02:30:32+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3008,6 +3021,27 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3021,27 +3055,6 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3053,26 +3066,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3094,6 +3087,26 @@
           "san-stefano"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
         "branches": [
@@ -3107,7 +3120,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-27T02:20:24+00:00"
+    "lastRead": "2026-12-27T02:30:32+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3338,7 +3351,7 @@
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2026-12-30",
-        "MX4D": "2026-12-30"
+        "MX4D": "2027-01-02"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2026-12-30",
