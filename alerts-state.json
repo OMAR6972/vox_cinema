@@ -2981,7 +2981,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T12:40:17+00:00"
+    "lastRead": "2026-12-28T12:50:40+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3065,16 +3065,6 @@
   },
   "rns": {
     "listing": {
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3088,21 +3078,18 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
         "branches": [
           "madinaty",
-          "rehab",
           "downtown",
-          "dandy",
           "san-stefano",
           "semouha",
-          "banha",
-          "zagazig"
+          "banha"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -3122,16 +3109,8 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3150,10 +3129,25 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -3162,14 +3156,20 @@
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3194,7 +3194,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T12:30:21+00:00"
+    "lastRead": "2026-12-28T12:50:40+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
