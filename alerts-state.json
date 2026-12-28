@@ -1885,7 +1885,13 @@
         "elc:galaxy-maadi:2027-01-03:870:standard:avengers-doomsday": "2027-01-03",
         "elc:galaxy-maadi:2027-01-03:1080:standard:avengers-doomsday": "2027-01-03",
         "elc:galaxy-maadi:2027-01-03:1290:standard:avengers-doomsday": "2027-01-03",
-        "elc:galaxy-maadi:2027-01-03:1500:standard:avengers-doomsday": "2027-01-03"
+        "elc:galaxy-maadi:2027-01-03:1500:standard:avengers-doomsday": "2027-01-03",
+        "elc:sun-city:2027-01-03:585:standard:avengers-doomsday": "2027-01-03",
+        "elc:sun-city:2027-01-03:765:standard:avengers-doomsday": "2027-01-03",
+        "elc:sun-city:2027-01-03:945:standard:avengers-doomsday": "2027-01-03",
+        "elc:sun-city:2027-01-03:1125:standard:avengers-doomsday": "2027-01-03",
+        "elc:sun-city:2027-01-03:1185:standard:avengers-doomsday": "2027-01-03",
+        "elc:sun-city:2027-01-03:1305:standard:avengers-doomsday": "2027-01-03"
       },
       "sceneSeeded": [
         "cfc",
@@ -2678,16 +2684,6 @@
   "elc": {
     "baseline": true,
     "listing": {
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "theaters": [
@@ -2712,33 +2708,14 @@
           "galaxy-maadi-vip"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "theaters": [
           "sun-city",
-          "sun-city-vip",
           "city-stars",
           "americana",
           "point90",
           "galaxy-maadi"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars",
-          "americana",
-          "americana-imax",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "theaters": [
-          "sun-city"
         ]
       },
       "wala-kan-ala-el-bal-arabic": {
@@ -2760,11 +2737,24 @@
           "galaxy-maadi"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
-          "americana"
+          "city-stars",
+          "americana",
+          "point90"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "crypto-arabic": {
@@ -2774,6 +2764,24 @@
           "city-stars"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "theaters": [
+          "sun-city"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars",
+          "americana",
+          "americana-imax",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer",
         "theaters": [
@@ -2781,13 +2789,11 @@
           "americana"
         ]
       },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "theaters": [
           "sun-city",
-          "city-stars",
-          "americana",
-          "point90"
+          "americana"
         ]
       },
       "al-deif-rakam-11": {
@@ -2832,18 +2838,18 @@
       }
     },
     "buttons": {
-      "sun-city|the-angry-birds-movie-3-arabic": false,
       "sun-city|king-hindi": true,
       "sun-city|avengers-doomsday": true,
-      "sun-city|jumanji-open-world": true,
-      "sun-city|dune-part-three": false,
-      "sun-city|bury-the-devil": false,
+      "sun-city|the-angry-birds-movie-3-arabic": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|hadoota-arabic": true,
-      "sun-city|a-mouse-hunt-for-christmas": false,
-      "sun-city|crypto-arabic": false,
-      "sun-city|ebenezer": false,
       "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|jumanji-open-world": true,
+      "sun-city|crypto-arabic": false,
+      "sun-city|bury-the-devil": false,
+      "sun-city|dune-part-three": false,
+      "sun-city|ebenezer": false,
+      "sun-city|a-mouse-hunt-for-christmas": false,
       "sun-city|al-deif-rakam-11": false,
       "sun-city|grin": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
@@ -2907,7 +2913,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T02:00:23+00:00"
+    "lastRead": "2026-12-28T02:10:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3035,19 +3041,6 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3061,10 +3054,17 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "king-hindi": {
@@ -3075,8 +3075,21 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3087,17 +3100,10 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
         ]
       },
       "hexed": {
@@ -3120,7 +3126,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T02:00:23+00:00"
+    "lastRead": "2026-12-28T02:10:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3151,7 +3157,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-02",
+        "Standard": "2027-01-03",
         "VIP": "2027-01-02"
       },
       "City Stars Cinema": {
@@ -3212,7 +3218,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3235,7 +3241,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3272,7 +3278,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3305,7 +3311,7 @@
         "Standard": "2026-12-30"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-02",
+        "Standard": "2027-01-03",
         "VIP": "2027-01-02"
       },
       "City Stars Cinema": {
@@ -3361,7 +3367,7 @@
     },
     "the-hunger-games-sunrise-on-the-reaping": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-30"
@@ -3375,7 +3381,7 @@
     },
     "bury-the-devil": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3383,7 +3389,7 @@
     },
     "ebenezer": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
@@ -3397,7 +3403,7 @@
     },
     "crypto-arabic": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3405,7 +3411,7 @@
     },
     "grin": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "matloub-aaeleyan": {
@@ -3423,7 +3429,7 @@
     },
     "king-hindi": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3488,7 +3494,7 @@
     },
     "a-mouse-hunt-for-christmas": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
@@ -3502,7 +3508,7 @@
     },
     "jumanji-open-world": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02",
+        "Standard": "2027-01-03",
         "VIP": "2027-01-02"
       },
       "Americana Plaza Cinema": {
@@ -3560,7 +3566,7 @@
     },
     "al-deif-rakam-11": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3644,7 +3650,7 @@
     },
     "the-angry-birds-movie-3-arabic": {
       "Sun City Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
