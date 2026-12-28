@@ -2012,7 +2012,17 @@
         "rns:dandy:2027-01-06:810:standard:avengers-doomsday": "2027-01-06",
         "rns:dandy:2027-01-06:1020:standard:avengers-doomsday": "2027-01-06",
         "rns:dandy:2027-01-06:1230:standard:avengers-doomsday": "2027-01-06",
-        "rns:dandy:2027-01-06:1440:standard:avengers-doomsday": "2027-01-06"
+        "rns:dandy:2027-01-06:1440:standard:avengers-doomsday": "2027-01-06",
+        "rns:dandy:2026-12-31:630:standard:avengers-doomsday": "2026-12-31",
+        "rns:dandy:2026-12-31:810:standard:avengers-doomsday": "2026-12-31",
+        "rns:dandy:2026-12-31:1020:standard:avengers-doomsday": "2026-12-31",
+        "rns:dandy:2026-12-31:1230:standard:avengers-doomsday": "2026-12-31",
+        "rns:dandy:2026-12-31:1440:standard:avengers-doomsday": "2026-12-31",
+        "rns:dandy:2027-01-01:630:standard:avengers-doomsday": "2027-01-01",
+        "rns:dandy:2027-01-01:810:standard:avengers-doomsday": "2027-01-01",
+        "rns:dandy:2027-01-01:1020:standard:avengers-doomsday": "2027-01-01",
+        "rns:dandy:2027-01-01:1230:standard:avengers-doomsday": "2027-01-01",
+        "rns:dandy:2027-01-01:1440:standard:avengers-doomsday": "2027-01-01"
       },
       "sceneSeeded": [
         "cfc",
@@ -3071,7 +3081,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T18:10:17+00:00"
+    "lastRead": "2026-12-28T18:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3219,6 +3229,26 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3230,26 +3260,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3290,7 +3300,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T18:00:20+00:00"
+    "lastRead": "2026-12-28T18:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
