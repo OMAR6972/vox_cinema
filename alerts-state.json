@@ -1891,7 +1891,12 @@
         "elc:sun-city:2027-01-03:945:standard:avengers-doomsday": "2027-01-03",
         "elc:sun-city:2027-01-03:1125:standard:avengers-doomsday": "2027-01-03",
         "elc:sun-city:2027-01-03:1185:standard:avengers-doomsday": "2027-01-03",
-        "elc:sun-city:2027-01-03:1305:standard:avengers-doomsday": "2027-01-03"
+        "elc:sun-city:2027-01-03:1305:standard:avengers-doomsday": "2027-01-03",
+        "elc:sun-city-vip:2027-01-03:585:vip:avengers-doomsday": "2027-01-03",
+        "elc:sun-city-vip:2027-01-03:780:vip:avengers-doomsday": "2027-01-03",
+        "elc:sun-city-vip:2027-01-03:945:vip:avengers-doomsday": "2027-01-03",
+        "elc:sun-city-vip:2027-01-03:1125:vip:avengers-doomsday": "2027-01-03",
+        "elc:sun-city-vip:2027-01-03:1305:vip:avengers-doomsday": "2027-01-03"
       },
       "sceneSeeded": [
         "cfc",
@@ -2913,7 +2918,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T02:10:23+00:00"
+    "lastRead": "2026-12-28T02:20:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3158,7 +3163,7 @@
       },
       "Sun City Cinema": {
         "Standard": "2027-01-03",
-        "VIP": "2027-01-02"
+        "VIP": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3312,7 +3317,7 @@
       },
       "Sun City Cinema": {
         "Standard": "2027-01-03",
-        "VIP": "2027-01-02"
+        "VIP": "2027-01-03"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-03"
@@ -3509,7 +3514,7 @@
     "jumanji-open-world": {
       "Sun City Cinema": {
         "Standard": "2027-01-03",
-        "VIP": "2027-01-02"
+        "VIP": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
