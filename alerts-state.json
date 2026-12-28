@@ -3078,7 +3078,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T20:20:22+00:00"
+    "lastRead": "2026-12-28T20:30:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3162,16 +3162,6 @@
   },
   "rns": {
     "listing": {
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3183,6 +3173,16 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3218,6 +3218,20 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3237,20 +3251,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3297,7 +3297,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T20:10:25+00:00"
+    "lastRead": "2026-12-28T20:30:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
