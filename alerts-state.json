@@ -1861,7 +1861,26 @@
         "elc:americana:2027-01-03:885:standard:avengers-doomsday": "2027-01-03",
         "elc:americana:2027-01-03:1095:standard:avengers-doomsday": "2027-01-03",
         "elc:americana:2027-01-03:1305:standard:avengers-doomsday": "2027-01-03",
-        "elc:americana:2027-01-03:1515:standard:avengers-doomsday": "2027-01-03"
+        "elc:americana:2027-01-03:1515:standard:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:600:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90-mx4d:2027-01-03:660:mx4d:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:720:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi-vip:2027-01-03:720:vip:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:780:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90-mx4d:2027-01-03:855:mx4d:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:900:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi-vip:2027-01-03:930:vip:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:960:standard:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:1080:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90-mx4d:2027-01-03:1080:mx4d:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:1140:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi-vip:2027-01-03:1140:vip:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:1260:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90-mx4d:2027-01-03:1260:mx4d:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:1320:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi-vip:2027-01-03:1350:vip:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:1440:standard:avengers-doomsday": "2027-01-03",
+        "elc:city-stars:2027-01-03:1500:standard:avengers-doomsday": "2027-01-03"
       },
       "sceneSeeded": [
         "cfc",
@@ -2883,7 +2902,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T01:40:20+00:00"
+    "lastRead": "2026-12-28T01:50:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2967,16 +2986,6 @@
   },
   "rns": {
     "listing": {
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -2988,6 +2997,16 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3037,27 +3056,6 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -3070,10 +3068,31 @@
           "madinaty"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -3096,7 +3115,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T01:30:23+00:00"
+    "lastRead": "2026-12-28T01:50:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3131,7 +3150,7 @@
         "VIP": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03",
@@ -3191,7 +3210,7 @@
         "Standard": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
@@ -3214,7 +3233,7 @@
         "Standard": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
@@ -3231,7 +3250,7 @@
         "Kids": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3251,7 +3270,7 @@
         "Standard": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
@@ -3285,7 +3304,7 @@
         "VIP": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03",
@@ -3328,11 +3347,11 @@
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-02",
-        "MX4D": "2027-01-02"
+        "MX4D": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-02",
-        "VIP": "2027-01-02"
+        "VIP": "2027-01-03"
       }
     },
     "the-hunger-games-sunrise-on-the-reaping": {
@@ -3376,7 +3395,7 @@
         "Standard": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "grin": {
@@ -3386,7 +3405,7 @@
     },
     "matloub-aaeleyan": {
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "the-cat-in-the-hat": {
@@ -3402,7 +3421,7 @@
         "Standard": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
@@ -3531,7 +3550,7 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "al-deif-rakam-11": {
@@ -3539,7 +3558,7 @@
         "Standard": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
@@ -3623,7 +3642,7 @@
         "Standard": "2027-01-02"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03"
