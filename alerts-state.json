@@ -1880,7 +1880,12 @@
         "elc:city-stars:2027-01-03:1320:standard:avengers-doomsday": "2027-01-03",
         "elc:galaxy-maadi-vip:2027-01-03:1350:vip:avengers-doomsday": "2027-01-03",
         "elc:city-stars:2027-01-03:1440:standard:avengers-doomsday": "2027-01-03",
-        "elc:city-stars:2027-01-03:1500:standard:avengers-doomsday": "2027-01-03"
+        "elc:city-stars:2027-01-03:1500:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi:2027-01-03:660:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi:2027-01-03:870:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi:2027-01-03:1080:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi:2027-01-03:1290:standard:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi:2027-01-03:1500:standard:avengers-doomsday": "2027-01-03"
       },
       "sceneSeeded": [
         "cfc",
@@ -2902,7 +2907,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T01:50:21+00:00"
+    "lastRead": "2026-12-28T02:00:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2986,6 +2991,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -2997,16 +3012,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3056,6 +3061,20 @@
           "zagazig"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -3068,30 +3087,16 @@
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -3115,7 +3120,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T01:50:21+00:00"
+    "lastRead": "2026-12-28T02:00:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3154,7 +3159,7 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-03",
-        "IMAX": "2027-01-02"
+        "IMAX": "2027-01-03"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3192,7 +3197,7 @@
         "Standard": "2027-01-02"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "hadoota-arabic": {
@@ -3219,7 +3224,7 @@
         "Standard": "2027-01-02"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "lela-bazit-khalis-arabic": {
@@ -3276,7 +3281,7 @@
         "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "matloub-3a2eleyain-arabic": {
@@ -3350,7 +3355,7 @@
         "MX4D": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-02",
+        "Standard": "2027-01-03",
         "VIP": "2027-01-03"
       }
     },
@@ -3439,7 +3444,7 @@
         "Standard": "2027-01-02"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-30"
@@ -3534,7 +3539,7 @@
         "Standard": "2027-01-02"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "City Centre Almaza": {
         "GOLD": "2026-12-30",
@@ -3651,7 +3656,7 @@
         "Standard": "2027-01-02"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
