@@ -2558,7 +2558,8 @@
     "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg",
     "artificial-preview-screening": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg",
     "jumanji-open-world-3d": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5",
-    "pendulum": "/assets/images/placeholder-poster.webp"
+    "pendulum": "/assets/images/placeholder-poster.webp",
+    "scorpion": "https://rnscinemas.com/image/6b30eb3aaedd9348d40f3a43"
   },
   "nowShowing": [
     {
@@ -3070,7 +3071,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T17:50:20+00:00"
+    "lastRead": "2026-12-28T18:00:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3190,6 +3191,13 @@
           "zagazig"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3211,27 +3219,6 @@
           "san-stefano"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3245,8 +3232,22 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3276,6 +3277,12 @@
           "dandy"
         ]
       },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "dandy"
+        ]
+      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3283,7 +3290,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T17:50:20+00:00"
+    "lastRead": "2026-12-28T18:00:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3331,7 +3338,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
@@ -3780,7 +3787,7 @@
     },
     "the-guest-no-11": {
       "Renaissance Dandy Mall": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3844,7 +3851,7 @@
     },
     "jumanji-open-world-3d": {
       "Renaissance Dandy Mall": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-06"
       },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
@@ -3862,7 +3869,11 @@
       "City Centre Almaza": {
         "Standard": "2026-12-30"
       }
+    },
+    "scorpion": {
+      "Renaissance Dandy Mall": {
+        "Standard": "2027-01-06"
+      }
     }
-  },
-  "sceneError": "2026-12-28T17:50:20+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
+  }
 }
