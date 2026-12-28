@@ -1953,7 +1953,17 @@
         "rns:banha:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06",
         "rns:zagazig:2027-01-06:1440:standard:avengers-doomsday": "2027-01-06",
         "rns:downtown:2027-01-06:1455:standard:avengers-doomsday": "2027-01-06",
-        "rns:semouha:2027-01-06:1485:standard:avengers-doomsday": "2027-01-06"
+        "rns:semouha:2027-01-06:1485:standard:avengers-doomsday": "2027-01-06",
+        "rns:rehab:2026-12-31:660:standard:avengers-doomsday": "2026-12-31",
+        "rns:rehab:2026-12-31:855:standard:avengers-doomsday": "2026-12-31",
+        "rns:rehab:2026-12-31:1050:standard:avengers-doomsday": "2026-12-31",
+        "rns:rehab:2026-12-31:1245:standard:avengers-doomsday": "2026-12-31",
+        "rns:rehab:2026-12-31:1440:standard:avengers-doomsday": "2026-12-31",
+        "rns:rehab:2027-01-01:660:standard:avengers-doomsday": "2027-01-01",
+        "rns:rehab:2027-01-01:855:standard:avengers-doomsday": "2027-01-01",
+        "rns:rehab:2027-01-01:1050:standard:avengers-doomsday": "2027-01-01",
+        "rns:rehab:2027-01-01:1245:standard:avengers-doomsday": "2027-01-01",
+        "rns:rehab:2027-01-01:1440:standard:avengers-doomsday": "2027-01-01"
       },
       "sceneSeeded": [
         "cfc",
@@ -2981,7 +2991,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T14:10:20+00:00"
+    "lastRead": "2026-12-28T14:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3101,10 +3111,11 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -3121,11 +3132,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -3133,14 +3143,6 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3156,20 +3158,28 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3194,7 +3204,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T14:00:22+00:00"
+    "lastRead": "2026-12-28T14:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3254,7 +3264,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Al Rehab": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance Zagazig": {
         "Standard": "2027-01-06"
@@ -3393,7 +3403,7 @@
         "VIP": "2026-12-30"
       },
       "Renaissance Al Rehab": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
@@ -3668,7 +3678,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Al Rehab": {
-        "Standard": "2026-12-29"
+        "Standard": "2027-01-01"
       },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
