@@ -1896,7 +1896,16 @@
         "elc:sun-city-vip:2027-01-03:780:vip:avengers-doomsday": "2027-01-03",
         "elc:sun-city-vip:2027-01-03:945:vip:avengers-doomsday": "2027-01-03",
         "elc:sun-city-vip:2027-01-03:1125:vip:avengers-doomsday": "2027-01-03",
-        "elc:sun-city-vip:2027-01-03:1305:vip:avengers-doomsday": "2027-01-03"
+        "elc:sun-city-vip:2027-01-03:1305:vip:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:630:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:660:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:825:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:885:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:1020:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:1095:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:1215:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:1305:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-03:1410:standard:avengers-doomsday": "2027-01-03"
       },
       "sceneSeeded": [
         "cfc",
@@ -2888,12 +2897,12 @@
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
       "point90|avengers-doomsday": true,
+      "point90|jumanji-open-world": true,
+      "point90|hadoota-arabic": true,
       "point90|the-cat-in-the-hat": true,
+      "point90|lela-bazit-khalis-arabic": true,
       "point90|hexed": true,
       "point90|the-angry-birds-movie-3-arabic": true,
-      "point90|jumanji-open-world": true,
-      "point90|lela-bazit-khalis-arabic": true,
-      "point90|hadoota-arabic": true,
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
       "point90-mx4d|avengers-doomsday": true,
@@ -2918,7 +2927,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T02:30:23+00:00"
+    "lastRead": "2026-12-28T02:40:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3046,19 +3055,6 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3072,16 +3068,21 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3099,10 +3100,18 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3131,7 +3140,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T02:24:10+00:00"
+    "lastRead": "2026-12-28T02:40:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3205,7 +3214,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-03"
@@ -3232,7 +3241,7 @@
         "Standard": "2027-01-03"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-03"
@@ -3255,7 +3264,7 @@
         "Standard": "2027-01-03"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "hexed": {
@@ -3272,7 +3281,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
@@ -3362,7 +3371,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02",
+        "Standard": "2027-01-03",
         "MX4D": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
@@ -3429,7 +3438,7 @@
         "Standard": "2026-12-29"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "king-hindi": {
@@ -3452,7 +3461,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-03"
@@ -3547,7 +3556,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-03"
@@ -3580,7 +3589,7 @@
         "Standard": "2027-01-03"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       }
     },
     "dept-q": {
@@ -3664,7 +3673,7 @@
         "Standard": "2027-01-03"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-02"
+        "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-03"
