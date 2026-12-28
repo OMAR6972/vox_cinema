@@ -2981,7 +2981,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T11:40:18+00:00"
+    "lastRead": "2026-12-28T11:50:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3122,14 +3122,6 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3141,6 +3133,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3194,7 +3194,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T11:40:18+00:00"
+    "lastRead": "2026-12-28T11:50:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
