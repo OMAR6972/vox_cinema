@@ -2775,17 +2775,17 @@
           "district5": "a-mouse-hunt-for-christmas"
         }
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "raws": {
-          "cfc": "focker-in-law"
-        }
-      },
       "wala-kan-ala-albal": {
         "title": "Wala Kan Ala Albal",
         "raws": {
           "cfc": "wala-kan-ala-albal",
           "district5": "wala-kan-ala-albal"
+        }
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "raws": {
+          "cfc": "focker-in-law"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3081,7 +3081,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T18:50:23+00:00"
+    "lastRead": "2026-12-28T19:00:32+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3201,6 +3201,19 @@
           "zagazig"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3",
         "branches": [
@@ -3209,8 +3222,8 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -3229,25 +3242,6 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3258,6 +3252,12 @@
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3300,7 +3300,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T18:50:23+00:00"
+    "lastRead": "2026-12-28T19:00:32+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
