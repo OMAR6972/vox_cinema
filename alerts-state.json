@@ -2355,16 +2355,10 @@
     "dates": [],
     "weekMovies": [],
     "newMovies": [],
-    "coming": [
-      {
-        "slug": "pendulum",
-        "title": "Pendulum",
-        "release": "31 December 2026"
-      }
-    ]
+    "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-27"
+    "lastSentDate": "2026-12-28"
   },
   "offset": 601724014,
   "failures": 0,
@@ -2691,13 +2685,6 @@
           "district5": "dune-part-three"
         }
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt For Christmas",
-        "raws": {
-          "cfc": "a-mouse-hunt-for-christmas",
-          "district5": "a-mouse-hunt-for-christmas"
-        }
-      },
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
@@ -2705,17 +2692,24 @@
           "district5": "matloub-aelyan"
         }
       },
-      "wala-kan-ala-albal": {
-        "title": "Wala Kan Ala Albal",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt For Christmas",
         "raws": {
-          "cfc": "wala-kan-ala-albal",
-          "district5": "wala-kan-ala-albal"
+          "cfc": "a-mouse-hunt-for-christmas",
+          "district5": "a-mouse-hunt-for-christmas"
         }
       },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
           "cfc": "focker-in-law"
+        }
+      },
+      "wala-kan-ala-albal": {
+        "title": "Wala Kan Ala Albal",
+        "raws": {
+          "cfc": "wala-kan-ala-albal",
+          "district5": "wala-kan-ala-albal"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3011,7 +3005,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T15:50:23+00:00"
+    "lastRead": "2026-12-28T16:00:31+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3095,6 +3089,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3106,16 +3110,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3152,12 +3146,6 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3169,6 +3157,12 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3224,7 +3218,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T15:50:23+00:00"
+    "lastRead": "2026-12-28T16:00:31+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
