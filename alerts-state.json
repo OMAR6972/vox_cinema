@@ -2981,7 +2981,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T11:20:17+00:00"
+    "lastRead": "2026-12-28T11:30:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3101,14 +3101,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3120,6 +3112,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3150,14 +3150,14 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3168,14 +3168,14 @@
           "madinaty"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -3194,7 +3194,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T11:20:17+00:00"
+    "lastRead": "2026-12-28T11:30:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
