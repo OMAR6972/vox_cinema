@@ -2946,7 +2946,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T06:10:19+00:00"
+    "lastRead": "2026-12-28T06:20:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3030,6 +3030,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3041,16 +3051,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3074,6 +3074,19 @@
           "san-stefano"
         ]
       },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3087,17 +3100,18 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3125,20 +3139,6 @@
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "hexed": {
         "title": "Hexed",
         "branches": [
@@ -3159,7 +3159,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T06:00:23+00:00"
+    "lastRead": "2026-12-28T06:20:16+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
