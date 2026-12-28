@@ -1987,7 +1987,32 @@
         "rns:rehab:2027-01-05:855:standard:avengers-doomsday": "2027-01-05",
         "rns:rehab:2027-01-05:1050:standard:avengers-doomsday": "2027-01-05",
         "rns:rehab:2027-01-05:1245:standard:avengers-doomsday": "2027-01-05",
-        "rns:rehab:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05"
+        "rns:rehab:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05",
+        "rns:dandy:2027-01-02:630:standard:avengers-doomsday": "2027-01-02",
+        "rns:dandy:2027-01-02:810:standard:avengers-doomsday": "2027-01-02",
+        "rns:dandy:2027-01-02:1020:standard:avengers-doomsday": "2027-01-02",
+        "rns:dandy:2027-01-02:1230:standard:avengers-doomsday": "2027-01-02",
+        "rns:dandy:2027-01-02:1440:standard:avengers-doomsday": "2027-01-02",
+        "rns:dandy:2027-01-03:630:standard:avengers-doomsday": "2027-01-03",
+        "rns:dandy:2027-01-03:810:standard:avengers-doomsday": "2027-01-03",
+        "rns:dandy:2027-01-03:1020:standard:avengers-doomsday": "2027-01-03",
+        "rns:dandy:2027-01-03:1230:standard:avengers-doomsday": "2027-01-03",
+        "rns:dandy:2027-01-03:1440:standard:avengers-doomsday": "2027-01-03",
+        "rns:dandy:2027-01-04:630:standard:avengers-doomsday": "2027-01-04",
+        "rns:dandy:2027-01-04:810:standard:avengers-doomsday": "2027-01-04",
+        "rns:dandy:2027-01-04:1020:standard:avengers-doomsday": "2027-01-04",
+        "rns:dandy:2027-01-04:1230:standard:avengers-doomsday": "2027-01-04",
+        "rns:dandy:2027-01-04:1440:standard:avengers-doomsday": "2027-01-04",
+        "rns:dandy:2027-01-05:630:standard:avengers-doomsday": "2027-01-05",
+        "rns:dandy:2027-01-05:810:standard:avengers-doomsday": "2027-01-05",
+        "rns:dandy:2027-01-05:1020:standard:avengers-doomsday": "2027-01-05",
+        "rns:dandy:2027-01-05:1230:standard:avengers-doomsday": "2027-01-05",
+        "rns:dandy:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05",
+        "rns:dandy:2027-01-06:630:standard:avengers-doomsday": "2027-01-06",
+        "rns:dandy:2027-01-06:810:standard:avengers-doomsday": "2027-01-06",
+        "rns:dandy:2027-01-06:1020:standard:avengers-doomsday": "2027-01-06",
+        "rns:dandy:2027-01-06:1230:standard:avengers-doomsday": "2027-01-06",
+        "rns:dandy:2027-01-06:1440:standard:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -3045,7 +3070,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T17:40:20+00:00"
+    "lastRead": "2026-12-28T17:50:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3165,21 +3190,6 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3193,12 +3203,33 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3212,12 +3243,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3258,7 +3283,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T17:35:18+00:00"
+    "lastRead": "2026-12-28T17:50:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3463,7 +3488,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "VIP": "2027-01-06",
@@ -3576,7 +3601,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-03"
@@ -3797,7 +3822,7 @@
         "Standard": "2027-01-03"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
@@ -3838,5 +3863,6 @@
         "Standard": "2026-12-30"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-28T17:50:20+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
