@@ -1021,6 +1021,25 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013818_1797924799162.jpg"
     },
     {
+      "slug": "pendulum",
+      "title": "Pendulum",
+      "status": "soon",
+      "poster": "/assets/images/placeholder-poster.webp",
+      "sources": [
+        "vox",
+        "rns"
+      ],
+      "rnsCinemas": [
+        "Renaissance San Stefano"
+      ],
+      "expByCinema": {
+        "Renaissance San Stefano": [
+          "Standard"
+        ]
+      },
+      "release": "31 December 2026"
+    },
+    {
       "slug": "artificial",
       "title": "Artificial",
       "status": "soon",
@@ -1277,24 +1296,6 @@
         ]
       },
       "remote": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5"
-    },
-    {
-      "slug": "pendulum",
-      "title": "Pendulum",
-      "status": "now",
-      "poster": "posters/pendulum.jpg",
-      "sources": [
-        "rns"
-      ],
-      "rnsCinemas": [
-        "Renaissance San Stefano"
-      ],
-      "expByCinema": {
-        "Renaissance San Stefano": [
-          "Standard"
-        ]
-      },
-      "remote": "https://rnscinemas.com/image/6b30cd164eaabf33eb0b3675"
     },
     {
       "slug": "the-guest-no-11",
