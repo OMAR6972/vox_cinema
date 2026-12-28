@@ -1910,7 +1910,15 @@
         "elc:point90:2027-01-03:1095:standard:avengers-doomsday": "2027-01-03",
         "elc:point90:2027-01-03:1215:standard:avengers-doomsday": "2027-01-03",
         "elc:point90:2027-01-03:1305:standard:avengers-doomsday": "2027-01-03",
-        "elc:point90:2027-01-03:1410:standard:avengers-doomsday": "2027-01-03"
+        "elc:point90:2027-01-03:1410:standard:avengers-doomsday": "2027-01-03",
+        "elc:americana:2026-12-28:645:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:675:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1065:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1080:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1275:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1290:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1485:standard:avengers-doomsday": "2026-12-28",
+        "elc:americana:2026-12-28:1500:standard:avengers-doomsday": "2026-12-28"
       },
       "sceneSeeded": [
         "cfc",
@@ -2893,17 +2901,17 @@
       "city-stars|hadoota-arabic": false,
       "city-stars|king-hindi": false,
       "city-stars|al-deif-rakam-11": false,
-      "americana|the-angry-birds-movie-3-arabic": true,
-      "americana|lela-bazit-khalis-arabic": true,
-      "americana|wala-kan-ala-el-bal-arabic": true,
-      "americana|jumanji-open-world": true,
-      "americana|hadoota-arabic": true,
-      "americana|a-mouse-hunt-for-christmas": false,
       "americana|avengers-doomsday": true,
-      "americana|ebenezer": true,
+      "americana|the-angry-birds-movie-3-arabic": true,
+      "americana|hadoota-arabic": true,
+      "americana|jumanji-open-world": true,
+      "americana|lela-bazit-khalis-arabic": true,
       "americana|king-hindi": true,
       "americana|al-deif-rakam-11": false,
       "americana|dune-part-three": true,
+      "americana|a-mouse-hunt-for-christmas": false,
+      "americana|wala-kan-ala-el-bal-arabic": true,
+      "americana|ebenezer": true,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
@@ -2938,7 +2946,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T04:50:19+00:00"
+    "lastRead": "2026-12-28T05:00:42+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3022,16 +3030,6 @@
   },
   "rns": {
     "listing": {
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3043,6 +3041,16 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3066,19 +3074,6 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3092,22 +3087,33 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3119,16 +3125,18 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -3151,7 +3159,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T04:50:19+00:00"
+    "lastRead": "2026-12-28T05:00:42+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
