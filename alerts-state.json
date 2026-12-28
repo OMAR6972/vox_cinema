@@ -2342,6 +2342,33 @@
       ],
       "filters": "[[\"City Centre Almaza\"], [], false]",
       "everHadSessions": true
+    },
+    "artificial-me": {
+      "booked": [],
+      "seen": {},
+      "sceneSeeded": [
+        "cfc",
+        "district5",
+        "elc-americana",
+        "elc-americana-imax",
+        "elc-americana-mx4d",
+        "elc-city-stars",
+        "elc-galaxy-maadi",
+        "elc-galaxy-maadi-vip",
+        "elc-point90",
+        "elc-point90-mx4d",
+        "elc-sun-city",
+        "elc-sun-city-vip",
+        "rns-banha",
+        "rns-dandy",
+        "rns-downtown",
+        "rns-madinaty",
+        "rns-rehab",
+        "rns-san-stefano",
+        "rns-semouha",
+        "rns-zagazig"
+      ],
+      "filters": "[[], [], false]"
     }
   },
   "links": {
@@ -2373,7 +2400,7 @@
   "summary": {
     "lastSentDate": "2026-12-28"
   },
-  "offset": 601724014,
+  "offset": 601724015,
   "failures": 0,
   "warned": false,
   "lastError": null,
@@ -3018,7 +3045,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T17:30:22+00:00"
+    "lastRead": "2026-12-28T17:35:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3102,16 +3129,6 @@
   },
   "rns": {
     "listing": {
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3123,6 +3140,16 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -3138,16 +3165,15 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
@@ -3167,23 +3193,12 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3197,6 +3212,18 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3231,7 +3258,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T17:20:31+00:00"
+    "lastRead": "2026-12-28T17:35:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {

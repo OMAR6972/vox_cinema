@@ -301,6 +301,23 @@
       "intro": true,
       "dateRanges": [],
       "timeRanges": []
+    },
+    {
+      "id": "artificial-me",
+      "slug": "artificial",
+      "title": "Artificial",
+      "recipients": [
+        "me"
+      ],
+      "cinemas": [],
+      "dates": [],
+      "weekdays": [],
+      "times": [],
+      "flex": 30,
+      "experiences": [],
+      "includeSoldOut": false,
+      "active": true,
+      "intro": true
     }
   ]
 }
