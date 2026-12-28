@@ -1918,7 +1918,42 @@
         "elc:americana:2026-12-28:1275:standard:avengers-doomsday": "2026-12-28",
         "elc:americana:2026-12-28:1290:standard:avengers-doomsday": "2026-12-28",
         "elc:americana:2026-12-28:1485:standard:avengers-doomsday": "2026-12-28",
-        "elc:americana:2026-12-28:1500:standard:avengers-doomsday": "2026-12-28"
+        "elc:americana:2026-12-28:1500:standard:avengers-doomsday": "2026-12-28",
+        "rns:downtown:2027-01-06:600:standard:avengers-doomsday": "2027-01-06",
+        "rns:semouha:2027-01-06:615:standard:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:615:vip:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:630:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:645:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:720:vip:avengers-doomsday": "2027-01-06",
+        "rns:zagazig:2027-01-06:720:standard:avengers-doomsday": "2027-01-06",
+        "rns:downtown:2027-01-06:765:standard:avengers-doomsday": "2027-01-06",
+        "rns:semouha:2027-01-06:780:standard:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:810:vip:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:840:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:900:vip:avengers-doomsday": "2027-01-06",
+        "rns:zagazig:2027-01-06:900:standard:avengers-doomsday": "2027-01-06",
+        "rns:downtown:2027-01-06:930:standard:avengers-doomsday": "2027-01-06",
+        "rns:semouha:2027-01-06:960:standard:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:975:vip:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:990:vip:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:1020:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:1080:vip:avengers-doomsday": "2027-01-06",
+        "rns:downtown:2027-01-06:1110:standard:avengers-doomsday": "2027-01-06",
+        "rns:semouha:2027-01-06:1140:standard:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:1170:vip:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:1200:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:1260:vip:avengers-doomsday": "2027-01-06",
+        "rns:zagazig:2027-01-06:1260:standard:avengers-doomsday": "2027-01-06",
+        "rns:downtown:2027-01-06:1290:standard:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:1305:vip:avengers-doomsday": "2027-01-06",
+        "rns:semouha:2027-01-06:1320:standard:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:1350:vip:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:1380:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06",
+        "rns:banha:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06",
+        "rns:zagazig:2027-01-06:1440:standard:avengers-doomsday": "2027-01-06",
+        "rns:downtown:2027-01-06:1455:standard:avengers-doomsday": "2027-01-06",
+        "rns:semouha:2027-01-06:1485:standard:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2946,7 +2981,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T06:50:23+00:00"
+    "lastRead": "2026-12-28T07:00:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3074,19 +3109,6 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3100,14 +3122,27 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3119,14 +3154,14 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3159,7 +3194,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T06:40:32+00:00"
+    "lastRead": "2026-12-28T07:00:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3204,25 +3239,25 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Semouha": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-30"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
@@ -3361,23 +3396,23 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2027-01-05",
+        "VIP": "2027-01-06",
         "Standard": "2027-01-05"
       },
       "Renaissance Semouha": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
-        "VIP": "2027-01-05"
+        "VIP": "2027-01-06"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
@@ -3471,7 +3506,7 @@
         "Standard": "2027-01-03"
       },
       "Renaissance San Stefano": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3554,13 +3589,13 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "VIP": "2027-01-05"
+        "VIP": "2027-01-06"
       },
       "Renaissance Semouha": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
-        "VIP": "2027-01-05"
+        "VIP": "2027-01-06"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2026-12-30"
@@ -3630,28 +3665,28 @@
     },
     "leila-bazet-khales": {
       "Renaissance Madinaty": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-29"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Dandy Mall": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Semouha": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "the-guest-no-11": {
@@ -3665,17 +3700,17 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Semouha": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
         "VIP": "2026-12-30",
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Zagazig": {
         "Standard": "2027-01-05"
@@ -3701,7 +3736,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance San Stefano": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Centre Almaza": {
         "Standard": "2026-12-30"
@@ -3723,7 +3758,7 @@
         "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "VIP": "2027-01-05"
@@ -3731,7 +3766,7 @@
     },
     "pendulum": {
       "Renaissance San Stefano": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     }
   }
