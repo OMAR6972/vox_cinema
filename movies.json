@@ -578,6 +578,21 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013904_1795158862960.jpg"
     },
     {
+      "slug": "mamsous-arabic",
+      "title": "Mamsous",
+      "status": "now",
+      "poster": "posters/mamsous-arabic.jpg",
+      "sources": [
+        "vox"
+      ],
+      "expByCinema": {
+        "City Centre Almaza": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013818_1797924799162.jpg"
+    },
+    {
       "slug": "matloub-3a2eleyain-arabic",
       "title": "Matloub 3a2eleyain",
       "status": "now",
@@ -1008,17 +1023,6 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013773_1792993069513.jpg"
-    },
-    {
-      "slug": "mamsous-arabic",
-      "title": "Mamsous",
-      "status": "soon",
-      "poster": "posters/mamsous-arabic.jpg",
-      "sources": [
-        "vox"
-      ],
-      "release": "30 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013818_1797924799162.jpg"
     },
     {
       "slug": "pendulum",

@@ -408,6 +408,10 @@
     "al-deif-11-arabic": {
       "firstSeen": "2026-12-23T17:50:20+00:00",
       "title": "Al Deif 11"
+    },
+    "mamsous-arabic": {
+      "firstSeen": "2026-12-28T16:10:26+00:00",
+      "title": "Mamsous"
     }
   },
   "comingSoon": [
@@ -2354,7 +2358,16 @@
   "roundup": {
     "dates": [],
     "weekMovies": [],
-    "newMovies": [],
+    "newMovies": [
+      {
+        "slug": "mamsous-arabic",
+        "title": "Mamsous",
+        "firstDate": "2026-12-30",
+        "experiences": [
+          "Standard"
+        ]
+      }
+    ],
     "coming": []
   },
   "summary": {
@@ -3005,7 +3018,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T16:00:31+00:00"
+    "lastRead": "2026-12-28T16:10:26+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3791,6 +3804,11 @@
     "pendulum": {
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
+      }
+    },
+    "mamsous-arabic": {
+      "City Centre Almaza": {
+        "Standard": "2026-12-30"
       }
     }
   }
