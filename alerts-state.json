@@ -2283,9 +2283,9 @@
     "lastSentDate": "2026-12-27"
   },
   "offset": 601724014,
-  "failures": 1,
+  "failures": 0,
   "warned": false,
-  "lastError": "2026-12-28T03:30:34+00:00 - failed to fetch https://egy.voxcinemas.com/showtimes after 3 attempts: HTTP 403",
+  "lastError": null,
   "trackingSince": "2026-10-29T02:23:15+00:00",
   "posters": {
     "bts-world-tour-arirang-in-s-o-paulo-delayed": "https://assets.voxcinemas.com/posters/P_HO00013745_1792240609627.jpg",
@@ -2927,7 +2927,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T03:20:38+00:00"
+    "lastRead": "2026-12-28T03:40:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3140,7 +3140,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T03:20:38+00:00"
+    "lastRead": "2026-12-28T03:40:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
