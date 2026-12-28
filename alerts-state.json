@@ -3078,7 +3078,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T20:50:19+00:00"
+    "lastRead": "2026-12-28T20:56:34+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3253,6 +3253,12 @@
           "san-stefano"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
         "branches": [
@@ -3261,12 +3267,6 @@
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3297,7 +3297,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T20:40:37+00:00"
+    "lastRead": "2026-12-28T20:56:34+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
