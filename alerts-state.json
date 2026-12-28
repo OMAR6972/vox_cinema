@@ -1963,7 +1963,27 @@
         "rns:rehab:2027-01-01:855:standard:avengers-doomsday": "2027-01-01",
         "rns:rehab:2027-01-01:1050:standard:avengers-doomsday": "2027-01-01",
         "rns:rehab:2027-01-01:1245:standard:avengers-doomsday": "2027-01-01",
-        "rns:rehab:2027-01-01:1440:standard:avengers-doomsday": "2027-01-01"
+        "rns:rehab:2027-01-01:1440:standard:avengers-doomsday": "2027-01-01",
+        "rns:rehab:2027-01-02:660:standard:avengers-doomsday": "2027-01-02",
+        "rns:rehab:2027-01-02:855:standard:avengers-doomsday": "2027-01-02",
+        "rns:rehab:2027-01-02:1050:standard:avengers-doomsday": "2027-01-02",
+        "rns:rehab:2027-01-02:1245:standard:avengers-doomsday": "2027-01-02",
+        "rns:rehab:2027-01-02:1440:standard:avengers-doomsday": "2027-01-02",
+        "rns:rehab:2027-01-03:660:standard:avengers-doomsday": "2027-01-03",
+        "rns:rehab:2027-01-03:855:standard:avengers-doomsday": "2027-01-03",
+        "rns:rehab:2027-01-03:1050:standard:avengers-doomsday": "2027-01-03",
+        "rns:rehab:2027-01-03:1245:standard:avengers-doomsday": "2027-01-03",
+        "rns:rehab:2027-01-03:1440:standard:avengers-doomsday": "2027-01-03",
+        "rns:rehab:2027-01-04:660:standard:avengers-doomsday": "2027-01-04",
+        "rns:rehab:2027-01-04:855:standard:avengers-doomsday": "2027-01-04",
+        "rns:rehab:2027-01-04:1050:standard:avengers-doomsday": "2027-01-04",
+        "rns:rehab:2027-01-04:1245:standard:avengers-doomsday": "2027-01-04",
+        "rns:rehab:2027-01-04:1440:standard:avengers-doomsday": "2027-01-04",
+        "rns:rehab:2027-01-05:660:standard:avengers-doomsday": "2027-01-05",
+        "rns:rehab:2027-01-05:855:standard:avengers-doomsday": "2027-01-05",
+        "rns:rehab:2027-01-05:1050:standard:avengers-doomsday": "2027-01-05",
+        "rns:rehab:2027-01-05:1245:standard:avengers-doomsday": "2027-01-05",
+        "rns:rehab:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -2991,7 +3011,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T14:20:19+00:00"
+    "lastRead": "2026-12-28T14:30:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3139,6 +3159,14 @@
           "san-stefano"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -3158,28 +3186,20 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3204,7 +3224,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T14:20:19+00:00"
+    "lastRead": "2026-12-28T14:30:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3264,7 +3284,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Al Rehab": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance Zagazig": {
         "Standard": "2027-01-06"
@@ -3403,7 +3423,7 @@
         "VIP": "2026-12-30"
       },
       "Renaissance Al Rehab": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
@@ -3678,7 +3698,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Al Rehab": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-05"
       },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
