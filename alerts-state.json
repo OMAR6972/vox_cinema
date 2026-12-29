@@ -2791,7 +2791,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T15:10:18+00:00"
+    "lastRead": "2026-12-29T15:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2875,6 +2875,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -2886,16 +2896,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
         ]
       },
       "leila-bazet-khales": {
@@ -2947,23 +2947,22 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
           "madinaty",
-          "rehab",
           "downtown",
           "dandy",
           "san-stefano",
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3004,7 +3003,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T15:10:18+00:00"
+    "lastRead": "2026-12-29T15:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
