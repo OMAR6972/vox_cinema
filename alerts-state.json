@@ -2719,7 +2719,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T05:50:16+00:00"
+    "lastRead": "2026-12-29T06:00:27+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2826,6 +2826,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "leila-bazet-khales": {
         "title": "حدوته",
         "branches": [
@@ -2837,14 +2845,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -2873,14 +2873,8 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -2892,8 +2886,20 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -2904,12 +2910,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "hexed": {
@@ -2938,7 +2938,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T05:40:22+00:00"
+    "lastRead": "2026-12-29T06:00:27+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3518,6 +3518,5 @@
         "Standard": "2027-01-06"
       }
     }
-  },
-  "sceneError": "2026-12-29T05:50:16+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
+  }
 }
