@@ -2892,7 +2892,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T16:20:19+00:00"
+    "lastRead": "2026-12-29T16:30:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3025,18 +3025,12 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3046,12 +3040,24 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3064,12 +3070,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "a-mouse-hunt-for-christmas": {
@@ -3104,7 +3104,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T16:20:19+00:00"
+    "lastRead": "2026-12-29T16:30:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
