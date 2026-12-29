@@ -2636,6 +2636,12 @@
           "point90"
         ]
       },
+      "mamsos": {
+        "title": "Mamsos",
+        "theaters": [
+          "americana"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "theaters": [
@@ -2685,6 +2691,7 @@
       "americana|king-hindi": true,
       "americana|al-deif-rakam-11": false,
       "americana|dune-part-three": true,
+      "americana|mamsos": false,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
@@ -2719,7 +2726,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T08:20:22+00:00"
+    "lastRead": "2026-12-29T08:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2852,14 +2859,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2873,10 +2872,11 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -2894,16 +2894,11 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
+          "madinaty",
+          "san-stefano"
         ]
       },
       "ebenezer": {
@@ -2912,8 +2907,20 @@
           "madinaty"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "hexed": {
         "title": "Hexed",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -2938,7 +2945,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T08:20:22+00:00"
+    "lastRead": "2026-12-29T08:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3516,6 +3523,11 @@
     "scorpion": {
       "Renaissance Dandy Mall": {
         "Standard": "2027-01-06"
+      }
+    },
+    "mamsos": {
+      "Americana Plaza Cinema": {
+        "Standard": "2027-01-04"
       }
     }
   }
