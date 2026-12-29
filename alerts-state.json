@@ -2123,7 +2123,18 @@
         "elc:point90:2027-01-05:885:standard:avengers-doomsday": "2027-01-05",
         "elc:point90:2027-01-05:1095:standard:avengers-doomsday": "2027-01-05",
         "elc:point90:2027-01-05:1305:standard:avengers-doomsday": "2027-01-05",
-        "elc:point90:2027-01-05:1350:standard:avengers-doomsday": "2027-01-05"
+        "elc:point90:2027-01-05:1350:standard:avengers-doomsday": "2027-01-05",
+        "elc:sun-city-vip:2027-01-05:585:vip:avengers-doomsday": "2027-01-05",
+        "elc:point90-mx4d:2027-01-05:660:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:sun-city-vip:2027-01-05:780:vip:avengers-doomsday": "2027-01-05",
+        "elc:point90-mx4d:2027-01-05:855:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:sun-city-vip:2027-01-05:945:vip:avengers-doomsday": "2027-01-05",
+        "elc:point90-mx4d:2027-01-05:1080:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:sun-city-vip:2027-01-05:1125:vip:avengers-doomsday": "2027-01-05",
+        "elc:galaxy-maadi-vip:2027-01-05:1140:vip:avengers-doomsday": "2027-01-05",
+        "elc:point90-mx4d:2027-01-05:1260:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:sun-city-vip:2027-01-05:1305:vip:avengers-doomsday": "2027-01-05",
+        "elc:galaxy-maadi-vip:2027-01-05:1320:vip:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3112,8 +3123,8 @@
       "sun-city|grin": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city-vip|avengers-doomsday": true,
-      "sun-city-vip|jumanji-open-world": true,
       "sun-city-vip|mamsos": true,
+      "sun-city-vip|jumanji-open-world": true,
       "city-stars|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
       "city-stars|hexed": false,
@@ -3162,8 +3173,8 @@
       "galaxy-maadi|dune-part-three": true,
       "galaxy-maadi|hadoota-arabic": true,
       "galaxy-maadi|pendulum": false,
-      "galaxy-maadi-vip|avengers-doomsday": true,
-      "galaxy-maadi-vip|mamsos": false
+      "galaxy-maadi-vip|mamsos": false,
+      "galaxy-maadi-vip|avengers-doomsday": true
     },
     "online": {
       "sun-city": true,
@@ -3177,7 +3188,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T23:30:19+00:00"
+    "lastRead": "2026-12-29T23:40:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3297,14 +3308,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3315,6 +3318,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3330,18 +3341,6 @@
           "zagazig"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -3349,8 +3348,8 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3363,8 +3362,20 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3403,7 +3414,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T23:20:20+00:00"
+    "lastRead": "2026-12-29T23:40:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3593,7 +3604,7 @@
       },
       "Sun City Cinema": {
         "Standard": "2027-01-05",
-        "VIP": "2027-01-04"
+        "VIP": "2027-01-05"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-04"
@@ -3640,11 +3651,11 @@
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05",
-        "MX4D": "2027-01-04"
+        "MX4D": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05",
-        "VIP": "2027-01-04"
+        "VIP": "2027-01-05"
       }
     },
     "the-hunger-games-sunrise-on-the-reaping": {
@@ -3782,7 +3793,7 @@
     "jumanji-open-world": {
       "Sun City Cinema": {
         "Standard": "2027-01-05",
-        "VIP": "2027-01-04"
+        "VIP": "2027-01-05"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
@@ -4002,7 +4013,7 @@
         "Standard": "2027-01-05"
       },
       "Sun City Cinema": {
-        "VIP": "2027-01-04",
+        "VIP": "2027-01-05",
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
@@ -4010,7 +4021,7 @@
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05",
-        "VIP": "2027-01-04"
+        "VIP": "2027-01-05"
       }
     },
     "monster-mia": {
