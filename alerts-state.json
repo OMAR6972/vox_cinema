@@ -3502,7 +3502,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T21:40:18+00:00"
+    "lastRead": "2026-12-29T21:50:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3622,8 +3622,22 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "مطلوب عائليا",
         "branches": [
           "madinaty",
           "rehab",
@@ -3635,14 +3649,6 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -3650,14 +3656,8 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3701,12 +3701,6 @@
           "san-stefano"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -3720,6 +3714,12 @@
           "dandy"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3728,7 +3728,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T21:30:20+00:00"
+    "lastRead": "2026-12-29T21:50:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4248,7 +4248,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Zagazig": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "the-angry-birds-movie-3-arabic": {
