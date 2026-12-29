@@ -1053,6 +1053,7 @@
         "Galaxy El Maadi Cinema"
       ],
       "rnsCinemas": [
+        "Renaissance Madinaty",
         "Renaissance San Stefano"
       ],
       "expByCinema": {
@@ -1066,6 +1067,9 @@
           "Standard"
         ],
         "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
           "Standard"
         ],
         "Renaissance San Stefano": [
@@ -1349,13 +1353,20 @@
       "status": "now",
       "poster": "posters/monster-mia.jpg",
       "sources": [
-        "elc"
+        "elc",
+        "rns"
       ],
       "elcCinemas": [
         "Americana Plaza Cinema"
       ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
+      ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
           "Standard"
         ]
       },
@@ -1493,7 +1504,8 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard"
+          "Standard",
+          "VIP"
         ],
         "Renaissance San Stefano": [
           "Standard"

@@ -3298,7 +3298,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T18:00:24+00:00"
+    "lastRead": "2026-12-29T18:10:33+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3418,6 +3418,13 @@
           "zagazig"
         ]
       },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3431,23 +3438,8 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3458,6 +3450,14 @@
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3490,6 +3490,19 @@
           "madinaty"
         ]
       },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3502,15 +3515,9 @@
         "branches": [
           "dandy"
         ]
-      },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "san-stefano"
-        ]
       }
     },
-    "lastRead": "2026-12-29T18:00:24+00:00"
+    "lastRead": "2026-12-29T18:10:33+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3773,7 +3780,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       }
     },
     "ebenezer": {
@@ -3784,7 +3791,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Scene CFC": {
         "Standard": "2026-12-29"
@@ -3830,7 +3837,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2027-01-06"
@@ -3904,7 +3911,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "VIP": "2026-12-30"
+        "VIP": "2027-01-01"
       },
       "Renaissance Downtown": {
         "Standard": "2026-12-30"
@@ -3981,7 +3988,8 @@
     },
     "leila-bazet-khales": {
       "Renaissance Madinaty": {
-        "Standard": "2027-01-06"
+        "Standard": "2027-01-06",
+        "VIP": "2027-01-01"
       },
       "Renaissance Al Rehab": {
         "Standard": "2027-01-05"
@@ -4095,6 +4103,9 @@
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2027-01-01"
       }
     },
     "mamsous-arabic": {
@@ -4137,6 +4148,9 @@
     "monster-mia": {
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2027-01-01"
       }
     }
   }
