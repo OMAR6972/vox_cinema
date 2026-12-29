@@ -306,6 +306,7 @@
           "Standard"
         ],
         "City Centre Almaza": [
+          "GOLD",
           "Standard"
         ],
         "City Stars Cinema": [
@@ -573,6 +574,8 @@
       ],
       "expByCinema": {
         "City Centre Almaza": [
+          "GOLD",
+          "IMAX",
           "Standard"
         ]
       },
@@ -603,11 +606,25 @@
       "poster": "posters/the-angry-birds-movie-3.jpg",
       "sources": [
         "vox",
-        "scene"
+        "scene",
+        "elc",
+        "rns"
       ],
       "sceneCinemas": [
         "Scene CFC",
         "Scene District 5"
+      ],
+      "elcCinemas": [
+        "Sun City Cinema",
+        "City Stars Cinema",
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Dandy Mall",
+        "Renaissance San Stefano"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -651,24 +668,10 @@
       "poster": "posters/the-angry-birds-movie-3-arabic.jpeg",
       "sources": [
         "vox",
-        "scene",
-        "elc",
-        "rns"
+        "scene"
       ],
       "sceneCinemas": [
         "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema",
-        "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance Dandy Mall",
-        "Renaissance San Stefano"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
