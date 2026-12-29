@@ -2391,7 +2391,8 @@
       "mamsous-arabic": {
         "title": "Mamsous",
         "raws": {
-          "cfc": "mamsous-arabic"
+          "cfc": "mamsous-arabic",
+          "district5": "mamsous-arabic"
         }
       },
       "avengers-doomsday": {
@@ -2791,7 +2792,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T15:30:26+00:00"
+    "lastRead": "2026-12-29T15:40:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
