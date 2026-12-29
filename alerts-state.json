@@ -417,6 +417,11 @@
     "mamsous-arabic": {
       "firstSeen": "2026-12-28T16:10:26+00:00",
       "title": "Mamsous"
+    },
+    "monster-mia": {
+      "firstSeen": "2026-12-29T20:40:19+00:00",
+      "title": "Monster Mia",
+      "source": "scene"
     }
   },
   "comingSoon": [
@@ -2209,7 +2214,70 @@
         "rns:madinaty:2027-01-06:1410:vip:avengers-doomsday": "2027-01-06",
         "rns:madinaty:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06",
         "rns:san-stefano:2026-12-29:1320:standard:avengers-doomsday": "2026-12-29",
-        "rns:san-stefano:2026-12-29:1410:standard:avengers-doomsday": "2026-12-29"
+        "rns:san-stefano:2026-12-29:1410:standard:avengers-doomsday": "2026-12-29",
+        "scene:cfc:2026-12-31:630:screenx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:720:standard:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:780:4dx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:825:screenx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:900:standard:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:960:4dx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:1035:screenx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:1080:standard:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:1230:screenx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:1260:standard:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:1290:4dx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2027-01-01:630:screenx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:720:standard:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:780:4dx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:825:screenx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:900:standard:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:960:4dx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:1035:screenx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:1080:standard:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:1230:screenx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:1260:standard:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:1290:4dx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:1440:screenx:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-01:1440:standard:avengers-doomsday": "2027-01-01",
+        "scene:cfc:2027-01-02:630:screenx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:720:standard:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:780:4dx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:825:screenx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:900:standard:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:960:4dx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:1035:screenx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:1080:standard:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:1230:screenx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:1260:standard:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:1290:4dx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:1440:screenx:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-02:1440:standard:avengers-doomsday": "2027-01-02",
+        "scene:cfc:2027-01-03:630:screenx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:720:standard:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:780:4dx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:825:screenx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:900:standard:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:960:4dx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:1035:screenx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:1080:standard:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:1230:screenx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:1260:standard:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:1290:4dx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:1440:screenx:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-03:1440:standard:avengers-doomsday": "2027-01-03",
+        "scene:cfc:2027-01-04:630:screenx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:720:standard:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:780:4dx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:825:screenx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:900:standard:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:960:4dx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:1035:screenx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:1080:standard:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:1230:screenx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:1260:standard:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:1290:4dx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:1440:screenx:avengers-doomsday": "2027-01-04",
+        "scene:cfc:2027-01-04:1440:standard:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2649,7 +2717,15 @@
         "title": "The Angry Birds Movie 3"
       }
     ],
-    "newMovies": [],
+    "newMovies": [
+      {
+        "slug": "monster-mia",
+        "title": "Monster Mia",
+        "firstDate": null,
+        "experiences": [],
+        "source": "Scene CFC"
+      }
+    ],
     "coming": []
   },
   "summary": {
@@ -2933,6 +3009,7 @@
       "mamsous-arabic",
       "maserati-the-brothers",
       "matloub-aelyan",
+      "monster-mia",
       "naseeb-arabic",
       "other-mommy",
       "paper-tiger",
@@ -2955,13 +3032,6 @@
       "you-can-see-everything"
     ],
     "listing": {
-      "mamsous-arabic": {
-        "title": "Mamsous",
-        "raws": {
-          "cfc": "mamsous-arabic",
-          "district5": "mamsous-arabic"
-        }
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "raws": {
@@ -2976,11 +3046,11 @@
           "district5": "jumanji-open-world"
         }
       },
-      "hadoota-arabic": {
-        "title": "Hadoota",
+      "mamsous-arabic": {
+        "title": "Mamsous",
         "raws": {
-          "cfc": "hadoota-arabic",
-          "district5": "hadoota-arabic"
+          "cfc": "mamsous-arabic",
+          "district5": "mamsous-arabic"
         }
       },
       "dune-part-three": {
@@ -2997,12 +3067,6 @@
           "district5": "matloub-aelyan"
         }
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt For Christmas",
-        "raws": {
-          "cfc": "a-mouse-hunt-for-christmas"
-        }
-      },
       "wala-kan-ala-albal": {
         "title": "Wala Kan Ala Albal",
         "raws": {
@@ -3017,16 +3081,17 @@
           "district5": "the-hunger-games-sunrise-on-the-reaping"
         }
       },
-      "ebenezer": {
-        "title": "Ebenezer",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt For Christmas",
         "raws": {
-          "cfc": "ebenezer"
+          "cfc": "a-mouse-hunt-for-christmas"
         }
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
+      "pendulum": {
+        "title": "Pendulum",
         "raws": {
-          "cfc": "focker-in-law"
+          "cfc": "pendulum",
+          "district5": "pendulum"
         }
       },
       "the-cat-in-the-hat-arabic": {
@@ -3035,18 +3100,11 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
-      "hexed": {
-        "title": "Hexed",
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "raws": {
-          "cfc": "hexed",
-          "district5": "hexed"
-        }
-      },
-      "guest-no-11": {
-        "title": "Guest 11",
-        "raws": {
-          "cfc": "guest-no-11",
-          "district5": "guest-no-11"
+          "cfc": "hadoota-arabic",
+          "district5": "hadoota-arabic"
         }
       },
       "the-angry-birds-movie-3": {
@@ -3062,10 +3120,28 @@
           "cfc": "king-hindi"
         }
       },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "raws": {
+          "cfc": "focker-in-law"
+        }
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "raws": {
+          "cfc": "monster-mia"
+        }
+      },
       "the-angry-birds-movie-3-arabic": {
         "title": "The Angry Birds Movie 3 (Arabic)",
         "raws": {
           "cfc": "the-angry-birds-movie-3-arabic"
+        }
+      },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "raws": {
+          "cfc": "ebenezer"
         }
       },
       "bury-the-devil": {
@@ -3074,10 +3150,18 @@
           "cfc": "bury-the-devil"
         }
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "hexed": {
+        "title": "Hexed",
         "raws": {
-          "district5": "pendulum"
+          "cfc": "hexed",
+          "district5": "hexed"
+        }
+      },
+      "guest-no-11": {
+        "title": "Guest 11",
+        "raws": {
+          "cfc": "guest-no-11",
+          "district5": "guest-no-11"
         }
       }
     }
@@ -3365,7 +3449,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T20:30:22+00:00"
+    "lastRead": "2026-12-29T20:40:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3658,7 +3742,7 @@
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-04"
       },
       "Scene District 5": {
         "IMAX with Laser": "2027-01-04",
@@ -3818,9 +3902,9 @@
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
-        "Standard": "2026-12-30",
-        "ScreenX": "2026-12-30",
-        "4DX": "2026-12-30"
+        "Standard": "2027-01-04",
+        "ScreenX": "2027-01-04",
+        "4DX": "2027-01-04"
       },
       "Scene District 5": {
         "Standard & Deluxe": "2027-01-04",
@@ -4003,9 +4087,9 @@
         "Standard": "2026-12-30"
       },
       "Scene CFC": {
-        "Standard": "2026-12-30",
+        "Standard": "2027-01-04",
         "Premiere": "2026-12-30",
-        "4DX": "2026-12-30"
+        "4DX": "2027-01-04"
       },
       "Scene District 5": {
         "Standard & Deluxe": "2027-01-04",
