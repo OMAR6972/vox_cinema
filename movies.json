@@ -838,10 +838,14 @@
       "poster": "posters/the-cat-in-the-hat.jpg",
       "sources": [
         "vox",
-        "elc"
+        "elc",
+        "rns"
       ],
       "elcCinemas": [
         "Premiere Point 90 Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
       ],
       "expByCinema": {
         "Premiere Point 90 Cinema": [
@@ -1386,6 +1390,7 @@
         "Americana Plaza Cinema"
       ],
       "rnsCinemas": [
+        "Renaissance Madinaty",
         "Renaissance Dandy Mall"
       ],
       "expByCinema": {
@@ -1396,6 +1401,9 @@
           "Standard"
         ],
         "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
           "Standard"
         ]
       },

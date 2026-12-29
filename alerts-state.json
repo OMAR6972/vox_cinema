@@ -2142,7 +2142,77 @@
         "rns:madinaty:2027-01-01:825:standard:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:1020:standard:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:1215:standard:avengers-doomsday": "2027-01-01",
-        "rns:madinaty:2027-01-01:1410:standard:avengers-doomsday": "2027-01-01"
+        "rns:madinaty:2027-01-01:1410:standard:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2026-12-31:630:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:660:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:825:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:855:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1020:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1050:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1215:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1245:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1410:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1440:vip:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2027-01-01:630:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:660:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:825:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:855:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1020:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1050:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1215:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1245:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1410:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1440:vip:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-02:630:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:660:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:825:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:855:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:1020:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:1050:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:1215:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:1245:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:1410:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-02:1440:vip:avengers-doomsday": "2027-01-02",
+        "rns:madinaty:2027-01-03:630:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:660:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:825:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:855:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:1020:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:1050:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:1215:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:1245:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:1410:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-03:1440:vip:avengers-doomsday": "2027-01-03",
+        "rns:madinaty:2027-01-04:630:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:660:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:825:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:855:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:1020:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:1050:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:1215:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:1245:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:1410:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-04:1440:vip:avengers-doomsday": "2027-01-04",
+        "rns:madinaty:2027-01-05:630:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:660:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:825:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:855:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:1020:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:1050:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:1215:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:1245:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:1410:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-05:1440:vip:avengers-doomsday": "2027-01-05",
+        "rns:madinaty:2027-01-06:630:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:660:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:825:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:855:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:1020:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:1050:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:1215:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:1245:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:1410:vip:avengers-doomsday": "2027-01-06",
+        "rns:madinaty:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -3298,7 +3368,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T18:20:20+00:00"
+    "lastRead": "2026-12-29T18:40:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3418,10 +3488,11 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -3438,8 +3509,15 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3450,14 +3528,6 @@
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3497,6 +3567,19 @@
           "san-stefano"
         ]
       },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "monster-mia": {
         "title": "Monster Mia",
         "branches": [
@@ -3509,15 +3592,9 @@
           "downtown",
           "dandy"
         ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "dandy"
-        ]
       }
     },
-    "lastRead": "2026-12-29T18:10:33+00:00"
+    "lastRead": "2026-12-29T18:40:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3559,7 +3636,7 @@
         "IMAX": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-06"
       },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
@@ -3717,7 +3794,7 @@
         "MX4D": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "VIP": "2026-12-30",
+        "VIP": "2027-01-06",
         "Standard": "2027-01-01"
       },
       "Renaissance Al Rehab": {
@@ -3780,7 +3857,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-06"
       }
     },
     "ebenezer": {
@@ -3791,7 +3868,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-06"
       },
       "Scene CFC": {
         "Standard": "2026-12-29"
@@ -3817,7 +3894,7 @@
     },
     "the-cat-in-the-hat": {
       "Renaissance Madinaty": {
-        "Standard": "2026-12-29"
+        "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-04"
@@ -3837,7 +3914,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-06"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2027-01-06"
@@ -3911,7 +3988,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "VIP": "2027-01-01"
+        "VIP": "2027-01-06"
       },
       "Renaissance Downtown": {
         "Standard": "2026-12-30"
@@ -4018,7 +4095,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-06"
       },
       "Renaissance Al Rehab": {
         "Standard": "2026-12-30"
@@ -4105,7 +4182,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-06"
       }
     },
     "mamsous-arabic": {
@@ -4124,6 +4201,9 @@
       },
       "City Stars Cinema": {
         "Standard": "2027-01-04"
+      },
+      "Renaissance Madinaty": {
+        "Standard": "2027-01-06"
       }
     },
     "mamsos": {
@@ -4150,7 +4230,7 @@
         "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2027-01-01"
+        "Standard": "2027-01-06"
       }
     }
   }
