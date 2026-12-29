@@ -1785,7 +1785,22 @@
         "rns:san-stefano:2026-12-31:1560:vip:avengers-doomsday": "2026-12-31",
         "rns:san-stefano:2027-01-01:630:vip:avengers-doomsday": "2027-01-01",
         "rns:san-stefano:2027-01-01:1200:vip:avengers-doomsday": "2027-01-01",
-        "rns:san-stefano:2027-01-01:1380:vip:avengers-doomsday": "2027-01-01"
+        "rns:san-stefano:2027-01-01:1380:vip:avengers-doomsday": "2027-01-01",
+        "rns:san-stefano:2027-01-02:630:vip:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1200:vip:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-02:1365:vip:avengers-doomsday": "2027-01-02",
+        "rns:san-stefano:2027-01-03:630:vip:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1200:vip:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-03:1365:vip:avengers-doomsday": "2027-01-03",
+        "rns:san-stefano:2027-01-04:630:vip:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1200:vip:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-04:1365:vip:avengers-doomsday": "2027-01-04",
+        "rns:san-stefano:2027-01-05:630:vip:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1200:vip:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-05:1365:vip:avengers-doomsday": "2027-01-05",
+        "rns:san-stefano:2027-01-06:630:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:1200:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2027-01-06:1365:vip:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2081,20 +2096,11 @@
   "roundup": {
     "dates": [],
     "weekMovies": [],
-    "newMovies": [
-      {
-        "slug": "mamsous-arabic",
-        "title": "Mamsous",
-        "firstDate": "2026-12-30",
-        "experiences": [
-          "Standard"
-        ]
-      }
-    ],
+    "newMovies": [],
     "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-28"
+    "lastSentDate": "2026-12-29"
   },
   "offset": 601724015,
   "failures": 0,
@@ -2457,6 +2463,12 @@
           "district5": "wala-kan-ala-albal"
         }
       },
+      "ebenezer": {
+        "title": "Ebenezer",
+        "raws": {
+          "cfc": "ebenezer"
+        }
+      },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
@@ -2467,12 +2479,6 @@
         "title": "The Cat In The Hat - Arabic (dubbed)",
         "raws": {
           "cfc": "the-cat-in-the-hat-arabic"
-        }
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "raws": {
-          "cfc": "ebenezer"
         }
       },
       "hexed": {
@@ -2799,7 +2805,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T15:50:19+00:00"
+    "lastRead": "2026-12-29T16:00:43+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2919,6 +2925,14 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2932,12 +2946,10 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2953,12 +2965,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3011,7 +3017,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T15:50:19+00:00"
+    "lastRead": "2026-12-29T16:00:43+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3426,7 +3432,7 @@
         "4DX": "2026-12-30"
       },
       "Scene District 5": {
-        "Standard & Deluxe": "2026-12-30",
+        "Standard & Deluxe": "2027-01-04",
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
