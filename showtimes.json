@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T02:26:26+00:00",
+  "updated": "2026-12-29T10:04:45+00:00",
   "movies": [
     {
       "slug": "a-mouse-hunt-for-christmas",
@@ -251,7 +251,7 @@
       "title": "Artificial",
       "status": "soon",
       "release": "07 January 2027",
-      "poster": ""
+      "poster": "posters/artificial.png"
     },
     {
       "slug": "children-of-blood-and-bone",
@@ -350,6 +350,13 @@
       "status": "now",
       "release": null,
       "poster": "posters/grin.jpg"
+    },
+    {
+      "slug": "mamsos",
+      "title": "Mamsos",
+      "status": "now",
+      "release": null,
+      "poster": ""
     },
     {
       "slug": "matloub-aaeleyan",
@@ -3504,22 +3511,6 @@
       "c": "Renaissance Al Rehab",
       "h": "rns",
       "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281a04312f0000ca0111fe",
-      "p": [
-        90,
-        120,
-        145,
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance Al Rehab",
-      "h": "rns",
-      "e": "Standard",
       "t": 855,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281a04312f0000ca011200",
@@ -3571,22 +3562,6 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281a04312f0000ca0111ff",
-      "p": [
-        90,
-        120,
-        145,
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-29",
-      "c": "Renaissance Al Rehab",
-      "h": "rns",
-      "e": "Standard",
-      "t": 720,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281a5d312f0000ca01122f",
       "p": [
         90,
         120,
@@ -3664,22 +3639,6 @@
       "c": "Renaissance Al Rehab",
       "h": "rns",
       "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281a46312f0000ca011220",
-      "p": [
-        90,
-        120,
-        145,
-        160
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-29",
-      "c": "Renaissance Al Rehab",
-      "h": "rns",
-      "e": "Standard",
       "t": 1035,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281a46312f0000ca011221",
@@ -3688,20 +3647,6 @@
         120,
         145,
         160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282ce425310000ae00863f",
-      "p": [
-        90,
-        175
       ]
     },
     {
@@ -3822,20 +3767,6 @@
       "c": "Renaissance Banha",
       "h": "rns",
       "e": "Standard",
-      "t": 615,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282bfa25310000ae008605",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-29",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
       "t": 930,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b282bfa25310000ae008606",
@@ -3856,20 +3787,6 @@
       "p": [
         90,
         120
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282ac225310000ae0085bc",
-      "p": [
-        90,
-        175
       ]
     },
     {
@@ -3940,48 +3857,6 @@
       "p": [
         90,
         175
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282e1e25310000ae0086d5",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282da325310000ae0086a2",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282d0a25310000ae008659",
-      "p": [
-        90,
-        120
       ]
     },
     {
@@ -4228,20 +4103,6 @@
       "c": "Renaissance Banha",
       "h": "rns",
       "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282b5025310000ae0085d3",
-      "p": [
-        90,
-        175
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-29",
-      "c": "Renaissance Banha",
-      "h": "rns",
-      "e": "VIP",
       "t": 780,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b282c4125310000ae008615",
@@ -4276,19 +4137,6 @@
       "p": [
         90,
         175
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ada6779330000ad0052cc",
-      "p": [
-        80
       ]
     },
     {
@@ -4388,19 +4236,6 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0f679330000ad0053cb",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
       "t": 810,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae0f679330000ad0053cd",
@@ -4430,19 +4265,6 @@
       "t": 1410,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae0f679330000ad0053ce",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "jumanji-open-world-3d",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2c2b0f79330000ad005a52",
       "p": [
         80
       ]
@@ -4518,19 +4340,6 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae13b79330000ad0053e9",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
       "t": 1140,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae09579330000ad005383",
@@ -4557,22 +4366,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
+      "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005430",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005352",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
       "p": [
         80
       ]
@@ -4596,9 +4392,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 780,
+      "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005353",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
       "p": [
         80
       ]
@@ -4622,9 +4418,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 960,
+      "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005354",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
       "p": [
         80
       ]
@@ -4648,9 +4444,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1140,
+      "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005355",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
       "p": [
         80
       ]
@@ -4674,9 +4470,9 @@
       "c": "Renaissance Dandy Mall",
       "h": "rns",
       "e": "Standard",
-      "t": 1290,
+      "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005357",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
       "p": [
         80
       ]
@@ -4690,32 +4486,6 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005434",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 1440,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005356",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3-arabic",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae08379330000ad005372",
       "p": [
         80
       ]
@@ -4755,19 +4525,6 @@
       "t": 1230,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae11f79330000ad0053dc",
-      "p": [
-        80
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-29",
-      "c": "Renaissance Dandy Mall",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0b579330000ad0053a8",
       "p": [
         80
       ]
@@ -4835,20 +4592,6 @@
       "u": "https://rnscinemas.com/en/booking/6b2ae0b579330000ad0053ac",
       "p": [
         80
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282863ef780000ee006e7b",
-      "p": [
-        90,
-        120
       ]
     },
     {
@@ -4941,20 +4684,6 @@
       "c": "Renaissance Downtown",
       "h": "rns",
       "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282954ef780000ee006f1d",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-29",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
       "t": 765,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b282954ef780000ee006f20",
@@ -4997,20 +4726,6 @@
       "c": "Renaissance Downtown",
       "h": "rns",
       "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b282901ef780000ee006ed8",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
       "t": 870,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b282901ef780000ee006eda",
@@ -5042,34 +4757,6 @@
       "t": 1455,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b282901ef780000ee006ed9",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28298bef780000ee006f57",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Downtown",
-      "h": "rns",
-      "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2828c1ef780000ee006ea8",
       "p": [
         90,
         120
@@ -5277,22 +4964,6 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae03d1155000093004980",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
       "t": 780,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae03d1155000093004981",
@@ -5312,38 +4983,6 @@
       "t": 930,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae03d1155000093004982",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae1c11155000093004a7c",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 660,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae1171155000093004a24",
       "p": [
         150,
         180,
@@ -5581,22 +5220,6 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 720,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae1801155000093004a4f",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
       "t": 915,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae1811155000093004a51",
@@ -5661,22 +5284,6 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0a311550000930049b6",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "ebenezer",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
       "t": 960,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae0a311550000930049b7",
@@ -5709,57 +5316,9 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae21b1155000093004a95",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
       "t": 810,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae21b1155000093004a96",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b20689c934f00009f00b1ae",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "VIP",
-      "t": 660,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29826f1155000093003405",
       "p": [
         150,
         180,
@@ -5968,54 +5527,6 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ae2301155000093004aab",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adfe41155000093004932",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0101155000093004960",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae0de11550000930049e7",
       "p": [
         150,
         180,
@@ -6269,22 +5780,6 @@
       "c": "Renaissance Madinaty",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2adf9b11550000930048f1",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "the-cat-in-the-hat",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
       "t": 780,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2adf9b11550000930048f2",
@@ -6304,22 +5799,6 @@
       "t": 960,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2adf9b11550000930048f3",
-      "p": [
-        150,
-        180,
-        220,
-        275
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-29",
-      "c": "Renaissance Madinaty",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b22d76a434200007b0091ae",
       "p": [
         150,
         180,
@@ -6452,51 +5931,6 @@
         150,
         180,
         220,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29489d834b00002901905c",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 645,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294a17834b0000290190d8",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
-      "t": 675,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294912834b00002901908a",
-      "p": [
-        165,
-        180,
         275
       ]
     },
@@ -6712,21 +6146,6 @@
       "c": "Renaissance San Stefano",
       "h": "rns",
       "e": "VIP",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b20343b834b00002900ada9",
-      "p": [
-        165,
-        180,
-        275
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "VIP",
       "t": 780,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b20343b834b00002900adaa",
@@ -6878,34 +6297,6 @@
       "t": 1335,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2ed799834b000029021592",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b294c12834b00002901915f",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2955b7834b0000290193dd",
       "p": [
         165,
         180
@@ -7085,20 +6476,6 @@
       "c": "Renaissance San Stefano",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2033ed834b00002900ad80",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3-arabic",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
       "t": 780,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2033ed834b00002900ad81",
@@ -7116,20 +6493,6 @@
       "t": 930,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2033ed834b00002900ad82",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b300fda834b000029022db6",
       "p": [
         165,
         180
@@ -7169,20 +6532,6 @@
       "c": "Renaissance San Stefano",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2954ae834b00002901937d",
-      "p": [
-        165,
-        180
-      ]
-    },
-    {
-      "m": "the-hunger-games-sunrise-on-the-reaping",
-      "d": "2026-12-29",
-      "c": "Renaissance San Stefano",
-      "h": "rns",
-      "e": "Standard",
       "t": 960,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b2954ae834b00002901937e",
@@ -7203,19 +6552,6 @@
       "p": [
         165,
         180
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 615,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281f8b99290000db00a564",
-      "p": [
-        110
       ]
     },
     {
@@ -7279,19 +6615,6 @@
       "t": 1485,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281f8c99290000db00a565",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-29",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 615,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28208699290000db00a5ff",
       "p": [
         110
       ]
@@ -7367,19 +6690,6 @@
       "c": "Renaissance Semouha",
       "h": "rns",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b281fc599290000db00a583",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
       "t": 930,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281fc599290000db00a584",
@@ -7409,32 +6719,6 @@
       "t": 1470,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b281fc599290000db00a586",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5cb",
-      "p": [
-        110
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Semouha",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820be99290000db00a632",
       "p": [
         110
       ]
@@ -7577,7 +6861,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5cd",
+      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a634",
       "p": [
         110
       ]
@@ -7590,7 +6874,7 @@
       "e": "Standard",
       "t": 1470,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2820bf99290000db00a634",
+      "u": "https://rnscinemas.com/en/booking/6b28203299290000db00a5cd",
       "p": [
         110
       ]
@@ -7699,48 +6983,6 @@
       "t": 1140,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b29c3b7ec3e000074007f68",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c251ec3e000074007efd",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c2ccec3e000074007f2d",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "leila-bazet-khales",
-      "d": "2026-12-29",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c182ec3e000074007ebd",
       "p": [
         90,
         120
@@ -7937,20 +7179,6 @@
       "t": 1440,
       "a": 1,
       "u": "https://rnscinemas.com/en/booking/6b29c2ccec3e000074007f2f",
-      "p": [
-        90,
-        120
-      ]
-    },
-    {
-      "m": "the-guest-no-11",
-      "d": "2026-12-29",
-      "c": "Renaissance Zagazig",
-      "h": "rns",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b29c330ec3e000074007f43",
       "p": [
         90,
         120
@@ -9527,34 +8755,6 @@
       "u": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html?day=2026-12-29&time=12%3A30+AM&format=Standard&hall=Screen+6&event=6b2b12af6b389ff387172eb0",
       "p": [
         200
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-29",
-      "c": "Scene District 5",
-      "h": "scene",
-      "e": "Standard & Deluxe",
-      "t": 1170,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/a-mouse-hunt-for-christmas.html?day=2026-12-29&time=7%3A30+PM&format=Standard+%26+Deluxe&hall=Screen+4&event=6b2c35541b4bbcc73811eb48",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-29",
-      "c": "Scene District 5",
-      "h": "scene",
-      "e": "Standard & Deluxe",
-      "t": 1320,
-      "a": 1,
-      "u": "https://scenecinemas.com/english/d5/movie-details/a-mouse-hunt-for-christmas.html?day=2026-12-29&time=10%3A00+PM&format=Standard+%26+Deluxe&hall=Screen+4&event=6b2c35541b4bbcc73811eb46",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -11583,51 +10783,6 @@
       "c": "VOX City Centre Alexandria",
       "h": "vox",
       "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-171910",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 615,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-171883",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172054",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
       "t": 870,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0032-171855",
@@ -11733,20 +10888,6 @@
       "c": "VOX City Centre Alexandria",
       "h": "vox",
       "e": "MAX",
-      "t": 690,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-171827",
-      "p": [
-        180,
-        210
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "MAX",
       "t": 900,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0032-171828",
@@ -11802,21 +10943,6 @@
       "t": 825,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0032-170416"
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 675,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-171943",
-      "p": [
-        150,
-        160,
-        190
-      ]
     },
     {
       "m": "dune-part-three",
@@ -11914,21 +11040,6 @@
       "c": "VOX City Centre Alexandria",
       "h": "vox",
       "e": "Standard",
-      "t": 645,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-172013",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
       "t": 840,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0032-172014",
@@ -11977,21 +11088,6 @@
       "t": 1380,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0032-172017",
-      "p": [
-        150,
-        160,
-        190
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Alexandria",
-      "h": "vox",
-      "e": "Standard",
-      "t": 615,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0032-171978",
       "p": [
         150,
         160,
@@ -12054,19 +11150,6 @@
       "p": [
         200,
         230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 690,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282132",
-      "p": [
-        350
       ]
     },
     {
@@ -12158,20 +11241,6 @@
       "u": "https://egy.voxcinemas.com/booking/0047-282163",
       "p": [
         350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282200",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -12334,7 +11403,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 1095,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281834",
       "p": [
         280
@@ -12351,20 +11420,6 @@
       "u": "https://egy.voxcinemas.com/booking/0047-281835",
       "p": [
         280
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "MAX",
-      "t": 600,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281755",
-      "p": [
-        220,
-        245
       ]
     },
     {
@@ -12393,20 +11448,6 @@
       "p": [
         220,
         245
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281728",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -12545,20 +11586,6 @@
       "c": "VOX City Centre Almaza",
       "h": "vox",
       "e": "Standard",
-      "t": 675,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282074",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
       "t": 855,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-282075",
@@ -12671,20 +11698,6 @@
       "c": "VOX City Centre Almaza",
       "h": "vox",
       "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282199",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
       "t": 840,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281942",
@@ -12712,52 +11725,12 @@
       "d": "2026-12-29",
       "c": "VOX City Centre Almaza",
       "h": "vox",
-      "e": "4DX",
-      "t": 690,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282173",
-      "p": [
-        280
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-282104",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
       "e": "GOLD",
       "t": 1115,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-282106",
       "p": [
         350
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
-      "t": 675,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281864",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -12822,20 +11795,6 @@
       "c": "VOX City Centre Almaza",
       "h": "vox",
       "e": "Standard",
-      "t": 675,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281976",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
       "t": 1320,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281945",
@@ -12884,19 +11843,6 @@
       "p": [
         200,
         230
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Kids",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281904",
-      "p": [
-        190
       ]
     },
     {
@@ -12970,20 +11916,6 @@
       "c": "VOX City Centre Almaza",
       "h": "vox",
       "e": "Standard",
-      "t": 690,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0047-281941",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3-arabic",
-      "d": "2026-12-29",
-      "c": "VOX City Centre Almaza",
-      "h": "vox",
-      "e": "Standard",
       "t": 1005,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0047-281943",
@@ -13040,52 +11972,12 @@
       "c": "VOX Mall of Egypt",
       "h": "vox",
       "e": "Standard",
-      "t": 645,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-575181",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "al-deif-11-arabic",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
       "t": 1095,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-575182",
       "p": [
         200,
         230
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 600,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-575021",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574993",
-      "p": [
-        350
       ]
     },
     {
@@ -13164,20 +12056,6 @@
       "u": "https://egy.voxcinemas.com/booking/0028-574996",
       "p": [
         350
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574673",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -13298,19 +12176,6 @@
       "c": "VOX Mall of Egypt",
       "h": "vox",
       "e": "4DX",
-      "t": 690,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574967",
-      "p": [
-        280
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "4DX",
       "t": 1110,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-574968",
@@ -13385,20 +12250,6 @@
       "p": [
         220,
         245
-      ]
-    },
-    {
-      "m": "avengers-doomsday-infinity-vision",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574505",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -13715,19 +12566,6 @@
       "c": "VOX Mall of Egypt",
       "h": "vox",
       "e": "Kids",
-      "t": 630,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574879",
-      "p": [
-        190
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Kids",
       "t": 810,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-574880",
@@ -13793,19 +12631,6 @@
       "c": "VOX Mall of Egypt",
       "h": "vox",
       "e": "GOLD",
-      "t": 630,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-575107",
-      "p": [
-        350
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "GOLD",
       "t": 960,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-575083",
@@ -13824,34 +12649,6 @@
       "u": "https://egy.voxcinemas.com/booking/0028-575085",
       "p": [
         350
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-575128",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "jumanji-open-world",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 690,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574942",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -14150,34 +12947,6 @@
       "c": "VOX Mall of Egypt",
       "h": "vox",
       "e": "Standard",
-      "t": 600,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574800",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574700",
-      "p": [
-        200,
-        230
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
       "t": 750,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-574801",
@@ -14220,38 +12989,11 @@
       "c": "VOX Mall of Egypt",
       "h": "vox",
       "e": "Kids",
-      "t": 645,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574842",
-      "p": [
-        190
-      ]
-    },
-    {
-      "m": "the-angry-birds-movie-3-arabic",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Kids",
       "t": 945,
       "a": 1,
       "u": "https://egy.voxcinemas.com/booking/0028-574844",
       "p": [
         190
-      ]
-    },
-    {
-      "m": "the-hunger-games-sunrise-on-the-reaping",
-      "d": "2026-12-29",
-      "c": "VOX Mall of Egypt",
-      "h": "vox",
-      "e": "Standard",
-      "t": 645,
-      "a": 1,
-      "u": "https://egy.voxcinemas.com/booking/0028-574645",
-      "p": [
-        200,
-        230
       ]
     },
     {
@@ -14294,90 +13036,6 @@
       "p": [
         200,
         230
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-30",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-30",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 810,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-30",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 960,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-30",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-30",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-30",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1440,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
       ]
     },
     {
@@ -14594,7 +13252,7 @@
       "c": "Americana Plaza Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1455,
+      "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
       "p": [
@@ -14961,6 +13619,90 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
       "p": [
         150
       ]
@@ -16691,20 +15433,6 @@
       ]
     },
     {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-30",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "n": 1,
-      "p": [
-        200
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2026-12-30",
       "c": "Premiere Point 90 Cinema",
@@ -17022,7 +15750,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1380,
+      "t": 1350,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -17030,29 +15758,16 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2026-12-30",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 660,
+      "t": 1380,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
-        160
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-30",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 810,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
+        200
       ]
     },
     {
@@ -17285,6 +16000,90 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
       "p": [
         200
       ]
@@ -18414,7 +17213,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
       "p": [
         80
       ]
@@ -18427,7 +17226,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005358",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24d79330000ad005436",
       "p": [
         80
       ]
@@ -18453,7 +17252,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
       "p": [
         80
       ]
@@ -18466,7 +17265,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad005359",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005437",
       "p": [
         80
       ]
@@ -18492,7 +17291,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
       "p": [
         80
       ]
@@ -18505,7 +17304,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005438",
       "p": [
         80
       ]
@@ -18531,7 +17330,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
       "p": [
         80
       ]
@@ -18544,7 +17343,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad005439",
       "p": [
         80
       ]
@@ -18570,7 +17369,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
       "p": [
         80
       ]
@@ -18583,7 +17382,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535d",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543b",
       "p": [
         80
       ]
@@ -18609,7 +17408,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
+      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
       "p": [
         80
       ]
@@ -18622,7 +17421,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b2ae02b79330000ad00535c",
+      "u": "https://rnscinemas.com/en/booking/6b2ae24e79330000ad00543a",
       "p": [
         80
       ]
@@ -24630,71 +23429,6 @@
       ]
     },
     {
-      "m": "dune-part-three",
-      "d": "2026-12-30",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-30",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 780,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-30",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 945,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-30",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-30",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
       "m": "ebenezer",
       "d": "2026-12-30",
       "c": "Sun City Cinema",
@@ -25074,6 +23808,76 @@
       "u": "https://elcinema.com/en/theater/3101119/",
       "p": [
         180
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-30",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
       ]
     },
     {
@@ -25908,7 +24712,7 @@
       "h": "vox",
       "e": "4DX",
       "t": 1335,
-      "a": 1,
+      "a": 0,
       "u": "https://egy.voxcinemas.com/booking/0047-281838",
       "p": [
         280
@@ -27753,90 +26557,6 @@
       ]
     },
     {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-31",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-31",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 810,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2026-12-31",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 960,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-31",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-31",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-31",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1440,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2026-12-31",
       "c": "Americana Plaza Cinema",
@@ -28050,7 +26770,7 @@
       "c": "Americana Plaza Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1455,
+      "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
       "p": [
@@ -28417,6 +27137,90 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
       "p": [
         150
       ]
@@ -30147,20 +28951,6 @@
       ]
     },
     {
-      "m": "al-deif-rakam-11",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "n": 1,
-      "p": [
-        200
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2026-12-31",
       "c": "Premiere Point 90 Cinema",
@@ -30217,12 +29007,12 @@
       "d": "2026-12-31",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
-      "e": "Standard",
-      "t": 630,
+      "e": "MX4D",
+      "t": 1470,
       "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
+      "u": "https://elcinema.com/en/theater/3101261/",
       "p": [
-        160
+        275
       ]
     },
     {
@@ -30232,19 +29022,6 @@
       "h": "elc",
       "e": "Standard",
       "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 825,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -30270,33 +29047,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1020,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1095,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1215,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -30322,7 +29073,20 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1410,
+      "t": 1350,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1515,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -30395,6 +29159,19 @@
       ]
     },
     {
+      "m": "dune-part-three",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1530,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "hadoota-arabic",
       "d": "2026-12-31",
       "c": "Premiere Point 90 Cinema",
@@ -30409,97 +29186,6 @@
     },
     {
       "m": "hadoota-arabic",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 825,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 990,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1155,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hexed",
       "d": "2026-12-31",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
@@ -30512,12 +29198,12 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2026-12-31",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 930,
+      "t": 960,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -30525,12 +29211,51 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2026-12-31",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1065,
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1350,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1455,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -30603,6 +29328,19 @@
       ]
     },
     {
+      "m": "jumanji-open-world",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "king-hindi",
       "d": "2026-12-31",
       "c": "Premiere Point 90 Cinema",
@@ -30635,19 +29373,6 @@
       "h": "elc",
       "e": "Standard",
       "t": 1170,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2026-12-31",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -30741,6 +29466,174 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2026-12-31",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
       "p": [
         200
       ]
@@ -31883,7 +30776,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fd6",
+      "u": "https://rnscinemas.com/en/booking/6b32a30b79330000ad007f83",
       "p": [
         80
       ]
@@ -31896,7 +30789,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30b79330000ad007f83",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fd6",
       "p": [
         80
       ]
@@ -31922,7 +30815,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fd7",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f84",
       "p": [
         80
       ]
@@ -31935,7 +30828,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f84",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fd7",
       "p": [
         80
       ]
@@ -31961,7 +30854,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fd8",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f85",
       "p": [
         80
       ]
@@ -31974,7 +30867,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f85",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fd8",
       "p": [
         80
       ]
@@ -32039,7 +30932,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fdb",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f87",
       "p": [
         80
       ]
@@ -32052,7 +30945,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f87",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fdb",
       "p": [
         80
       ]
@@ -32078,7 +30971,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fda",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f86",
       "p": [
         80
       ]
@@ -32091,7 +30984,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f86",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fda",
       "p": [
         80
       ]
@@ -32402,7 +31295,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfeaef780000ee006151",
+      "u": "https://rnscinemas.com/en/booking/6b315f8bef780000ee00b44f",
       "p": [
         90,
         120
@@ -32416,7 +31309,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f8bef780000ee00b44f",
+      "u": "https://rnscinemas.com/en/booking/6b26dfeaef780000ee006151",
       "p": [
         90,
         120
@@ -32542,7 +31435,7 @@
       "e": "Standard",
       "t": 1170,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfeaef780000ee006157",
+      "u": "https://rnscinemas.com/en/booking/6b315f2aef780000ee00b430",
       "p": [
         90,
         120
@@ -32556,7 +31449,7 @@
       "e": "Standard",
       "t": 1170,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f2aef780000ee00b430",
+      "u": "https://rnscinemas.com/en/booking/6b26dfeaef780000ee006157",
       "p": [
         90,
         120
@@ -32612,7 +31505,7 @@
       "e": "Standard",
       "t": 1455,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfeaef780000ee006155",
+      "u": "https://rnscinemas.com/en/booking/6b315f8bef780000ee00b453",
       "p": [
         90,
         120
@@ -32626,7 +31519,7 @@
       "e": "Standard",
       "t": 1455,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f8bef780000ee00b453",
+      "u": "https://rnscinemas.com/en/booking/6b26dfeaef780000ee006155",
       "p": [
         90,
         120
@@ -33992,7 +32885,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073d8",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf0",
       "p": [
         90,
         120
@@ -34006,7 +32899,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf0",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073d8",
       "p": [
         90,
         120
@@ -34160,7 +33053,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073d9",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cee",
       "p": [
         90,
         120
@@ -34174,7 +33067,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cee",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073d9",
       "p": [
         90,
         120
@@ -34202,7 +33095,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073dd",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf4",
       "p": [
         90,
         120
@@ -34216,7 +33109,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf4",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073dd",
       "p": [
         90,
         120
@@ -34244,7 +33137,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073da",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cef",
       "p": [
         90,
         120
@@ -34258,7 +33151,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cef",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073da",
       "p": [
         90,
         120
@@ -34857,71 +33750,6 @@
       ]
     },
     {
-      "m": "dune-part-three",
-      "d": "2026-12-31",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-31",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 780,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-31",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 945,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-31",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2026-12-31",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
       "m": "ebenezer",
       "d": "2026-12-31",
       "c": "Sun City Cinema",
@@ -35304,6 +34132,90 @@
       ]
     },
     {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2026-12-31",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1455,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3-arabic",
       "d": "2026-12-31",
       "c": "Sun City Cinema",
@@ -35469,90 +34381,6 @@
       "n": 1,
       "p": [
         180
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-01",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-01",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 810,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-01",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 960,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-01",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-01",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-01",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1440,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
       ]
     },
     {
@@ -35769,7 +34597,7 @@
       "c": "Americana Plaza Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1455,
+      "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
       "p": [
@@ -36136,6 +34964,90 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
       "p": [
         150
       ]
@@ -37866,20 +36778,6 @@
       ]
     },
     {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "n": 1,
-      "p": [
-        200
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2027-01-01",
       "c": "Premiere Point 90 Cinema",
@@ -37936,12 +36834,12 @@
       "d": "2027-01-01",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
-      "e": "Standard",
-      "t": 630,
+      "e": "MX4D",
+      "t": 1470,
       "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
+      "u": "https://elcinema.com/en/theater/3101261/",
       "p": [
-        160
+        275
       ]
     },
     {
@@ -37951,19 +36849,6 @@
       "h": "elc",
       "e": "Standard",
       "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 825,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -37989,33 +36874,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1020,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1095,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1215,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -38041,7 +36900,20 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1410,
+      "t": 1350,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "avengers-doomsday",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1515,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -38114,6 +36986,19 @@
       ]
     },
     {
+      "m": "dune-part-three",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1530,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "hadoota-arabic",
       "d": "2027-01-01",
       "c": "Premiere Point 90 Cinema",
@@ -38128,97 +37013,6 @@
     },
     {
       "m": "hadoota-arabic",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 825,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 990,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1155,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hexed",
       "d": "2027-01-01",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
@@ -38231,12 +37025,12 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-01",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 930,
+      "t": 960,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -38244,12 +37038,51 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-01",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1065,
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1350,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1455,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -38322,6 +37155,19 @@
       ]
     },
     {
+      "m": "jumanji-open-world",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
       "m": "king-hindi",
       "d": "2027-01-01",
       "c": "Premiere Point 90 Cinema",
@@ -38354,19 +37200,6 @@
       "h": "elc",
       "e": "Standard",
       "t": 1170,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2027-01-01",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -38460,6 +37293,174 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-01",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
       "p": [
         200
       ]
@@ -39602,7 +38603,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f89",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fdc",
       "p": [
         80
       ]
@@ -39615,7 +38616,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fdc",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f89",
       "p": [
         80
       ]
@@ -39641,7 +38642,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8a",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fdd",
       "p": [
         80
       ]
@@ -39654,7 +38655,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fdd",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8a",
       "p": [
         80
       ]
@@ -39680,7 +38681,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8b",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fde",
       "p": [
         80
       ]
@@ -39693,7 +38694,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fde",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8b",
       "p": [
         80
       ]
@@ -39758,7 +38759,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8d",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fe1",
       "p": [
         80
       ]
@@ -39771,7 +38772,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fe1",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8d",
       "p": [
         80
       ]
@@ -39797,7 +38798,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8c",
+      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fe0",
       "p": [
         80
       ]
@@ -39810,7 +38811,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a3e179330000ad007fe0",
+      "u": "https://rnscinemas.com/en/booking/6b32a30c79330000ad007f8c",
       "p": [
         80
       ]
@@ -41711,7 +40712,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf7",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073df",
       "p": [
         90,
         120
@@ -41725,7 +40726,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073df",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf7",
       "p": [
         90,
         120
@@ -41879,7 +40880,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf5",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073e0",
       "p": [
         90,
         120
@@ -41893,7 +40894,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073e0",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf5",
       "p": [
         90,
         120
@@ -41921,7 +40922,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cfb",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073e4",
       "p": [
         90,
         120
@@ -41935,7 +40936,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073e4",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cfb",
       "p": [
         90,
         120
@@ -41963,7 +40964,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf6",
+      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073e1",
       "p": [
         90,
         120
@@ -41977,7 +40978,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26dfd4ec3e0000740073e1",
+      "u": "https://rnscinemas.com/en/booking/6b315f96ec3e000074009cf6",
       "p": [
         90,
         120
@@ -42576,71 +41577,6 @@
       ]
     },
     {
-      "m": "dune-part-three",
-      "d": "2027-01-01",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-01",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 780,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-01",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 945,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-01",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-01",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
       "m": "ebenezer",
       "d": "2027-01-01",
       "c": "Sun City Cinema",
@@ -43023,6 +41959,90 @@
       ]
     },
     {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-01",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1455,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3-arabic",
       "d": "2027-01-01",
       "c": "Sun City Cinema",
@@ -43188,90 +42208,6 @@
       "n": 1,
       "p": [
         180
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-02",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-02",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 810,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-02",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 960,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-02",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-02",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-02",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1440,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
       ]
     },
     {
@@ -43488,7 +42424,7 @@
       "c": "Americana Plaza Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1455,
+      "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
       "p": [
@@ -43855,6 +42791,90 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
       "p": [
         150
       ]
@@ -45585,20 +44605,6 @@
       ]
     },
     {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "n": 1,
-      "p": [
-        200
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2027-01-02",
       "c": "Premiere Point 90 Cinema",
@@ -45656,33 +44662,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 825,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -45708,33 +44688,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1020,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1095,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1215,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -45760,7 +44714,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1410,
+      "t": 1350,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -45851,97 +44805,6 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 825,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 990,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1155,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 810,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
@@ -45950,12 +44813,12 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-02",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 930,
+      "t": 960,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -45963,12 +44826,51 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-02",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1065,
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1350,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1455,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -46085,19 +44987,6 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2027-01-02",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1380,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
@@ -46179,6 +45068,174 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-02",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
       "p": [
         200
       ]
@@ -47321,7 +46378,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d579330000ad007eb7",
+      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5b",
       "p": [
         80
       ]
@@ -47334,7 +46391,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5b",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d579330000ad007eb7",
       "p": [
         80
       ]
@@ -47360,7 +46417,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d579330000ad007eb8",
+      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5c",
       "p": [
         80
       ]
@@ -47373,7 +46430,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5c",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d579330000ad007eb8",
       "p": [
         80
       ]
@@ -47399,7 +46456,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d579330000ad007eb9",
+      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5d",
       "p": [
         80
       ]
@@ -47412,7 +46469,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5d",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d579330000ad007eb9",
       "p": [
         80
       ]
@@ -47477,7 +46534,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebc",
+      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5f",
       "p": [
         80
       ]
@@ -47490,7 +46547,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5f",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebc",
       "p": [
         80
       ]
@@ -47516,7 +46573,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebb",
+      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5e",
       "p": [
         80
       ]
@@ -47529,7 +46586,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f5e",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebb",
       "p": [
         80
       ]
@@ -47840,7 +46897,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316137ef780000ee00b4d8",
+      "u": "https://rnscinemas.com/en/booking/6b26e054ef780000ee006160",
       "p": [
         90,
         120
@@ -47854,7 +46911,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e054ef780000ee006160",
+      "u": "https://rnscinemas.com/en/booking/6b316137ef780000ee00b4d8",
       "p": [
         90,
         120
@@ -47980,7 +47037,7 @@
       "e": "Standard",
       "t": 1170,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b3160daef780000ee00b4a5",
+      "u": "https://rnscinemas.com/en/booking/6b26e054ef780000ee006166",
       "p": [
         90,
         120
@@ -47994,7 +47051,7 @@
       "e": "Standard",
       "t": 1170,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e054ef780000ee006166",
+      "u": "https://rnscinemas.com/en/booking/6b3160daef780000ee00b4a5",
       "p": [
         90,
         120
@@ -48050,7 +47107,7 @@
       "e": "Standard",
       "t": 1455,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316137ef780000ee00b4dc",
+      "u": "https://rnscinemas.com/en/booking/6b26e054ef780000ee006164",
       "p": [
         90,
         120
@@ -48064,7 +47121,7 @@
       "e": "Standard",
       "t": 1455,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e054ef780000ee006164",
+      "u": "https://rnscinemas.com/en/booking/6b316137ef780000ee00b4dc",
       "p": [
         90,
         120
@@ -48680,7 +47737,7 @@
       "e": "Standard",
       "t": 1080,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b31609a834b000029024246",
+      "u": "https://rnscinemas.com/en/booking/6b315db0834b0000290241c0",
       "p": [
         165,
         180
@@ -48694,7 +47751,7 @@
       "e": "Standard",
       "t": 1080,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315db0834b0000290241c0",
+      "u": "https://rnscinemas.com/en/booking/6b31609a834b000029024246",
       "p": [
         165,
         180
@@ -50267,71 +49324,6 @@
       ]
     },
     {
-      "m": "dune-part-three",
-      "d": "2027-01-02",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-02",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 780,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-02",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 945,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-02",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-02",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
       "m": "ebenezer",
       "d": "2027-01-02",
       "c": "Sun City Cinema",
@@ -50714,6 +49706,76 @@
       ]
     },
     {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-02",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3-arabic",
       "d": "2027-01-02",
       "c": "Sun City Cinema",
@@ -50879,90 +49941,6 @@
       "n": 1,
       "p": [
         180
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-03",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-03",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 810,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-03",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 960,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-03",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-03",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-03",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1440,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
       ]
     },
     {
@@ -51179,7 +50157,7 @@
       "c": "Americana Plaza Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1455,
+      "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
       "p": [
@@ -51546,6 +50524,90 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
       "p": [
         150
       ]
@@ -53276,20 +52338,6 @@
       ]
     },
     {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "n": 1,
-      "p": [
-        200
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2027-01-03",
       "c": "Premiere Point 90 Cinema",
@@ -53347,33 +52395,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 825,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -53399,33 +52421,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1020,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1095,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1215,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -53451,7 +52447,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1410,
+      "t": 1350,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -53542,97 +52538,6 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 825,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 990,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1155,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 810,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
@@ -53641,12 +52546,12 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-03",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 930,
+      "t": 960,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -53654,12 +52559,51 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-03",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1065,
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1350,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1455,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -53776,19 +52720,6 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2027-01-03",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1380,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
@@ -53870,6 +52801,174 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-03",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
       "p": [
         200
       ]
@@ -55012,7 +54111,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebd",
+      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f61",
       "p": [
         80
       ]
@@ -55025,7 +54124,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26d79330000ad007f61",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebd",
       "p": [
         80
       ]
@@ -55051,7 +54150,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebe",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f62",
       "p": [
         80
       ]
@@ -55064,7 +54163,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f62",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebe",
       "p": [
         80
       ]
@@ -55090,7 +54189,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebf",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f63",
       "p": [
         80
       ]
@@ -55103,7 +54202,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f63",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ebf",
       "p": [
         80
       ]
@@ -55168,7 +54267,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ec2",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f65",
       "p": [
         80
       ]
@@ -55181,7 +54280,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f65",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ec2",
       "p": [
         80
       ]
@@ -55207,7 +54306,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ec1",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f64",
       "p": [
         80
       ]
@@ -55220,7 +54319,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f64",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ec1",
       "p": [
         80
       ]
@@ -57093,7 +56192,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f4",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d55",
       "p": [
         90,
         120
@@ -57107,7 +56206,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d55",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f4",
       "p": [
         90,
         120
@@ -57261,7 +56360,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f5",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d53",
       "p": [
         90,
         120
@@ -57275,7 +56374,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d53",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f5",
       "p": [
         90,
         120
@@ -57303,7 +56402,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f9",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d59",
       "p": [
         90,
         120
@@ -57317,7 +56416,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d59",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f9",
       "p": [
         90,
         120
@@ -57345,7 +56444,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f6",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d54",
       "p": [
         90,
         120
@@ -57359,7 +56458,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d54",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073f6",
       "p": [
         90,
         120
@@ -57958,71 +57057,6 @@
       ]
     },
     {
-      "m": "dune-part-three",
-      "d": "2027-01-03",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-03",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 780,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-03",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 945,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-03",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-03",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
       "m": "ebenezer",
       "d": "2027-01-03",
       "c": "Sun City Cinema",
@@ -58405,6 +57439,76 @@
       ]
     },
     {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-03",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
       "m": "the-angry-birds-movie-3-arabic",
       "d": "2027-01-03",
       "c": "Sun City Cinema",
@@ -58570,90 +57674,6 @@
       "n": 1,
       "p": [
         180
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-04",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-04",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 810,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        100
-      ]
-    },
-    {
-      "m": "a-mouse-hunt-for-christmas",
-      "d": "2027-01-04",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 960,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-04",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-04",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
-      ]
-    },
-    {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-04",
-      "c": "Americana Plaza Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1440,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101133/",
-      "n": 1,
-      "p": [
-        150
       ]
     },
     {
@@ -58870,7 +57890,7 @@
       "c": "Americana Plaza Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1455,
+      "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
       "p": [
@@ -59237,6 +58257,90 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101133/",
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        100
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
+      "p": [
+        150
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Americana Plaza Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101133/",
+      "n": 1,
       "p": [
         150
       ]
@@ -60967,20 +60071,6 @@
       ]
     },
     {
-      "m": "al-deif-rakam-11",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1350,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "n": 1,
-      "p": [
-        200
-      ]
-    },
-    {
       "m": "avengers-doomsday",
       "d": "2027-01-04",
       "c": "Premiere Point 90 Cinema",
@@ -61038,33 +60128,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 630,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 825,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -61090,33 +60154,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1020,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1095,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "avengers-doomsday",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1215,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -61142,7 +60180,7 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1410,
+      "t": 1350,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -61233,97 +60271,6 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 825,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 990,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1155,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1230,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1320,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hadoota-arabic",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 1380,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
-      "t": 660,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "hexed",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 810,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
@@ -61332,12 +60279,12 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-04",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 930,
+      "t": 960,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -61345,12 +60292,51 @@
       ]
     },
     {
-      "m": "hexed",
+      "m": "hadoota-arabic",
       "d": "2027-01-04",
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1065,
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1350,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "hadoota-arabic",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1455,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
       "p": [
@@ -61467,19 +60453,6 @@
       "c": "Premiere Point 90 Cinema",
       "h": "elc",
       "e": "Standard",
-      "t": 1290,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101219/",
-      "p": [
-        200
-      ]
-    },
-    {
-      "m": "king-hindi",
-      "d": "2027-01-04",
-      "c": "Premiere Point 90 Cinema",
-      "h": "elc",
-      "e": "Standard",
       "t": 1380,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
@@ -61561,6 +60534,174 @@
       "t": 1440,
       "a": 1,
       "u": "https://elcinema.com/en/theater/3101219/",
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 660,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 810,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 960,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1290,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
+      "p": [
+        200
+      ]
+    },
+    {
+      "m": "pendulum",
+      "d": "2027-01-04",
+      "c": "Premiere Point 90 Cinema",
+      "h": "elc",
+      "e": "Standard",
+      "t": 1440,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101219/",
+      "n": 1,
       "p": [
         200
       ]
@@ -64784,7 +63925,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073fb",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d5d",
       "p": [
         90,
         120
@@ -64798,7 +63939,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d5d",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073fb",
       "p": [
         90,
         120
@@ -64952,7 +64093,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073fc",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d5b",
       "p": [
         90,
         120
@@ -64966,7 +64107,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d5b",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073fc",
       "p": [
         90,
         120
@@ -64994,7 +64135,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007400",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d61",
       "p": [
         90,
         120
@@ -65008,7 +64149,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d61",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007400",
       "p": [
         90,
         120
@@ -65036,7 +64177,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073fd",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d5c",
       "p": [
         90,
         120
@@ -65050,7 +64191,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d5c",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e0000740073fd",
       "p": [
         90,
         120
@@ -65649,71 +64790,6 @@
       ]
     },
     {
-      "m": "dune-part-three",
-      "d": "2027-01-04",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 615,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-04",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 780,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        160
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-04",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 945,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-04",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1125,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
-      "m": "dune-part-three",
-      "d": "2027-01-04",
-      "c": "Sun City Cinema",
-      "h": "elc",
-      "e": "VIP",
-      "t": 1305,
-      "a": 1,
-      "u": "https://elcinema.com/en/theater/3101257/",
-      "p": [
-        220
-      ]
-    },
-    {
       "m": "ebenezer",
       "d": "2027-01-04",
       "c": "Sun City Cinema",
@@ -66093,6 +65169,76 @@
       "u": "https://elcinema.com/en/theater/3101119/",
       "p": [
         180
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 615,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 780,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        160
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 945,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1125,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
+      ]
+    },
+    {
+      "m": "mamsos",
+      "d": "2027-01-04",
+      "c": "Sun City Cinema",
+      "h": "elc",
+      "e": "VIP",
+      "t": 1305,
+      "a": 1,
+      "u": "https://elcinema.com/en/theater/3101257/",
+      "n": 1,
+      "p": [
+        220
       ]
     },
     {
@@ -67284,7 +66430,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ec9",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f6d",
       "p": [
         80
       ]
@@ -67297,7 +66443,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f6d",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ec9",
       "p": [
         80
       ]
@@ -67323,7 +66469,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007eca",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f6e",
       "p": [
         80
       ]
@@ -67336,7 +66482,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f6e",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007eca",
       "p": [
         80
       ]
@@ -67362,7 +66508,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ecb",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f6f",
       "p": [
         80
       ]
@@ -67375,7 +66521,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f6f",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d679330000ad007ecb",
       "p": [
         80
       ]
@@ -67440,7 +66586,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ece",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f71",
       "p": [
         80
       ]
@@ -67453,7 +66599,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f71",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ece",
       "p": [
         80
       ]
@@ -67479,7 +66625,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ecd",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f70",
       "p": [
         80
       ]
@@ -67492,7 +66638,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f70",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ecd",
       "p": [
         80
       ]
@@ -68643,7 +67789,7 @@
       "e": "Standard",
       "t": 1080,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315db0834b0000290241c6",
+      "u": "https://rnscinemas.com/en/booking/6b31609a834b00002902424c",
       "p": [
         165,
         180
@@ -68657,7 +67803,7 @@
       "e": "Standard",
       "t": 1080,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b31609a834b00002902424c",
+      "u": "https://rnscinemas.com/en/booking/6b315db0834b0000290241c6",
       "p": [
         165,
         180
@@ -69365,7 +68511,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d65",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007402",
       "p": [
         90,
         120
@@ -69379,7 +68525,7 @@
       "e": "Standard",
       "t": 600,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007402",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d65",
       "p": [
         90,
         120
@@ -69533,7 +68679,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d63",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007403",
       "p": [
         90,
         120
@@ -69547,7 +68693,7 @@
       "e": "Standard",
       "t": 1140,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007403",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d63",
       "p": [
         90,
         120
@@ -69575,7 +68721,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d69",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007407",
       "p": [
         90,
         120
@@ -69589,7 +68735,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007407",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d69",
       "p": [
         90,
         120
@@ -69617,7 +68763,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d64",
+      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007404",
       "p": [
         90,
         120
@@ -69631,7 +68777,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b26e097ec3e000074007404",
+      "u": "https://rnscinemas.com/en/booking/6b316565ec3e000074009d64",
       "p": [
         90,
         120
@@ -70494,7 +69640,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ecf",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f73",
       "p": [
         80
       ]
@@ -70507,7 +69653,7 @@
       "e": "Standard",
       "t": 630,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f73",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ecf",
       "p": [
         80
       ]
@@ -70533,7 +69679,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed0",
+      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f74",
       "p": [
         80
       ]
@@ -70546,7 +69692,7 @@
       "e": "Standard",
       "t": 780,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26e79330000ad007f74",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed0",
       "p": [
         80
       ]
@@ -70572,7 +69718,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed1",
+      "u": "https://rnscinemas.com/en/booking/6b32a26f79330000ad007f75",
       "p": [
         80
       ]
@@ -70585,7 +69731,7 @@
       "e": "Standard",
       "t": 960,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26f79330000ad007f75",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed1",
       "p": [
         80
       ]
@@ -70650,7 +69796,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed4",
+      "u": "https://rnscinemas.com/en/booking/6b32a26f79330000ad007f77",
       "p": [
         80
       ]
@@ -70663,7 +69809,7 @@
       "e": "Standard",
       "t": 1290,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26f79330000ad007f77",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed4",
       "p": [
         80
       ]
@@ -70689,7 +69835,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed3",
+      "u": "https://rnscinemas.com/en/booking/6b32a26f79330000ad007f76",
       "p": [
         80
       ]
@@ -70702,7 +69848,7 @@
       "e": "Standard",
       "t": 1440,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b32a26f79330000ad007f76",
+      "u": "https://rnscinemas.com/en/booking/6b32a0d779330000ad007ed3",
       "p": [
         80
       ]
@@ -71853,7 +70999,7 @@
       "e": "Standard",
       "t": 1080,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b31609b834b00002902424e",
+      "u": "https://rnscinemas.com/en/booking/6b315db1834b0000290241c8",
       "p": [
         165,
         180
@@ -71867,7 +71013,7 @@
       "e": "Standard",
       "t": 1080,
       "a": 1,
-      "u": "https://rnscinemas.com/en/booking/6b315db1834b0000290241c8",
+      "u": "https://rnscinemas.com/en/booking/6b31609b834b00002902424e",
       "p": [
         165,
         180
