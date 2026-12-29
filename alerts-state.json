@@ -2086,7 +2086,26 @@
         "scene:district5:2027-01-05:1290:premiere:avengers-doomsday": "2027-01-05",
         "scene:district5:2027-01-05:1380:standard-deluxe:avengers-doomsday": "2027-01-05",
         "scene:district5:2027-01-05:1440:standard-deluxe:avengers-doomsday": "2027-01-05",
-        "scene:district5:2027-01-05:1455:premiere:avengers-doomsday": "2027-01-05"
+        "scene:district5:2027-01-05:1455:premiere:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:630:screenx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:630:premiere:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:660:standard:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:780:4dx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:795:premiere:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:825:screenx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:840:standard:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:960:premiere:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:960:4dx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1020:standard:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1035:screenx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1125:premiere:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1200:standard:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1230:screenx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1290:premiere:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1290:4dx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1380:standard:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1440:screenx:avengers-doomsday": "2027-01-05",
+        "scene:cfc:2027-01-05:1455:premiere:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -2748,18 +2767,18 @@
           "district5": "avengers-doomsday-infinity-vision-sx-4dx"
         }
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World",
-        "raws": {
-          "cfc": "jumanji-open-world",
-          "district5": "jumanji-open-world"
-        }
-      },
       "mamsous-arabic": {
         "title": "Mamsous",
         "raws": {
           "cfc": "mamsous-arabic",
           "district5": "mamsous-arabic"
+        }
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World",
+        "raws": {
+          "cfc": "jumanji-open-world",
+          "district5": "jumanji-open-world"
         }
       },
       "hadoota-arabic": {
@@ -2769,13 +2788,6 @@
           "district5": "hadoota-arabic"
         }
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "raws": {
-          "cfc": "dune-part-three",
-          "district5": "dune-part-three"
-        }
-      },
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
@@ -2783,11 +2795,25 @@
           "district5": "matloub-aelyan"
         }
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "raws": {
+          "cfc": "dune-part-three",
+          "district5": "dune-part-three"
+        }
+      },
       "wala-kan-ala-albal": {
         "title": "Wala Kan Ala Albal",
         "raws": {
           "cfc": "wala-kan-ala-albal",
           "district5": "wala-kan-ala-albal"
+        }
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "raws": {
+          "cfc": "pendulum",
+          "district5": "pendulum"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2801,13 +2827,6 @@
         "title": "A Mouse Hunt For Christmas",
         "raws": {
           "cfc": "a-mouse-hunt-for-christmas"
-        }
-      },
-      "pendulum": {
-        "title": "Pendulum",
-        "raws": {
-          "cfc": "pendulum",
-          "district5": "pendulum"
         }
       },
       "the-cat-in-the-hat-arabic": {
@@ -2829,16 +2848,16 @@
           "cfc": "king-hindi"
         }
       },
-      "focker-in-law": {
-        "title": "Focker In-Law",
-        "raws": {
-          "cfc": "focker-in-law"
-        }
-      },
       "monster-mia": {
         "title": "Monster Mia",
         "raws": {
           "cfc": "monster-mia"
+        }
+      },
+      "focker-in-law": {
+        "title": "Focker In-Law",
+        "raws": {
+          "cfc": "focker-in-law"
         }
       },
       "the-angry-birds-movie-3-arabic": {
@@ -2859,18 +2878,18 @@
           "cfc": "ebenezer"
         }
       },
-      "hexed": {
-        "title": "Hexed",
-        "raws": {
-          "cfc": "hexed",
-          "district5": "hexed"
-        }
-      },
       "guest-no-11": {
         "title": "Guest 11",
         "raws": {
           "cfc": "guest-no-11",
           "district5": "guest-no-11"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "cfc": "hexed",
+          "district5": "hexed"
         }
       }
     }
@@ -3140,7 +3159,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T22:00:20+00:00"
+    "lastRead": "2026-12-29T22:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3433,7 +3452,7 @@
       },
       "Scene CFC": {
         "Premiere": "2026-12-30",
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Scene District 5": {
         "IMAX with Laser": "2027-01-05",
@@ -3592,10 +3611,10 @@
         "Standard": "2027-01-06"
       },
       "Scene CFC": {
-        "Premiere": "2027-01-04",
-        "Standard": "2027-01-04",
-        "ScreenX": "2027-01-04",
-        "4DX": "2027-01-04"
+        "Premiere": "2027-01-05",
+        "Standard": "2027-01-05",
+        "ScreenX": "2027-01-05",
+        "4DX": "2027-01-05"
       },
       "Scene District 5": {
         "Standard & Deluxe": "2027-01-05",
@@ -3769,9 +3788,9 @@
         "Standard": "2026-12-30"
       },
       "Scene CFC": {
-        "Standard": "2027-01-04",
-        "Premiere": "2027-01-04",
-        "4DX": "2027-01-04"
+        "Standard": "2027-01-05",
+        "Premiere": "2027-01-05",
+        "4DX": "2027-01-05"
       },
       "Scene District 5": {
         "Standard & Deluxe": "2027-01-05",
