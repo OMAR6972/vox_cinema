@@ -1280,6 +1280,7 @@
         "elc"
       ],
       "elcCinemas": [
+        "Sun City Cinema",
         "Americana Plaza Cinema",
         "Premiere Point 90 Cinema"
       ],
@@ -1289,6 +1290,9 @@
         ],
         "Premiere Point 90 Cinema": [
           "Standard"
+        ],
+        "Sun City Cinema": [
+          "VIP"
         ]
       }
     },
@@ -1401,7 +1405,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ليله باظت خالص",
+      "title": "حدوته",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
