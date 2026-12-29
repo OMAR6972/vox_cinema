@@ -2785,9 +2785,9 @@
     "lastSentDate": "2026-12-29"
   },
   "offset": 601724015,
-  "failures": 1,
+  "failures": 0,
   "warned": false,
-  "lastError": "2026-12-29T21:20:39+00:00 - failed to fetch https://egy.voxcinemas.com/showtimes after 3 attempts: HTTP 403",
+  "lastError": null,
   "trackingSince": "2026-10-29T02:23:15+00:00",
   "posters": {
     "bts-world-tour-arirang-in-s-o-paulo-delayed": "https://assets.voxcinemas.com/posters/P_HO00013745_1792240609627.jpg",
@@ -3502,7 +3502,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T21:00:21+00:00"
+    "lastRead": "2026-12-29T21:30:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3609,19 +3609,6 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3635,18 +3622,25 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3656,8 +3650,14 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
@@ -3701,11 +3701,10 @@
           "san-stefano"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
-          "madinaty",
-          "dandy"
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3714,10 +3713,11 @@
           "madinaty"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "scorpion": {
+        "title": "Scorpion",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3728,7 +3728,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T21:00:21+00:00"
+    "lastRead": "2026-12-29T21:30:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
