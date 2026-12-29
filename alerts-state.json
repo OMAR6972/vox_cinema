@@ -1706,7 +1706,18 @@
         "elc:americana:2027-01-04:885:standard:avengers-doomsday": "2027-01-04",
         "elc:americana:2027-01-04:1095:standard:avengers-doomsday": "2027-01-04",
         "elc:americana:2027-01-04:1305:standard:avengers-doomsday": "2027-01-04",
-        "elc:americana:2027-01-04:1515:standard:avengers-doomsday": "2027-01-04"
+        "elc:americana:2027-01-04:1515:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:600:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:720:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:780:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:900:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:960:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:1080:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:1140:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:1260:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:1320:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:1440:standard:avengers-doomsday": "2027-01-04",
+        "elc:city-stars:2027-01-04:1500:standard:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2663,7 +2674,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-28T23:50:18+00:00"
+    "lastRead": "2026-12-29T00:00:30+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2770,14 +2781,6 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "حدوته",
         "branches": [
@@ -2789,6 +2792,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -2817,12 +2828,6 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -2842,8 +2847,8 @@
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -2854,6 +2859,12 @@
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "hexed": {
@@ -2882,7 +2893,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-28T23:40:21+00:00"
+    "lastRead": "2026-12-29T00:00:30+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -2917,7 +2928,7 @@
         "VIP": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04",
@@ -2977,7 +2988,7 @@
         "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
@@ -3000,7 +3011,7 @@
         "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
@@ -3017,7 +3028,7 @@
         "Kids": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3037,7 +3048,7 @@
         "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
@@ -3071,7 +3082,7 @@
         "VIP": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04",
@@ -3162,7 +3173,7 @@
         "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "grin": {
@@ -3172,7 +3183,7 @@
     },
     "matloub-aaeleyan": {
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "the-cat-in-the-hat": {
@@ -3188,7 +3199,7 @@
         "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
@@ -3317,7 +3328,7 @@
         "Standard": "2026-12-30"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "al-deif-rakam-11": {
@@ -3325,7 +3336,7 @@
         "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
@@ -3404,7 +3415,7 @@
         "Standard": "2027-01-03"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
