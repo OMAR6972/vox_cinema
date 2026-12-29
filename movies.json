@@ -834,14 +834,10 @@
       "poster": "posters/the-cat-in-the-hat.jpg",
       "sources": [
         "vox",
-        "elc",
-        "rns"
+        "elc"
       ],
       "elcCinemas": [
         "Premiere Point 90 Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
       ],
       "expByCinema": {
         "Premiere Point 90 Cinema": [
