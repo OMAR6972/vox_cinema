@@ -15,8 +15,7 @@
         "Scene CFC"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "Americana Plaza Cinema"
+        "Sun City Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty"
@@ -477,8 +476,7 @@
         "Sun City Cinema",
         "City Stars Cinema",
         "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
+        "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -616,11 +614,9 @@
         "Scene District 5"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
         "City Stars Cinema",
         "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
+        "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
@@ -640,9 +636,6 @@
         "City Stars Cinema": [
           "Standard"
         ],
-        "Galaxy El Maadi Cinema": [
-          "Standard"
-        ],
         "Mall of Egypt": [
           "Kids",
           "Standard"
@@ -654,9 +647,6 @@
           "Standard"
         ],
         "Renaissance San Stefano": [
-          "Standard"
-        ],
-        "Sun City Cinema": [
           "Standard"
         ]
       },
@@ -755,8 +745,7 @@
       "elcCinemas": [
         "Sun City Cinema",
         "City Stars Cinema",
-        "Americana Plaza Cinema",
-        "Galaxy El Maadi Cinema"
+        "Americana Plaza Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -820,9 +809,6 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard"
-        ],
-        "Scene CFC": [
           "Standard"
         ],
         "Sun City Cinema": [
@@ -1022,18 +1008,6 @@
       "sources": [
         "vox"
       ],
-      "expByCinema": {
-        "City Centre Alexandria": [
-          "Standard"
-        ],
-        "City Centre Almaza": [
-          "MAX",
-          "Standard"
-        ],
-        "Mall of Egypt": [
-          "Standard"
-        ]
-      },
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013816_1793880287431.jpg"
     },
     {
@@ -1288,10 +1262,7 @@
         "elc"
       ],
       "elcCinemas": [
-        "Sun City Cinema",
-        "City Stars Cinema",
-        "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema"
+        "Sun City Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -1487,7 +1458,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "مطلوب عائليا",
+      "title": "ممسوس",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
