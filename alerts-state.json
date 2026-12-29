@@ -1727,7 +1727,12 @@
         "elc:sun-city:2027-01-04:1125:standard:avengers-doomsday": "2027-01-04",
         "elc:sun-city:2027-01-04:1185:standard:avengers-doomsday": "2027-01-04",
         "elc:point90-mx4d:2027-01-04:1260:mx4d:avengers-doomsday": "2027-01-04",
-        "elc:sun-city:2027-01-04:1305:standard:avengers-doomsday": "2027-01-04"
+        "elc:sun-city:2027-01-04:1305:standard:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi:2027-01-04:660:standard:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi:2027-01-04:870:standard:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi:2027-01-04:1080:standard:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi:2027-01-04:1290:standard:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi:2027-01-04:1500:standard:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2684,7 +2689,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T00:20:20+00:00"
+    "lastRead": "2026-12-29T00:30:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2791,12 +2796,17 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "leila-bazet-khales": {
@@ -2812,17 +2822,12 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -2836,12 +2841,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2863,8 +2862,8 @@
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -2875,6 +2874,12 @@
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "hexed": {
@@ -2903,7 +2908,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T00:20:20+00:00"
+    "lastRead": "2026-12-29T00:30:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -2942,7 +2947,7 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04",
-        "IMAX": "2027-01-03"
+        "IMAX": "2027-01-04"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -2980,7 +2985,7 @@
         "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "hadoota-arabic": {
@@ -3007,7 +3012,7 @@
         "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "lela-bazit-khalis-arabic": {
@@ -3064,7 +3069,7 @@
         "Standard": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "matloub-3a2eleyain-arabic": {
@@ -3138,7 +3143,7 @@
         "MX4D": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-03",
+        "Standard": "2027-01-04",
         "VIP": "2027-01-03"
       }
     },
@@ -3227,7 +3232,7 @@
         "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Mall of Egypt": {
         "Standard": "2026-12-30"
@@ -3322,7 +3327,7 @@
         "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "City Centre Almaza": {
         "GOLD": "2026-12-30",
@@ -3434,7 +3439,7 @@
         "Standard": "2027-01-03"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Renaissance Dandy Mall": {
         "Standard": "2027-01-06"
