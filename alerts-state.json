@@ -3297,7 +3297,7 @@
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|jumanji-open-world": true,
       "sun-city-vip|dune-part-three": true,
-      "sun-city-vip|mamsos": false,
+      "sun-city-vip|mamsos": true,
       "city-stars|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
       "city-stars|hexed": false,
@@ -3368,7 +3368,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T19:10:17+00:00"
+    "lastRead": "2026-12-29T19:20:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
