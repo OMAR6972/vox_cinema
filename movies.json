@@ -1035,8 +1035,12 @@
       "poster": "/assets/images/placeholder-poster.webp",
       "sources": [
         "vox",
+        "scene",
         "elc",
         "rns"
+      ],
+      "sceneCinemas": [
+        "Scene District 5"
       ],
       "elcCinemas": [
         "City Stars Cinema",

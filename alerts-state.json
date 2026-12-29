@@ -1800,7 +1800,87 @@
         "rns:san-stefano:2027-01-05:1365:vip:avengers-doomsday": "2027-01-05",
         "rns:san-stefano:2027-01-06:630:vip:avengers-doomsday": "2027-01-06",
         "rns:san-stefano:2027-01-06:1200:vip:avengers-doomsday": "2027-01-06",
-        "rns:san-stefano:2027-01-06:1365:vip:avengers-doomsday": "2027-01-06"
+        "rns:san-stefano:2027-01-06:1365:vip:avengers-doomsday": "2027-01-06",
+        "scene:district5:2026-12-31:630:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:630:premiere:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:660:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:795:premiere:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:825:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:840:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:960:premiere:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1020:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1035:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1125:premiere:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1200:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1230:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1290:premiere:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1380:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1440:standard-deluxe:avengers-doomsday": "2026-12-31",
+        "scene:district5:2026-12-31:1455:premiere:avengers-doomsday": "2026-12-31",
+        "scene:district5:2027-01-01:630:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:630:premiere:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:660:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:795:premiere:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:825:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:840:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:960:premiere:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1020:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1035:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1125:premiere:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1200:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1230:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1290:premiere:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1380:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1440:standard-deluxe:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-01:1455:premiere:avengers-doomsday": "2027-01-01",
+        "scene:district5:2027-01-02:630:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:630:premiere:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:660:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:795:premiere:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:825:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:840:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:960:premiere:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1020:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1035:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1125:premiere:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1200:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1230:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1290:premiere:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1380:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1440:standard-deluxe:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-02:1455:premiere:avengers-doomsday": "2027-01-02",
+        "scene:district5:2027-01-03:630:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:630:premiere:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:660:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:795:premiere:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:825:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:840:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:960:premiere:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1020:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1035:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1125:premiere:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1200:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1230:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1290:premiere:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1380:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1440:standard-deluxe:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-03:1455:premiere:avengers-doomsday": "2027-01-03",
+        "scene:district5:2027-01-04:630:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:630:premiere:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:660:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:795:premiere:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:825:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:840:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:960:premiere:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1020:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1035:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1125:premiere:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1200:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1230:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1290:premiere:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1380:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1440:standard-deluxe:avengers-doomsday": "2027-01-04",
+        "scene:district5:2027-01-04:1455:premiere:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2383,6 +2463,7 @@
       "naseeb-arabic",
       "other-mommy",
       "paper-tiger",
+      "pendulum",
       "resident-evil",
       "sophia-arabic",
       "spider-man-brand-new-brand-new-day",
@@ -2518,6 +2599,12 @@
         "title": "Bury The Devil",
         "raws": {
           "cfc": "bury-the-devil"
+        }
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "raws": {
+          "district5": "pendulum"
         }
       }
     }
@@ -2805,7 +2892,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T16:00:43+00:00"
+    "lastRead": "2026-12-29T16:10:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3087,7 +3174,7 @@
         "Standard": "2026-12-30"
       },
       "Scene District 5": {
-        "IMAX with Laser": "2026-12-30",
+        "IMAX with Laser": "2027-01-04",
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
@@ -3247,8 +3334,8 @@
         "4DX": "2026-12-30"
       },
       "Scene District 5": {
-        "Standard & Deluxe": "2026-12-30",
-        "Premiere": "2026-12-30"
+        "Standard & Deluxe": "2027-01-04",
+        "Premiere": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-04",
@@ -3433,7 +3520,7 @@
       },
       "Scene District 5": {
         "Standard & Deluxe": "2027-01-04",
-        "Premiere": "2026-12-30"
+        "Premiere": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-04"
