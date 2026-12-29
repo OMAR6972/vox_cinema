@@ -2590,7 +2590,8 @@
           "sun-city",
           "city-stars",
           "americana",
-          "point90"
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "wala-kan-ala-el-bal-arabic": {
@@ -2645,14 +2646,10 @@
         "theaters": [
           "sun-city",
           "sun-city-vip",
+          "city-stars",
           "americana",
-          "point90"
-        ]
-      },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
-        "theaters": [
-          "city-stars"
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "hexed": {
@@ -2662,21 +2659,30 @@
           "point90"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
         "theaters": [
-          "americana",
-          "point90"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "theaters": [
-          "americana"
+          "city-stars"
         ]
       },
       "scorpion": {
         "title": "Scorpion",
+        "theaters": [
+          "city-stars",
+          "americana"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "theaters": [
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
         "theaters": [
           "americana"
         ]
@@ -2711,16 +2717,19 @@
       "sun-city-vip|mamsos": false,
       "city-stars|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
+      "city-stars|hexed": false,
+      "city-stars|crypto-arabic": false,
       "city-stars|matloub-aaeleyan": false,
-      "city-stars|the-angry-birds-movie-3-arabic": false,
       "city-stars|jumanji-open-world": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|hexed": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|crypto-arabic": false,
       "city-stars|hadoota-arabic": false,
       "city-stars|king-hindi": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|the-angry-birds-movie-3-arabic": false,
       "city-stars|al-deif-rakam-11": false,
+      "city-stars|mamsos": false,
+      "city-stars|scorpion": false,
+      "city-stars|pendulum": false,
       "americana|the-angry-birds-movie-3-arabic": true,
       "americana|ebenezer": true,
       "americana|avengers-doomsday": true,
@@ -2751,13 +2760,16 @@
       "point90|mamsos": false,
       "point90|pendulum": false,
       "point90-mx4d|avengers-doomsday": true,
+      "galaxy-maadi|jumanji-open-world": true,
       "galaxy-maadi|the-angry-birds-movie-3-arabic": true,
       "galaxy-maadi|hadoota-arabic": true,
-      "galaxy-maadi|king-hindi": true,
       "galaxy-maadi|avengers-doomsday": true,
-      "galaxy-maadi|jumanji-open-world": true,
+      "galaxy-maadi|king-hindi": true,
       "galaxy-maadi|dune-part-three": true,
       "galaxy-maadi|wala-kan-ala-el-bal-arabic": true,
+      "galaxy-maadi|mamsos": false,
+      "galaxy-maadi|lela-bazit-khalis-arabic": false,
+      "galaxy-maadi|pendulum": false,
       "galaxy-maadi-vip|avengers-doomsday": true
     },
     "online": {
@@ -2772,7 +2784,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T13:30:35+00:00"
+    "lastRead": "2026-12-29T13:40:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3115,6 +3127,9 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
+        "Standard": "2027-01-04"
+      },
+      "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
       }
     },
@@ -3565,6 +3580,12 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
+      },
+      "City Stars Cinema": {
+        "Standard": "2027-01-04"
+      },
+      "Galaxy El Maadi Cinema": {
+        "Standard": "2027-01-04"
       }
     },
     "mamsous-arabic": {
@@ -3578,6 +3599,9 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
+      },
+      "City Stars Cinema": {
+        "Standard": "2027-01-04"
       }
     },
     "mamsos": {
@@ -3589,6 +3613,12 @@
       },
       "Sun City Cinema": {
         "VIP": "2027-01-04",
+        "Standard": "2027-01-04"
+      },
+      "City Stars Cinema": {
+        "Standard": "2027-01-04"
+      },
+      "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
       }
     },

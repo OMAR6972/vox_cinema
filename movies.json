@@ -531,7 +531,8 @@
         "Sun City Cinema",
         "City Stars Cinema",
         "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema"
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
@@ -541,6 +542,9 @@
           "Standard"
         ],
         "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
           "Standard"
         ],
         "Mall of Egypt": [
@@ -1039,14 +1043,22 @@
         "rns"
       ],
       "elcCinemas": [
+        "City Stars Cinema",
         "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema"
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "rnsCinemas": [
         "Renaissance San Stefano"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
           "Standard"
         ],
         "Premiere Point 90 Cinema": [
@@ -1285,11 +1297,19 @@
       ],
       "elcCinemas": [
         "Sun City Cinema",
+        "City Stars Cinema",
         "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema"
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
           "Standard"
         ],
         "Premiere Point 90 Cinema": [
@@ -1346,6 +1366,7 @@
         "rns"
       ],
       "elcCinemas": [
+        "City Stars Cinema",
         "Americana Plaza Cinema"
       ],
       "rnsCinemas": [
@@ -1353,6 +1374,9 @@
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
           "Standard"
         ],
         "Renaissance Dandy Mall": [
