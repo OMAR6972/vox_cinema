@@ -1772,7 +1772,13 @@
         "elc:americana-mx4d:2027-01-04:1080:mx4d:avengers-doomsday": "2027-01-04",
         "elc:sun-city:2026-12-31:1455:standard:avengers-doomsday": "2026-12-31",
         "elc:sun-city:2027-01-01:1455:standard:avengers-doomsday": "2027-01-01",
-        "elc:sun-city:2027-01-04:1455:standard:avengers-doomsday": "2027-01-04"
+        "elc:sun-city:2027-01-04:1455:standard:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi-vip:2026-12-30:1320:vip:avengers-doomsday": "2026-12-30",
+        "elc:galaxy-maadi-vip:2026-12-31:1320:vip:avengers-doomsday": "2026-12-31",
+        "elc:galaxy-maadi-vip:2027-01-01:1320:vip:avengers-doomsday": "2027-01-01",
+        "elc:galaxy-maadi-vip:2027-01-02:1320:vip:avengers-doomsday": "2027-01-02",
+        "elc:galaxy-maadi-vip:2027-01-03:1320:vip:avengers-doomsday": "2027-01-03",
+        "elc:galaxy-maadi-vip:2027-01-04:1320:vip:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2649,7 +2655,8 @@
           "city-stars",
           "americana",
           "point90",
-          "galaxy-maadi"
+          "galaxy-maadi",
+          "galaxy-maadi-vip"
         ]
       },
       "hexed": {
@@ -2770,7 +2777,8 @@
       "galaxy-maadi|mamsos": false,
       "galaxy-maadi|lela-bazit-khalis-arabic": false,
       "galaxy-maadi|pendulum": false,
-      "galaxy-maadi-vip|avengers-doomsday": true
+      "galaxy-maadi-vip|avengers-doomsday": true,
+      "galaxy-maadi-vip|mamsos": false
     },
     "online": {
       "sun-city": true,
@@ -2784,7 +2792,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T14:10:22+00:00"
+    "lastRead": "2026-12-29T14:20:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3613,7 +3621,8 @@
         "Standard": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-04",
+        "VIP": "2027-01-04"
       }
     },
     "monster-mia": {
