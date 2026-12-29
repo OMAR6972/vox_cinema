@@ -1755,7 +1755,16 @@
         "elc:americana-mx4d:2027-01-04:855:mx4d:avengers-doomsday": "2027-01-04",
         "elc:americana-mx4d:2027-01-04:1050:mx4d:avengers-doomsday": "2027-01-04",
         "elc:americana-mx4d:2027-01-04:1260:mx4d:avengers-doomsday": "2027-01-04",
-        "elc:americana-mx4d:2027-01-04:1470:mx4d:avengers-doomsday": "2027-01-04"
+        "elc:americana-mx4d:2027-01-04:1470:mx4d:avengers-doomsday": "2027-01-04",
+        "elc:point90:2026-12-31:1350:standard:avengers-doomsday": "2026-12-31",
+        "elc:point90-mx4d:2026-12-31:1470:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:point90:2026-12-31:1515:standard:avengers-doomsday": "2026-12-31",
+        "elc:point90:2027-01-01:1350:standard:avengers-doomsday": "2027-01-01",
+        "elc:point90-mx4d:2027-01-01:1470:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:point90:2027-01-01:1515:standard:avengers-doomsday": "2027-01-01",
+        "elc:point90:2027-01-02:1350:standard:avengers-doomsday": "2027-01-02",
+        "elc:point90:2027-01-03:1350:standard:avengers-doomsday": "2027-01-03",
+        "elc:point90:2027-01-04:1350:standard:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2639,11 +2648,18 @@
       "mamsos": {
         "title": "Mamsos",
         "theaters": [
-          "americana"
+          "americana",
+          "point90"
         ]
       },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
+        "theaters": [
+          "point90"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
         "theaters": [
           "point90"
         ]
@@ -2696,14 +2712,16 @@
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
       "point90|avengers-doomsday": true,
-      "point90|jumanji-open-world": true,
-      "point90|hadoota-arabic": true,
-      "point90|the-cat-in-the-hat": true,
       "point90|lela-bazit-khalis-arabic": true,
+      "point90|jumanji-open-world": true,
       "point90|hexed": true,
+      "point90|the-cat-in-the-hat": true,
       "point90|the-angry-birds-movie-3-arabic": true,
+      "point90|hadoota-arabic": true,
       "point90|king-hindi": true,
       "point90|al-deif-rakam-11": false,
+      "point90|mamsos": false,
+      "point90|pendulum": false,
       "point90-mx4d|avengers-doomsday": true,
       "galaxy-maadi|the-angry-birds-movie-3-arabic": true,
       "galaxy-maadi|hadoota-arabic": true,
@@ -2726,7 +2744,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T09:30:35+00:00"
+    "lastRead": "2026-12-29T09:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2833,8 +2851,8 @@
           "banha"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -2846,8 +2864,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -2901,12 +2919,6 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
@@ -2915,6 +2927,12 @@
       },
       "a-mouse-hunt-for-christmas": {
         "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -2945,7 +2963,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T09:20:38+00:00"
+    "lastRead": "2026-12-29T09:40:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3513,6 +3531,9 @@
     "pendulum": {
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
+      },
+      "Premiere Point 90 Cinema": {
+        "Standard": "2027-01-04"
       }
     },
     "mamsous-arabic": {
@@ -3527,6 +3548,9 @@
     },
     "mamsos": {
       "Americana Plaza Cinema": {
+        "Standard": "2027-01-04"
+      },
+      "Premiere Point 90 Cinema": {
         "Standard": "2027-01-04"
       }
     }

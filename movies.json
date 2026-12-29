@@ -1035,12 +1035,19 @@
       "poster": "/assets/images/placeholder-poster.webp",
       "sources": [
         "vox",
+        "elc",
         "rns"
+      ],
+      "elcCinemas": [
+        "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance San Stefano"
       ],
       "expByCinema": {
+        "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
         "Renaissance San Stefano": [
           "Standard"
         ]
@@ -1273,10 +1280,14 @@
         "elc"
       ],
       "elcCinemas": [
-        "Americana Plaza Cinema"
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema"
       ],
       "expByCinema": {
         "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
           "Standard"
         ]
       }
