@@ -1732,7 +1732,16 @@
         "elc:galaxy-maadi:2027-01-04:870:standard:avengers-doomsday": "2027-01-04",
         "elc:galaxy-maadi:2027-01-04:1080:standard:avengers-doomsday": "2027-01-04",
         "elc:galaxy-maadi:2027-01-04:1290:standard:avengers-doomsday": "2027-01-04",
-        "elc:galaxy-maadi:2027-01-04:1500:standard:avengers-doomsday": "2027-01-04"
+        "elc:galaxy-maadi:2027-01-04:1500:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:630:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:660:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:825:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:885:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:1020:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:1095:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:1215:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:1305:standard:avengers-doomsday": "2027-01-04",
+        "elc:point90:2027-01-04:1410:standard:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2689,7 +2698,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T00:30:21+00:00"
+    "lastRead": "2026-12-29T00:40:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2796,8 +2805,8 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "leila-bazet-khales": {
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -2809,8 +2818,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -2843,31 +2852,6 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -2878,6 +2862,31 @@
       },
       "bury-the-devil": {
         "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -2908,7 +2917,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T00:30:21+00:00"
+    "lastRead": "2026-12-29T00:40:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -2982,7 +2991,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3009,7 +3018,7 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3032,7 +3041,7 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "hexed": {
@@ -3049,7 +3058,7 @@
         "Standard": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
@@ -3139,7 +3148,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03",
+        "Standard": "2027-01-04",
         "MX4D": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
@@ -3206,7 +3215,7 @@
         "Standard": "2026-12-29"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "king-hindi": {
@@ -3229,7 +3238,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3324,7 +3333,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3357,7 +3366,7 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       }
     },
     "bts-world-tour-arirang-in-jakarta-live-viewing": {
@@ -3436,7 +3445,7 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-03"
+        "Standard": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
