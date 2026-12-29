@@ -1741,7 +1741,12 @@
         "elc:point90:2027-01-04:1095:standard:avengers-doomsday": "2027-01-04",
         "elc:point90:2027-01-04:1215:standard:avengers-doomsday": "2027-01-04",
         "elc:point90:2027-01-04:1305:standard:avengers-doomsday": "2027-01-04",
-        "elc:point90:2027-01-04:1410:standard:avengers-doomsday": "2027-01-04"
+        "elc:point90:2027-01-04:1410:standard:avengers-doomsday": "2027-01-04",
+        "elc:sun-city-vip:2027-01-04:585:vip:avengers-doomsday": "2027-01-04",
+        "elc:sun-city-vip:2027-01-04:780:vip:avengers-doomsday": "2027-01-04",
+        "elc:sun-city-vip:2027-01-04:945:vip:avengers-doomsday": "2027-01-04",
+        "elc:sun-city-vip:2027-01-04:1125:vip:avengers-doomsday": "2027-01-04",
+        "elc:sun-city-vip:2027-01-04:1305:vip:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2327,6 +2332,7 @@
       "jumanji-open-world",
       "king-hindi",
       "lela-bazit-khalis-arabic",
+      "mamsous-arabic",
       "maserati-the-brothers",
       "matloub-aelyan",
       "naseeb-arabic",
@@ -2429,6 +2435,12 @@
         "raws": {
           "cfc": "hexed",
           "district5": "hexed"
+        }
+      },
+      "mamsous-arabic": {
+        "title": "Mamsous",
+        "raws": {
+          "cfc": "mamsous-arabic"
         }
       },
       "guest-no-11": {
@@ -2639,8 +2651,8 @@
       "sun-city|al-deif-rakam-11": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city-vip|avengers-doomsday": true,
-      "sun-city-vip|jumanji-open-world": true,
       "sun-city-vip|dune-part-three": true,
+      "sun-city-vip|jumanji-open-world": true,
       "city-stars|dune-part-three": false,
       "city-stars|avengers-doomsday": false,
       "city-stars|matloub-aaeleyan": false,
@@ -2698,7 +2710,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T00:40:22+00:00"
+    "lastRead": "2026-12-29T00:50:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2949,7 +2961,7 @@
       },
       "Sun City Cinema": {
         "Standard": "2027-01-04",
-        "VIP": "2027-01-03"
+        "VIP": "2027-01-04"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-04"
@@ -3103,7 +3115,7 @@
       },
       "Sun City Cinema": {
         "Standard": "2027-01-04",
-        "VIP": "2027-01-03"
+        "VIP": "2027-01-04"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-04"
@@ -3300,7 +3312,7 @@
     "jumanji-open-world": {
       "Sun City Cinema": {
         "Standard": "2027-01-04",
-        "VIP": "2027-01-03"
+        "VIP": "2027-01-04"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"

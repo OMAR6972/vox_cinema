@@ -583,7 +583,11 @@
       "status": "now",
       "poster": "posters/mamsous-arabic.jpg",
       "sources": [
-        "vox"
+        "vox",
+        "scene"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
       ],
       "expByCinema": {
         "City Centre Almaza": [
