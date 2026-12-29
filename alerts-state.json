@@ -1764,7 +1764,12 @@
         "elc:point90:2027-01-01:1515:standard:avengers-doomsday": "2027-01-01",
         "elc:point90:2027-01-02:1350:standard:avengers-doomsday": "2027-01-02",
         "elc:point90:2027-01-03:1350:standard:avengers-doomsday": "2027-01-03",
-        "elc:point90:2027-01-04:1350:standard:avengers-doomsday": "2027-01-04"
+        "elc:point90:2027-01-04:1350:standard:avengers-doomsday": "2027-01-04",
+        "elc:americana-mx4d:2026-12-31:1080:mx4d:avengers-doomsday": "2026-12-31",
+        "elc:americana-mx4d:2027-01-01:1080:mx4d:avengers-doomsday": "2027-01-01",
+        "elc:americana-mx4d:2027-01-02:1080:mx4d:avengers-doomsday": "2027-01-02",
+        "elc:americana-mx4d:2027-01-03:1080:mx4d:avengers-doomsday": "2027-01-03",
+        "elc:americana-mx4d:2027-01-04:1080:mx4d:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2746,7 +2751,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T11:00:34+00:00"
+    "lastRead": "2026-12-29T11:10:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
