@@ -1746,7 +1746,11 @@
         "elc:sun-city-vip:2027-01-04:780:vip:avengers-doomsday": "2027-01-04",
         "elc:sun-city-vip:2027-01-04:945:vip:avengers-doomsday": "2027-01-04",
         "elc:sun-city-vip:2027-01-04:1125:vip:avengers-doomsday": "2027-01-04",
-        "elc:sun-city-vip:2027-01-04:1305:vip:avengers-doomsday": "2027-01-04"
+        "elc:sun-city-vip:2027-01-04:1305:vip:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi-vip:2027-01-04:720:vip:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi-vip:2027-01-04:930:vip:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi-vip:2027-01-04:1140:vip:avengers-doomsday": "2027-01-04",
+        "elc:galaxy-maadi-vip:2027-01-04:1350:vip:avengers-doomsday": "2027-01-04"
       },
       "sceneSeeded": [
         "cfc",
@@ -2710,7 +2714,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T00:50:18+00:00"
+    "lastRead": "2026-12-29T01:00:37+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2817,8 +2821,16 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "leila-bazet-khales": {
-        "title": "ليله باظت خالص",
+        "title": "حدوته",
         "branches": [
           "madinaty",
           "rehab",
@@ -2843,14 +2855,6 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2864,16 +2868,8 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -2897,10 +2893,18 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -2929,7 +2933,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T00:40:22+00:00"
+    "lastRead": "2026-12-29T01:00:37+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3165,7 +3169,7 @@
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04",
-        "VIP": "2027-01-03"
+        "VIP": "2027-01-04"
       }
     },
     "the-hunger-games-sunrise-on-the-reaping": {
