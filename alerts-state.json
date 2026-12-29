@@ -2118,7 +2118,12 @@
         "elc:galaxy-maadi:2027-01-05:1500:standard:avengers-doomsday": "2027-01-05",
         "rns:madinaty:2026-12-30:1080:vip:avengers-doomsday": "2026-12-30",
         "rns:madinaty:2026-12-30:1275:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1470:vip:avengers-doomsday": "2026-12-30"
+        "rns:madinaty:2026-12-30:1470:vip:avengers-doomsday": "2026-12-30",
+        "elc:point90:2027-01-05:660:standard:avengers-doomsday": "2027-01-05",
+        "elc:point90:2027-01-05:885:standard:avengers-doomsday": "2027-01-05",
+        "elc:point90:2027-01-05:1095:standard:avengers-doomsday": "2027-01-05",
+        "elc:point90:2027-01-05:1305:standard:avengers-doomsday": "2027-01-05",
+        "elc:point90:2027-01-05:1350:standard:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3141,14 +3146,14 @@
       "point90|dune-part-three": true,
       "point90|avengers-doomsday": true,
       "point90|lela-bazit-khalis-arabic": true,
-      "point90|jumanji-open-world": true,
-      "point90|hexed": true,
+      "point90|mamsos": true,
       "point90|the-cat-in-the-hat": true,
-      "point90|the-angry-birds-movie-3": true,
       "point90|hadoota-arabic": true,
+      "point90|jumanji-open-world": true,
+      "point90|the-angry-birds-movie-3": true,
       "point90|king-hindi": true,
-      "point90|mamsos": false,
-      "point90|pendulum": false,
+      "point90|hexed": false,
+      "point90|pendulum": true,
       "point90-mx4d|avengers-doomsday": true,
       "galaxy-maadi|avengers-doomsday": true,
       "galaxy-maadi|jumanji-open-world": true,
@@ -3172,7 +3177,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T23:00:22+00:00"
+    "lastRead": "2026-12-29T23:10:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3472,7 +3477,7 @@
         "Premiere": "2026-12-30"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05"
@@ -3500,7 +3505,7 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05"
@@ -3523,7 +3528,7 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05"
@@ -3634,7 +3639,7 @@
         "Premiere": "2027-01-05"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04",
+        "Standard": "2027-01-05",
         "MX4D": "2027-01-04"
       },
       "Galaxy El Maadi Cinema": {
@@ -3698,7 +3703,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       }
     },
     "king-hindi": {
@@ -3721,7 +3726,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3747,7 +3752,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "City Centre Almaza": {
         "Kids": "2027-01-05"
@@ -3810,7 +3815,7 @@
         "Premiere": "2027-01-05"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05"
@@ -3953,7 +3958,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
@@ -3994,7 +3999,7 @@
         "Standard": "2027-01-04"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Sun City Cinema": {
         "VIP": "2027-01-04",
