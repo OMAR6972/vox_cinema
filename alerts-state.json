@@ -421,11 +421,6 @@
   },
   "comingSoon": [
     {
-      "slug": "mamsous-arabic",
-      "title": "Mamsous",
-      "release": "30 December 2026"
-    },
-    {
       "slug": "pendulum",
       "title": "Pendulum",
       "release": "31 December 2026"
@@ -3370,7 +3365,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T19:50:23+00:00"
+    "lastRead": "2026-12-29T20:10:38+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3464,19 +3459,6 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3490,18 +3472,29 @@
           "zagazig"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -3518,18 +3511,20 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3569,8 +3564,8 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -3582,8 +3577,8 @@
           "dandy"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3596,7 +3591,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T19:50:23+00:00"
+    "lastRead": "2026-12-29T20:10:38+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
