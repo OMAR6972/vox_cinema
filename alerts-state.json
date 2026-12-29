@@ -2658,14 +2658,27 @@
           "point90"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "pendulum": {
+        "title": "Pendulum",
         "theaters": [
+          "americana",
           "point90"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "monster-mia": {
+        "title": "Monster Mia",
+        "theaters": [
+          "americana"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "theaters": [
+          "americana"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "theaters": [
           "point90"
         ]
@@ -2704,17 +2717,20 @@
       "city-stars|king-hindi": false,
       "city-stars|al-deif-rakam-11": false,
       "americana|the-angry-birds-movie-3-arabic": true,
-      "americana|lela-bazit-khalis-arabic": true,
+      "americana|ebenezer": true,
+      "americana|avengers-doomsday": true,
       "americana|wala-kan-ala-el-bal-arabic": true,
       "americana|jumanji-open-world": true,
+      "americana|lela-bazit-khalis-arabic": true,
       "americana|hadoota-arabic": true,
       "americana|a-mouse-hunt-for-christmas": false,
-      "americana|avengers-doomsday": true,
-      "americana|ebenezer": true,
       "americana|king-hindi": true,
       "americana|al-deif-rakam-11": false,
       "americana|dune-part-three": true,
       "americana|mamsos": false,
+      "americana|pendulum": false,
+      "americana|monster-mia": false,
+      "americana|scorpion": false,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
@@ -2751,7 +2767,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T13:00:22+00:00"
+    "lastRead": "2026-12-29T13:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3541,6 +3557,9 @@
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-04"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2027-01-04"
       }
     },
     "mamsous-arabic": {
@@ -3551,6 +3570,9 @@
     "scorpion": {
       "Renaissance Dandy Mall": {
         "Standard": "2027-01-06"
+      },
+      "Americana Plaza Cinema": {
+        "Standard": "2027-01-04"
       }
     },
     "mamsos": {
@@ -3562,6 +3584,11 @@
       },
       "Sun City Cinema": {
         "VIP": "2027-01-04"
+      }
+    },
+    "monster-mia": {
+      "Americana Plaza Cinema": {
+        "Standard": "2027-01-04"
       }
     }
   }

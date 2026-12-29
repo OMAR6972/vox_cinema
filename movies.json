@@ -1039,12 +1039,16 @@
         "rns"
       ],
       "elcCinemas": [
+        "Americana Plaza Cinema",
         "Premiere Point 90 Cinema"
       ],
       "rnsCinemas": [
         "Renaissance San Stefano"
       ],
       "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
         "Premiere Point 90 Cinema": [
           "Standard"
         ],
@@ -1314,6 +1318,49 @@
       }
     },
     {
+      "slug": "monster-mia",
+      "title": "Monster Mia",
+      "status": "now",
+      "poster": "posters/monster-mia.jpg",
+      "sources": [
+        "elc"
+      ],
+      "elcCinemas": [
+        "Americana Plaza Cinema"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg"
+    },
+    {
+      "slug": "scorpion",
+      "title": "Scorpion",
+      "status": "now",
+      "poster": "posters/scorpion.jpg",
+      "sources": [
+        "elc",
+        "rns"
+      ],
+      "elcCinemas": [
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Dandy Mall"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ]
+      },
+      "remote": "https://rnscinemas.com/image/6b30eb3aaedd9348d40f3a43"
+    },
+    {
       "slug": "jumanji-open-world-3d",
       "title": "Jumanji: Open World- 3D",
       "status": "now",
@@ -1337,24 +1384,6 @@
         ]
       },
       "remote": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5"
-    },
-    {
-      "slug": "scorpion",
-      "title": "Scorpion",
-      "status": "now",
-      "poster": "posters/scorpion.jpg",
-      "sources": [
-        "rns"
-      ],
-      "rnsCinemas": [
-        "Renaissance Dandy Mall"
-      ],
-      "expByCinema": {
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ]
-      },
-      "remote": "https://rnscinemas.com/image/6b30eb3aaedd9348d40f3a43"
     },
     {
       "slug": "the-guest-no-11",
