@@ -2212,7 +2212,9 @@
         "rns:madinaty:2027-01-06:1215:vip:avengers-doomsday": "2027-01-06",
         "rns:madinaty:2027-01-06:1245:vip:avengers-doomsday": "2027-01-06",
         "rns:madinaty:2027-01-06:1410:vip:avengers-doomsday": "2027-01-06",
-        "rns:madinaty:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06"
+        "rns:madinaty:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06",
+        "rns:san-stefano:2026-12-29:1320:standard:avengers-doomsday": "2026-12-29",
+        "rns:san-stefano:2026-12-29:1410:standard:avengers-doomsday": "2026-12-29"
       },
       "sceneSeeded": [
         "cfc",
@@ -3368,7 +3370,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T19:40:25+00:00"
+    "lastRead": "2026-12-29T19:50:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3462,6 +3464,19 @@
           "banha"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3475,17 +3490,19 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3501,18 +3518,11 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
-          "san-stefano"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
           "san-stefano"
         ]
       },
@@ -3520,14 +3530,6 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3567,12 +3569,6 @@
           "san-stefano"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -3586,6 +3582,12 @@
           "dandy"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3594,7 +3596,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T19:30:37+00:00"
+    "lastRead": "2026-12-29T19:50:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
