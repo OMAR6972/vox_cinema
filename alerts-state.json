@@ -3288,7 +3288,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T16:50:19+00:00"
+    "lastRead": "2026-12-29T17:00:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3415,8 +3415,8 @@
           "san-stefano"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3436,22 +3436,22 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3500,7 +3500,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T16:50:19+00:00"
+    "lastRead": "2026-12-29T17:00:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
