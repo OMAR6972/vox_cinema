@@ -2719,7 +2719,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T04:50:18+00:00"
+    "lastRead": "2026-12-29T05:00:28+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2840,7 +2840,7 @@
         ]
       },
       "leila-bazet-khales": {
-        "title": "حدوته",
+        "title": "ليله باظت خالص",
         "branches": [
           "madinaty",
           "rehab",
@@ -2873,27 +2873,8 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -2906,10 +2887,29 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -2938,7 +2938,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T04:50:18+00:00"
+    "lastRead": "2026-12-29T05:00:28+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
