@@ -2767,7 +2767,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T13:10:19+00:00"
+    "lastRead": "2026-12-29T13:20:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2874,8 +2874,8 @@
           "banha"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
           "rehab",
@@ -2900,8 +2900,23 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "the-angry-birds-movie-3-arabic": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -2913,26 +2928,11 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3-arabic": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
           "madinaty",
           "dandy",
-          "san-stefano"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty",
           "san-stefano"
         ]
       },
@@ -2986,7 +2986,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T13:00:22+00:00"
+    "lastRead": "2026-12-29T13:20:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
