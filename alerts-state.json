@@ -2132,7 +2132,17 @@
         "0047-282831": "2027-01-05",
         "0047-282391": "2027-01-05",
         "0047-282832": "2027-01-05",
-        "0047-282392": "2027-01-05"
+        "0047-282392": "2027-01-05",
+        "rns:madinaty:2026-12-31:630:standard:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:825:standard:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1020:standard:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1215:standard:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2026-12-31:1410:standard:avengers-doomsday": "2026-12-31",
+        "rns:madinaty:2027-01-01:630:standard:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:825:standard:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1020:standard:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1215:standard:avengers-doomsday": "2027-01-01",
+        "rns:madinaty:2027-01-01:1410:standard:avengers-doomsday": "2027-01-01"
       },
       "sceneSeeded": [
         "cfc",
@@ -3288,7 +3298,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T17:50:20+00:00"
+    "lastRead": "2026-12-29T18:00:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3372,6 +3382,16 @@
   },
   "rns": {
     "listing": {
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3385,18 +3405,21 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3415,29 +3438,16 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3500,7 +3510,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T17:40:21+00:00"
+    "lastRead": "2026-12-29T18:00:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3542,7 +3552,7 @@
         "IMAX": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
+        "Standard": "2027-01-01"
       },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
@@ -3700,7 +3710,8 @@
         "MX4D": "2027-01-04"
       },
       "Renaissance Madinaty": {
-        "VIP": "2026-12-30"
+        "VIP": "2026-12-30",
+        "Standard": "2027-01-01"
       },
       "Renaissance Al Rehab": {
         "Standard": "2027-01-05"
