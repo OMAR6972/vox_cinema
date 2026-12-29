@@ -2791,7 +2791,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-29T14:40:19+00:00"
+    "lastRead": "2026-12-29T14:50:39+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2947,6 +2947,12 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -2958,12 +2964,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3004,7 +3004,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-29T14:30:22+00:00"
+    "lastRead": "2026-12-29T14:50:39+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
