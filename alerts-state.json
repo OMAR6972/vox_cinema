@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T14:10:23+00:00"
+    "lastRead": "2026-12-30T14:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3366,10 +3366,12 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3378,12 +3380,10 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "ebenezer": {
@@ -3438,7 +3438,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T14:00:25+00:00"
+    "lastRead": "2026-12-30T14:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
