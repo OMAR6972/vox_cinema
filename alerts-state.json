@@ -3204,7 +3204,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T06:50:18+00:00"
+    "lastRead": "2026-12-30T07:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3357,16 +3357,15 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3377,21 +3376,22 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3409,17 +3409,17 @@
           "san-stefano"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3430,7 +3430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T06:50:18+00:00"
+    "lastRead": "2026-12-30T07:00:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
