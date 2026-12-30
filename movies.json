@@ -1195,17 +1195,13 @@
       "poster": "posters/a-mouse-hunt-for-christmas.jpg",
       "sources": [
         "scene",
-        "elc",
-        "rns"
+        "elc"
       ],
       "sceneCinemas": [
         "Scene CFC"
       ],
       "elcCinemas": [
         "Sun City Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
       ],
       "goneFrom": [
         "vox"
