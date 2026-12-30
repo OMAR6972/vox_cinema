@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T10:30:20+00:00"
+    "lastRead": "2026-12-30T10:40:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3378,6 +3378,14 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -3389,14 +3397,6 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3430,17 +3430,17 @@
           "san-stefano"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3451,7 +3451,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T10:30:20+00:00"
+    "lastRead": "2026-12-30T10:40:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
