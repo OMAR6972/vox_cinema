@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T12:10:19+00:00"
+    "lastRead": "2026-12-30T12:20:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3322,6 +3322,16 @@
           "zagazig"
         ]
       },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "leila-bazet-khales": {
         "title": "ممسوس",
         "branches": [
@@ -3333,16 +3343,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
         ]
       },
       "dune-part-three": {
@@ -3374,6 +3374,12 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
@@ -3382,24 +3388,6 @@
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3416,6 +3404,18 @@
           "zagazig"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3423,17 +3423,17 @@
           "san-stefano"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3444,7 +3444,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T12:00:25+00:00"
+    "lastRead": "2026-12-30T12:20:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4069,5 +4069,5 @@
       }
     }
   },
-  "sceneError": "2026-12-30T12:10:19+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  "sceneError": "2026-12-30T12:20:22+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: server error 522; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: server error 522"
 }
