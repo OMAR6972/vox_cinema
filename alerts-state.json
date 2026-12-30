@@ -2145,7 +2145,12 @@
         "elc:city-stars:2027-01-05:960:standard:avengers-doomsday": "2027-01-05",
         "elc:city-stars:2027-01-05:1140:standard:avengers-doomsday": "2027-01-05",
         "elc:city-stars:2027-01-05:1320:standard:avengers-doomsday": "2027-01-05",
-        "elc:city-stars:2027-01-05:1500:standard:avengers-doomsday": "2027-01-05"
+        "elc:city-stars:2027-01-05:1500:standard:avengers-doomsday": "2027-01-05",
+        "elc:americana:2027-01-05:660:standard:avengers-doomsday": "2027-01-05",
+        "elc:americana:2027-01-05:885:standard:avengers-doomsday": "2027-01-05",
+        "elc:americana:2027-01-05:1095:standard:avengers-doomsday": "2027-01-05",
+        "elc:americana:2027-01-05:1305:standard:avengers-doomsday": "2027-01-05",
+        "elc:americana:2027-01-05:1515:standard:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3150,16 +3155,16 @@
       "city-stars|crypto-arabic": false,
       "city-stars|scorpion": false,
       "city-stars|pendulum": false,
-      "americana|the-angry-birds-movie-3": true,
-      "americana|ebenezer": true,
-      "americana|avengers-doomsday": true,
-      "americana|wala-kan-ala-el-bal-arabic": true,
+      "americana|mamsos": true,
       "americana|jumanji-open-world": true,
+      "americana|ebenezer": true,
+      "americana|the-angry-birds-movie-3": true,
       "americana|lela-bazit-khalis-arabic": true,
+      "americana|wala-kan-ala-el-bal-arabic": true,
+      "americana|avengers-doomsday": true,
       "americana|hadoota-arabic": true,
       "americana|king-hindi": true,
       "americana|dune-part-three": true,
-      "americana|mamsos": true,
       "americana|pendulum": true,
       "americana|monster-mia": false,
       "americana|scorpion": false,
@@ -3199,7 +3204,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T02:10:21+00:00"
+    "lastRead": "2026-12-30T02:20:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3352,22 +3357,14 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3379,8 +3376,8 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3389,6 +3386,14 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "hexed": {
@@ -3425,7 +3430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T02:10:21+00:00"
+    "lastRead": "2026-12-30T02:20:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3524,7 +3529,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05"
@@ -3547,7 +3552,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05"
@@ -3587,7 +3592,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3621,7 +3626,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04",
+        "Standard": "2027-01-05",
         "MX4D": "2027-01-05"
       },
       "Renaissance Madinaty": {
@@ -3696,7 +3701,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
@@ -3736,7 +3741,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
@@ -3765,7 +3770,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
@@ -3807,7 +3812,7 @@
         "VIP": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Renaissance Madinaty": {
         "VIP": "2027-01-06"
@@ -3983,7 +3988,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-05"
@@ -4007,7 +4012,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-05"
@@ -4018,7 +4023,7 @@
     },
     "mamsos": {
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05"
@@ -4037,7 +4042,7 @@
     },
     "monster-mia": {
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-04"
+        "Standard": "2027-01-05"
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
