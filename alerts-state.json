@@ -2134,7 +2134,12 @@
         "elc:galaxy-maadi-vip:2027-01-05:1140:vip:avengers-doomsday": "2027-01-05",
         "elc:point90-mx4d:2027-01-05:1260:mx4d:avengers-doomsday": "2027-01-05",
         "elc:sun-city-vip:2027-01-05:1305:vip:avengers-doomsday": "2027-01-05",
-        "elc:galaxy-maadi-vip:2027-01-05:1320:vip:avengers-doomsday": "2027-01-05"
+        "elc:galaxy-maadi-vip:2027-01-05:1320:vip:avengers-doomsday": "2027-01-05",
+        "elc:americana-mx4d:2027-01-05:660:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:americana-mx4d:2027-01-05:855:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:americana-mx4d:2027-01-05:1080:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:americana-mx4d:2027-01-05:1260:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:americana-mx4d:2027-01-05:1470:mx4d:avengers-doomsday": "2027-01-05"
       },
       "sceneSeeded": [
         "cfc",
@@ -3188,7 +3193,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T00:10:42+00:00"
+    "lastRead": "2026-12-30T00:20:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3611,7 +3616,7 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04",
-        "MX4D": "2027-01-04"
+        "MX4D": "2027-01-05"
       },
       "Renaissance Madinaty": {
         "VIP": "2027-01-06",
