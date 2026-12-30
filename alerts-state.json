@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-30",
     "2026-12-31",
     "2027-01-01",
     "2027-01-02",
@@ -483,17 +482,6 @@
     "avengers-doomsday-infinity-vision": {
       "booked": [],
       "seen": {
-        "0047-281758": "2026-12-30",
-        "0047-281731": "2026-12-30",
-        "0047-281836": "2026-12-30",
-        "0047-281759": "2026-12-30",
-        "0047-281732": "2026-12-30",
-        "0047-281760": "2026-12-30",
-        "0047-281837": "2026-12-30",
-        "0047-281733": "2026-12-30",
-        "0047-281761": "2026-12-30",
-        "0047-281838": "2026-12-30",
-        "0047-281734": "2026-12-30",
         "0047-282278": "2026-12-31",
         "0047-282306": "2026-12-31",
         "0047-282279": "2026-12-31",
@@ -587,14 +575,6 @@
     "jumanji-open-world-94a1": {
       "booked": [],
       "seen": {
-        "0047-281869": "2026-12-30",
-        "0047-281870": "2026-12-30",
-        "0047-282109": "2026-12-30",
-        "0047-282174": "2026-12-30",
-        "0047-281871": "2026-12-30",
-        "0047-281872": "2026-12-30",
-        "0047-282111": "2026-12-30",
-        "0047-281873": "2026-12-30",
         "0047-282425": "2026-12-31",
         "0047-282397": "2026-12-31",
         "0047-282677": "2026-12-31",
@@ -706,10 +686,6 @@
     "dune-part-three-p2cab8": {
       "booked": [],
       "seen": {
-        "0047-281704": "2026-12-30",
-        "0047-281705": "2026-12-30",
-        "0047-281706": "2026-12-30",
-        "0047-281707": "2026-12-30",
         "0047-282250": "2026-12-31",
         "0047-282251": "2026-12-31",
         "0047-282252": "2026-12-31",
@@ -767,32 +743,6 @@
     "avengers-doomsday-infinity-vision-pb1c23": {
       "booked": [],
       "seen": {
-        "0028-574509": "2026-12-30",
-        "0028-574970": "2026-12-30",
-        "0028-574453": "2026-12-30",
-        "0028-574510": "2026-12-30",
-        "0028-574454": "2026-12-30",
-        "0028-574971": "2026-12-30",
-        "0028-574511": "2026-12-30",
-        "0028-574455": "2026-12-30",
-        "0028-574972": "2026-12-30",
-        "0028-574512": "2026-12-30",
-        "0028-574456": "2026-12-30",
-        "0032-172123": "2026-12-30",
-        "0032-172131": "2026-12-30",
-        "0032-172138": "2026-12-30",
-        "0032-172145": "2026-12-30",
-        "0047-281758": "2026-12-30",
-        "0047-281731": "2026-12-30",
-        "0047-281836": "2026-12-30",
-        "0047-281759": "2026-12-30",
-        "0047-281732": "2026-12-30",
-        "0047-281760": "2026-12-30",
-        "0047-281837": "2026-12-30",
-        "0047-281733": "2026-12-30",
-        "0047-281761": "2026-12-30",
-        "0047-281838": "2026-12-30",
-        "0047-281734": "2026-12-30",
         "0047-282278": "2026-12-31",
         "0047-282306": "2026-12-31",
         "0047-282279": "2026-12-31",
@@ -918,219 +868,6 @@
     "avengers-doomsday-pb1c23": {
       "booked": [],
       "seen": {
-        "rns:downtown:2026-12-30:600:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:600:vip:avengers-doomsday": "2026-12-30",
-        "rns:semouha:2026-12-30:615:standard:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:615:vip:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:645:vip:avengers-doomsday": "2026-12-30",
-        "rns:rehab:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:675:vip:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:750:vip:avengers-doomsday": "2026-12-30",
-        "rns:downtown:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:780:vip:avengers-doomsday": "2026-12-30",
-        "rns:semouha:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
-        "rns:zagazig:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:810:vip:avengers-doomsday": "2026-12-30",
-        "rns:rehab:2026-12-30:855:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:870:vip:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:960:vip:avengers-doomsday": "2026-12-30",
-        "rns:semouha:2026-12-30:960:standard:avengers-doomsday": "2026-12-30",
-        "rns:zagazig:2026-12-30:960:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:975:vip:avengers-doomsday": "2026-12-30",
-        "rns:downtown:2026-12-30:990:standard:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:990:vip:avengers-doomsday": "2026-12-30",
-        "rns:rehab:2026-12-30:1050:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1050:vip:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:1080:vip:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1140:vip:avengers-doomsday": "2026-12-30",
-        "rns:semouha:2026-12-30:1140:standard:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:1170:vip:avengers-doomsday": "2026-12-30",
-        "rns:downtown:2026-12-30:1200:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1230:vip:avengers-doomsday": "2026-12-30",
-        "rns:rehab:2026-12-30:1245:standard:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:1260:vip:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1305:vip:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1320:vip:avengers-doomsday": "2026-12-30",
-        "rns:semouha:2026-12-30:1320:standard:avengers-doomsday": "2026-12-30",
-        "rns:zagazig:2026-12-30:1320:standard:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:1350:vip:avengers-doomsday": "2026-12-30",
-        "rns:downtown:2026-12-30:1410:standard:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1410:vip:avengers-doomsday": "2026-12-30",
-        "rns:rehab:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30",
-        "rns:banha:2026-12-30:1440:vip:avengers-doomsday": "2026-12-30",
-        "rns:semouha:2026-12-30:1485:standard:avengers-doomsday": "2026-12-30",
-        "rns:zagazig:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:630:standard:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:810:standard:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:1020:standard:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:1230:standard:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:630:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:660:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:825:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:855:vip:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:930:standard:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1020:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1050:vip:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:1140:standard:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1215:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1245:vip:avengers-doomsday": "2026-12-30",
-        "rns:dandy:2026-12-30:1350:standard:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1410:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1440:vip:avengers-doomsday": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1500:vip:avengers-doomsday": "2026-12-30",
-        "0028-575025": "2026-12-30",
-        "0028-574997": "2026-12-30",
-        "0028-574703": "2026-12-30",
-        "0028-574913": "2026-12-30",
-        "0028-574676": "2026-12-30",
-        "0028-575026": "2026-12-30",
-        "0028-574998": "2026-12-30",
-        "0028-574704": "2026-12-30",
-        "0028-574914": "2026-12-30",
-        "0028-574677": "2026-12-30",
-        "0028-575027": "2026-12-30",
-        "0028-574705": "2026-12-30",
-        "0028-574999": "2026-12-30",
-        "0028-574915": "2026-12-30",
-        "0028-574678": "2026-12-30",
-        "0028-575028": "2026-12-30",
-        "0028-574706": "2026-12-30",
-        "0028-575000": "2026-12-30",
-        "0028-574916": "2026-12-30",
-        "0028-574679": "2026-12-30",
-        "0032-172118": "2026-12-30",
-        "0032-172120": "2026-12-30",
-        "0032-172122": "2026-12-30",
-        "0032-172126": "2026-12-30",
-        "0032-172127": "2026-12-30",
-        "0032-172129": "2026-12-30",
-        "0032-172134": "2026-12-30",
-        "0032-172135": "2026-12-30",
-        "0032-172137": "2026-12-30",
-        "0032-172141": "2026-12-30",
-        "0032-172142": "2026-12-30",
-        "0032-172144": "2026-12-30",
-        "scene:cfc:2026-12-30:630:screenx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:630:premiere:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:720:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:780:4dx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:795:premiere:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:825:screenx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:840:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:900:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:960:premiere:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:960:4dx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1020:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1035:screenx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1080:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1125:premiere:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1200:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1230:screenx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1260:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1290:premiere:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1290:4dx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1380:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1440:screenx:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30",
-        "scene:cfc:2026-12-30:1455:premiere:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:630:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:630:premiere:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:660:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:720:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:795:premiere:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:825:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:840:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:900:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:960:premiere:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1020:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1035:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1080:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1125:premiere:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1200:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1230:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1260:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1290:premiere:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1380:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1440:standard-deluxe:avengers-doomsday": "2026-12-30",
-        "scene:district5:2026-12-30:1455:premiere:avengers-doomsday": "2026-12-30",
-        "elc:sun-city:2026-12-30:585:standard:avengers-doomsday": "2026-12-30",
-        "elc:sun-city-vip:2026-12-30:585:vip:avengers-doomsday": "2026-12-30",
-        "elc:sun-city:2026-12-30:765:standard:avengers-doomsday": "2026-12-30",
-        "elc:sun-city-vip:2026-12-30:780:vip:avengers-doomsday": "2026-12-30",
-        "elc:sun-city:2026-12-30:945:standard:avengers-doomsday": "2026-12-30",
-        "elc:sun-city-vip:2026-12-30:945:vip:avengers-doomsday": "2026-12-30",
-        "elc:sun-city:2026-12-30:1125:standard:avengers-doomsday": "2026-12-30",
-        "elc:sun-city-vip:2026-12-30:1125:vip:avengers-doomsday": "2026-12-30",
-        "elc:sun-city:2026-12-30:1185:standard:avengers-doomsday": "2026-12-30",
-        "elc:sun-city:2026-12-30:1305:standard:avengers-doomsday": "2026-12-30",
-        "elc:sun-city-vip:2026-12-30:1305:vip:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi:2026-12-30:870:standard:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi:2026-12-30:1080:standard:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:600:standard:avengers-doomsday": "2026-12-30",
-        "elc:americana:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:720:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:780:standard:avengers-doomsday": "2026-12-30",
-        "elc:americana:2026-12-30:885:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:900:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:960:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:1080:standard:avengers-doomsday": "2026-12-30",
-        "elc:americana:2026-12-30:1095:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:1140:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:1260:standard:avengers-doomsday": "2026-12-30",
-        "elc:americana:2026-12-30:1305:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:1320:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:1440:standard:avengers-doomsday": "2026-12-30",
-        "elc:city-stars:2026-12-30:1500:standard:avengers-doomsday": "2026-12-30",
-        "elc:americana:2026-12-30:1515:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90-mx4d:2026-12-30:660:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:point90-mx4d:2026-12-30:855:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:point90-mx4d:2026-12-30:1080:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:point90-mx4d:2026-12-30:1260:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:630:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:660:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:825:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:885:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:1020:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:1095:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:1215:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:1305:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:1410:standard:avengers-doomsday": "2026-12-30",
-        "elc:point90:2026-12-30:1515:standard:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi-vip:2026-12-30:720:vip:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi-vip:2026-12-30:930:vip:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi-vip:2026-12-30:1140:vip:avengers-doomsday": "2026-12-30",
-        "elc:galaxy-maadi-vip:2026-12-30:1350:vip:avengers-doomsday": "2026-12-30",
-        "elc:americana-mx4d:2026-12-30:660:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:americana-mx4d:2026-12-30:855:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:americana-mx4d:2026-12-30:1080:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:americana-mx4d:2026-12-30:1260:mx4d:avengers-doomsday": "2026-12-30",
-        "elc:americana-mx4d:2026-12-30:1470:mx4d:avengers-doomsday": "2026-12-30",
-        "0047-282201": "2026-12-30",
-        "0047-282136": "2026-12-30",
-        "0047-281814": "2026-12-30",
-        "0047-282164": "2026-12-30",
-        "0047-281786": "2026-12-30",
-        "0047-282195": "2026-12-30",
-        "0047-282137": "2026-12-30",
-        "0047-281815": "2026-12-30",
-        "0047-282165": "2026-12-30",
-        "0047-281787": "2026-12-30",
-        "0047-282138": "2026-12-30",
-        "0047-281816": "2026-12-30",
-        "0047-282166": "2026-12-30",
-        "0047-281788": "2026-12-30",
-        "0047-282194": "2026-12-30",
-        "0047-282139": "2026-12-30",
-        "0047-281817": "2026-12-30",
-        "0047-282167": "2026-12-30",
-        "0047-281789": "2026-12-30",
-        "elc:americana-mx4d:2026-12-30:1050:mx4d:avengers-doomsday": "2026-12-30",
-        "rns:downtown:2026-12-30:1290:standard:avengers-doomsday": "2026-12-30",
         "elc:americana-mx4d:2026-12-31:660:mx4d:avengers-doomsday": "2026-12-31",
         "elc:americana-mx4d:2026-12-31:855:mx4d:avengers-doomsday": "2026-12-31",
         "elc:americana-mx4d:2026-12-31:1050:mx4d:avengers-doomsday": "2026-12-31",
@@ -1293,7 +1030,6 @@
         "elc:point90:2027-01-02:1215:standard:avengers-doomsday": "2027-01-02",
         "elc:point90:2027-01-02:1305:standard:avengers-doomsday": "2027-01-02",
         "elc:point90:2027-01-02:1410:standard:avengers-doomsday": "2027-01-02",
-        "scene:cfc:2026-12-30:780:premiere:avengers-doomsday": "2026-12-30",
         "rns:banha:2026-12-31:630:vip:avengers-doomsday": "2026-12-31",
         "rns:banha:2026-12-31:840:vip:avengers-doomsday": "2026-12-31",
         "rns:banha:2026-12-31:1020:vip:avengers-doomsday": "2026-12-31",
@@ -1759,7 +1495,6 @@
         "elc:sun-city:2026-12-31:1455:standard:avengers-doomsday": "2026-12-31",
         "elc:sun-city:2027-01-01:1455:standard:avengers-doomsday": "2027-01-01",
         "elc:sun-city:2027-01-04:1455:standard:avengers-doomsday": "2027-01-04",
-        "elc:galaxy-maadi-vip:2026-12-30:1320:vip:avengers-doomsday": "2026-12-30",
         "elc:galaxy-maadi-vip:2026-12-31:1320:vip:avengers-doomsday": "2026-12-31",
         "elc:galaxy-maadi-vip:2027-01-01:1320:vip:avengers-doomsday": "2027-01-01",
         "elc:galaxy-maadi-vip:2027-01-02:1320:vip:avengers-doomsday": "2027-01-02",
@@ -2156,9 +1891,6 @@
         "elc:galaxy-maadi:2027-01-05:1080:standard:avengers-doomsday": "2027-01-05",
         "elc:galaxy-maadi:2027-01-05:1290:standard:avengers-doomsday": "2027-01-05",
         "elc:galaxy-maadi:2027-01-05:1500:standard:avengers-doomsday": "2027-01-05",
-        "rns:madinaty:2026-12-30:1080:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1275:vip:avengers-doomsday": "2026-12-30",
-        "rns:madinaty:2026-12-30:1470:vip:avengers-doomsday": "2026-12-30",
         "elc:point90:2027-01-05:660:standard:avengers-doomsday": "2027-01-05",
         "elc:point90:2027-01-05:885:standard:avengers-doomsday": "2027-01-05",
         "elc:point90:2027-01-05:1095:standard:avengers-doomsday": "2027-01-05",
@@ -2229,8 +1961,7 @@
         "0028-575696": "2027-01-01",
         "0028-575788": "2027-01-01",
         "0028-575697": "2027-01-01",
-        "rns:madinaty:2026-12-31:1095:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-30:1410:standard:avengers-doomsday": "2026-12-30"
+        "rns:madinaty:2026-12-31:1095:vip:avengers-doomsday": "2026-12-31"
       },
       "sceneSeeded": [
         "cfc",
@@ -2260,36 +1991,6 @@
     "dune-part-three-pb1c23": {
       "booked": [],
       "seen": {
-        "rns:semouha:2026-12-30:615:standard:dune-part-three": "2026-12-30",
-        "rns:banha:2026-12-30:615:standard:dune-part-three": "2026-12-30",
-        "rns:dandy:2026-12-30:630:standard:dune-part-three": "2026-12-30",
-        "rns:madinaty:2026-12-30:720:standard:dune-part-three": "2026-12-30",
-        "rns:rehab:2026-12-30:720:standard:dune-part-three": "2026-12-30",
-        "rns:semouha:2026-12-30:780:standard:dune-part-three": "2026-12-30",
-        "rns:dandy:2026-12-30:810:standard:dune-part-three": "2026-12-30",
-        "rns:madinaty:2026-12-30:915:standard:dune-part-three": "2026-12-30",
-        "rns:banha:2026-12-30:930:standard:dune-part-three": "2026-12-30",
-        "rns:semouha:2026-12-30:960:standard:dune-part-three": "2026-12-30",
-        "rns:dandy:2026-12-30:1020:standard:dune-part-three": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1080:standard:dune-part-three": "2026-12-30",
-        "rns:madinaty:2026-12-30:1110:standard:dune-part-three": "2026-12-30",
-        "rns:semouha:2026-12-30:1140:standard:dune-part-three": "2026-12-30",
-        "rns:zagazig:2026-12-30:1140:standard:dune-part-three": "2026-12-30",
-        "rns:rehab:2026-12-30:1155:standard:dune-part-three": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1260:standard:dune-part-three": "2026-12-30",
-        "rns:banha:2026-12-30:1260:standard:dune-part-three": "2026-12-30",
-        "rns:madinaty:2026-12-30:1305:standard:dune-part-three": "2026-12-30",
-        "rns:semouha:2026-12-30:1320:standard:dune-part-three": "2026-12-30",
-        "rns:dandy:2026-12-30:1410:standard:dune-part-three": "2026-12-30",
-        "rns:san-stefano:2026-12-30:1440:standard:dune-part-three": "2026-12-30",
-        "rns:semouha:2026-12-30:1485:standard:dune-part-three": "2026-12-30",
-        "rns:madinaty:2026-12-30:1500:standard:dune-part-three": "2026-12-30",
-        "0047-281704": "2026-12-30",
-        "0047-281705": "2026-12-30",
-        "0047-281706": "2026-12-30",
-        "0047-281707": "2026-12-30",
-        "0047-282108": "2026-12-30",
-        "0047-282110": "2026-12-30",
         "0047-282250": "2026-12-31",
         "0047-282678": "2026-12-31",
         "0047-282251": "2026-12-31",
@@ -2356,10 +2057,6 @@
       "booked": [],
       "filters": "[[\"City Centre Almaza\"], [\"IMAX\"], false]",
       "seen": {
-        "0047-281704": "2026-12-30",
-        "0047-281705": "2026-12-30",
-        "0047-281706": "2026-12-30",
-        "0047-281707": "2026-12-30",
         "0047-282250": "2026-12-31",
         "0047-282251": "2026-12-31",
         "0047-282252": "2026-12-31",
@@ -2412,12 +2109,6 @@
     "dune-part-three-p609ad": {
       "booked": [],
       "seen": {
-        "0047-282108": "2026-12-30",
-        "0047-281704": "2026-12-30",
-        "0047-281705": "2026-12-30",
-        "0047-282110": "2026-12-30",
-        "0047-281706": "2026-12-30",
-        "0047-281707": "2026-12-30",
         "0047-282250": "2026-12-31",
         "0047-282678": "2026-12-31",
         "0047-282251": "2026-12-31",
@@ -3101,7 +2792,6 @@
         "theaters": [
           "sun-city",
           "city-stars",
-          "americana",
           "americana-imax",
           "point90",
           "galaxy-maadi"
@@ -3143,8 +2833,7 @@
       "hexed": {
         "title": "Hexed",
         "theaters": [
-          "city-stars",
-          "point90"
+          "city-stars"
         ]
       },
       "matloub-aaeleyan": {
@@ -3224,7 +2913,6 @@
       "americana|avengers-doomsday": true,
       "americana|hadoota-arabic": true,
       "americana|king-hindi": true,
-      "americana|dune-part-three": true,
       "americana|pendulum": true,
       "americana|monster-mia": false,
       "americana|scorpion": false,
@@ -3239,7 +2927,6 @@
       "point90|jumanji-open-world": true,
       "point90|the-angry-birds-movie-3": true,
       "point90|king-hindi": true,
-      "point90|hexed": false,
       "point90|pendulum": true,
       "point90-mx4d|avengers-doomsday": true,
       "galaxy-maadi|avengers-doomsday": false,
@@ -3264,7 +2951,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T21:50:19+00:00"
+    "lastRead": "2026-12-30T22:00:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3348,19 +3035,6 @@
   },
   "rns": {
     "listing": {
-      "avengers-doomsday": {
-        "title": "Avengers: Doomsday",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ممسوس",
         "branches": [
@@ -3374,11 +3048,32 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "avengers-doomsday": {
+        "title": "Avengers: Doomsday",
         "branches": [
           "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
           "san-stefano"
         ]
       },
@@ -3388,28 +3083,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
         ]
       },
       "dune-part-three": {
@@ -3425,13 +3098,6 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3444,14 +3110,28 @@
           "zagazig"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3477,7 +3157,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T21:50:19+00:00"
+    "lastRead": "2026-12-30T22:00:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3543,12 +3223,10 @@
         "Standard": "2027-01-06"
       },
       "Scene CFC": {
-        "Premiere": "2026-12-30",
         "Standard": "2027-01-05"
       },
       "Scene District 5": {
-        "IMAX with Laser": "2027-01-05",
-        "Premiere": "2026-12-30"
+        "IMAX with Laser": "2027-01-05"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05"
@@ -3618,17 +3296,11 @@
       "City Stars Cinema": {
         "Standard": "2027-01-05"
       },
-      "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
-      },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-04"
       }
     },
     "wala-kan-ala-el-bal-arabic": {
-      "City Centre Almaza": {
-        "Standard": "2026-12-30"
-      },
       "Mall of Egypt": {
         "Standard": "2027-01-01"
       },
@@ -3646,9 +3318,6 @@
       }
     },
     "matloub-3a2eleyain-arabic": {
-      "City Centre Almaza": {
-        "Standard": "2026-12-30"
-      },
       "Mall of Egypt": {
         "Standard": "2027-01-01"
       }
@@ -3727,12 +3396,6 @@
       },
       "Mall of Egypt": {
         "Standard": "2027-01-01"
-      },
-      "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
-      },
-      "Renaissance San Stefano": {
-        "Standard": "2026-12-30"
       }
     },
     "bury-the-devil": {
@@ -3845,12 +3508,6 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04"
-      },
-      "Renaissance Madinaty": {
-        "Standard": "2026-12-30"
-      },
-      "Mall of Egypt": {
-        "Standard": "2026-12-30"
       }
     },
     "jumanji-open-world": {
@@ -3862,11 +3519,7 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Madinaty": {
-        "VIP": "2027-01-06",
-        "Standard": "2026-12-30"
-      },
-      "Renaissance Downtown": {
-        "Standard": "2026-12-30"
+        "VIP": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "VIP": "2027-01-06"
@@ -3876,9 +3529,6 @@
       },
       "Renaissance Banha": {
         "VIP": "2027-01-06"
-      },
-      "Renaissance Dandy Mall": {
-        "Standard": "2026-12-30"
       },
       "Scene CFC": {
         "Standard": "2027-01-05",
@@ -3960,9 +3610,6 @@
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
       },
-      "Renaissance Al Rehab": {
-        "Standard": "2026-12-30"
-      },
       "Renaissance Downtown": {
         "Standard": "2027-01-06"
       },
@@ -3973,7 +3620,6 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
-        "VIP": "2026-12-30",
         "Standard": "2027-01-06"
       },
       "Renaissance Zagazig": {
@@ -4001,20 +3647,6 @@
       },
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
-      },
-      "City Centre Almaza": {
-        "Standard": "2026-12-30"
-      },
-      "Mall of Egypt": {
-        "Kids": "2026-12-30"
-      }
-    },
-    "al-deif-11-arabic": {
-      "Mall of Egypt": {
-        "Standard": "2026-12-30"
-      },
-      "City Centre Almaza": {
-        "Standard": "2026-12-30"
       }
     },
     "jumanji-open-world-3d": {
