@@ -1011,10 +1011,76 @@
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013816_1793880287431.jpg"
     },
     {
+      "slug": "monster-mia",
+      "title": "Monster Mia",
+      "status": "soon",
+      "poster": "posters/monster-mia.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc",
+        "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ]
+      },
+      "release": "31 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg"
+    },
+    {
+      "slug": "scorpion",
+      "title": "Scorpion",
+      "status": "soon",
+      "poster": "posters/scorpion.jpg",
+      "sources": [
+        "vox",
+        "elc",
+        "rns"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Dandy Mall"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ]
+      },
+      "release": "31 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013877_1795010121138.jpg"
+    },
+    {
       "slug": "pendulum",
       "title": "Pendulum",
       "status": "soon",
-      "poster": "/assets/images/placeholder-poster.webp",
+      "poster": "posters/pendulum.png",
       "sources": [
         "vox",
         "scene",
@@ -1055,7 +1121,8 @@
           "Standard"
         ]
       },
-      "release": "31 December 2026"
+      "release": "31 December 2026",
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013979_1798610042441.png"
     },
     {
       "slug": "artificial",
@@ -1212,35 +1279,6 @@
       ]
     },
     {
-      "slug": "monster-mia",
-      "title": "Monster Mia",
-      "status": "now",
-      "poster": "posters/monster-mia.jpg",
-      "sources": [
-        "scene",
-        "elc",
-        "rns"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Americana Plaza Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ]
-      },
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg"
-    },
-    {
       "slug": "wala-kan-ala-albal",
       "title": "Wala Kan Ala Albal",
       "status": "now",
@@ -1351,39 +1389,6 @@
           "Standard"
         ]
       }
-    },
-    {
-      "slug": "scorpion",
-      "title": "Scorpion",
-      "status": "now",
-      "poster": "posters/scorpion.jpg",
-      "sources": [
-        "elc",
-        "rns"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema",
-        "Americana Plaza Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance Dandy Mall"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Stars Cinema": [
-          "Standard"
-        ],
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ]
-      },
-      "remote": "https://rnscinemas.com/image/6b30eb3aaedd9348d40f3a43"
     },
     {
       "slug": "jumanji-open-world-3d",

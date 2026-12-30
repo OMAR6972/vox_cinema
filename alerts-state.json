@@ -425,6 +425,16 @@
   },
   "comingSoon": [
     {
+      "slug": "monster-mia",
+      "title": "Monster Mia",
+      "release": "31 December 2026"
+    },
+    {
+      "slug": "scorpion",
+      "title": "Scorpion",
+      "release": "31 December 2026"
+    },
+    {
       "slug": "pendulum",
       "title": "Pendulum",
       "release": "31 December 2026"
@@ -2499,7 +2509,18 @@
         "source": "Scene CFC"
       }
     ],
-    "coming": []
+    "coming": [
+      {
+        "slug": "monster-mia",
+        "title": "Monster Mia",
+        "release": "31 December 2026"
+      },
+      {
+        "slug": "scorpion",
+        "title": "Scorpion",
+        "release": "31 December 2026"
+      }
+    ]
   },
   "summary": {
     "lastSentDate": "2026-12-29"
@@ -2637,8 +2658,8 @@
     "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg",
     "artificial-preview-screening": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg",
     "jumanji-open-world-3d": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5",
-    "pendulum": "/assets/images/placeholder-poster.webp",
-    "scorpion": "https://rnscinemas.com/image/6b30eb3aaedd9348d40f3a43"
+    "pendulum": "https://assets.voxcinemas.com/posters/P_HO00013979_1798610042441.png",
+    "scorpion": "https://assets.voxcinemas.com/posters/P_HO00013877_1795010121138.jpg"
   },
   "nowShowing": [
     {
@@ -3204,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T07:20:21+00:00"
+    "lastRead": "2026-12-30T07:30:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4048,6 +4069,5 @@
         "Standard": "2027-01-06"
       }
     }
-  },
-  "sceneError": "2026-12-30T07:20:21+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
+  }
 }
