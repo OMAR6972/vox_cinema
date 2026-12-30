@@ -2829,64 +2829,85 @@
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "raws": {
-          "cfc": "avengers-doomsday-infinity-vision-sx-4dx",
-          "district5": "avengers-doomsday-infinity-vision-sx-4dx"
+          "district5": "avengers-doomsday-infinity-vision-sx-4dx",
+          "cfc": "avengers-doomsday-infinity-vision-sx-4dx"
         }
       },
       "mamsous-arabic": {
         "title": "Mamsous",
         "raws": {
-          "cfc": "mamsous-arabic",
-          "district5": "mamsous-arabic"
+          "district5": "mamsous-arabic",
+          "cfc": "mamsous-arabic"
         }
       },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "raws": {
-          "cfc": "jumanji-open-world",
-          "district5": "jumanji-open-world"
+          "district5": "jumanji-open-world",
+          "cfc": "jumanji-open-world"
         }
       },
       "hadoota-arabic": {
         "title": "Hadoota",
         "raws": {
-          "cfc": "hadoota-arabic",
-          "district5": "hadoota-arabic"
-        }
-      },
-      "matloub-aelyan": {
-        "title": "Matloub Aelyan",
-        "raws": {
-          "cfc": "matloub-aelyan",
-          "district5": "matloub-aelyan"
+          "district5": "hadoota-arabic",
+          "cfc": "hadoota-arabic"
         }
       },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "raws": {
-          "cfc": "dune-part-three",
-          "district5": "dune-part-three"
-        }
-      },
-      "wala-kan-ala-albal": {
-        "title": "Wala Kan Ala Albal",
-        "raws": {
-          "cfc": "wala-kan-ala-albal",
-          "district5": "wala-kan-ala-albal"
+          "district5": "dune-part-three",
+          "cfc": "dune-part-three"
         }
       },
       "pendulum": {
         "title": "Pendulum",
         "raws": {
-          "cfc": "pendulum",
-          "district5": "pendulum"
+          "district5": "pendulum",
+          "cfc": "pendulum"
+        }
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "raws": {
+          "district5": "the-angry-birds-movie-3",
+          "cfc": "the-angry-birds-movie-3"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "district5": "hexed",
+          "cfc": "hexed"
+        }
+      },
+      "matloub-aelyan": {
+        "title": "Matloub Aelyan",
+        "raws": {
+          "district5": "matloub-aelyan",
+          "cfc": "matloub-aelyan"
         }
       },
       "the-hunger-games-sunrise-on-the-reaping": {
         "title": "The Hunger Games: Sunrise on the Reaping",
         "raws": {
-          "cfc": "the-hunger-games-sunrise-on-the-reaping",
-          "district5": "the-hunger-games-sunrise-on-the-reaping"
+          "district5": "the-hunger-games-sunrise-on-the-reaping",
+          "cfc": "the-hunger-games-sunrise-on-the-reaping"
+        }
+      },
+      "guest-no-11": {
+        "title": "Guest 11",
+        "raws": {
+          "district5": "guest-no-11",
+          "cfc": "guest-no-11"
+        }
+      },
+      "wala-kan-ala-albal": {
+        "title": "Wala Kan Ala Albal",
+        "raws": {
+          "district5": "wala-kan-ala-albal",
+          "cfc": "wala-kan-ala-albal"
         }
       },
       "a-mouse-hunt-for-christmas": {
@@ -2899,13 +2920,6 @@
         "title": "The Cat In The Hat - Arabic (dubbed)",
         "raws": {
           "cfc": "the-cat-in-the-hat-arabic"
-        }
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "raws": {
-          "cfc": "the-angry-birds-movie-3",
-          "district5": "the-angry-birds-movie-3"
         }
       },
       "king-hindi": {
@@ -2942,20 +2956,6 @@
         "title": "Ebenezer",
         "raws": {
           "cfc": "ebenezer"
-        }
-      },
-      "guest-no-11": {
-        "title": "Guest 11",
-        "raws": {
-          "cfc": "guest-no-11",
-          "district5": "guest-no-11"
-        }
-      },
-      "hexed": {
-        "title": "Hexed",
-        "raws": {
-          "cfc": "hexed",
-          "district5": "hexed"
         }
       }
     }
@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T11:10:20+00:00"
+    "lastRead": "2026-12-30T11:20:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3345,18 +3345,6 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "branches": [
@@ -3370,6 +3358,18 @@
         "branches": [
           "madinaty",
           "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
           "downtown",
           "dandy",
           "san-stefano",
@@ -3429,17 +3429,17 @@
           "san-stefano"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3450,7 +3450,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T11:00:24+00:00"
+    "lastRead": "2026-12-30T11:20:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4074,5 +4074,6 @@
         "Standard": "2027-01-06"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-30T11:20:20+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
 }
