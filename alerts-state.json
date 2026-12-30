@@ -2450,80 +2450,13 @@
     "pa8d94c": 930425762
   },
   "roundup": {
-    "dates": [
-      "2026-12-31",
-      "2027-01-01",
-      "2027-01-02",
-      "2027-01-03",
-      "2027-01-04",
-      "2027-01-05"
-    ],
-    "weekMovies": [
-      {
-        "slug": "avengers-doomsday",
-        "title": "Avengers: Doomsday"
-      },
-      {
-        "slug": "avengers-doomsday-infinity-vision",
-        "title": "Avengers: Doomsday (Infinity Vision)"
-      },
-      {
-        "slug": "dune-part-three",
-        "title": "Dune: Part Three"
-      },
-      {
-        "slug": "hadoota-arabic",
-        "title": "Hadoota"
-      },
-      {
-        "slug": "hexed",
-        "title": "Hexed"
-      },
-      {
-        "slug": "jumanji-open-world",
-        "title": "Jumanji: Open World"
-      },
-      {
-        "slug": "king-hindi",
-        "title": "King"
-      },
-      {
-        "slug": "lela-bazit-khalis-arabic",
-        "title": "Lela Bazit Khalis"
-      },
-      {
-        "slug": "mamsous-arabic",
-        "title": "Mamsous"
-      },
-      {
-        "slug": "the-angry-birds-movie-3",
-        "title": "The Angry Birds Movie 3"
-      }
-    ],
-    "newMovies": [
-      {
-        "slug": "monster-mia",
-        "title": "Monster Mia",
-        "firstDate": null,
-        "experiences": [],
-        "source": "Scene CFC"
-      }
-    ],
-    "coming": [
-      {
-        "slug": "monster-mia",
-        "title": "Monster Mia",
-        "release": "31 December 2026"
-      },
-      {
-        "slug": "scorpion",
-        "title": "Scorpion",
-        "release": "31 December 2026"
-      }
-    ]
+    "dates": [],
+    "weekMovies": [],
+    "newMovies": [],
+    "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-29"
+    "lastSentDate": "2026-12-30"
   },
   "offset": 601724015,
   "failures": 0,
@@ -3225,7 +3158,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T15:50:18+00:00"
+    "lastRead": "2026-12-30T16:00:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3399,19 +3332,6 @@
           "san-stefano"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3430,6 +3350,19 @@
           "madinaty"
         ]
       },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3438,7 +3371,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T15:50:18+00:00"
+    "lastRead": "2026-12-30T16:00:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
