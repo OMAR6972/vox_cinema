@@ -1,24 +1,6 @@
 {
   "movies": [
     {
-      "slug": "al-deif-11-arabic",
-      "title": "Al Deif 11",
-      "status": "now",
-      "poster": "posters/al-deif-11-arabic.jpg",
-      "sources": [
-        "vox"
-      ],
-      "expByCinema": {
-        "City Centre Almaza": [
-          "Standard"
-        ],
-        "Mall of Egypt": [
-          "Standard"
-        ]
-      },
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013977_1798000692947.jpg"
-    },
-    {
       "slug": "avengers-doomsday",
       "title": "Avengers: Doomsday",
       "status": "now",
