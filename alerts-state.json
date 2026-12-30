@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T14:20:19+00:00"
+    "lastRead": "2026-12-30T14:30:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3322,6 +3322,19 @@
           "zagazig"
         ]
       },
+      "leila-bazet-khales": {
+        "title": "ممسوس",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World - 2D",
         "branches": [
@@ -3332,8 +3345,8 @@
           "banha"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "ممسوس",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -3353,17 +3366,10 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "madinaty"
         ]
       },
       "king-hindi": {
@@ -3376,12 +3382,6 @@
       },
       "bury-the-devil": {
         "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty"
         ]
@@ -3438,7 +3438,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T14:20:19+00:00"
+    "lastRead": "2026-12-30T14:30:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
