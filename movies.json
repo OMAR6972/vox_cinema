@@ -572,9 +572,15 @@
         "Scene District 5"
       ],
       "expByCinema": {
+        "City Centre Alexandria": [
+          "Standard"
+        ],
         "City Centre Almaza": [
           "GOLD",
           "IMAX",
+          "Standard"
+        ],
+        "Mall of Egypt": [
           "Standard"
         ]
       },
