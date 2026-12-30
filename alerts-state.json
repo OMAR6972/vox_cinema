@@ -3264,7 +3264,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T20:20:18+00:00"
+    "lastRead": "2026-12-30T20:30:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3374,6 +3374,34 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World - 2D",
         "branches": [
@@ -3397,24 +3425,11 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "pendulum": {
+        "title": "Pendulum",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3429,29 +3444,14 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3477,7 +3477,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T20:20:18+00:00"
+    "lastRead": "2026-12-30T20:30:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3862,7 +3862,8 @@
         "Standard": "2027-01-05"
       },
       "Renaissance Madinaty": {
-        "VIP": "2027-01-06"
+        "VIP": "2027-01-06",
+        "Standard": "2026-12-30"
       },
       "Renaissance Downtown": {
         "Standard": "2026-12-30"
