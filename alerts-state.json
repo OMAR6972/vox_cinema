@@ -434,21 +434,6 @@
   },
   "comingSoon": [
     {
-      "slug": "monster-mia",
-      "title": "Monster Mia",
-      "release": "31 December 2026"
-    },
-    {
-      "slug": "scorpion",
-      "title": "Scorpion",
-      "release": "31 December 2026"
-    },
-    {
-      "slug": "pendulum",
-      "title": "Pendulum",
-      "release": "31 December 2026"
-    },
-    {
       "slug": "artificial",
       "title": "Artificial",
       "release": "07 January 2027"
@@ -2244,7 +2229,8 @@
         "0028-575696": "2027-01-01",
         "0028-575788": "2027-01-01",
         "0028-575697": "2027-01-01",
-        "rns:madinaty:2026-12-31:1095:vip:avengers-doomsday": "2026-12-31"
+        "rns:madinaty:2026-12-31:1095:vip:avengers-doomsday": "2026-12-31",
+        "rns:san-stefano:2026-12-30:1410:standard:avengers-doomsday": "2026-12-30"
       },
       "sceneSeeded": [
         "cfc",
@@ -3278,7 +3264,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T19:50:20+00:00"
+    "lastRead": "2026-12-30T20:00:33+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3398,6 +3384,18 @@
           "banha"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3419,24 +3417,12 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
-        "branches": [
-          "madinaty"
         ]
       },
       "pendulum": {
@@ -3458,6 +3444,12 @@
           "zagazig"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -3466,12 +3458,6 @@
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -3491,7 +3477,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T19:40:37+00:00"
+    "lastRead": "2026-12-30T20:00:33+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
