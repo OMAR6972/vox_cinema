@@ -2829,85 +2829,64 @@
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "raws": {
-          "district5": "avengers-doomsday-infinity-vision-sx-4dx",
-          "cfc": "avengers-doomsday-infinity-vision-sx-4dx"
+          "cfc": "avengers-doomsday-infinity-vision-sx-4dx",
+          "district5": "avengers-doomsday-infinity-vision-sx-4dx"
         }
       },
       "mamsous-arabic": {
         "title": "Mamsous",
         "raws": {
-          "district5": "mamsous-arabic",
-          "cfc": "mamsous-arabic"
+          "cfc": "mamsous-arabic",
+          "district5": "mamsous-arabic"
         }
       },
       "jumanji-open-world": {
         "title": "Jumanji: Open World",
         "raws": {
-          "district5": "jumanji-open-world",
-          "cfc": "jumanji-open-world"
+          "cfc": "jumanji-open-world",
+          "district5": "jumanji-open-world"
         }
       },
       "hadoota-arabic": {
         "title": "Hadoota",
         "raws": {
-          "district5": "hadoota-arabic",
-          "cfc": "hadoota-arabic"
-        }
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "raws": {
-          "district5": "dune-part-three",
-          "cfc": "dune-part-three"
-        }
-      },
-      "pendulum": {
-        "title": "Pendulum",
-        "raws": {
-          "district5": "pendulum",
-          "cfc": "pendulum"
-        }
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "raws": {
-          "district5": "the-angry-birds-movie-3",
-          "cfc": "the-angry-birds-movie-3"
-        }
-      },
-      "hexed": {
-        "title": "Hexed",
-        "raws": {
-          "district5": "hexed",
-          "cfc": "hexed"
+          "cfc": "hadoota-arabic",
+          "district5": "hadoota-arabic"
         }
       },
       "matloub-aelyan": {
         "title": "Matloub Aelyan",
         "raws": {
-          "district5": "matloub-aelyan",
-          "cfc": "matloub-aelyan"
+          "cfc": "matloub-aelyan",
+          "district5": "matloub-aelyan"
         }
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "raws": {
-          "district5": "the-hunger-games-sunrise-on-the-reaping",
-          "cfc": "the-hunger-games-sunrise-on-the-reaping"
-        }
-      },
-      "guest-no-11": {
-        "title": "Guest 11",
-        "raws": {
-          "district5": "guest-no-11",
-          "cfc": "guest-no-11"
+          "cfc": "dune-part-three",
+          "district5": "dune-part-three"
         }
       },
       "wala-kan-ala-albal": {
         "title": "Wala Kan Ala Albal",
         "raws": {
-          "district5": "wala-kan-ala-albal",
-          "cfc": "wala-kan-ala-albal"
+          "cfc": "wala-kan-ala-albal",
+          "district5": "wala-kan-ala-albal"
+        }
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "raws": {
+          "cfc": "pendulum",
+          "district5": "pendulum"
+        }
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
+        "raws": {
+          "cfc": "the-hunger-games-sunrise-on-the-reaping",
+          "district5": "the-hunger-games-sunrise-on-the-reaping"
         }
       },
       "a-mouse-hunt-for-christmas": {
@@ -2920,6 +2899,13 @@
         "title": "The Cat In The Hat - Arabic (dubbed)",
         "raws": {
           "cfc": "the-cat-in-the-hat-arabic"
+        }
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "raws": {
+          "cfc": "the-angry-birds-movie-3",
+          "district5": "the-angry-birds-movie-3"
         }
       },
       "king-hindi": {
@@ -2956,6 +2942,20 @@
         "title": "Ebenezer",
         "raws": {
           "cfc": "ebenezer"
+        }
+      },
+      "guest-no-11": {
+        "title": "Guest 11",
+        "raws": {
+          "cfc": "guest-no-11",
+          "district5": "guest-no-11"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "cfc": "hexed",
+          "district5": "hexed"
         }
       }
     }
@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T11:40:19+00:00"
+    "lastRead": "2026-12-30T11:50:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3322,16 +3322,6 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ممسوس",
         "branches": [
@@ -3345,16 +3335,22 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
         "branches": [
           "madinaty",
           "downtown",
-          "dandy",
           "san-stefano",
           "semouha",
-          "banha",
-          "zagazig"
+          "banha"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3370,8 +3366,8 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3384,22 +3380,14 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3414,6 +3402,18 @@
         "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
+        ]
+      },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "pendulum": {
@@ -3444,7 +3444,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T11:30:20+00:00"
+    "lastRead": "2026-12-30T11:50:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4069,5 +4069,5 @@
       }
     }
   },
-  "sceneError": "2026-12-30T11:40:19+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  "sceneError": "2026-12-30T11:50:20+00:00 - district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
 }
