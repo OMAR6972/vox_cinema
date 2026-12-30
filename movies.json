@@ -336,8 +336,7 @@
       "sources": [
         "vox",
         "scene",
-        "elc",
-        "rns"
+        "elc"
       ],
       "sceneCinemas": [
         "Scene District 5",
@@ -346,9 +345,6 @@
       "elcCinemas": [
         "City Stars Cinema",
         "Premiere Point 90 Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
       ],
       "expByCinema": {
         "City Centre Almaza": [

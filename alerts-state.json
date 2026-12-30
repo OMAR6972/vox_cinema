@@ -3211,7 +3211,7 @@
       "galaxy-maadi|hadoota-arabic": true,
       "galaxy-maadi|pendulum": false,
       "galaxy-maadi-vip|mamsos": false,
-      "galaxy-maadi-vip|avengers-doomsday": true
+      "galaxy-maadi-vip|avengers-doomsday": false
     },
     "online": {
       "sun-city": true,
@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T11:20:20+00:00"
+    "lastRead": "2026-12-30T11:30:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3345,12 +3345,16 @@
           "zagazig"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "dune-part-three": {
@@ -3366,16 +3370,12 @@
           "zagazig"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3392,32 +3392,26 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3429,17 +3423,17 @@
           "san-stefano"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3450,7 +3444,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T11:20:20+00:00"
+    "lastRead": "2026-12-30T11:30:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4075,5 +4069,5 @@
       }
     }
   },
-  "sceneError": "2026-12-30T11:20:20+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  "sceneError": "2026-12-30T11:30:20+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
 }
