@@ -2977,7 +2977,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T22:30:18+00:00"
+    "lastRead": "2026-12-30T22:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3136,6 +3136,12 @@
           "zagazig"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -3162,12 +3168,6 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
@@ -3183,7 +3183,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T22:30:18+00:00"
+    "lastRead": "2026-12-30T22:40:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3707,6 +3707,9 @@
       },
       "Mall of Egypt": {
         "Standard": "2027-01-01"
+      },
+      "City Centre Almaza": {
+        "Standard": "2027-01-03"
       }
     },
     "mamsous-arabic": {
