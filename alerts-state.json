@@ -2658,7 +2658,7 @@
     "a-mouse-hunt-for-christmas": "https://assets.voxcinemas.com/posters/P_HO00013964_1797628288657.jpg",
     "artificial-preview-screening": "https://assets.voxcinemas.com/posters/P_HO00013968_1797924782439.jpg",
     "jumanji-open-world-3d": "https://rnscinemas.com/image/6b2c0a569aa4e2083e0ef9e5",
-    "pendulum": "https://assets.voxcinemas.com/posters/P_HO00013979_1798610042441.png",
+    "pendulum": "https://assets.voxcinemas.com/posters/P_HO00013979_1798621209123.jpg",
     "scorpion": "https://assets.voxcinemas.com/posters/P_HO00013877_1795010121138.jpg"
   },
   "nowShowing": [
@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T08:50:23+00:00"
+    "lastRead": "2026-12-30T09:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3353,10 +3353,11 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
+          "rehab",
           "downtown",
           "dandy",
           "san-stefano",
@@ -3365,11 +3366,10 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
-          "rehab",
           "downtown",
           "dandy",
           "san-stefano",
@@ -3385,12 +3385,6 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "king-hindi": {
         "title": "King",
         "branches": [
@@ -3399,14 +3393,8 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3419,6 +3407,18 @@
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
         "branches": [
           "madinaty"
         ]
@@ -3451,7 +3451,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T08:50:23+00:00"
+    "lastRead": "2026-12-30T09:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
