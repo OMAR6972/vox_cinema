@@ -1996,7 +1996,12 @@
         "scene:cfc:2027-01-06:1440:screenx:avengers-doomsday": "2027-01-06",
         "scene:district5:2027-01-06:1440:standard-deluxe:avengers-doomsday": "2027-01-06",
         "scene:cfc:2027-01-06:1455:premiere:avengers-doomsday": "2027-01-06",
-        "scene:district5:2027-01-06:1455:premiere:avengers-doomsday": "2027-01-06"
+        "scene:district5:2027-01-06:1455:premiere:avengers-doomsday": "2027-01-06",
+        "elc:americana-mx4d:2027-01-06:660:mx4d:avengers-doomsday": "2027-01-06",
+        "elc:americana-mx4d:2027-01-06:855:mx4d:avengers-doomsday": "2027-01-06",
+        "elc:americana-mx4d:2027-01-06:1080:mx4d:avengers-doomsday": "2027-01-06",
+        "elc:americana-mx4d:2027-01-06:1260:mx4d:avengers-doomsday": "2027-01-06",
+        "elc:americana-mx4d:2027-01-06:1470:mx4d:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2972,7 +2977,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T22:10:19+00:00"
+    "lastRead": "2026-12-30T22:20:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3131,24 +3136,16 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -3161,6 +3158,14 @@
         "title": "Monster Mia",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "scorpion": {
@@ -3178,7 +3183,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T22:00:24+00:00"
+    "lastRead": "2026-12-30T22:20:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3364,7 +3369,7 @@
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-05",
-        "MX4D": "2027-01-05"
+        "MX4D": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "VIP": "2027-01-06",
