@@ -3264,7 +3264,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T21:10:22+00:00"
+    "lastRead": "2026-12-30T21:20:44+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3374,8 +3374,8 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3390,14 +3390,16 @@
           "banha"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
           "dandy",
@@ -3417,12 +3419,10 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "pendulum": {
@@ -3444,14 +3444,14 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3477,7 +3477,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T21:00:25+00:00"
+    "lastRead": "2026-12-30T21:20:44+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
