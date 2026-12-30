@@ -3204,7 +3204,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T05:50:21+00:00"
+    "lastRead": "2026-12-30T06:00:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3357,16 +3357,8 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
@@ -3384,10 +3376,18 @@
           "san-stefano"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3430,7 +3430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T05:50:21+00:00"
+    "lastRead": "2026-12-30T06:00:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
