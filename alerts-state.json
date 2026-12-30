@@ -3203,12 +3203,12 @@
       "point90|hexed": false,
       "point90|pendulum": true,
       "point90-mx4d|avengers-doomsday": true,
-      "galaxy-maadi|avengers-doomsday": true,
-      "galaxy-maadi|jumanji-open-world": true,
+      "galaxy-maadi|avengers-doomsday": false,
+      "galaxy-maadi|jumanji-open-world": false,
       "galaxy-maadi|mamsos": false,
       "galaxy-maadi|lela-bazit-khalis-arabic": false,
-      "galaxy-maadi|dune-part-three": true,
-      "galaxy-maadi|hadoota-arabic": true,
+      "galaxy-maadi|dune-part-three": false,
+      "galaxy-maadi|hadoota-arabic": false,
       "galaxy-maadi|pendulum": false,
       "galaxy-maadi-vip|mamsos": false,
       "galaxy-maadi-vip|avengers-doomsday": false
@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T12:00:25+00:00"
+    "lastRead": "2026-12-30T12:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4069,5 +4069,5 @@
       }
     }
   },
-  "sceneError": "2026-12-30T12:00:25+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  "sceneError": "2026-12-30T12:10:19+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
 }
