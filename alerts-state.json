@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T12:20:22+00:00"
+    "lastRead": "2026-12-30T12:30:39+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3380,14 +3380,14 @@
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty"
         ]
@@ -3404,14 +3404,14 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
         "branches": [
           "madinaty"
         ]
       },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3444,7 +3444,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T12:20:22+00:00"
+    "lastRead": "2026-12-30T12:30:39+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4069,5 +4069,5 @@
       }
     }
   },
-  "sceneError": "2026-12-30T12:20:22+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: server error 522; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: server error 522"
+  "sceneError": "2026-12-30T12:30:39+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: server error 522; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: server error 522"
 }
