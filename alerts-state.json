@@ -867,7 +867,15 @@
         "0032-172163": "2027-01-03",
         "0032-172164": "2027-01-03",
         "0032-172165": "2027-01-03",
-        "0032-172166": "2027-01-03"
+        "0032-172166": "2027-01-03",
+        "0032-172155": "2027-01-01",
+        "0032-172156": "2027-01-01",
+        "0032-172157": "2027-01-01",
+        "0032-172158": "2027-01-01",
+        "0032-172159": "2027-01-02",
+        "0032-172160": "2027-01-02",
+        "0032-172161": "2027-01-02",
+        "0032-172162": "2027-01-02"
       },
       "sceneSeeded": [
         "cfc",
@@ -2180,7 +2188,18 @@
         "0032-172220": "2027-01-03",
         "0032-172343": "2027-01-03",
         "0032-172221": "2027-01-03",
-        "0032-172222": "2027-01-03"
+        "0032-172222": "2027-01-03",
+        "0032-172213": "2027-01-01",
+        "0032-172334": "2027-01-01",
+        "0032-172214": "2027-01-01",
+        "0032-172335": "2027-01-01",
+        "0032-172215": "2027-01-01",
+        "0032-172216": "2027-01-01",
+        "0032-172338": "2027-01-02",
+        "0032-172217": "2027-01-02",
+        "0032-172339": "2027-01-02",
+        "0032-172218": "2027-01-02",
+        "0032-172219": "2027-01-02"
       },
       "sceneSeeded": [
         "cfc",
@@ -3197,7 +3216,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T16:50:17+00:00"
+    "lastRead": "2026-12-30T17:00:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3281,8 +3300,8 @@
   },
   "rns": {
     "listing": {
-      "leila-bazet-khales": {
-        "title": "ممسوس",
+      "avengers-doomsday": {
+        "title": "Avengers: Doomsday",
         "branches": [
           "madinaty",
           "rehab",
@@ -3294,8 +3313,8 @@
           "zagazig"
         ]
       },
-      "avengers-doomsday": {
-        "title": "Avengers: Doomsday",
+      "leila-bazet-khales": {
+        "title": "ممسوس",
         "branches": [
           "madinaty",
           "rehab",
@@ -3315,6 +3334,14 @@
           "san-stefano",
           "semouha",
           "banha"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3338,22 +3365,14 @@
           "san-stefano"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3369,19 +3388,6 @@
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
         ]
       },
       "the-guest-no-11": {
@@ -3402,6 +3408,19 @@
           "madinaty"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3410,7 +3429,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T16:50:17+00:00"
+    "lastRead": "2026-12-30T17:00:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4034,5 +4053,6 @@
         "Standard": "2027-01-06"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-30T17:00:22+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
