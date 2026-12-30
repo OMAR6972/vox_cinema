@@ -3204,7 +3204,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T07:10:18+00:00"
+    "lastRead": "2026-12-30T07:20:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3324,6 +3324,14 @@
           "zagazig"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3334,14 +3342,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3357,23 +3357,12 @@
           "zagazig"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3382,12 +3371,23 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
+        ]
+      },
+      "a-mouse-hunt-for-christmas": {
+        "title": "A Mouse Hunt for Christmas",
+        "branches": [
+          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -3430,7 +3430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T07:00:19+00:00"
+    "lastRead": "2026-12-30T07:20:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4048,5 +4048,6 @@
         "Standard": "2027-01-06"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-30T07:20:21+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
 }
