@@ -3277,7 +3277,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T18:00:19+00:00"
+    "lastRead": "2026-12-30T18:20:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3397,6 +3397,14 @@
           "banha"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3408,14 +3416,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -3432,14 +3432,14 @@
           "madinaty"
         ]
       },
-      "the-hunger-games-sunrise-on-the-reaping": {
-        "title": "The Hunger Games: Sunrise on the Reaping",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "the-hunger-games-sunrise-on-the-reaping": {
+        "title": "The Hunger Games: Sunrise on the Reaping",
         "branches": [
           "madinaty"
         ]
@@ -3463,14 +3463,14 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3490,7 +3490,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T17:50:24+00:00"
+    "lastRead": "2026-12-30T18:20:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -4125,6 +4125,5 @@
         "Standard": "2027-01-01"
       }
     }
-  },
-  "sceneError": "2026-12-30T18:00:19+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: HTTP 403; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: HTTP 403"
+  }
 }
