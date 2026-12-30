@@ -523,6 +523,7 @@
           "Standard"
         ],
         "Mall of Egypt": [
+          "GOLD",
           "Standard"
         ]
       },
@@ -545,6 +546,126 @@
         ]
       },
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013664_1791446223943.jpg"
+    },
+    {
+      "slug": "monster-mia",
+      "title": "Monster Mia",
+      "status": "now",
+      "poster": "posters/monster-mia.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc",
+        "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC"
+      ],
+      "elcCinemas": [
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "Mall of Egypt": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg"
+    },
+    {
+      "slug": "pendulum",
+      "title": "Pendulum",
+      "status": "now",
+      "poster": "posters/pendulum.jpg",
+      "sources": [
+        "vox",
+        "scene",
+        "elc",
+        "rns"
+      ],
+      "sceneCinemas": [
+        "Scene CFC",
+        "Scene District 5"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema",
+        "Americana Plaza Cinema",
+        "Premiere Point 90 Cinema",
+        "Galaxy El Maadi Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance San Stefano"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Galaxy El Maadi Cinema": [
+          "Standard"
+        ],
+        "Mall of Egypt": [
+          "Standard"
+        ],
+        "Premiere Point 90 Cinema": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ],
+        "Renaissance San Stefano": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013979_1798621209123.jpg"
+    },
+    {
+      "slug": "scorpion",
+      "title": "Scorpion",
+      "status": "now",
+      "poster": "posters/scorpion.jpg",
+      "sources": [
+        "vox",
+        "elc",
+        "rns"
+      ],
+      "elcCinemas": [
+        "City Stars Cinema",
+        "Americana Plaza Cinema"
+      ],
+      "rnsCinemas": [
+        "Renaissance Madinaty",
+        "Renaissance Dandy Mall"
+      ],
+      "expByCinema": {
+        "Americana Plaza Cinema": [
+          "Standard"
+        ],
+        "City Stars Cinema": [
+          "Standard"
+        ],
+        "Mall of Egypt": [
+          "Standard"
+        ],
+        "Renaissance Dandy Mall": [
+          "Standard"
+        ],
+        "Renaissance Madinaty": [
+          "Standard"
+        ]
+      },
+      "remote": "https://assets.voxcinemas.com/posters/P_HO00013877_1795010121138.jpg"
     },
     {
       "slug": "the-angry-birds-movie-3",
@@ -956,120 +1077,6 @@
         "vox"
       ],
       "remote": "https://assets.voxcinemas.com/posters/P_HO00013816_1793880287431.jpg"
-    },
-    {
-      "slug": "monster-mia",
-      "title": "Monster Mia",
-      "status": "soon",
-      "poster": "posters/monster-mia.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc",
-        "rns"
-      ],
-      "sceneCinemas": [
-        "Scene CFC"
-      ],
-      "elcCinemas": [
-        "Americana Plaza Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ]
-      },
-      "release": "31 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013831_1793870746446.jpg"
-    },
-    {
-      "slug": "scorpion",
-      "title": "Scorpion",
-      "status": "soon",
-      "poster": "posters/scorpion.jpg",
-      "sources": [
-        "vox",
-        "elc",
-        "rns"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema",
-        "Americana Plaza Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance Dandy Mall"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Stars Cinema": [
-          "Standard"
-        ],
-        "Renaissance Dandy Mall": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ]
-      },
-      "release": "31 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013877_1795010121138.jpg"
-    },
-    {
-      "slug": "pendulum",
-      "title": "Pendulum",
-      "status": "soon",
-      "poster": "posters/pendulum.jpg",
-      "sources": [
-        "vox",
-        "scene",
-        "elc",
-        "rns"
-      ],
-      "sceneCinemas": [
-        "Scene CFC",
-        "Scene District 5"
-      ],
-      "elcCinemas": [
-        "City Stars Cinema",
-        "Americana Plaza Cinema",
-        "Premiere Point 90 Cinema",
-        "Galaxy El Maadi Cinema"
-      ],
-      "rnsCinemas": [
-        "Renaissance Madinaty",
-        "Renaissance San Stefano"
-      ],
-      "expByCinema": {
-        "Americana Plaza Cinema": [
-          "Standard"
-        ],
-        "City Stars Cinema": [
-          "Standard"
-        ],
-        "Galaxy El Maadi Cinema": [
-          "Standard"
-        ],
-        "Premiere Point 90 Cinema": [
-          "Standard"
-        ],
-        "Renaissance Madinaty": [
-          "Standard"
-        ],
-        "Renaissance San Stefano": [
-          "Standard"
-        ]
-      },
-      "release": "31 December 2026",
-      "remote": "https://assets.voxcinemas.com/posters/P_HO00013979_1798621209123.jpg"
     },
     {
       "slug": "artificial",

@@ -422,6 +422,14 @@
       "firstSeen": "2026-12-29T20:40:19+00:00",
       "title": "Monster Mia",
       "source": "scene"
+    },
+    "pendulum": {
+      "firstSeen": "2026-12-30T17:20:42+00:00",
+      "title": "Pendulum"
+    },
+    "scorpion": {
+      "firstSeen": "2026-12-30T17:20:42+00:00",
+      "title": "Scorpion"
     }
   },
   "comingSoon": [
@@ -875,7 +883,17 @@
         "0032-172159": "2027-01-02",
         "0032-172160": "2027-01-02",
         "0032-172161": "2027-01-02",
-        "0032-172162": "2027-01-02"
+        "0032-172162": "2027-01-02",
+        "0028-575223": "2026-12-31",
+        "0028-575195": "2026-12-31",
+        "0028-575224": "2026-12-31",
+        "0028-575719": "2026-12-31",
+        "0028-575196": "2026-12-31",
+        "0028-575225": "2026-12-31",
+        "0028-575197": "2026-12-31",
+        "0028-575226": "2026-12-31",
+        "0028-575721": "2026-12-31",
+        "0028-575198": "2026-12-31"
       },
       "sceneSeeded": [
         "cfc",
@@ -2199,7 +2217,15 @@
         "0032-172217": "2027-01-02",
         "0032-172339": "2027-01-02",
         "0032-172218": "2027-01-02",
-        "0032-172219": "2027-01-02"
+        "0032-172219": "2027-01-02",
+        "0028-575781": "2026-12-31",
+        "0028-575690": "2026-12-31",
+        "0028-575782": "2026-12-31",
+        "0028-575691": "2026-12-31",
+        "0028-575783": "2026-12-31",
+        "0028-575692": "2026-12-31",
+        "0028-575784": "2026-12-31",
+        "0028-575693": "2026-12-31"
       },
       "sceneSeeded": [
         "cfc",
@@ -2510,7 +2536,24 @@
         "title": "The Angry Birds Movie 3"
       }
     ],
-    "newMovies": [],
+    "newMovies": [
+      {
+        "slug": "pendulum",
+        "title": "Pendulum",
+        "firstDate": "2026-12-31",
+        "experiences": [
+          "Standard"
+        ]
+      },
+      {
+        "slug": "scorpion",
+        "title": "Scorpion",
+        "firstDate": "2026-12-31",
+        "experiences": [
+          "Standard"
+        ]
+      }
+    ],
     "coming": []
   },
   "summary": {
@@ -3216,7 +3259,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T17:10:18+00:00"
+    "lastRead": "2026-12-30T17:20:42+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3336,6 +3379,14 @@
           "banha"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "branches": [
@@ -3357,12 +3408,10 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -3373,12 +3422,6 @@
       },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3429,7 +3472,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T17:00:22+00:00"
+    "lastRead": "2026-12-30T17:20:42+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3442,9 +3485,9 @@
         "Standard": "2027-01-05"
       },
       "Mall of Egypt": {
-        "MAX": "2026-12-30",
-        "4DX": "2026-12-30",
-        "Standard": "2026-12-30"
+        "MAX": "2026-12-31",
+        "4DX": "2026-12-31",
+        "Standard": "2026-12-31"
       }
     },
     "dune-part-three": {
@@ -3456,8 +3499,8 @@
         "GOLD": "2027-01-05"
       },
       "Mall of Egypt": {
-        "GOLD": "2026-12-30",
-        "Standard": "2026-12-30"
+        "GOLD": "2026-12-31",
+        "Standard": "2026-12-31"
       },
       "Sun City Cinema": {
         "Standard": "2027-01-05",
@@ -3518,8 +3561,8 @@
         "GOLD": "2027-01-05"
       },
       "Mall of Egypt": {
-        "GOLD": "2026-12-30",
-        "Standard": "2026-12-30"
+        "GOLD": "2026-12-31",
+        "Standard": "2026-12-31"
       },
       "Sun City Cinema": {
         "Standard": "2027-01-05"
@@ -3542,7 +3585,7 @@
         "Standard": "2027-01-05"
       },
       "Mall of Egypt": {
-        "Standard": "2026-12-30"
+        "Standard": "2026-12-31"
       },
       "Sun City Cinema": {
         "Standard": "2027-01-05"
@@ -3565,7 +3608,7 @@
         "Standard": "2027-01-05"
       },
       "Mall of Egypt": {
-        "Kids": "2026-12-30"
+        "Kids": "2026-12-31"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-05"
@@ -3582,7 +3625,7 @@
         "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
-        "Standard": "2026-12-30"
+        "Standard": "2026-12-31"
       },
       "Sun City Cinema": {
         "Standard": "2027-01-05"
@@ -3602,7 +3645,7 @@
         "Standard": "2026-12-30"
       },
       "Mall of Egypt": {
-        "Standard": "2026-12-30"
+        "Standard": "2026-12-31"
       }
     },
     "avengers-doomsday": {
@@ -3614,8 +3657,8 @@
         "Standard": "2027-01-05"
       },
       "Mall of Egypt": {
-        "GOLD": "2026-12-30",
-        "Standard": "2026-12-30"
+        "GOLD": "2026-12-31",
+        "Standard": "2026-12-31"
       },
       "Sun City Cinema": {
         "Standard": "2027-01-05",
@@ -3678,7 +3721,7 @@
         "Standard": "2027-01-05"
       },
       "Mall of Egypt": {
-        "Standard": "2026-12-30"
+        "Standard": "2026-12-31"
       },
       "Renaissance Madinaty": {
         "Standard": "2026-12-30"
@@ -3758,7 +3801,7 @@
         "Standard": "2027-01-04"
       },
       "Mall of Egypt": {
-        "Standard": "2026-12-30"
+        "Standard": "2026-12-31"
       },
       "City Centre Almaza": {
         "Standard": "2027-01-05"
@@ -3784,8 +3827,8 @@
         "Kids": "2027-01-05"
       },
       "Mall of Egypt": {
-        "Kids": "2026-12-30",
-        "Standard": "2026-12-30"
+        "Kids": "2026-12-31",
+        "Standard": "2026-12-31"
       },
       "City Centre Alexandria": {
         "Standard": "2027-01-06"
@@ -3855,9 +3898,9 @@
         "Standard": "2027-01-06"
       },
       "Mall of Egypt": {
-        "GOLD": "2026-12-30",
-        "4DX": "2026-12-30",
-        "Standard": "2026-12-30"
+        "GOLD": "2026-12-31",
+        "4DX": "2026-12-31",
+        "Standard": "2026-12-31"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-05"
@@ -3997,6 +4040,9 @@
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-31"
       }
     },
     "mamsous-arabic": {
@@ -4009,7 +4055,8 @@
         "Standard": "2027-01-06"
       },
       "Mall of Egypt": {
-        "Standard": "2026-12-30"
+        "Standard": "2026-12-31",
+        "GOLD": "2026-12-31"
       }
     },
     "scorpion": {
@@ -4024,6 +4071,9 @@
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-31"
       }
     },
     "mamsos": {
@@ -4051,6 +4101,9 @@
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
+      },
+      "Mall of Egypt": {
+        "Standard": "2026-12-31"
       }
     }
   }
