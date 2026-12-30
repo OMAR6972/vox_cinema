@@ -3204,7 +3204,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T06:00:24+00:00"
+    "lastRead": "2026-12-30T06:10:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3409,17 +3409,17 @@
           "san-stefano"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3430,7 +3430,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T06:00:24+00:00"
+    "lastRead": "2026-12-30T06:10:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
