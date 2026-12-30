@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T11:30:20+00:00"
+    "lastRead": "2026-12-30T11:40:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -4069,5 +4069,5 @@
       }
     }
   },
-  "sceneError": "2026-12-30T11:30:20+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
+  "sceneError": "2026-12-30T11:40:19+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: Failed to perform, curl: (28) Operation timed out after 20001 milliseconds with 0 bytes received. See https://curl.se/libcurl/c/libcurl-errors.html first for more details."
 }
