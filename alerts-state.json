@@ -3225,7 +3225,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-30T14:30:22+00:00"
+    "lastRead": "2026-12-30T14:40:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3417,17 +3417,17 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -3438,7 +3438,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-30T14:30:22+00:00"
+    "lastRead": "2026-12-30T14:40:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
