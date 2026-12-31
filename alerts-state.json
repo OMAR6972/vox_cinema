@@ -2462,13 +2462,6 @@
           "district5": "the-angry-birds-movie-3"
         }
       },
-      "hexed": {
-        "title": "Hexed",
-        "raws": {
-          "cfc": "hexed",
-          "district5": "hexed"
-        }
-      },
       "focker-in-law": {
         "title": "Focker In-Law",
         "raws": {
@@ -2481,16 +2474,23 @@
           "cfc": "the-angry-birds-movie-3-arabic"
         }
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "raws": {
+          "cfc": "monster-mia"
+        }
+      },
       "bury-the-devil": {
         "title": "Bury The Devil",
         "raws": {
           "cfc": "bury-the-devil"
         }
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "hexed": {
+        "title": "Hexed",
         "raws": {
-          "cfc": "monster-mia"
+          "cfc": "hexed",
+          "district5": "hexed"
         }
       }
     }
@@ -2737,7 +2737,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T21:30:27+00:00"
+    "lastRead": "2026-12-31T21:40:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
