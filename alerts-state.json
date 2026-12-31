@@ -2995,7 +2995,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T06:30:19+00:00"
+    "lastRead": "2026-12-31T06:40:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3114,6 +3114,19 @@
           "banha"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3127,19 +3140,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
         ]
       },
       "the-guest-no-11": {
@@ -3162,8 +3162,14 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -3174,14 +3180,8 @@
           "madinaty"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3201,7 +3201,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T06:30:19+00:00"
+    "lastRead": "2026-12-31T06:40:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
