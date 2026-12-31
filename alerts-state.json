@@ -2006,7 +2006,13 @@
         "elc:sun-city-vip:2027-01-06:780:vip:avengers-doomsday": "2027-01-06",
         "elc:sun-city-vip:2027-01-06:945:vip:avengers-doomsday": "2027-01-06",
         "elc:sun-city-vip:2027-01-06:1125:vip:avengers-doomsday": "2027-01-06",
-        "elc:sun-city-vip:2027-01-06:1305:vip:avengers-doomsday": "2027-01-06"
+        "elc:sun-city-vip:2027-01-06:1305:vip:avengers-doomsday": "2027-01-06",
+        "elc:city-stars:2027-01-06:600:standard:avengers-doomsday": "2027-01-06",
+        "elc:city-stars:2027-01-06:780:standard:avengers-doomsday": "2027-01-06",
+        "elc:city-stars:2027-01-06:960:standard:avengers-doomsday": "2027-01-06",
+        "elc:city-stars:2027-01-06:1140:standard:avengers-doomsday": "2027-01-06",
+        "elc:city-stars:2027-01-06:1320:standard:avengers-doomsday": "2027-01-06",
+        "elc:city-stars:2027-01-06:1500:standard:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2853,31 +2859,18 @@
           "sun-city"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "theaters": [
-          "city-stars",
-          "americana",
-          "point90"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "theaters": [
-          "city-stars"
-        ]
-      },
       "matloub-aaeleyan": {
         "title": "Matloub Aaeleyan",
         "theaters": [
           "city-stars"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "theaters": [
           "city-stars",
-          "americana"
+          "americana",
+          "point90"
         ]
       },
       "pendulum": {
@@ -2887,6 +2880,19 @@
           "americana",
           "point90",
           "galaxy-maadi"
+        ]
+      },
+      "hexed": {
+        "title": "Hexed",
+        "theaters": [
+          "city-stars"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "theaters": [
+          "city-stars",
+          "americana"
         ]
       },
       "monster-mia": {
@@ -2922,19 +2928,19 @@
       "sun-city-vip|mamsos": true,
       "sun-city-vip|jumanji-open-world": true,
       "city-stars|avengers-doomsday": false,
-      "city-stars|dune-part-three": false,
-      "city-stars|mamsos": false,
-      "city-stars|the-angry-birds-movie-3": false,
-      "city-stars|hexed": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|king-hindi": false,
       "city-stars|jumanji-open-world": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
+      "city-stars|the-angry-birds-movie-3": false,
       "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|king-hindi": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|crypto-arabic": false,
-      "city-stars|scorpion": false,
       "city-stars|pendulum": false,
+      "city-stars|hexed": false,
+      "city-stars|scorpion": false,
+      "city-stars|mamsos": false,
+      "city-stars|crypto-arabic": false,
+      "city-stars|dune-part-three": false,
       "americana|mamsos": true,
       "americana|jumanji-open-world": true,
       "americana|ebenezer": true,
@@ -2982,7 +2988,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T00:00:23+00:00"
+    "lastRead": "2026-12-31T00:10:24+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3188,7 +3194,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T00:00:23+00:00"
+    "lastRead": "2026-12-31T00:10:24+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3223,7 +3229,7 @@
         "VIP": "2027-01-04"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-04",
@@ -3282,7 +3288,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-05"
@@ -3305,7 +3311,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-05"
@@ -3325,7 +3331,7 @@
         "Kids": "2027-01-01"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-04"
@@ -3339,7 +3345,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-05"
@@ -3370,7 +3376,7 @@
         "VIP": "2027-01-06"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-05",
@@ -3453,7 +3459,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "grin": {
@@ -3463,7 +3469,7 @@
     },
     "matloub-aaeleyan": {
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "the-cat-in-the-hat": {
@@ -3479,7 +3485,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-05"
@@ -3508,7 +3514,7 @@
     },
     "the-angry-birds-movie-3": {
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-05"
@@ -3590,7 +3596,7 @@
         "Standard": "2027-01-01"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "al-deif-rakam-11": {
@@ -3702,7 +3708,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05"
@@ -3740,7 +3746,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
@@ -3761,7 +3767,7 @@
         "Standard": "2027-01-05"
       },
       "City Stars Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-05",
