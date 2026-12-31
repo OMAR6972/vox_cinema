@@ -2995,7 +2995,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T05:30:21+00:00"
+    "lastRead": "2026-12-31T05:40:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3154,14 +3154,6 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
@@ -3186,6 +3178,14 @@
           "madinaty"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
@@ -3201,7 +3201,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T05:20:34+00:00"
+    "lastRead": "2026-12-31T05:40:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
