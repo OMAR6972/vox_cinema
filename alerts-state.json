@@ -2381,6 +2381,12 @@
           "sun-city"
         ]
       },
+      "hexed": {
+        "title": "Hexed",
+        "theaters": [
+          "city-stars"
+        ]
+      },
       "matloub-aaeleyan": {
         "title": "Matloub Aaeleyan",
         "theaters": [
@@ -2393,12 +2399,6 @@
           "city-stars",
           "americana",
           "point90"
-        ]
-      },
-      "hexed": {
-        "title": "Hexed",
-        "theaters": [
-          "city-stars"
         ]
       },
       "crypto-arabic": {
@@ -2438,17 +2438,17 @@
       "sun-city-vip|mamsos": true,
       "sun-city-vip|jumanji-open-world": true,
       "city-stars|avengers-doomsday": false,
-      "city-stars|hadoota-arabic": false,
-      "city-stars|matloub-aaeleyan": false,
-      "city-stars|king-hindi": false,
-      "city-stars|jumanji-open-world": false,
-      "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|the-angry-birds-movie-3": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
-      "city-stars|pendulum": false,
-      "city-stars|hexed": false,
-      "city-stars|scorpion": false,
       "city-stars|mamsos": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|jumanji-open-world": false,
+      "city-stars|hexed": false,
+      "city-stars|king-hindi": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|matloub-aaeleyan": false,
+      "city-stars|the-angry-birds-movie-3": false,
+      "city-stars|scorpion": false,
+      "city-stars|pendulum": false,
+      "city-stars|wala-kan-ala-el-bal-arabic": false,
       "city-stars|crypto-arabic": false,
       "city-stars|dune-part-three": false,
       "americana|avengers-doomsday": true,
@@ -2497,7 +2497,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T22:10:17+00:00"
+    "lastRead": "2026-12-31T22:20:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2594,16 +2594,6 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ممسوس",
         "branches": [
@@ -2617,11 +2607,14 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
         "branches": [
           "madinaty",
-          "san-stefano"
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2629,6 +2622,13 @@
         "branches": [
           "madinaty",
           "dandy",
+          "san-stefano"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
           "san-stefano"
         ]
       },
@@ -2645,12 +2645,6 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -2663,18 +2657,16 @@
           "zagazig"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -2690,8 +2682,16 @@
           "dandy"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -2704,7 +2704,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T22:00:19+00:00"
+    "lastRead": "2026-12-31T22:20:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3307,5 +3307,6 @@
         "Standard": "2027-01-06"
       }
     }
-  }
+  },
+  "sceneError": "2026-12-31T22:20:17+00:00 - cfc: failed to fetch https://scenecinemas.com/english/cfc after 3 attempts: server error 522; district5: failed to fetch https://scenecinemas.com/english/d5 after 3 attempts: server error 522"
 }
