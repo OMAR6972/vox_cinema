@@ -2985,15 +2985,15 @@
       "point90|pendulum": true,
       "point90|king-hindi": true,
       "point90-mx4d|avengers-doomsday": true,
-      "galaxy-maadi|avengers-doomsday": false,
-      "galaxy-maadi|lela-bazit-khalis-arabic": false,
-      "galaxy-maadi|mamsos": false,
-      "galaxy-maadi|jumanji-open-world": false,
-      "galaxy-maadi|pendulum": false,
-      "galaxy-maadi|hadoota-arabic": false,
-      "galaxy-maadi|dune-part-three": false,
-      "galaxy-maadi-vip|mamsos": false,
-      "galaxy-maadi-vip|avengers-doomsday": false
+      "galaxy-maadi|avengers-doomsday": true,
+      "galaxy-maadi|lela-bazit-khalis-arabic": true,
+      "galaxy-maadi|mamsos": true,
+      "galaxy-maadi|jumanji-open-world": true,
+      "galaxy-maadi|pendulum": true,
+      "galaxy-maadi|hadoota-arabic": true,
+      "galaxy-maadi|dune-part-three": true,
+      "galaxy-maadi-vip|mamsos": true,
+      "galaxy-maadi-vip|avengers-doomsday": true
     },
     "online": {
       "sun-city": true,
@@ -3007,7 +3007,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T10:00:22+00:00"
+    "lastRead": "2026-12-31T10:10:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
