@@ -3007,7 +3007,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T08:10:20+00:00"
+    "lastRead": "2026-12-31T08:20:34+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3121,6 +3121,7 @@
         "title": "Jumanji: Open World - 2D",
         "branches": [
           "madinaty",
+          "downtown",
           "san-stefano",
           "semouha",
           "banha"
@@ -3166,16 +3167,24 @@
           "zagazig"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3188,14 +3197,6 @@
         "title": "Monster Mia",
         "branches": [
           "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "scorpion": {
@@ -3213,7 +3214,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T08:00:35+00:00"
+    "lastRead": "2026-12-31T08:20:34+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3615,6 +3616,9 @@
         "Standard": "2027-01-01"
       },
       "City Stars Cinema": {
+        "Standard": "2027-01-06"
+      },
+      "Renaissance Downtown": {
         "Standard": "2027-01-06"
       }
     },

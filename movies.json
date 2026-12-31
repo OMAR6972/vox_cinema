@@ -328,6 +328,7 @@
       ],
       "rnsCinemas": [
         "Renaissance Madinaty",
+        "Renaissance Downtown",
         "Renaissance San Stefano",
         "Renaissance Semouha",
         "Renaissance Banha"
@@ -360,6 +361,9 @@
         ],
         "Renaissance Banha": [
           "VIP"
+        ],
+        "Renaissance Downtown": [
+          "Standard"
         ],
         "Renaissance Madinaty": [
           "VIP"
