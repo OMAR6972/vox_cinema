@@ -3006,7 +3006,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T15:30:21+00:00"
+    "lastRead": "2026-12-31T15:40:22+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3126,12 +3126,10 @@
           "banha"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "pendulum": {
@@ -3147,12 +3145,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -3178,6 +3170,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "scorpion": {
@@ -3213,7 +3213,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T15:30:21+00:00"
+    "lastRead": "2026-12-31T15:40:22+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
