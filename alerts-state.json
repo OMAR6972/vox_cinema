@@ -2995,7 +2995,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T06:10:16+00:00"
+    "lastRead": "2026-12-31T06:20:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3114,19 +3114,6 @@
           "banha"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3140,6 +3127,19 @@
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "the-guest-no-11": {
@@ -3201,7 +3201,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T06:00:20+00:00"
+    "lastRead": "2026-12-31T06:20:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
