@@ -2022,7 +2022,17 @@
         "elc:sun-city:2027-01-06:765:standard:avengers-doomsday": "2027-01-06",
         "elc:sun-city:2027-01-06:945:standard:avengers-doomsday": "2027-01-06",
         "elc:sun-city:2027-01-06:1125:standard:avengers-doomsday": "2027-01-06",
-        "elc:sun-city:2027-01-06:1305:standard:avengers-doomsday": "2027-01-06"
+        "elc:sun-city:2027-01-06:1305:standard:avengers-doomsday": "2027-01-06",
+        "elc:point90:2027-01-06:660:standard:avengers-doomsday": "2027-01-06",
+        "elc:galaxy-maadi:2027-01-06:660:standard:avengers-doomsday": "2027-01-06",
+        "elc:galaxy-maadi:2027-01-06:870:standard:avengers-doomsday": "2027-01-06",
+        "elc:point90:2027-01-06:885:standard:avengers-doomsday": "2027-01-06",
+        "elc:galaxy-maadi:2027-01-06:1080:standard:avengers-doomsday": "2027-01-06",
+        "elc:point90:2027-01-06:1095:standard:avengers-doomsday": "2027-01-06",
+        "elc:galaxy-maadi:2027-01-06:1290:standard:avengers-doomsday": "2027-01-06",
+        "elc:point90:2027-01-06:1305:standard:avengers-doomsday": "2027-01-06",
+        "elc:point90:2027-01-06:1350:standard:avengers-doomsday": "2027-01-06",
+        "elc:galaxy-maadi:2027-01-06:1500:standard:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2947,23 +2957,23 @@
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
-      "point90|avengers-doomsday": true,
-      "point90|lela-bazit-khalis-arabic": true,
-      "point90|mamsos": true,
-      "point90|the-cat-in-the-hat": true,
       "point90|hadoota-arabic": true,
-      "point90|jumanji-open-world": true,
       "point90|the-angry-birds-movie-3": true,
-      "point90|king-hindi": true,
+      "point90|the-cat-in-the-hat": true,
+      "point90|jumanji-open-world": true,
+      "point90|avengers-doomsday": true,
+      "point90|mamsos": true,
+      "point90|lela-bazit-khalis-arabic": true,
       "point90|pendulum": true,
+      "point90|king-hindi": true,
       "point90-mx4d|avengers-doomsday": true,
       "galaxy-maadi|avengers-doomsday": false,
-      "galaxy-maadi|jumanji-open-world": false,
-      "galaxy-maadi|mamsos": false,
       "galaxy-maadi|lela-bazit-khalis-arabic": false,
-      "galaxy-maadi|dune-part-three": false,
-      "galaxy-maadi|hadoota-arabic": false,
+      "galaxy-maadi|mamsos": false,
+      "galaxy-maadi|jumanji-open-world": false,
       "galaxy-maadi|pendulum": false,
+      "galaxy-maadi|hadoota-arabic": false,
+      "galaxy-maadi|dune-part-three": false,
       "galaxy-maadi-vip|mamsos": false,
       "galaxy-maadi-vip|avengers-doomsday": false
     },
@@ -2979,7 +2989,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T01:40:20+00:00"
+    "lastRead": "2026-12-31T01:50:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3138,12 +3148,16 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -3158,16 +3172,12 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "scorpion": {
@@ -3185,7 +3195,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T01:30:36+00:00"
+    "lastRead": "2026-12-31T01:50:16+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3257,10 +3267,10 @@
         "IMAX with Laser": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "hadoota-arabic": {
@@ -3285,10 +3295,10 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "lela-bazit-khalis-arabic": {
@@ -3308,10 +3318,10 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "hexed": {
@@ -3410,11 +3420,11 @@
         "Premiere": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05",
+        "Standard": "2027-01-06",
         "MX4D": "2027-01-05"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-05",
+        "Standard": "2027-01-06",
         "VIP": "2027-01-05"
       }
     },
@@ -3468,7 +3478,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "king-hindi": {
@@ -3491,7 +3501,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3517,7 +3527,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Centre Almaza": {
         "Kids": "2027-01-05"
@@ -3568,10 +3578,10 @@
         "Premiere": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Centre Almaza": {
         "GOLD": "2027-01-05",
@@ -3693,7 +3703,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
         "Standard": "2027-01-06"
@@ -3702,7 +3712,7 @@
         "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
@@ -3757,7 +3767,7 @@
         "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Sun City Cinema": {
         "VIP": "2027-01-06",
@@ -3767,7 +3777,7 @@
         "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
-        "Standard": "2027-01-05",
+        "Standard": "2027-01-06",
         "VIP": "2027-01-05"
       }
     },
