@@ -2993,7 +2993,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T00:30:18+00:00"
+    "lastRead": "2026-12-31T00:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3112,11 +3112,10 @@
           "banha"
         ]
       },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
+      "pendulum": {
+        "title": "Pendulum",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -3133,10 +3132,11 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -3199,7 +3199,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T00:30:18+00:00"
+    "lastRead": "2026-12-31T00:40:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
