@@ -2974,7 +2974,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T17:50:34+00:00"
+    "lastRead": "2026-12-31T18:00:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3094,11 +3094,10 @@
           "banha"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "pendulum": {
+        "title": "Pendulum",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -3115,38 +3114,17 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "scorpion": {
+        "title": "Scorpion",
         "branches": [
           "madinaty",
-          "san-stefano"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
+          "dandy"
         ]
       },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
         ]
       },
       "the-guest-no-11": {
@@ -3159,6 +3137,28 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "monster-mia": {
@@ -3181,7 +3181,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T17:40:38+00:00"
+    "lastRead": "2026-12-31T18:00:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
