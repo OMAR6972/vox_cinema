@@ -2017,7 +2017,12 @@
         "elc:americana:2027-01-06:885:standard:avengers-doomsday": "2027-01-06",
         "elc:americana:2027-01-06:1095:standard:avengers-doomsday": "2027-01-06",
         "elc:americana:2027-01-06:1305:standard:avengers-doomsday": "2027-01-06",
-        "elc:americana:2027-01-06:1515:standard:avengers-doomsday": "2027-01-06"
+        "elc:americana:2027-01-06:1515:standard:avengers-doomsday": "2027-01-06",
+        "elc:sun-city:2027-01-06:585:standard:avengers-doomsday": "2027-01-06",
+        "elc:sun-city:2027-01-06:765:standard:avengers-doomsday": "2027-01-06",
+        "elc:sun-city:2027-01-06:945:standard:avengers-doomsday": "2027-01-06",
+        "elc:sun-city:2027-01-06:1125:standard:avengers-doomsday": "2027-01-06",
+        "elc:sun-city:2027-01-06:1305:standard:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2759,14 +2764,79 @@
           "point90"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "wala-kan-ala-el-bal-arabic": {
+        "title": "Wala Kan Ala El-Bal",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "grin": {
+        "title": "Grin",
         "theaters": [
           "sun-city"
         ]
       },
       "hadoota-arabic": {
         "title": "Hadoota",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "mamsos": {
+        "title": "Mamsos",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi",
+          "galaxy-maadi-vip"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana-imax",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "theaters": [
+          "sun-city",
+          "americana"
+        ]
+      },
+      "lela-bazit-khalis-arabic": {
+        "title": "Lela Bazit Khalis",
         "theaters": [
           "sun-city",
           "city-stars",
@@ -2784,78 +2854,6 @@
           "americana",
           "point90",
           "galaxy-maadi"
-        ]
-      },
-      "a-mouse-hunt-for-christmas": {
-        "title": "A Mouse Hunt for Christmas",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "mamsos": {
-        "title": "Mamsos",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi",
-          "galaxy-maadi-vip"
-        ]
-      },
-      "lela-bazit-khalis-arabic": {
-        "title": "Lela Bazit Khalis",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "wala-kan-ala-el-bal-arabic": {
-        "title": "Wala Kan Ala El-Bal",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana"
-        ]
-      },
-      "crypto-arabic": {
-        "title": "Crypto",
-        "theaters": [
-          "sun-city",
-          "city-stars"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana-imax",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer",
-        "theaters": [
-          "sun-city",
-          "americana"
-        ]
-      },
-      "al-deif-rakam-11": {
-        "title": "Al Deif Rakam 11",
-        "theaters": [
-          "sun-city"
-        ]
-      },
-      "grin": {
-        "title": "Grin",
-        "theaters": [
-          "sun-city"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2878,30 +2876,20 @@
           "point90"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
-        "theaters": [
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
       "hexed": {
         "title": "Hexed",
         "theaters": [
           "city-stars"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
+      "crypto-arabic": {
+        "title": "Crypto",
         "theaters": [
-          "city-stars",
-          "americana"
+          "city-stars"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "ebenezer": {
+        "title": "Ebenezer",
         "theaters": [
           "americana"
         ]
@@ -2915,19 +2903,17 @@
     },
     "buttons": {
       "sun-city|avengers-doomsday": true,
-      "sun-city|king-hindi": true,
-      "sun-city|bury-the-devil": false,
-      "sun-city|hadoota-arabic": true,
-      "sun-city|jumanji-open-world": true,
-      "sun-city|a-mouse-hunt-for-christmas": false,
-      "sun-city|mamsos": true,
-      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|king-hindi": false,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
-      "sun-city|crypto-arabic": false,
-      "sun-city|dune-part-three": true,
-      "sun-city|ebenezer": false,
-      "sun-city|al-deif-rakam-11": false,
+      "sun-city|scorpion": false,
+      "sun-city|pendulum": false,
       "sun-city|grin": false,
+      "sun-city|hadoota-arabic": true,
+      "sun-city|mamsos": true,
+      "sun-city|dune-part-three": true,
+      "sun-city|monster-mia": false,
+      "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|jumanji-open-world": true,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|mamsos": true,
@@ -2993,7 +2979,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T01:30:36+00:00"
+    "lastRead": "2026-12-31T01:40:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3230,7 +3216,7 @@
         "Standard": "2027-01-01"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-05",
+        "Standard": "2027-01-06",
         "VIP": "2027-01-04"
       },
       "City Stars Cinema": {
@@ -3290,7 +3276,7 @@
         "Standard": "2027-01-01"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-06"
@@ -3313,7 +3299,7 @@
         "Standard": "2027-01-01"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-06"
@@ -3347,7 +3333,7 @@
         "Standard": "2027-01-01"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-06"
@@ -3377,7 +3363,7 @@
         "Standard": "2027-01-01"
       },
       "Sun City Cinema": {
-        "Standard": "2027-01-05",
+        "Standard": "2027-01-06",
         "VIP": "2027-01-06"
       },
       "City Stars Cinema": {
@@ -3434,7 +3420,7 @@
     },
     "the-hunger-games-sunrise-on-the-reaping": {
       "Sun City Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Mall of Egypt": {
         "Standard": "2027-01-01"
@@ -3469,7 +3455,7 @@
     },
     "grin": {
       "Sun City Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       }
     },
     "matloub-aaeleyan": {
@@ -3487,7 +3473,7 @@
     },
     "king-hindi": {
       "Sun City Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-06"
@@ -3554,7 +3540,7 @@
     },
     "jumanji-open-world": {
       "Sun City Cinema": {
-        "Standard": "2027-01-05",
+        "Standard": "2027-01-06",
         "VIP": "2027-01-06"
       },
       "Americana Plaza Cinema": {
@@ -3726,6 +3712,9 @@
       },
       "City Centre Almaza": {
         "Standard": "2027-01-05"
+      },
+      "Sun City Cinema": {
+        "Standard": "2027-01-06"
       }
     },
     "mamsous-arabic": {
@@ -3758,6 +3747,9 @@
       },
       "Mall of Egypt": {
         "Standard": "2027-01-01"
+      },
+      "Sun City Cinema": {
+        "Standard": "2027-01-06"
       }
     },
     "mamsos": {
@@ -3769,7 +3761,7 @@
       },
       "Sun City Cinema": {
         "VIP": "2027-01-06",
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-06"
@@ -3788,6 +3780,9 @@
       },
       "Mall of Egypt": {
         "Standard": "2027-01-01"
+      },
+      "Sun City Cinema": {
+        "Standard": "2027-01-06"
       }
     }
   }
