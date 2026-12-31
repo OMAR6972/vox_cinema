@@ -140,44 +140,6 @@
       "intro": true
     },
     {
-      "id": "avengers-doomsday-infinity-vision",
-      "slug": "avengers-doomsday-infinity-vision",
-      "title": "Avengers: Doomsday (Infinity Vision)",
-      "recipients": [
-        "p261fa5"
-      ],
-      "cinemas": [
-        "City Centre Almaza"
-      ],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": false,
-      "dateRanges": [],
-      "timeRanges": []
-    },
-    {
-      "id": "clayface-pbda93",
-      "slug": "clayface",
-      "title": "Clayface",
-      "recipients": [
-        "pbda933"
-      ],
-      "cinemas": [],
-      "dates": [],
-      "weekdays": [],
-      "times": [],
-      "flex": 30,
-      "experiences": [],
-      "includeSoldOut": false,
-      "active": true,
-      "intro": true
-    },
-    {
       "id": "dune-part-three-p2cab8",
       "slug": "dune-part-three",
       "title": "Dune: Part Three",
@@ -260,7 +222,8 @@
       "slug": "artificial",
       "title": "Artificial",
       "recipients": [
-        "me"
+        "me",
+        "discord"
       ],
       "cinemas": [],
       "dates": [],
@@ -270,7 +233,9 @@
       "experiences": [],
       "includeSoldOut": false,
       "active": true,
-      "intro": true
+      "intro": true,
+      "dateRanges": [],
+      "timeRanges": []
     }
   ]
 }
