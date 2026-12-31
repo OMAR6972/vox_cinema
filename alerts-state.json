@@ -2995,7 +2995,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T05:10:19+00:00"
+    "lastRead": "2026-12-31T05:20:34+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3154,10 +3154,12 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-cat-in-the-hat": {
@@ -3166,12 +3168,10 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -3201,7 +3201,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T05:00:27+00:00"
+    "lastRead": "2026-12-31T05:20:34+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
