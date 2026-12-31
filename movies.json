@@ -63,6 +63,7 @@
           "Standard"
         ],
         "Renaissance Banha": [
+          "Standard",
           "VIP"
         ],
         "Renaissance Dandy Mall": [
@@ -1375,7 +1376,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ممسوس",
+      "title": "حدوته",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
