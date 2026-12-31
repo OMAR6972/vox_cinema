@@ -2300,49 +2300,13 @@
     "pa8d94c": 930425762
   },
   "roundup": {
-    "dates": [
-      "2027-01-06"
-    ],
-    "weekMovies": [
-      {
-        "slug": "hadoota-arabic",
-        "title": "Hadoota"
-      },
-      {
-        "slug": "jumanji-open-world",
-        "title": "Jumanji: Open World"
-      },
-      {
-        "slug": "mamsous-arabic",
-        "title": "Mamsous"
-      },
-      {
-        "slug": "the-angry-birds-movie-3",
-        "title": "The Angry Birds Movie 3"
-      }
-    ],
-    "newMovies": [
-      {
-        "slug": "pendulum",
-        "title": "Pendulum",
-        "firstDate": "2026-12-31",
-        "experiences": [
-          "Standard"
-        ]
-      },
-      {
-        "slug": "scorpion",
-        "title": "Scorpion",
-        "firstDate": "2026-12-31",
-        "experiences": [
-          "Standard"
-        ]
-      }
-    ],
+    "dates": [],
+    "weekMovies": [],
+    "newMovies": [],
     "coming": []
   },
   "summary": {
-    "lastSentDate": "2026-12-30"
+    "lastSentDate": "2026-12-31"
   },
   "offset": 601724015,
   "failures": 0,
@@ -3006,7 +2970,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T15:50:20+00:00"
+    "lastRead": "2026-12-31T16:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3132,6 +3096,18 @@
           "madinaty"
         ]
       },
+      "the-guest-no-11": {
+        "title": "الضيف 11",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3147,16 +3123,12 @@
           "san-stefano"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3170,14 +3142,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "scorpion": {
@@ -3213,7 +3177,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T15:40:22+00:00"
+    "lastRead": "2026-12-31T16:00:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
