@@ -2050,7 +2050,10 @@
         "elc:sun-city-vip:2027-01-04:765:vip:avengers-doomsday": "2027-01-04",
         "elc:sun-city-vip:2027-01-04:1455:vip:avengers-doomsday": "2027-01-04",
         "elc:sun-city-vip:2027-01-05:765:vip:avengers-doomsday": "2027-01-05",
-        "elc:sun-city-vip:2027-01-06:765:vip:avengers-doomsday": "2027-01-06"
+        "elc:sun-city-vip:2027-01-06:765:vip:avengers-doomsday": "2027-01-06",
+        "scene:cfc:2026-12-31:1380:standard:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:1440:screenx:avengers-doomsday": "2026-12-31",
+        "scene:cfc:2026-12-31:1455:premiere:avengers-doomsday": "2026-12-31"
       },
       "sceneSeeded": [
         "cfc",
@@ -2684,6 +2687,12 @@
           "cfc": "the-cat-in-the-hat-arabic"
         }
       },
+      "king-hindi": {
+        "title": "King (Hindi)",
+        "raws": {
+          "cfc": "king-hindi"
+        }
+      },
       "monster-mia": {
         "title": "Monster Mia",
         "raws": {
@@ -2695,12 +2704,6 @@
         "raws": {
           "cfc": "the-angry-birds-movie-3",
           "district5": "the-angry-birds-movie-3"
-        }
-      },
-      "king-hindi": {
-        "title": "King (Hindi)",
-        "raws": {
-          "cfc": "king-hindi"
         }
       },
       "focker-in-law": {
@@ -2971,7 +2974,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T16:50:18+00:00"
+    "lastRead": "2026-12-31T17:00:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3068,16 +3071,6 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3089,6 +3082,23 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3110,19 +3120,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -3158,14 +3155,20 @@
           "zagazig"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -3178,7 +3181,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T16:50:18+00:00"
+    "lastRead": "2026-12-31T17:00:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
