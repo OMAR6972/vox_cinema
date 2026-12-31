@@ -2736,7 +2736,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T19:50:22+00:00"
+    "lastRead": "2026-12-31T20:00:33+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2856,16 +2856,18 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
           "madinaty",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -2882,12 +2884,10 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2896,19 +2896,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
         ]
       },
       "the-cat-in-the-hat": {
@@ -2935,6 +2922,19 @@
           "madinaty"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2943,7 +2943,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T19:50:22+00:00"
+    "lastRead": "2026-12-31T20:00:33+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
