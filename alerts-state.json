@@ -2012,7 +2012,12 @@
         "elc:city-stars:2027-01-06:960:standard:avengers-doomsday": "2027-01-06",
         "elc:city-stars:2027-01-06:1140:standard:avengers-doomsday": "2027-01-06",
         "elc:city-stars:2027-01-06:1320:standard:avengers-doomsday": "2027-01-06",
-        "elc:city-stars:2027-01-06:1500:standard:avengers-doomsday": "2027-01-06"
+        "elc:city-stars:2027-01-06:1500:standard:avengers-doomsday": "2027-01-06",
+        "elc:americana:2027-01-06:660:standard:avengers-doomsday": "2027-01-06",
+        "elc:americana:2027-01-06:885:standard:avengers-doomsday": "2027-01-06",
+        "elc:americana:2027-01-06:1095:standard:avengers-doomsday": "2027-01-06",
+        "elc:americana:2027-01-06:1305:standard:avengers-doomsday": "2027-01-06",
+        "elc:americana:2027-01-06:1515:standard:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2941,18 +2946,18 @@
       "city-stars|mamsos": false,
       "city-stars|crypto-arabic": false,
       "city-stars|dune-part-three": false,
-      "americana|mamsos": true,
       "americana|jumanji-open-world": true,
+      "americana|avengers-doomsday": true,
+      "americana|monster-mia": false,
+      "americana|pendulum": true,
+      "americana|hadoota-arabic": true,
+      "americana|mamsos": true,
+      "americana|lela-bazit-khalis-arabic": true,
       "americana|ebenezer": true,
       "americana|the-angry-birds-movie-3": true,
-      "americana|lela-bazit-khalis-arabic": true,
-      "americana|wala-kan-ala-el-bal-arabic": true,
-      "americana|avengers-doomsday": true,
-      "americana|hadoota-arabic": true,
       "americana|king-hindi": true,
-      "americana|pendulum": true,
-      "americana|monster-mia": false,
       "americana|scorpion": false,
+      "americana|wala-kan-ala-el-bal-arabic": true,
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
@@ -2988,7 +2993,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T00:20:19+00:00"
+    "lastRead": "2026-12-31T00:30:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3194,7 +3199,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T00:10:24+00:00"
+    "lastRead": "2026-12-31T00:30:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3291,7 +3296,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05"
@@ -3314,7 +3319,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05"
@@ -3348,7 +3353,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Galaxy El Maadi Cinema": {
         "Standard": "2027-01-04"
@@ -3379,7 +3384,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05",
+        "Standard": "2027-01-06",
         "MX4D": "2027-01-06"
       },
       "Renaissance Madinaty": {
@@ -3448,7 +3453,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
@@ -3488,7 +3493,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
@@ -3517,7 +3522,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "Standard": "2027-01-06"
@@ -3553,7 +3558,7 @@
         "VIP": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "VIP": "2027-01-06"
@@ -3705,7 +3710,7 @@
         "Standard": "2027-01-05"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-06"
@@ -3743,7 +3748,7 @@
         "Standard": "2027-01-06"
       },
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "City Stars Cinema": {
         "Standard": "2027-01-06"
@@ -3757,7 +3762,7 @@
     },
     "mamsos": {
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Premiere Point 90 Cinema": {
         "Standard": "2027-01-05"
@@ -3776,7 +3781,7 @@
     },
     "monster-mia": {
       "Americana Plaza Cinema": {
-        "Standard": "2027-01-05"
+        "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
         "Standard": "2027-01-06"
