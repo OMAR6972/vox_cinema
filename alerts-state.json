@@ -2038,7 +2038,9 @@
         "elc:point90-mx4d:2027-01-06:660:mx4d:avengers-doomsday": "2027-01-06",
         "elc:point90-mx4d:2027-01-06:855:mx4d:avengers-doomsday": "2027-01-06",
         "elc:point90-mx4d:2027-01-06:1080:mx4d:avengers-doomsday": "2027-01-06",
-        "elc:point90-mx4d:2027-01-06:1260:mx4d:avengers-doomsday": "2027-01-06"
+        "elc:point90-mx4d:2027-01-06:1260:mx4d:avengers-doomsday": "2027-01-06",
+        "elc:americana-mx4d:2027-01-05:1050:mx4d:avengers-doomsday": "2027-01-05",
+        "elc:americana-mx4d:2027-01-06:1050:mx4d:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -2995,7 +2997,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T07:30:19+00:00"
+    "lastRead": "2026-12-31T07:40:21+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3114,6 +3116,19 @@
           "banha"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3129,19 +3144,6 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3154,16 +3156,12 @@
           "zagazig"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -3178,12 +3176,16 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "scorpion": {
@@ -3201,7 +3203,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T07:30:19+00:00"
+    "lastRead": "2026-12-31T07:40:21+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
