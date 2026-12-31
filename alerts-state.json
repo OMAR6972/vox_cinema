@@ -1,7 +1,6 @@
 {
   "baselineDone": true,
   "dates": [
-    "2026-12-31",
     "2027-01-01",
     "2027-01-02",
     "2027-01-03",
@@ -482,15 +481,6 @@
     "jumanji-open-world-94a1": {
       "booked": [],
       "seen": {
-        "0047-282425": "2026-12-31",
-        "0047-282397": "2026-12-31",
-        "0047-282677": "2026-12-31",
-        "0047-282426": "2026-12-31",
-        "0047-282427": "2026-12-31",
-        "0047-282399": "2026-12-31",
-        "0047-282679": "2026-12-31",
-        "0047-282428": "2026-12-31",
-        "0047-282429": "2026-12-31",
         "0047-282430": "2027-01-01",
         "0047-282431": "2027-01-01",
         "0047-282402": "2027-01-01",
@@ -565,10 +555,6 @@
     "dune-part-three-p2cab8": {
       "booked": [],
       "seen": {
-        "0047-282250": "2026-12-31",
-        "0047-282251": "2026-12-31",
-        "0047-282252": "2026-12-31",
-        "0047-282253": "2026-12-31",
         "0047-282254": "2027-01-01",
         "0047-282255": "2027-01-01",
         "0047-282256": "2027-01-01",
@@ -622,16 +608,6 @@
     "avengers-doomsday-infinity-vision-pb1c23": {
       "booked": [],
       "seen": {
-        "0047-282278": "2026-12-31",
-        "0047-282306": "2026-12-31",
-        "0047-282279": "2026-12-31",
-        "0047-282307": "2026-12-31",
-        "0047-282398": "2026-12-31",
-        "0047-282280": "2026-12-31",
-        "0047-282308": "2026-12-31",
-        "0047-282281": "2026-12-31",
-        "0047-282400": "2026-12-31",
-        "0047-282309": "2026-12-31",
         "0047-282282": "2027-01-01",
         "0047-282310": "2027-01-01",
         "0047-282401": "2027-01-01",
@@ -682,10 +658,6 @@
         "0047-282328": "2027-01-05",
         "0047-282301": "2027-01-05",
         "0047-282329": "2027-01-05",
-        "0032-172151": "2026-12-31",
-        "0032-172152": "2026-12-31",
-        "0032-172153": "2026-12-31",
-        "0032-172154": "2026-12-31",
         "0032-172163": "2027-01-03",
         "0032-172164": "2027-01-03",
         "0032-172165": "2027-01-03",
@@ -698,16 +670,6 @@
         "0032-172160": "2027-01-02",
         "0032-172161": "2027-01-02",
         "0032-172162": "2027-01-02",
-        "0028-575223": "2026-12-31",
-        "0028-575195": "2026-12-31",
-        "0028-575224": "2026-12-31",
-        "0028-575719": "2026-12-31",
-        "0028-575196": "2026-12-31",
-        "0028-575225": "2026-12-31",
-        "0028-575197": "2026-12-31",
-        "0028-575226": "2026-12-31",
-        "0028-575721": "2026-12-31",
-        "0028-575198": "2026-12-31",
         "0028-575722": "2027-01-01",
         "0028-575227": "2027-01-01",
         "0028-575199": "2027-01-01",
@@ -747,11 +709,6 @@
     "avengers-doomsday-pb1c23": {
       "booked": [],
       "seen": {
-        "elc:americana-mx4d:2026-12-31:660:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:americana-mx4d:2026-12-31:855:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:americana-mx4d:2026-12-31:1050:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:americana-mx4d:2026-12-31:1260:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:americana-mx4d:2026-12-31:1470:mx4d:avengers-doomsday": "2026-12-31",
         "elc:americana-mx4d:2027-01-01:660:mx4d:avengers-doomsday": "2027-01-01",
         "elc:americana-mx4d:2027-01-01:855:mx4d:avengers-doomsday": "2027-01-01",
         "elc:americana-mx4d:2027-01-01:1050:mx4d:avengers-doomsday": "2027-01-01",
@@ -762,10 +719,6 @@
         "elc:americana-mx4d:2027-01-02:1050:mx4d:avengers-doomsday": "2027-01-02",
         "elc:americana-mx4d:2027-01-02:1260:mx4d:avengers-doomsday": "2027-01-02",
         "elc:americana-mx4d:2027-01-02:1470:mx4d:avengers-doomsday": "2027-01-02",
-        "elc:galaxy-maadi-vip:2026-12-31:720:vip:avengers-doomsday": "2026-12-31",
-        "elc:galaxy-maadi-vip:2026-12-31:930:vip:avengers-doomsday": "2026-12-31",
-        "elc:galaxy-maadi-vip:2026-12-31:1140:vip:avengers-doomsday": "2026-12-31",
-        "elc:galaxy-maadi-vip:2026-12-31:1350:vip:avengers-doomsday": "2026-12-31",
         "elc:galaxy-maadi-vip:2027-01-01:720:vip:avengers-doomsday": "2027-01-01",
         "elc:galaxy-maadi-vip:2027-01-01:930:vip:avengers-doomsday": "2027-01-01",
         "elc:galaxy-maadi-vip:2027-01-01:1140:vip:avengers-doomsday": "2027-01-01",
@@ -774,10 +727,6 @@
         "elc:galaxy-maadi-vip:2027-01-02:930:vip:avengers-doomsday": "2027-01-02",
         "elc:galaxy-maadi-vip:2027-01-02:1140:vip:avengers-doomsday": "2027-01-02",
         "elc:galaxy-maadi-vip:2027-01-02:1350:vip:avengers-doomsday": "2027-01-02",
-        "elc:point90-mx4d:2026-12-31:660:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:point90-mx4d:2026-12-31:855:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:point90-mx4d:2026-12-31:1080:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:point90-mx4d:2026-12-31:1260:mx4d:avengers-doomsday": "2026-12-31",
         "elc:point90-mx4d:2027-01-01:660:mx4d:avengers-doomsday": "2027-01-01",
         "elc:point90-mx4d:2027-01-01:855:mx4d:avengers-doomsday": "2027-01-01",
         "elc:point90-mx4d:2027-01-01:1080:mx4d:avengers-doomsday": "2027-01-01",
@@ -786,17 +735,6 @@
         "elc:point90-mx4d:2027-01-02:855:mx4d:avengers-doomsday": "2027-01-02",
         "elc:point90-mx4d:2027-01-02:1080:mx4d:avengers-doomsday": "2027-01-02",
         "elc:point90-mx4d:2027-01-02:1260:mx4d:avengers-doomsday": "2027-01-02",
-        "elc:city-stars:2026-12-31:600:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:720:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:780:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:900:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:960:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:1080:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:1140:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:1260:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:1320:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:1440:standard:avengers-doomsday": "2026-12-31",
-        "elc:city-stars:2026-12-31:1500:standard:avengers-doomsday": "2026-12-31",
         "elc:city-stars:2027-01-01:600:standard:avengers-doomsday": "2027-01-01",
         "elc:city-stars:2027-01-01:720:standard:avengers-doomsday": "2027-01-01",
         "elc:city-stars:2027-01-01:780:standard:avengers-doomsday": "2027-01-01",
@@ -819,17 +757,6 @@
         "elc:city-stars:2027-01-02:1320:standard:avengers-doomsday": "2027-01-02",
         "elc:city-stars:2027-01-02:1440:standard:avengers-doomsday": "2027-01-02",
         "elc:city-stars:2027-01-02:1500:standard:avengers-doomsday": "2027-01-02",
-        "elc:sun-city:2026-12-31:585:standard:avengers-doomsday": "2026-12-31",
-        "elc:sun-city-vip:2026-12-31:585:vip:avengers-doomsday": "2026-12-31",
-        "elc:sun-city:2026-12-31:765:standard:avengers-doomsday": "2026-12-31",
-        "elc:sun-city-vip:2026-12-31:780:vip:avengers-doomsday": "2026-12-31",
-        "elc:sun-city:2026-12-31:945:standard:avengers-doomsday": "2026-12-31",
-        "elc:sun-city-vip:2026-12-31:945:vip:avengers-doomsday": "2026-12-31",
-        "elc:sun-city:2026-12-31:1125:standard:avengers-doomsday": "2026-12-31",
-        "elc:sun-city-vip:2026-12-31:1125:vip:avengers-doomsday": "2026-12-31",
-        "elc:sun-city:2026-12-31:1185:standard:avengers-doomsday": "2026-12-31",
-        "elc:sun-city:2026-12-31:1305:standard:avengers-doomsday": "2026-12-31",
-        "elc:sun-city-vip:2026-12-31:1305:vip:avengers-doomsday": "2026-12-31",
         "elc:sun-city:2027-01-01:585:standard:avengers-doomsday": "2027-01-01",
         "elc:sun-city-vip:2027-01-01:585:vip:avengers-doomsday": "2027-01-01",
         "elc:sun-city:2027-01-01:765:standard:avengers-doomsday": "2027-01-01",
@@ -852,11 +779,6 @@
         "elc:sun-city:2027-01-02:1185:standard:avengers-doomsday": "2027-01-02",
         "elc:sun-city:2027-01-02:1305:standard:avengers-doomsday": "2027-01-02",
         "elc:sun-city-vip:2027-01-02:1305:vip:avengers-doomsday": "2027-01-02",
-        "elc:galaxy-maadi:2026-12-31:660:standard:avengers-doomsday": "2026-12-31",
-        "elc:galaxy-maadi:2026-12-31:870:standard:avengers-doomsday": "2026-12-31",
-        "elc:galaxy-maadi:2026-12-31:1080:standard:avengers-doomsday": "2026-12-31",
-        "elc:galaxy-maadi:2026-12-31:1290:standard:avengers-doomsday": "2026-12-31",
-        "elc:galaxy-maadi:2026-12-31:1500:standard:avengers-doomsday": "2026-12-31",
         "elc:galaxy-maadi:2027-01-01:660:standard:avengers-doomsday": "2027-01-01",
         "elc:galaxy-maadi:2027-01-01:870:standard:avengers-doomsday": "2027-01-01",
         "elc:galaxy-maadi:2027-01-01:1080:standard:avengers-doomsday": "2027-01-01",
@@ -867,11 +789,6 @@
         "elc:galaxy-maadi:2027-01-02:1080:standard:avengers-doomsday": "2027-01-02",
         "elc:galaxy-maadi:2027-01-02:1290:standard:avengers-doomsday": "2027-01-02",
         "elc:galaxy-maadi:2027-01-02:1500:standard:avengers-doomsday": "2027-01-02",
-        "elc:americana:2026-12-31:660:standard:avengers-doomsday": "2026-12-31",
-        "elc:americana:2026-12-31:885:standard:avengers-doomsday": "2026-12-31",
-        "elc:americana:2026-12-31:1095:standard:avengers-doomsday": "2026-12-31",
-        "elc:americana:2026-12-31:1305:standard:avengers-doomsday": "2026-12-31",
-        "elc:americana:2026-12-31:1515:standard:avengers-doomsday": "2026-12-31",
         "elc:americana:2027-01-01:660:standard:avengers-doomsday": "2027-01-01",
         "elc:americana:2027-01-01:885:standard:avengers-doomsday": "2027-01-01",
         "elc:americana:2027-01-01:1095:standard:avengers-doomsday": "2027-01-01",
@@ -882,15 +799,6 @@
         "elc:americana:2027-01-02:1095:standard:avengers-doomsday": "2027-01-02",
         "elc:americana:2027-01-02:1305:standard:avengers-doomsday": "2027-01-02",
         "elc:americana:2027-01-02:1515:standard:avengers-doomsday": "2027-01-02",
-        "elc:point90:2026-12-31:630:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:660:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:825:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:885:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:1020:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:1095:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:1215:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:1305:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:1410:standard:avengers-doomsday": "2026-12-31",
         "elc:point90:2027-01-01:630:standard:avengers-doomsday": "2027-01-01",
         "elc:point90:2027-01-01:660:standard:avengers-doomsday": "2027-01-01",
         "elc:point90:2027-01-01:825:standard:avengers-doomsday": "2027-01-01",
@@ -909,27 +817,16 @@
         "elc:point90:2027-01-02:1215:standard:avengers-doomsday": "2027-01-02",
         "elc:point90:2027-01-02:1305:standard:avengers-doomsday": "2027-01-02",
         "elc:point90:2027-01-02:1410:standard:avengers-doomsday": "2027-01-02",
-        "rns:banha:2026-12-31:630:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:840:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:1020:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:1200:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:1380:vip:avengers-doomsday": "2026-12-31",
         "rns:banha:2027-01-01:630:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:840:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1020:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1200:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1380:vip:avengers-doomsday": "2027-01-01",
-        "rns:banha:2026-12-31:615:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:810:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:990:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:1170:vip:avengers-doomsday": "2026-12-31",
-        "rns:banha:2026-12-31:1350:vip:avengers-doomsday": "2026-12-31",
         "rns:banha:2027-01-01:615:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:810:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:990:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1170:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-01:1350:vip:avengers-doomsday": "2027-01-01",
-        "rns:banha:2026-12-31:1440:vip:avengers-doomsday": "2026-12-31",
         "rns:banha:2027-01-01:1440:vip:avengers-doomsday": "2027-01-01",
         "rns:banha:2027-01-02:630:vip:avengers-doomsday": "2027-01-02",
         "rns:banha:2027-01-02:840:vip:avengers-doomsday": "2027-01-02",
@@ -975,16 +872,6 @@
         "rns:banha:2027-01-05:1170:vip:avengers-doomsday": "2027-01-05",
         "rns:banha:2027-01-05:1350:vip:avengers-doomsday": "2027-01-05",
         "rns:banha:2027-01-05:1440:vip:avengers-doomsday": "2027-01-05",
-        "rns:downtown:2026-12-31:600:standard:avengers-doomsday": "2026-12-31",
-        "rns:zagazig:2026-12-31:720:standard:avengers-doomsday": "2026-12-31",
-        "rns:downtown:2026-12-31:765:standard:avengers-doomsday": "2026-12-31",
-        "rns:zagazig:2026-12-31:900:standard:avengers-doomsday": "2026-12-31",
-        "rns:downtown:2026-12-31:930:standard:avengers-doomsday": "2026-12-31",
-        "rns:downtown:2026-12-31:1110:standard:avengers-doomsday": "2026-12-31",
-        "rns:zagazig:2026-12-31:1260:standard:avengers-doomsday": "2026-12-31",
-        "rns:downtown:2026-12-31:1290:standard:avengers-doomsday": "2026-12-31",
-        "rns:zagazig:2026-12-31:1440:standard:avengers-doomsday": "2026-12-31",
-        "rns:downtown:2026-12-31:1455:standard:avengers-doomsday": "2026-12-31",
         "rns:downtown:2027-01-01:600:standard:avengers-doomsday": "2027-01-01",
         "rns:zagazig:2027-01-01:720:standard:avengers-doomsday": "2027-01-01",
         "rns:downtown:2027-01-01:765:standard:avengers-doomsday": "2027-01-01",
@@ -1071,11 +958,6 @@
         "rns:san-stefano:2027-01-05:1305:vip:avengers-doomsday": "2027-01-05",
         "rns:san-stefano:2027-01-05:1440:vip:avengers-doomsday": "2027-01-05",
         "rns:downtown:2027-01-05:1455:standard:avengers-doomsday": "2027-01-05",
-        "rns:san-stefano:2026-12-31:690:standard:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:870:standard:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1050:standard:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1230:standard:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1410:standard:avengers-doomsday": "2026-12-31",
         "rns:san-stefano:2027-01-01:690:standard:avengers-doomsday": "2027-01-01",
         "rns:san-stefano:2027-01-01:870:standard:avengers-doomsday": "2027-01-01",
         "rns:san-stefano:2027-01-01:1050:standard:avengers-doomsday": "2027-01-01",
@@ -1097,14 +979,6 @@
         "rns:zagazig:2027-01-05:900:standard:avengers-doomsday": "2027-01-05",
         "rns:zagazig:2027-01-05:1260:standard:avengers-doomsday": "2027-01-05",
         "rns:zagazig:2027-01-05:1440:standard:avengers-doomsday": "2027-01-05",
-        "rns:san-stefano:2026-12-31:645:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:690:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:870:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:975:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1050:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1230:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1305:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1410:vip:avengers-doomsday": "2026-12-31",
         "rns:san-stefano:2027-01-01:645:vip:avengers-doomsday": "2027-01-01",
         "rns:san-stefano:2027-01-01:690:vip:avengers-doomsday": "2027-01-01",
         "rns:san-stefano:2027-01-01:870:vip:avengers-doomsday": "2027-01-01",
@@ -1137,12 +1011,6 @@
         "rns:semouha:2027-01-05:1140:standard:avengers-doomsday": "2027-01-05",
         "rns:semouha:2027-01-05:1320:standard:avengers-doomsday": "2027-01-05",
         "rns:semouha:2027-01-05:1485:standard:avengers-doomsday": "2027-01-05",
-        "rns:semouha:2026-12-31:615:standard:avengers-doomsday": "2026-12-31",
-        "rns:semouha:2026-12-31:780:standard:avengers-doomsday": "2026-12-31",
-        "rns:semouha:2026-12-31:960:standard:avengers-doomsday": "2026-12-31",
-        "rns:semouha:2026-12-31:1140:standard:avengers-doomsday": "2026-12-31",
-        "rns:semouha:2026-12-31:1320:standard:avengers-doomsday": "2026-12-31",
-        "rns:semouha:2026-12-31:1485:standard:avengers-doomsday": "2026-12-31",
         "rns:semouha:2027-01-01:615:standard:avengers-doomsday": "2027-01-01",
         "rns:semouha:2027-01-01:780:standard:avengers-doomsday": "2027-01-01",
         "rns:semouha:2027-01-01:960:standard:avengers-doomsday": "2027-01-01",
@@ -1238,11 +1106,6 @@
         "rns:zagazig:2027-01-06:1440:standard:avengers-doomsday": "2027-01-06",
         "rns:downtown:2027-01-06:1455:standard:avengers-doomsday": "2027-01-06",
         "rns:semouha:2027-01-06:1485:standard:avengers-doomsday": "2027-01-06",
-        "rns:rehab:2026-12-31:660:standard:avengers-doomsday": "2026-12-31",
-        "rns:rehab:2026-12-31:855:standard:avengers-doomsday": "2026-12-31",
-        "rns:rehab:2026-12-31:1050:standard:avengers-doomsday": "2026-12-31",
-        "rns:rehab:2026-12-31:1245:standard:avengers-doomsday": "2026-12-31",
-        "rns:rehab:2026-12-31:1440:standard:avengers-doomsday": "2026-12-31",
         "rns:rehab:2027-01-01:660:standard:avengers-doomsday": "2027-01-01",
         "rns:rehab:2027-01-01:855:standard:avengers-doomsday": "2027-01-01",
         "rns:rehab:2027-01-01:1050:standard:avengers-doomsday": "2027-01-01",
@@ -1293,11 +1156,6 @@
         "rns:dandy:2027-01-06:1020:standard:avengers-doomsday": "2027-01-06",
         "rns:dandy:2027-01-06:1230:standard:avengers-doomsday": "2027-01-06",
         "rns:dandy:2027-01-06:1440:standard:avengers-doomsday": "2027-01-06",
-        "rns:dandy:2026-12-31:630:standard:avengers-doomsday": "2026-12-31",
-        "rns:dandy:2026-12-31:810:standard:avengers-doomsday": "2026-12-31",
-        "rns:dandy:2026-12-31:1020:standard:avengers-doomsday": "2026-12-31",
-        "rns:dandy:2026-12-31:1230:standard:avengers-doomsday": "2026-12-31",
-        "rns:dandy:2026-12-31:1440:standard:avengers-doomsday": "2026-12-31",
         "rns:dandy:2027-01-01:630:standard:avengers-doomsday": "2027-01-01",
         "rns:dandy:2027-01-01:810:standard:avengers-doomsday": "2027-01-01",
         "rns:dandy:2027-01-01:1020:standard:avengers-doomsday": "2027-01-01",
@@ -1357,32 +1215,22 @@
         "elc:americana-mx4d:2027-01-04:1050:mx4d:avengers-doomsday": "2027-01-04",
         "elc:americana-mx4d:2027-01-04:1260:mx4d:avengers-doomsday": "2027-01-04",
         "elc:americana-mx4d:2027-01-04:1470:mx4d:avengers-doomsday": "2027-01-04",
-        "elc:point90:2026-12-31:1350:standard:avengers-doomsday": "2026-12-31",
-        "elc:point90-mx4d:2026-12-31:1470:mx4d:avengers-doomsday": "2026-12-31",
-        "elc:point90:2026-12-31:1515:standard:avengers-doomsday": "2026-12-31",
         "elc:point90:2027-01-01:1350:standard:avengers-doomsday": "2027-01-01",
         "elc:point90-mx4d:2027-01-01:1470:mx4d:avengers-doomsday": "2027-01-01",
         "elc:point90:2027-01-01:1515:standard:avengers-doomsday": "2027-01-01",
         "elc:point90:2027-01-02:1350:standard:avengers-doomsday": "2027-01-02",
         "elc:point90:2027-01-03:1350:standard:avengers-doomsday": "2027-01-03",
         "elc:point90:2027-01-04:1350:standard:avengers-doomsday": "2027-01-04",
-        "elc:americana-mx4d:2026-12-31:1080:mx4d:avengers-doomsday": "2026-12-31",
         "elc:americana-mx4d:2027-01-01:1080:mx4d:avengers-doomsday": "2027-01-01",
         "elc:americana-mx4d:2027-01-02:1080:mx4d:avengers-doomsday": "2027-01-02",
         "elc:americana-mx4d:2027-01-03:1080:mx4d:avengers-doomsday": "2027-01-03",
         "elc:americana-mx4d:2027-01-04:1080:mx4d:avengers-doomsday": "2027-01-04",
-        "elc:sun-city:2026-12-31:1455:standard:avengers-doomsday": "2026-12-31",
         "elc:sun-city:2027-01-01:1455:standard:avengers-doomsday": "2027-01-01",
         "elc:sun-city:2027-01-04:1455:standard:avengers-doomsday": "2027-01-04",
-        "elc:galaxy-maadi-vip:2026-12-31:1320:vip:avengers-doomsday": "2026-12-31",
         "elc:galaxy-maadi-vip:2027-01-01:1320:vip:avengers-doomsday": "2027-01-01",
         "elc:galaxy-maadi-vip:2027-01-02:1320:vip:avengers-doomsday": "2027-01-02",
         "elc:galaxy-maadi-vip:2027-01-03:1320:vip:avengers-doomsday": "2027-01-03",
         "elc:galaxy-maadi-vip:2027-01-04:1320:vip:avengers-doomsday": "2027-01-04",
-        "rns:san-stefano:2026-12-31:630:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1200:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1380:vip:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1560:vip:avengers-doomsday": "2026-12-31",
         "rns:san-stefano:2027-01-01:630:vip:avengers-doomsday": "2027-01-01",
         "rns:san-stefano:2027-01-01:1200:vip:avengers-doomsday": "2027-01-01",
         "rns:san-stefano:2027-01-01:1380:vip:avengers-doomsday": "2027-01-01",
@@ -1401,22 +1249,6 @@
         "rns:san-stefano:2027-01-06:630:vip:avengers-doomsday": "2027-01-06",
         "rns:san-stefano:2027-01-06:1200:vip:avengers-doomsday": "2027-01-06",
         "rns:san-stefano:2027-01-06:1365:vip:avengers-doomsday": "2027-01-06",
-        "scene:district5:2026-12-31:630:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:630:premiere:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:660:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:795:premiere:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:825:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:840:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:960:premiere:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1020:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1035:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1125:premiere:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1200:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1230:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1290:premiere:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1380:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1440:standard-deluxe:avengers-doomsday": "2026-12-31",
-        "scene:district5:2026-12-31:1455:premiere:avengers-doomsday": "2026-12-31",
         "scene:district5:2027-01-01:630:standard-deluxe:avengers-doomsday": "2027-01-01",
         "scene:district5:2027-01-01:630:premiere:avengers-doomsday": "2027-01-01",
         "scene:district5:2027-01-01:660:standard-deluxe:avengers-doomsday": "2027-01-01",
@@ -1481,14 +1313,6 @@
         "scene:district5:2027-01-04:1380:standard-deluxe:avengers-doomsday": "2027-01-04",
         "scene:district5:2027-01-04:1440:standard-deluxe:avengers-doomsday": "2027-01-04",
         "scene:district5:2027-01-04:1455:premiere:avengers-doomsday": "2027-01-04",
-        "0047-282740": "2026-12-31",
-        "0047-282369": "2026-12-31",
-        "0047-282741": "2026-12-31",
-        "0047-282370": "2026-12-31",
-        "0047-282742": "2026-12-31",
-        "0047-282371": "2026-12-31",
-        "0047-282743": "2026-12-31",
-        "0047-282372": "2026-12-31",
         "0047-282744": "2027-01-01",
         "0047-282373": "2027-01-01",
         "0047-282745": "2027-01-01",
@@ -1529,26 +1353,11 @@
         "0047-282391": "2027-01-05",
         "0047-282832": "2027-01-05",
         "0047-282392": "2027-01-05",
-        "rns:madinaty:2026-12-31:630:standard:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:825:standard:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1020:standard:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1215:standard:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1410:standard:avengers-doomsday": "2026-12-31",
         "rns:madinaty:2027-01-01:630:standard:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:825:standard:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:1020:standard:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:1215:standard:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:1410:standard:avengers-doomsday": "2027-01-01",
-        "rns:madinaty:2026-12-31:630:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:660:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:825:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:855:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1020:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1050:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1215:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1245:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1410:vip:avengers-doomsday": "2026-12-31",
-        "rns:madinaty:2026-12-31:1440:vip:avengers-doomsday": "2026-12-31",
         "rns:madinaty:2027-01-01:630:vip:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:660:vip:avengers-doomsday": "2027-01-01",
         "rns:madinaty:2027-01-01:825:vip:avengers-doomsday": "2027-01-01",
@@ -1609,17 +1418,6 @@
         "rns:madinaty:2027-01-06:1245:vip:avengers-doomsday": "2027-01-06",
         "rns:madinaty:2027-01-06:1410:vip:avengers-doomsday": "2027-01-06",
         "rns:madinaty:2027-01-06:1440:vip:avengers-doomsday": "2027-01-06",
-        "scene:cfc:2026-12-31:630:screenx:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:720:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:780:4dx:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:825:screenx:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:900:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:960:4dx:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1035:screenx:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1080:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1230:screenx:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1260:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1290:4dx:avengers-doomsday": "2026-12-31",
         "scene:cfc:2027-01-01:630:screenx:avengers-doomsday": "2027-01-01",
         "scene:cfc:2027-01-01:720:standard:avengers-doomsday": "2027-01-01",
         "scene:cfc:2027-01-01:780:4dx:avengers-doomsday": "2027-01-01",
@@ -1672,15 +1470,6 @@
         "scene:cfc:2027-01-04:1290:4dx:avengers-doomsday": "2027-01-04",
         "scene:cfc:2027-01-04:1440:screenx:avengers-doomsday": "2027-01-04",
         "scene:cfc:2027-01-04:1440:standard:avengers-doomsday": "2027-01-04",
-        "scene:cfc:2026-12-31:630:premiere:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:660:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:795:premiere:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:840:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:960:premiere:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1020:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1125:premiere:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1200:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1290:premiere:avengers-doomsday": "2026-12-31",
         "scene:cfc:2027-01-01:630:premiere:avengers-doomsday": "2027-01-01",
         "scene:cfc:2027-01-01:660:standard:avengers-doomsday": "2027-01-01",
         "scene:cfc:2027-01-01:795:premiere:avengers-doomsday": "2027-01-01",
@@ -1802,12 +1591,6 @@
         "elc:americana:2027-01-05:1095:standard:avengers-doomsday": "2027-01-05",
         "elc:americana:2027-01-05:1305:standard:avengers-doomsday": "2027-01-05",
         "elc:americana:2027-01-05:1515:standard:avengers-doomsday": "2027-01-05",
-        "0032-172209": "2026-12-31",
-        "0032-172330": "2026-12-31",
-        "0032-172210": "2026-12-31",
-        "0032-172331": "2026-12-31",
-        "0032-172211": "2026-12-31",
-        "0032-172212": "2026-12-31",
         "0032-172342": "2027-01-03",
         "0032-172220": "2027-01-03",
         "0032-172343": "2027-01-03",
@@ -1824,14 +1607,6 @@
         "0032-172339": "2027-01-02",
         "0032-172218": "2027-01-02",
         "0032-172219": "2027-01-02",
-        "0028-575781": "2026-12-31",
-        "0028-575690": "2026-12-31",
-        "0028-575782": "2026-12-31",
-        "0028-575691": "2026-12-31",
-        "0028-575783": "2026-12-31",
-        "0028-575692": "2026-12-31",
-        "0028-575784": "2026-12-31",
-        "0028-575693": "2026-12-31",
         "0028-575785": "2027-01-01",
         "0028-575694": "2027-01-01",
         "0028-575786": "2027-01-01",
@@ -1840,7 +1615,6 @@
         "0028-575696": "2027-01-01",
         "0028-575788": "2027-01-01",
         "0028-575697": "2027-01-01",
-        "rns:madinaty:2026-12-31:1095:vip:avengers-doomsday": "2026-12-31",
         "scene:cfc:2027-01-06:630:screenx:avengers-doomsday": "2027-01-06",
         "scene:cfc:2027-01-06:630:premiere:avengers-doomsday": "2027-01-06",
         "scene:district5:2027-01-06:630:standard-deluxe:avengers-doomsday": "2027-01-06",
@@ -1920,8 +1694,6 @@
         "elc:point90-mx4d:2027-01-06:1260:mx4d:avengers-doomsday": "2027-01-06",
         "elc:americana-mx4d:2027-01-05:1050:mx4d:avengers-doomsday": "2027-01-05",
         "elc:americana-mx4d:2027-01-06:1050:mx4d:avengers-doomsday": "2027-01-06",
-        "elc:sun-city-vip:2026-12-31:765:vip:avengers-doomsday": "2026-12-31",
-        "elc:sun-city-vip:2026-12-31:1455:vip:avengers-doomsday": "2026-12-31",
         "elc:sun-city-vip:2027-01-01:765:vip:avengers-doomsday": "2027-01-01",
         "elc:sun-city-vip:2027-01-01:1455:vip:avengers-doomsday": "2027-01-01",
         "elc:sun-city-vip:2027-01-02:765:vip:avengers-doomsday": "2027-01-02",
@@ -1929,11 +1701,7 @@
         "elc:sun-city-vip:2027-01-04:765:vip:avengers-doomsday": "2027-01-04",
         "elc:sun-city-vip:2027-01-04:1455:vip:avengers-doomsday": "2027-01-04",
         "elc:sun-city-vip:2027-01-05:765:vip:avengers-doomsday": "2027-01-05",
-        "elc:sun-city-vip:2027-01-06:765:vip:avengers-doomsday": "2027-01-06",
-        "scene:cfc:2026-12-31:1380:standard:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1440:screenx:avengers-doomsday": "2026-12-31",
-        "scene:cfc:2026-12-31:1455:premiere:avengers-doomsday": "2026-12-31",
-        "rns:san-stefano:2026-12-31:1560:standard:avengers-doomsday": "2026-12-31"
+        "elc:sun-city-vip:2027-01-06:765:vip:avengers-doomsday": "2027-01-06"
       },
       "sceneSeeded": [
         "cfc",
@@ -1963,12 +1731,6 @@
     "dune-part-three-pb1c23": {
       "booked": [],
       "seen": {
-        "0047-282250": "2026-12-31",
-        "0047-282678": "2026-12-31",
-        "0047-282251": "2026-12-31",
-        "0047-282252": "2026-12-31",
-        "0047-282680": "2026-12-31",
-        "0047-282253": "2026-12-31",
         "0047-282254": "2027-01-01",
         "0047-282681": "2027-01-01",
         "0047-282255": "2027-01-01",
@@ -2509,8 +2271,7 @@
           "americana-mx4d",
           "point90",
           "point90-mx4d",
-          "galaxy-maadi",
-          "galaxy-maadi-vip"
+          "galaxy-maadi"
         ]
       },
       "king-hindi": {
@@ -2722,8 +2483,7 @@
       "galaxy-maadi|pendulum": true,
       "galaxy-maadi|hadoota-arabic": true,
       "galaxy-maadi|dune-part-three": true,
-      "galaxy-maadi-vip|mamsos": true,
-      "galaxy-maadi-vip|avengers-doomsday": true
+      "galaxy-maadi-vip|mamsos": true
     },
     "online": {
       "sun-city": true,
@@ -2737,7 +2497,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T21:50:17+00:00"
+    "lastRead": "2026-12-31T22:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2821,6 +2581,29 @@
   },
   "rns": {
     "listing": {
+      "avengers-doomsday": {
+        "title": "Avengers: Doomsday",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "leila-bazet-khales": {
         "title": "ممسوس",
         "branches": [
@@ -2834,48 +2617,11 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
-      "avengers-doomsday": {
-        "title": "Avengers: Doomsday",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2899,21 +2645,8 @@
           "zagazig"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -2936,6 +2669,33 @@
           "madinaty"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2944,7 +2704,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T21:50:17+00:00"
+    "lastRead": "2026-12-31T22:00:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3153,8 +2913,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
-        "VIP": "2027-01-06",
-        "Standard": "2026-12-31"
+        "VIP": "2027-01-06"
       },
       "Renaissance Zagazig": {
         "Standard": "2027-01-06"
@@ -3307,8 +3066,7 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
-        "VIP": "2027-01-06",
-        "Standard": "2026-12-31"
+        "VIP": "2027-01-06"
       },
       "Renaissance San Stefano": {
         "VIP": "2027-01-06"
