@@ -2970,7 +2970,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T16:10:17+00:00"
+    "lastRead": "2026-12-31T16:20:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3067,6 +3067,16 @@
           "zagazig"
         ]
       },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -3080,22 +3090,6 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3106,6 +3100,27 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "pendulum": {
@@ -3123,25 +3138,10 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "madinaty"
         ]
       },
       "scorpion": {
@@ -3157,14 +3157,14 @@
           "madinaty"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -3177,7 +3177,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T16:00:19+00:00"
+    "lastRead": "2026-12-31T16:20:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
