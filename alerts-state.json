@@ -2995,7 +2995,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T03:50:20+00:00"
+    "lastRead": "2026-12-31T04:00:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3114,6 +3114,19 @@
           "banha"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3129,19 +3142,6 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3154,20 +3154,14 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
       },
       "monster-mia": {
         "title": "Monster Mia",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -3180,8 +3174,14 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -3201,7 +3201,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T03:40:34+00:00"
+    "lastRead": "2026-12-31T04:00:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
