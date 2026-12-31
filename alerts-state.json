@@ -2736,7 +2736,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T20:00:33+00:00"
+    "lastRead": "2026-12-31T20:10:46+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2856,21 +2856,6 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2884,10 +2869,25 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2896,12 +2896,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -2935,6 +2929,12 @@
           "dandy"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2943,7 +2943,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T20:00:33+00:00"
+    "lastRead": "2026-12-31T20:10:46+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
