@@ -2455,17 +2455,18 @@
           "cfc": "king-hindi"
         }
       },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "raws": {
-          "cfc": "monster-mia"
-        }
-      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "raws": {
           "cfc": "the-angry-birds-movie-3",
           "district5": "the-angry-birds-movie-3"
+        }
+      },
+      "hexed": {
+        "title": "Hexed",
+        "raws": {
+          "cfc": "hexed",
+          "district5": "hexed"
         }
       },
       "focker-in-law": {
@@ -2486,10 +2487,10 @@
           "cfc": "bury-the-devil"
         }
       },
-      "hexed": {
-        "title": "Hexed",
+      "monster-mia": {
+        "title": "Monster Mia",
         "raws": {
-          "district5": "hexed"
+          "cfc": "monster-mia"
         }
       }
     }
@@ -2736,7 +2737,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T21:20:15+00:00"
+    "lastRead": "2026-12-31T21:30:27+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2833,6 +2834,20 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World - 2D",
         "branches": [
@@ -2856,33 +2871,6 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -2896,6 +2884,38 @@
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -2916,25 +2936,6 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2943,7 +2944,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T21:20:15+00:00"
+    "lastRead": "2026-12-31T21:30:27+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
