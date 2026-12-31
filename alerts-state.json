@@ -3007,7 +3007,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T08:30:27+00:00"
+    "lastRead": "2026-12-31T08:40:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3127,6 +3127,19 @@
           "banha"
         ]
       },
+      "dune-part-three": {
+        "title": "Dune: Part Three",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3142,19 +3155,6 @@
           "san-stefano"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3167,14 +3167,8 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
           "madinaty"
         ]
@@ -3185,12 +3179,6 @@
           "madinaty",
           "dandy",
           "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
         ]
       },
       "monster-mia": {
@@ -3206,6 +3194,18 @@
           "dandy"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3214,7 +3214,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T08:20:34+00:00"
+    "lastRead": "2026-12-31T08:40:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
