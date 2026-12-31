@@ -2974,7 +2974,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T19:00:40+00:00"
+    "lastRead": "2026-12-31T19:20:20+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3101,12 +3101,6 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -3118,14 +3112,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -3142,17 +3128,18 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
-          "dandy"
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -3173,6 +3160,19 @@
           "madinaty"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -3181,7 +3181,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T19:00:40+00:00"
+    "lastRead": "2026-12-31T19:20:20+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
