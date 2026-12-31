@@ -3006,7 +3006,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T13:00:15+00:00"
+    "lastRead": "2026-12-31T13:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3126,16 +3126,12 @@
           "banha"
         ]
       },
-      "the-guest-no-11": {
-        "title": "الضيف 11",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
-          "downtown",
           "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -3151,12 +3147,16 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-guest-no-11": {
+        "title": "الضيف 11",
         "branches": [
           "madinaty",
+          "downtown",
           "dandy",
-          "san-stefano"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "pendulum": {
@@ -3213,7 +3213,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T12:50:25+00:00"
+    "lastRead": "2026-12-31T13:10:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
