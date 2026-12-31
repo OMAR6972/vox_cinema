@@ -2736,7 +2736,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T21:10:16+00:00"
+    "lastRead": "2026-12-31T21:20:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2820,6 +2820,19 @@
   },
   "rns": {
     "listing": {
+      "leila-bazet-khales": {
+        "title": "حدوته",
+        "branches": [
+          "madinaty",
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
+        ]
+      },
       "jumanji-open-world": {
         "title": "Jumanji: Open World - 2D",
         "branches": [
@@ -2843,8 +2856,8 @@
           "zagazig"
         ]
       },
-      "leila-bazet-khales": {
-        "title": "حدوته",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
           "rehab",
@@ -2854,6 +2867,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "bury-the-devil": {
@@ -2867,27 +2888,6 @@
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2916,17 +2916,17 @@
           "madinaty"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
         ]
       },
       "ebenezer": {
@@ -2943,7 +2943,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T21:00:20+00:00"
+    "lastRead": "2026-12-31T21:20:15+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
