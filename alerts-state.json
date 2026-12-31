@@ -3006,7 +3006,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T14:20:23+00:00"
+    "lastRead": "2026-12-31T14:30:38+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3139,20 +3139,6 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -3168,6 +3154,12 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -3180,10 +3172,12 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "scorpion": {
@@ -3191,6 +3185,12 @@
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "monster-mia": {
@@ -3213,7 +3213,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T14:20:23+00:00"
+    "lastRead": "2026-12-31T14:30:38+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -3575,7 +3575,8 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
-        "VIP": "2027-01-06"
+        "VIP": "2027-01-06",
+        "Standard": "2026-12-31"
       },
       "Renaissance San Stefano": {
         "VIP": "2027-01-06"
