@@ -3006,7 +3006,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T15:10:14+00:00"
+    "lastRead": "2026-12-31T15:20:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -3126,21 +3126,23 @@
           "banha"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
-        "branches": [
-          "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
-        ]
-      },
       "king-hindi": {
         "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
@@ -3165,25 +3167,17 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
-          "san-stefano"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
+          "rehab",
+          "downtown",
           "dandy",
-          "san-stefano"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "scorpion": {
@@ -3193,14 +3187,20 @@
           "dandy"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -3213,7 +3213,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T15:00:20+00:00"
+    "lastRead": "2026-12-31T15:20:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
