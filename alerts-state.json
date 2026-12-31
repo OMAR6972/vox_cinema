@@ -2736,7 +2736,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T20:20:20+00:00"
+    "lastRead": "2026-12-31T20:30:23+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2856,17 +2856,11 @@
           "zagazig"
         ]
       },
-      "dune-part-three": {
-        "title": "Dune: Part Three",
+      "pendulum": {
+        "title": "Pendulum",
         "branches": [
           "madinaty",
-          "rehab",
-          "downtown",
-          "dandy",
-          "san-stefano",
-          "semouha",
-          "banha",
-          "zagazig"
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -2883,11 +2877,17 @@
           "madinaty"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "dune-part-three": {
+        "title": "Dune: Part Three",
         "branches": [
           "madinaty",
-          "san-stefano"
+          "rehab",
+          "downtown",
+          "dandy",
+          "san-stefano",
+          "semouha",
+          "banha",
+          "zagazig"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2916,12 +2916,6 @@
           "madinaty"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
@@ -2935,6 +2929,12 @@
           "madinaty"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2943,7 +2943,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T20:10:46+00:00"
+    "lastRead": "2026-12-31T20:30:23+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
