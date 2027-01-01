@@ -2302,14 +2302,14 @@
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
+      "point90|hadoota-arabic": true,
+      "point90|jumanji-open-world": true,
       "point90|lela-bazit-khalis-arabic": true,
       "point90|mamsos": true,
-      "point90|jumanji-open-world": true,
-      "point90|the-angry-birds-movie-3": true,
       "point90|the-cat-in-the-hat": true,
-      "point90|pendulum": true,
-      "point90|hadoota-arabic": true,
       "point90|avengers-doomsday": true,
+      "point90|pendulum": true,
+      "point90|the-angry-birds-movie-3": true,
       "point90|king-hindi": true,
       "point90-mx4d|avengers-doomsday": true,
       "galaxy-maadi|hadoota-arabic": true,
@@ -2333,7 +2333,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T22:10:15+00:00"
+    "lastRead": "2027-01-01T22:20:13+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2481,6 +2481,21 @@
           "zagazig"
         ]
       },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -2499,35 +2514,20 @@
           "zagazig"
         ]
       },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "monster-mia": {
         "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
       "the-cat-in-the-hat": {
         "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -2540,7 +2540,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T22:00:18+00:00"
+    "lastRead": "2027-01-01T22:20:13+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
