@@ -2497,7 +2497,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T09:00:16+00:00"
+    "lastRead": "2027-01-01T09:10:36+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2594,16 +2594,6 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -2615,6 +2605,16 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
         ]
       },
       "pendulum": {
@@ -2645,6 +2645,13 @@
           "san-stefano"
         ]
       },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -2659,11 +2666,10 @@
           "san-stefano"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
-          "madinaty",
-          "dandy"
+          "madinaty"
         ]
       },
       "ebenezer": {
@@ -2690,12 +2696,6 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2704,7 +2704,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T09:00:16+00:00"
+    "lastRead": "2027-01-01T09:10:36+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
