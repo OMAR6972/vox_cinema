@@ -2569,7 +2569,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T14:50:14+00:00"
+    "lastRead": "2027-01-01T15:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2696,6 +2696,12 @@
           "san-stefano"
         ]
       },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2707,6 +2713,14 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "scorpion": {
@@ -2724,26 +2738,6 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -2754,6 +2748,12 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "monster-mia": {
@@ -2776,7 +2776,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T14:50:14+00:00"
+    "lastRead": "2027-01-01T15:00:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
