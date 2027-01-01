@@ -2569,7 +2569,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T16:40:15+00:00"
+    "lastRead": "2027-01-01T16:50:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2689,10 +2689,11 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
+      "king-hindi": {
+        "title": "King",
         "branches": [
           "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -2709,8 +2710,21 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
         "branches": [
           "madinaty",
           "dandy",
@@ -2721,21 +2735,6 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "the-guest-no-11": {
@@ -2750,8 +2749,8 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -2762,10 +2761,11 @@
           "madinaty"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "scorpion": {
+        "title": "Scorpion",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy"
         ]
       },
       "jumanji-open-world-3d": {
@@ -2776,7 +2776,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T16:30:17+00:00"
+    "lastRead": "2027-01-01T16:50:16+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
