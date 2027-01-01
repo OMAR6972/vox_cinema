@@ -2435,8 +2435,8 @@
       "sun-city|lela-bazit-khalis-arabic": true,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city-vip|avengers-doomsday": true,
-      "sun-city-vip|mamsos": true,
       "sun-city-vip|jumanji-open-world": true,
+      "sun-city-vip|mamsos": true,
       "city-stars|avengers-doomsday": false,
       "city-stars|mamsos": false,
       "city-stars|hadoota-arabic": false,
@@ -2497,7 +2497,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T01:50:15+00:00"
+    "lastRead": "2027-01-01T02:00:17+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2645,12 +2645,6 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -2661,6 +2655,12 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "bury-the-devil": {
+        "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
         ]
       },
       "monster-mia": {
@@ -2677,17 +2677,17 @@
           "san-stefano"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "ebenezer": {
@@ -2704,7 +2704,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T01:40:18+00:00"
+    "lastRead": "2027-01-01T02:00:17+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
