@@ -2497,7 +2497,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T09:20:16+00:00"
+    "lastRead": "2027-01-01T09:30:13+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2624,6 +2624,14 @@
           "san-stefano"
         ]
       },
+      "the-angry-birds-movie-3": {
+        "title": "The Angry Birds Movie 3",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2635,14 +2643,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "the-angry-birds-movie-3": {
-        "title": "The Angry Birds Movie 3",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
         ]
       },
       "scorpion": {
@@ -2704,7 +2704,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T09:10:36+00:00"
+    "lastRead": "2027-01-01T09:30:13+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
