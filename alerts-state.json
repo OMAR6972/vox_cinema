@@ -2466,14 +2466,14 @@
       "americana-imax|dune-part-three": true,
       "americana-mx4d|avengers-doomsday": true,
       "point90|dune-part-three": true,
-      "point90|hadoota-arabic": true,
-      "point90|the-angry-birds-movie-3": true,
       "point90|the-cat-in-the-hat": true,
-      "point90|jumanji-open-world": true,
-      "point90|avengers-doomsday": true,
-      "point90|mamsos": true,
-      "point90|lela-bazit-khalis-arabic": true,
       "point90|pendulum": true,
+      "point90|lela-bazit-khalis-arabic": true,
+      "point90|avengers-doomsday": true,
+      "point90|hadoota-arabic": true,
+      "point90|jumanji-open-world": true,
+      "point90|mamsos": true,
+      "point90|the-angry-birds-movie-3": true,
       "point90|king-hindi": true,
       "point90-mx4d|avengers-doomsday": true,
       "galaxy-maadi|hadoota-arabic": true,
@@ -2497,7 +2497,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2026-12-31T23:50:15+00:00"
+    "lastRead": "2027-01-01T00:00:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2645,18 +2645,6 @@
           "zagazig"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
@@ -2670,12 +2658,10 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-guest-no-11": {
@@ -2696,6 +2682,20 @@
           "madinaty"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2704,7 +2704,7 @@
         ]
       }
     },
-    "lastRead": "2026-12-31T23:40:20+00:00"
+    "lastRead": "2027-01-01T00:00:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
