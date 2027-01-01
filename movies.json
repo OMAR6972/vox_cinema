@@ -63,7 +63,6 @@
           "Standard"
         ],
         "Renaissance Banha": [
-          "Standard",
           "VIP"
         ],
         "Renaissance Dandy Mall": [
@@ -73,7 +72,6 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard",
           "VIP"
         ],
         "Renaissance San Stefano": [
@@ -368,7 +366,6 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard",
           "VIP"
         ],
         "Renaissance San Stefano": [
@@ -512,12 +509,10 @@
         ],
         "City Centre Almaza": [
           "GOLD",
-          "IMAX",
           "Standard"
         ],
         "Mall of Egypt": [
           "GOLD",
-          "MAX",
           "Standard"
         ]
       },
@@ -1377,7 +1372,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ممسوس",
+      "title": "ليله باظت خالص",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
@@ -1407,8 +1402,7 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard",
-          "VIP"
+          "Standard"
         ],
         "Renaissance San Stefano": [
           "Standard"
