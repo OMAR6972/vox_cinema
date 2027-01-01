@@ -2569,7 +2569,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T11:20:15+00:00"
+    "lastRead": "2027-01-01T11:30:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2689,13 +2689,6 @@
           "banha"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2707,6 +2700,13 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
+          "san-stefano"
         ]
       },
       "king-hindi": {
@@ -2723,6 +2723,13 @@
           "madinaty",
           "dandy",
           "san-stefano"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
         ]
       },
       "bury-the-devil": {
@@ -2749,13 +2756,6 @@
           "madinaty"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
       "monster-mia": {
         "title": "Monster Mia",
         "branches": [
@@ -2776,7 +2776,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T11:20:15+00:00"
+    "lastRead": "2027-01-01T11:30:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
