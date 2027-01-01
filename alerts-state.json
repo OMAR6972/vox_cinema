@@ -1773,7 +1773,8 @@
         "0028-575803": "2027-01-05",
         "0028-575712": "2027-01-05",
         "0028-575804": "2027-01-05",
-        "0028-575713": "2027-01-05"
+        "0028-575713": "2027-01-05",
+        "rns:banha:2027-01-01:1440:standard:avengers-doomsday": "2027-01-01"
       },
       "sceneSeeded": [
         "cfc",
@@ -2569,7 +2570,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T21:00:20+00:00"
+    "lastRead": "2027-01-01T21:10:15+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2689,10 +2690,12 @@
           "zagazig"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "dune-part-three": {
@@ -2708,12 +2711,10 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2729,19 +2730,6 @@
         "branches": [
           "madinaty",
           "san-stefano"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
         ]
       },
       "ebenezer": {
@@ -2768,6 +2756,19 @@
           "madinaty"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2776,7 +2777,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T20:50:31+00:00"
+    "lastRead": "2027-01-01T21:10:15+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -2985,7 +2986,8 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Banha": {
-        "VIP": "2027-01-06"
+        "VIP": "2027-01-06",
+        "Standard": "2027-01-01"
       },
       "Renaissance Zagazig": {
         "Standard": "2027-01-06"
