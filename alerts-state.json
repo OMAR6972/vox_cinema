@@ -2569,7 +2569,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T17:30:14+00:00"
+    "lastRead": "2027-01-01T17:40:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2702,14 +2702,6 @@
           "zagazig"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
@@ -2717,10 +2709,12 @@
           "san-stefano"
         ]
       },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
+      "king-hindi": {
+        "title": "King",
         "branches": [
-          "madinaty"
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "the-angry-birds-movie-3": {
@@ -2733,6 +2727,25 @@
       },
       "bury-the-devil": {
         "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
@@ -2755,19 +2768,6 @@
           "madinaty"
         ]
       },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2776,7 +2776,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T17:30:14+00:00"
+    "lastRead": "2027-01-01T17:40:14+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
