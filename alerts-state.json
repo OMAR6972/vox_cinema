@@ -2569,7 +2569,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T12:50:17+00:00"
+    "lastRead": "2027-01-01T13:00:18+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2666,6 +2666,16 @@
           "zagazig"
         ]
       },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World - 2D",
+        "branches": [
+          "madinaty",
+          "downtown",
+          "san-stefano",
+          "semouha",
+          "banha"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "branches": [
@@ -2679,20 +2689,18 @@
           "zagazig"
         ]
       },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World - 2D",
-        "branches": [
-          "madinaty",
-          "downtown",
-          "san-stefano",
-          "semouha",
-          "banha"
-        ]
-      },
       "pendulum": {
         "title": "Pendulum",
         "branches": [
           "madinaty",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
           "san-stefano"
         ]
       },
@@ -2717,25 +2725,11 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "bury-the-devil": {
@@ -2754,6 +2748,12 @@
           "semouha",
           "banha",
           "zagazig"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -2776,7 +2776,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T12:50:17+00:00"
+    "lastRead": "2027-01-01T13:00:18+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
