@@ -2333,7 +2333,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T23:20:16+00:00"
+    "lastRead": "2027-01-01T23:30:33+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2440,13 +2440,6 @@
           "banha"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "leila-bazet-khales": {
         "title": "ليله باظت خالص",
         "branches": [
@@ -2465,6 +2458,13 @@
         "branches": [
           "madinaty",
           "dandy",
+          "san-stefano"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
           "san-stefano"
         ]
       },
@@ -2519,17 +2519,17 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "scorpion": {
         "title": "Scorpion",
         "branches": [
           "madinaty",
           "dandy"
+        ]
+      },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -2540,7 +2540,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T23:10:18+00:00"
+    "lastRead": "2027-01-01T23:30:33+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
