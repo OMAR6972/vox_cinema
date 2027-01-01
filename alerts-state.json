@@ -2569,7 +2569,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-01T18:10:12+00:00"
+    "lastRead": "2027-01-01T18:20:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2689,6 +2689,21 @@
           "zagazig"
         ]
       },
+      "pendulum": {
+        "title": "Pendulum",
+        "branches": [
+          "madinaty",
+          "san-stefano"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2702,13 +2717,6 @@
           "zagazig"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "the-angry-birds-movie-3": {
         "title": "The Angry Birds Movie 3",
         "branches": [
@@ -2717,24 +2725,16 @@
           "san-stefano"
         ]
       },
-      "bury-the-devil": {
-        "title": "Bury the Devil",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "ebenezer": {
         "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "bury-the-devil": {
+        "title": "Bury the Devil",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "the-cat-in-the-hat": {
@@ -2776,7 +2776,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-01T18:10:12+00:00"
+    "lastRead": "2027-01-01T18:20:16+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
