@@ -1673,9 +1673,9 @@
     "lastSentDate": "2027-01-01"
   },
   "offset": 601724015,
-  "failures": 1,
+  "failures": 0,
   "warned": false,
-  "lastError": "2027-01-02T09:00:33+00:00 - failed to fetch https://egy.voxcinemas.com/showtimes after 3 attempts: HTTP 403",
+  "lastError": null,
   "trackingSince": "2026-10-29T02:23:15+00:00",
   "posters": {
     "bts-world-tour-arirang-in-s-o-paulo-delayed": "https://assets.voxcinemas.com/posters/P_HO00013745_1792240609627.jpg",
@@ -2334,7 +2334,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-02T08:50:15+00:00"
+    "lastRead": "2027-01-02T09:10:28+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2509,12 +2509,6 @@
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
       "the-guest-no-11": {
         "title": "الضيف 11",
         "branches": [
@@ -2533,6 +2527,12 @@
           "madinaty"
         ]
       },
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "jumanji-open-world-3d": {
         "title": "Jumanji: Open World- 3D",
         "branches": [
@@ -2541,7 +2541,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-02T08:50:15+00:00"
+    "lastRead": "2027-01-02T09:10:28+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
