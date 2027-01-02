@@ -2097,6 +2097,15 @@
   "elc": {
     "baseline": true,
     "listing": {
+      "king-hindi": {
+        "title": "King",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90"
+        ]
+      },
       "avengers-doomsday": {
         "title": "Avengers: Doomsday",
         "theaters": [
@@ -2110,28 +2119,8 @@
           "galaxy-maadi"
         ]
       },
-      "king-hindi": {
-        "title": "King",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90"
-        ]
-      },
-      "jumanji-open-world": {
-        "title": "Jumanji: Open World",
-        "theaters": [
-          "sun-city",
-          "sun-city-vip",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "pendulum": {
-        "title": "Pendulum",
+      "hadoota-arabic": {
+        "title": "Hadoota",
         "theaters": [
           "sun-city",
           "city-stars",
@@ -2152,12 +2141,29 @@
           "galaxy-maadi-vip"
         ]
       },
+      "monster-mia": {
+        "title": "Monster Mia",
+        "theaters": [
+          "sun-city",
+          "americana"
+        ]
+      },
       "scorpion": {
         "title": "Scorpion",
         "theaters": [
           "sun-city",
           "city-stars",
           "americana"
+        ]
+      },
+      "pendulum": {
+        "title": "Pendulum",
+        "theaters": [
+          "sun-city",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
         ]
       },
       "dune-part-three": {
@@ -2168,29 +2174,6 @@
           "americana-imax",
           "point90",
           "galaxy-maadi"
-        ]
-      },
-      "hadoota-arabic": {
-        "title": "Hadoota",
-        "theaters": [
-          "sun-city",
-          "city-stars",
-          "americana",
-          "point90",
-          "galaxy-maadi"
-        ]
-      },
-      "monster-mia": {
-        "title": "Monster Mia",
-        "theaters": [
-          "sun-city",
-          "americana"
-        ]
-      },
-      "grin": {
-        "title": "Grin",
-        "theaters": [
-          "sun-city"
         ]
       },
       "wala-kan-ala-el-bal-arabic": {
@@ -2209,6 +2192,23 @@
           "americana",
           "point90",
           "galaxy-maadi"
+        ]
+      },
+      "jumanji-open-world": {
+        "title": "Jumanji: Open World",
+        "theaters": [
+          "sun-city",
+          "sun-city-vip",
+          "city-stars",
+          "americana",
+          "point90",
+          "galaxy-maadi"
+        ]
+      },
+      "grin": {
+        "title": "Grin",
+        "theaters": [
+          "sun-city"
         ]
       },
       "the-hunger-games-sunrise-on-the-reaping": {
@@ -2257,18 +2257,18 @@
       }
     },
     "buttons": {
-      "sun-city|avengers-doomsday": true,
       "sun-city|king-hindi": true,
-      "sun-city|jumanji-open-world": true,
-      "sun-city|pendulum": false,
-      "sun-city|mamsos": true,
-      "sun-city|scorpion": false,
-      "sun-city|dune-part-three": true,
+      "sun-city|avengers-doomsday": true,
       "sun-city|hadoota-arabic": true,
+      "sun-city|mamsos": true,
       "sun-city|monster-mia": false,
-      "sun-city|grin": false,
+      "sun-city|scorpion": false,
+      "sun-city|pendulum": false,
+      "sun-city|dune-part-three": true,
       "sun-city|wala-kan-ala-el-bal-arabic": false,
       "sun-city|lela-bazit-khalis-arabic": true,
+      "sun-city|jumanji-open-world": true,
+      "sun-city|grin": false,
       "sun-city|the-hunger-games-sunrise-on-the-reaping": false,
       "sun-city-vip|avengers-doomsday": true,
       "sun-city-vip|mamsos": true,
@@ -2312,12 +2312,12 @@
       "point90|the-angry-birds-movie-3": true,
       "point90|king-hindi": true,
       "point90-mx4d|avengers-doomsday": true,
-      "galaxy-maadi|hadoota-arabic": true,
-      "galaxy-maadi|pendulum": true,
       "galaxy-maadi|mamsos": true,
+      "galaxy-maadi|pendulum": true,
       "galaxy-maadi|jumanji-open-world": true,
       "galaxy-maadi|lela-bazit-khalis-arabic": true,
       "galaxy-maadi|avengers-doomsday": true,
+      "galaxy-maadi|hadoota-arabic": true,
       "galaxy-maadi|dune-part-three": true,
       "galaxy-maadi-vip|mamsos": true
     },
@@ -2333,7 +2333,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-02T01:40:18+00:00"
+    "lastRead": "2027-01-02T01:50:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
