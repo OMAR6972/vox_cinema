@@ -2334,7 +2334,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-02T14:00:19+00:00"
+    "lastRead": "2027-01-02T14:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2454,13 +2454,6 @@
           "banha"
         ]
       },
-      "pendulum": {
-        "title": "Pendulum",
-        "branches": [
-          "madinaty",
-          "san-stefano"
-        ]
-      },
       "dune-part-three": {
         "title": "Dune: Part Three",
         "branches": [
@@ -2482,11 +2475,10 @@
           "san-stefano"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "pendulum": {
+        "title": "Pendulum",
         "branches": [
           "madinaty",
-          "dandy",
           "san-stefano"
         ]
       },
@@ -2494,6 +2486,14 @@
         "title": "Bury the Devil",
         "branches": [
           "madinaty"
+        ]
+      },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
         ]
       },
       "scorpion": {
@@ -2521,14 +2521,14 @@
           "madinaty"
         ]
       },
-      "monster-mia": {
-        "title": "Monster Mia",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
           "madinaty"
         ]
       },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
+      "monster-mia": {
+        "title": "Monster Mia",
         "branches": [
           "madinaty"
         ]
@@ -2541,7 +2541,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-02T14:00:19+00:00"
+    "lastRead": "2027-01-02T14:10:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
