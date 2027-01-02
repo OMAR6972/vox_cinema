@@ -2334,7 +2334,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-02T14:20:15+00:00"
+    "lastRead": "2027-01-02T14:30:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2541,7 +2541,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-02T14:10:19+00:00"
+    "lastRead": "2027-01-02T14:30:14+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
@@ -2902,7 +2902,8 @@
         "Standard": "2027-01-06"
       },
       "Renaissance Madinaty": {
-        "VIP": "2027-01-06"
+        "VIP": "2027-01-06",
+        "Standard": "2027-01-02"
       },
       "Renaissance San Stefano": {
         "VIP": "2027-01-06"
