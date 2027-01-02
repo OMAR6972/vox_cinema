@@ -2334,7 +2334,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-02T12:30:13+00:00"
+    "lastRead": "2027-01-02T12:40:16+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2490,6 +2490,19 @@
           "san-stefano"
         ]
       },
+      "scorpion": {
+        "title": "Scorpion",
+        "branches": [
+          "madinaty",
+          "dandy"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
+        "branches": [
+          "madinaty"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
         "branches": [
@@ -2506,19 +2519,6 @@
           "semouha",
           "banha",
           "zagazig"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "scorpion": {
-        "title": "Scorpion",
-        "branches": [
-          "madinaty",
-          "dandy"
         ]
       },
       "the-cat-in-the-hat": {
@@ -2541,7 +2541,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-02T12:20:14+00:00"
+    "lastRead": "2027-01-02T12:40:16+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
