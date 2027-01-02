@@ -2217,14 +2217,14 @@
           "sun-city"
         ]
       },
-      "hexed": {
-        "title": "Hexed",
+      "matloub-aaeleyan": {
+        "title": "Matloub Aaeleyan",
         "theaters": [
           "city-stars"
         ]
       },
-      "matloub-aaeleyan": {
-        "title": "Matloub Aaeleyan",
+      "hexed": {
+        "title": "Hexed",
         "theaters": [
           "city-stars"
         ]
@@ -2274,27 +2274,27 @@
       "sun-city-vip|mamsos": true,
       "sun-city-vip|jumanji-open-world": true,
       "city-stars|avengers-doomsday": false,
-      "city-stars|mamsos": false,
-      "city-stars|hadoota-arabic": false,
       "city-stars|jumanji-open-world": false,
-      "city-stars|hexed": false,
-      "city-stars|king-hindi": false,
-      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|mamsos": false,
       "city-stars|matloub-aaeleyan": false,
-      "city-stars|the-angry-birds-movie-3": false,
-      "city-stars|scorpion": false,
       "city-stars|pendulum": false,
       "city-stars|wala-kan-ala-el-bal-arabic": false,
-      "city-stars|crypto-arabic": false,
+      "city-stars|hexed": false,
+      "city-stars|hadoota-arabic": false,
+      "city-stars|scorpion": false,
+      "city-stars|lela-bazit-khalis-arabic": false,
+      "city-stars|king-hindi": false,
+      "city-stars|the-angry-birds-movie-3": false,
       "city-stars|dune-part-three": false,
-      "americana|ebenezer": true,
+      "city-stars|crypto-arabic": false,
       "americana|hadoota-arabic": true,
-      "americana|mamsos": true,
-      "americana|jumanji-open-world": true,
       "americana|pendulum": true,
-      "americana|monster-mia": false,
-      "americana|avengers-doomsday": true,
       "americana|lela-bazit-khalis-arabic": true,
+      "americana|mamsos": true,
+      "americana|monster-mia": false,
+      "americana|jumanji-open-world": true,
+      "americana|avengers-doomsday": true,
+      "americana|ebenezer": true,
       "americana|the-angry-birds-movie-3": true,
       "americana|king-hindi": true,
       "americana|wala-kan-ala-el-bal-arabic": true,
@@ -2333,7 +2333,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-02T00:50:18+00:00"
+    "lastRead": "2027-01-02T01:00:14+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
