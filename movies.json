@@ -1372,7 +1372,7 @@
     },
     {
       "slug": "leila-bazet-khales",
-      "title": "ليله باظت خالص",
+      "title": "ممسوس",
       "status": "now",
       "poster": "posters/leila-bazet-khales.jpg",
       "sources": [
@@ -1402,7 +1402,8 @@
           "Standard"
         ],
         "Renaissance Madinaty": [
-          "Standard"
+          "Standard",
+          "VIP"
         ],
         "Renaissance San Stefano": [
           "Standard"
