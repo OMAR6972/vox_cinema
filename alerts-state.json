@@ -2333,7 +2333,7 @@
       "galaxy-maadi": true,
       "galaxy-maadi-vip": true
     },
-    "lastRead": "2027-01-02T03:00:13+00:00"
+    "lastRead": "2027-01-02T03:10:19+00:00"
   },
   "expSeen": {
     "City Centre Alexandria": [
@@ -2481,8 +2481,22 @@
           "zagazig"
         ]
       },
+      "king-hindi": {
+        "title": "King",
+        "branches": [
+          "madinaty",
+          "dandy",
+          "san-stefano"
+        ]
+      },
       "bury-the-devil": {
         "title": "Bury the Devil",
+        "branches": [
+          "madinaty"
+        ]
+      },
+      "ebenezer": {
+        "title": "Ebenezer: A Christmas Carol",
         "branches": [
           "madinaty"
         ]
@@ -2505,12 +2519,10 @@
           "madinaty"
         ]
       },
-      "king-hindi": {
-        "title": "King",
+      "the-cat-in-the-hat": {
+        "title": "The Cat in the Hat",
         "branches": [
-          "madinaty",
-          "dandy",
-          "san-stefano"
+          "madinaty"
         ]
       },
       "scorpion": {
@@ -2518,18 +2530,6 @@
         "branches": [
           "madinaty",
           "dandy"
-        ]
-      },
-      "the-cat-in-the-hat": {
-        "title": "The Cat in the Hat",
-        "branches": [
-          "madinaty"
-        ]
-      },
-      "ebenezer": {
-        "title": "Ebenezer: A Christmas Carol",
-        "branches": [
-          "madinaty"
         ]
       },
       "jumanji-open-world-3d": {
@@ -2540,7 +2540,7 @@
         ]
       }
     },
-    "lastRead": "2027-01-02T03:00:13+00:00"
+    "lastRead": "2027-01-02T03:10:19+00:00"
   },
   "movieExp": {
     "avengers-doomsday-infinity-vision": {
